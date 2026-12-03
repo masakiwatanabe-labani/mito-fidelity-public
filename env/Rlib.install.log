@@ -1,0 +1,23 @@
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'BiocVersion', 'limma', 'edgeR', 'affy', 'mouse4302cdf'
+依存対象 (dependency) ‘sys’, ‘cli’, ‘glue’, ‘lifecycle’, ‘fastmap’, ‘askpass’, ‘bit’, ‘vctrs’, ‘cachem’, ‘curl’, ‘jsonlite’, ‘mime’, ‘openssl’, ‘R6’, ‘XVector’, ‘Seqinfo’, ‘crayon’, ‘bit64’, ‘blob’, ‘memoise’, ‘rlang’, ‘cpp11’, ‘httr’, ‘png’, ‘Biostrings’, ‘generics’, ‘IRanges’, ‘DBI’, ‘RSQLite’, ‘S4Vectors’, ‘KEGGREST’, ‘BiocBaseUtils’, ‘statmod’, ‘BiocGenerics’, ‘Biobase’, ‘affyio’, ‘preprocessCore’, ‘AnnotationDbi’ もインストールします
+
+
+  利用できるバイナリー版がありますがソース版は後者です:
+        binary source needs_compilation
+Biobase 2.74.0 2.74.1              TRUE
+
+ソースパッケージ ‘Biobase’, ‘mouse4302cdf’ をインストール中です
+
+BiocManager 1.30.27 
+limma 4.0.0 
+edgeR 5.0.0 
+affy 1.92.0 
+mouse4302cdf 2.18.0 
+Bioconductor 3.24 
+mouse4302.db 3.13.0 org.Mm.eg.db 3.24.6 
+47266 45101 19274 

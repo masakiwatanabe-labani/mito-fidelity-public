@@ -28,3 +28,8 @@ meta/gene_sets/quiros2017/*.zip
 sim/variance_sources/EV*_length_scaled_counts.tsv
 meta/epmc/
 meta/files/*.html
+meta/orthologs/*.gz
+meta/gene_sets/modules/hgnc_complete_set.txt
+meta/gene_sets/modules/Mouse.MitoCarta3.0.xls
+meta/gene_sets/modules/ReactomePathways.gmt
+env/Rlib/

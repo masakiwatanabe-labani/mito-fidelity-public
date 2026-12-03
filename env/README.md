@@ -27,3 +27,7 @@
 - 台帳づくりのスクリプト（`scripts/`）はシステムの Python と標準ライブラリだけで動く。
 - 参照配列は GENCODE M39（GRCm39）。場所と作り方は `pipeline/README.md` と `pipeline/00_reference.sh`。
 - **作業ディレクトリの外にできたファイルが 1 つある**：`~/.ncbi/user-settings.mkfg`（sra-tools が初回の実行で自動で作る設定ファイル）。
+
+## R のパッケージ（Phase 3、2026-12-04）
+
+R 4.6.1（/usr/local/bin/R）。パッケージは `env/Rlib/` に入れた（`R_LIBS_USER=env/Rlib`）。Bioconductor 3.24：limma 4.0.0、edgeR 5.0.0、affy 1.92.0、mouse4302cdf 2.18.0、BiocManager 1.30.27。記録は `env/Rlib.install.log`。

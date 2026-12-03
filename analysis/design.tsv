@@ -1,0 +1,89 @@
+dataset	group_name	counts	run	sample	condition	sex	sex_source	note	column
+GSE273310	Chchd10	length_scaled	SRR30018913	GSM8425967	ctrl	female	registered	Chchd10+/+; Dele1+	G_Control_Rep1
+GSE273310	Chchd10	length_scaled	SRR30018912	GSM8425968	ctrl	female	registered	Chchd10+/+; Dele1+	G_Control_Rep2
+GSE273310	Chchd10	length_scaled	SRR30018911	GSM8425969	ctrl	female	registered	Chchd10+/+; Dele1+	G_Control_Rep3
+GSE273310	Chchd10	length_scaled	SRR30018910	GSM8425970	ctrl	female	registered	Chchd10+/+; Dele1+	G_Control_Rep4
+GSE273310	Chchd10	length_scaled	SRR30018909	GSM8425971	ctrl	male	registered	Chchd10+/+; Dele1+	G_Control_Rep5
+GSE273310	Chchd10	length_scaled	SRR30018908	GSM8425972	ctrl	male	registered	Chchd10+/+; Dele1+	G_Control_Rep6
+GSE273310	Chchd10	length_scaled	SRR30018901	GSM8425979	case	female	registered	Chchd10 G58R/+; Dele1+	G_MutMTstress_Rep1
+GSE273310	Chchd10	length_scaled	SRR30018900	GSM8425980	case	female	registered	Chchd10 G58R/+; Dele1+	G_MutMTstress_Rep2
+GSE273310	Chchd10	length_scaled	SRR30018899	GSM8425981	case	female	registered	Chchd10 G58R/+; Dele1+	G_MutMTstress_Rep3
+GSE273310	Chchd10	length_scaled	SRR30018898	GSM8425982	case	male	registered	Chchd10 G58R/+; Dele1+	G_MutMTstress_Rep4
+GSE273310	Chchd10	length_scaled	SRR30018897	GSM8425983	case	male	registered	Chchd10 G58R/+; Dele1+	G_MutMTstress_Rep5
+GSE273310	Chchd10	length_scaled	SRR30018896	GSM8425984	case	male	registered	Chchd10 G58R/+; Dele1+	G_MutMTstress_Rep6
+GSE224780	Cox10	numreads	SRR23364302	GSM7032003	ctrl	female	registered	Ctrl	SRR23364302
+GSE224780	Cox10	numreads	SRR23364301	GSM7032004	ctrl	female	registered	Ctrl	SRR23364301
+GSE224780	Cox10	numreads	SRR23364300	GSM7032005	ctrl	female	registered	Ctrl	SRR23364300
+GSE224780	Cox10	numreads	SRR23364299	GSM7032006	ctrl	male	registered	Ctrl	SRR23364299
+GSE224780	Cox10	numreads	SRR23364298	GSM7032007	ctrl	male	registered	Ctrl	SRR23364298
+GSE224780	Cox10	numreads	SRR23364297	GSM7032008	ctrl	male	registered	Ctrl	SRR23364297
+GSE224780	Cox10	numreads	SRR23364296	GSM7032009	case	female	registered	Cox10 KO	SRR23364296
+GSE224780	Cox10	numreads	SRR23364295	GSM7032010	case	female	registered	Cox10 KO	SRR23364295
+GSE224780	Cox10	numreads	SRR23364294	GSM7032011	case	female	registered	Cox10 KO	SRR23364294
+GSE224780	Cox10	numreads	SRR23364293	GSM7032012	case	male	registered	Cox10 KO	SRR23364293
+GSE224780	Cox10	numreads	SRR23364292	GSM7032013	case	male	registered	Cox10 KO	SRR23364292
+GSE224780	Cox10	numreads	SRR23364291	GSM7032014	case	male	registered	Cox10 KO	SRR23364291
+GSE199201	Twinkle	length_scaled	SRR18441275	GSM5966617	case	male	registered	K320E-skm	SRR18441275
+GSE199201	Twinkle	length_scaled	SRR18441274	GSM5966618	case	female	registered	K320E-skm	SRR18441274
+GSE199201	Twinkle	length_scaled	SRR18441273	GSM5966619	case	female	registered	K320E-skm	SRR18441273
+GSE199201	Twinkle	length_scaled	SRR18441272	GSM5966620	case	female	reads（登録と逆。事前登録 4 節）	K320E-skm	SRR18441272
+GSE199201	Twinkle	length_scaled	SRR18441271	GSM5966621	ctrl	male	registered	wild-type	SRR18441271
+GSE199201	Twinkle	length_scaled	SRR18441270	GSM5966622	ctrl	female	registered	wild-type	SRR18441270
+GSE199201	Twinkle	length_scaled	SRR18441269	GSM5966623	ctrl	male	registered	wild-type	SRR18441269
+GSE199201	Twinkle	length_scaled	SRR18441268	GSM5966624	ctrl	female	registered	wild-type	SRR18441268
+GSE156267	non_primary:mdx	length_scaled	SRR12454338	GSM4728012	ctrl	male	reads（登録なし）	Wild Type	SRR12454338
+GSE156267	non_primary:mdx	length_scaled	SRR12454340	GSM4728014	case	male	reads（登録なし）	mdx-/-	SRR12454340
+GSE156267	non_primary:mdx	length_scaled	SRR12454342	GSM4728016	ctrl	male	reads（登録なし）	Wild Type	SRR12454342
+GSE156267	non_primary:mdx	length_scaled	SRR12454344	GSM4728018	case	male	reads（登録なし）	mdx-/-	SRR12454344
+GSE156267	non_primary:mdx	length_scaled	SRR12454346	GSM4728020	ctrl	male	reads（登録なし）	Wild Type	SRR12454346
+GSE156267	non_primary:mdx	length_scaled	SRR12454348	GSM4728022	case	male	reads（登録なし）	mdx-/-	SRR12454348
+GSE156267	non_primary:mdx	length_scaled	SRR12454350	GSM4728024	ctrl	male	reads（登録なし）	Wild Type	SRR12454350
+GSE156267	non_primary:mdx	length_scaled	SRR12454352	GSM4728026	case	male	reads（登録なし）	mdx-/-	SRR12454352
+GSE217928	non_primary:denervation	length_scaled	SRR22273943	GSM6730055	case	male	reads（登録なし）	DEN_whole	SRR22273943
+GSE217928	non_primary:denervation	length_scaled	SRR22273942	GSM6730056	case	male	reads（登録なし）	DEN_whole	SRR22273942
+GSE217928	non_primary:denervation	length_scaled	SRR22273941	GSM6730057	case	male	reads（登録なし）	DEN_whole	SRR22273941
+GSE217928	non_primary:denervation	length_scaled	SRR22273940	GSM6730058	case	male	reads（登録なし）	DEN_whole	SRR22273940
+GSE217928	non_primary:denervation	length_scaled	SRR22273939	GSM6730059	ctrl	male	reads（登録なし）	sham_whole	SRR22273939
+GSE217928	non_primary:denervation	length_scaled	SRR22273938	GSM6730060	ctrl	male	reads（登録なし）	sham_whole	SRR22273938
+GSE217928	non_primary:denervation	length_scaled	SRR22273937	GSM6730061	ctrl	male	reads（登録なし）	sham_whole	SRR22273937
+GSE217928	non_primary:denervation	length_scaled	SRR22273936	GSM6730062	ctrl	male	reads（登録なし）	sham_whole	SRR22273936
+GSE330085	non_primary:C26	length_scaled	SRR38403946	GSM9717697	case	female	registered	C26 pre-cachexia	SRR38403946
+GSE330085	non_primary:C26	length_scaled	SRR38403945	GSM9717698	case	female	registered	C26 pre-cachexia	SRR38403945
+GSE330085	non_primary:C26	length_scaled	SRR38403944	GSM9717699	case	female	registered	C26 pre-cachexia	SRR38403944
+GSE330085	non_primary:C26	length_scaled	SRR38403943	GSM9717700	case	female	registered	C26 pre-cachexia	SRR38403943
+GSE330085	non_primary:C26	length_scaled	SRR38403942	GSM9717701	case	male	registered	C26 pre-cachexia	SRR38403942
+GSE330085	non_primary:C26	length_scaled	SRR38403941	GSM9717702	case	male	registered	C26 pre-cachexia	SRR38403941
+GSE330085	non_primary:C26	length_scaled	SRR38403940	GSM9717703	case	male	registered	C26 pre-cachexia	SRR38403940
+GSE330085	non_primary:C26	length_scaled	SRR38403939	GSM9717704	case	male	registered	C26 pre-cachexia	SRR38403939
+GSE330085	non_primary:C26	length_scaled	SRR38403938	GSM9717705	ctrl	female	registered	sham	SRR38403938
+GSE330085	non_primary:C26	length_scaled	SRR38403937	GSM9717706	ctrl	female	registered	sham	SRR38403937
+GSE330085	non_primary:C26	length_scaled	SRR38403936	GSM9717707	ctrl	female	registered	sham	SRR38403936
+GSE330085	non_primary:C26	length_scaled	SRR38403935	GSM9717708	ctrl	female	registered	sham	SRR38403935
+GSE330085	non_primary:C26	length_scaled	SRR38403934	GSM9717709	ctrl	male	registered	sham	SRR38403934
+GSE330085	non_primary:C26	length_scaled	SRR38403933	GSM9717710	ctrl	male	registered	sham	SRR38403933
+GSE330085	non_primary:C26	length_scaled	SRR38403932	GSM9717711	ctrl	male	registered	sham	SRR38403932
+GSE330085	non_primary:C26	length_scaled	SRR38403931	GSM9717712	ctrl	male	registered	sham	SRR38403931
+PRJEB73353	Twinkle	numreads	ERR12711171	Del_1_QF_R1.fastq.gz	case	male	reads（登録なし）	Del_1_QF_R1.fastq.gz	ERR12711171
+PRJEB73353	Twinkle	numreads	ERR12711172	Del_2_QF_R1.fastq.gz	case	male	reads（登録なし）	Del_2_QF_R1.fastq.gz	ERR12711172
+PRJEB73353	Twinkle	numreads	ERR12711173	Del_3_QF_R1.fastq.gz	case	male	reads（登録なし）	Del_3_QF_R1.fastq.gz	ERR12711173
+PRJEB73353	Twinkle	numreads	ERR12711174	Del_4_QF_R1.fastq.gz	case	male	reads（登録なし）	Del_4_QF_R1.fastq.gz	ERR12711174
+PRJEB73353	Twinkle	numreads	ERR12711175	Del_5_QF_R1.fastq.gz	case	male	reads（登録なし）	Del_5_QF_R1.fastq.gz	ERR12711175
+PRJEB73353	Twinkle	numreads	ERR12711176	Del_6_QF_R1.fastq.gz	case	male	reads（登録なし）	Del_6_QF_R1.fastq.gz	ERR12711176
+PRJEB73353	Twinkle	numreads	ERR12711177	WT_1_QF_R1.fastq.gz	ctrl	male	reads（登録なし）	WT_1_QF_R1.fastq.gz	ERR12711177
+PRJEB73353	Twinkle	numreads	ERR12711178	WT_2_QF_R1.fastq.gz	ctrl	male	reads（登録なし）	WT_2_QF_R1.fastq.gz	ERR12711178
+PRJEB73353	Twinkle	numreads	ERR12711179	WT_3_QF_R1.fastq.gz	ctrl	male	reads（登録なし）	WT_3_QF_R1.fastq.gz	ERR12711179
+PRJEB73353	Twinkle	numreads	ERR12711180	WT_4_QF_R1.fastq.gz	ctrl	male	reads（登録なし）	WT_4_QF_R1.fastq.gz	ERR12711180
+PRJEB73353	Twinkle	numreads	ERR12711181	WT_5_QF_R1.fastq.gz	ctrl	male	reads（登録なし）	WT_5_QF_R1.fastq.gz	ERR12711181
+PRJEB73353	Twinkle	numreads	ERR12711182	WT_6_QF_R1.fastq.gz	ctrl	male	reads（登録なし）	WT_6_QF_R1.fastq.gz	ERR12711182
+CRA022003	Polg	length_scaled	CRR1454606	RNA-seq of TA muscle PolG-mut1	case	male	reads（登録なし）	RNA-seq of TA muscle PolG-mut1	CRR1454606
+CRA022003	Polg	length_scaled	CRR1454607	RNA-seq of TA muscle PolG-mut2	case	male	reads（登録なし）	RNA-seq of TA muscle PolG-mut2	CRR1454607
+CRA022003	Polg	length_scaled	CRR1454608	RNA-seq of TA muscle PolG-mut3	case	male	reads（登録なし）	RNA-seq of TA muscle PolG-mut3	CRR1454608
+CRA022003	Polg	length_scaled	CRR1454609	RNA-seq of TA muscle PolG-mut4	case	male	reads（登録なし）	RNA-seq of TA muscle PolG-mut4	CRR1454609
+CRA022003	Polg	length_scaled	CRR1454610	RNA-seq of TA muscle PolG-mut5	case	male	reads（登録なし）	RNA-seq of TA muscle PolG-mut5	CRR1454610
+CRA022003	Polg	length_scaled	CRR1454611	RNA-seq of TA muscle PolG-mut6	case	male	reads（登録なし）	RNA-seq of TA muscle PolG-mut6	CRR1454611
+CRA022003	Polg	length_scaled	CRR1454612	RNA-seq of TA muscle PolG-cont1	ctrl	male	reads（登録なし）	RNA-seq of TA muscle PolG-cont1	CRR1454612
+CRA022003	Polg	length_scaled	CRR1454613	RNA-seq of TA muscle PolG-cont2	ctrl	male	reads（登録なし）	RNA-seq of TA muscle PolG-cont2	CRR1454613
+CRA022003	Polg	length_scaled	CRR1454614	RNA-seq of TA muscle PolG-cont3	ctrl	male	reads（登録なし）	RNA-seq of TA muscle PolG-cont3	CRR1454614
+CRA022003	Polg	length_scaled	CRR1454615	RNA-seq of TA muscle PolG-cont4	ctrl	male	reads（登録なし）	RNA-seq of TA muscle PolG-cont4	CRR1454615
+CRA022003	Polg	length_scaled	CRR1454616	RNA-seq of TA muscle PolG-cont5	ctrl	male	reads（登録なし）	RNA-seq of TA muscle PolG-cont5	CRR1454616
+CRA022003	Polg	length_scaled	CRR1454617	RNA-seq of TA muscle PolG-cont6	ctrl	male	reads（登録なし）	RNA-seq of TA muscle PolG-cont6	CRR1454617
