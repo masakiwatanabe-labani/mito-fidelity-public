@@ -1,0 +1,17 @@
+Series_title: Mitochondrial DNA mutations drive aerobic glycolysis to enhance checkpoint blockade in melanoma
+Series_geo_accession: GSE227467
+Series_status: Public on Nov 07 2023
+Series_submission_date: Mar 16 2023
+Series_last_update_date: Nov 07 2023
+Series_summary: The mitochondrial genome encodes essential machinery for respiration and metabolic homeostasis but is paradoxically among the most common targets of somatic mutation in the cancer genome, with truncating mutations in respiratory complex I genes being most over-represented1. While mitochondrial DNA (mtDNA) mutations have been associated with both improved and worsened prognoses in several tumour lineages1–3, whether these mutations are drivers or exert any functional effect on tumour biology remains controversial. Here we discovered that complex I-encoding mtDNA mutations are sufficient to remodel the tumour immune landscape and therapeutic resistance to immune checkpoint blockade. Using mtDNA base editing technology4 we engineered recurrent truncating mutations in the mtDNA-encoded complex I gene, Mt-Nd5, into murine models of melanoma. Mechanistically, these mutations promoted utilisation of pyruvate as a terminal electron acceptor and increased glycolytic flux driven by an over-reduced NAD pool and NADH shuttling between GAPDH and MDH1, mediating a Warburg-like metabolic shift. In turn, without modifying tumour growth, this altered cancer cell-intrinsic metabolism reshaped the tumour microenvironment promoting an anti-tumour immune response characterised by loss of resident neutrophils. This subsequently sensitised tumours bearing high mtDNA mutant heteroplasmy to immune checkpoint blockade, with phenocopy of key metabolic changes being sufficient to mediate this effect. Strikingly, patient lesions bearing >50% mtDNA mutation heteroplasmy also demonstrated a >2.5-fold improved response rate to checkpoint inhibitor blockade. Taken together these data nominate mtDNA mutations as functional regulators of cancer metabolism and tumour biology, with potential for therapeutic exploitation and treatment stratification.
+Series_overall_design: bulk RNA-Seq
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE227nnn/GSE227467/suppl/GSE227467_featureCounts_matrix.txt.gz
+Series_platform_id: GPL24247
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA945323
+PLATFORM GPL24247: Illumina NovaSeq 6000 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 47

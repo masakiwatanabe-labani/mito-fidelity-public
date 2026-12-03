@@ -1,0 +1,13 @@
+run	gsm	title	group_ledger	sex_registered	n_reads	pct_mapped	lib_format	Xist_TPM	Y4_TPM_sum	sex_from_reads	sex_match
+CRR1454606	NA	RNA-seq of TA muscle PolG-mut1	NA	NA	39293688	91.16	ISR	0.00	90.15	male	NA
+CRR1454607	NA	RNA-seq of TA muscle PolG-mut2	NA	NA	38676174	89.97	ISR	0.00	119.34	male	NA
+CRR1454608	NA	RNA-seq of TA muscle PolG-mut3	NA	NA	52244632	91.36	ISR	0.00	119.27	male	NA
+CRR1454609	NA	RNA-seq of TA muscle PolG-mut4	NA	NA	56102488	91.79	ISR	0.00	121.42	male	NA
+CRR1454610	NA	RNA-seq of TA muscle PolG-mut5	NA	NA	51205964	91.09	ISR	0.04	117.33	male	NA
+CRR1454611	NA	RNA-seq of TA muscle PolG-mut6	NA	NA	62931173	90.02	ISR	0.01	119.37	male	NA
+CRR1454612	NA	RNA-seq of TA muscle PolG-cont1	NA	NA	45518310	90.71	ISR	0.04	91.27	male	NA
+CRR1454613	NA	RNA-seq of TA muscle PolG-cont2	NA	NA	75401570	88.62	ISR	0.00	74.01	male	NA
+CRR1454614	NA	RNA-seq of TA muscle PolG-cont3	NA	NA	42822441	90.39	ISR	0.05	69.40	male	NA
+CRR1454615	NA	RNA-seq of TA muscle PolG-cont4	NA	NA	53328688	89.28	ISR	0.01	87.28	male	NA
+CRR1454616	NA	RNA-seq of TA muscle PolG-cont5	NA	NA	53203450	91.32	ISR	0.00	78.76	male	NA
+CRR1454617	NA	RNA-seq of TA muscle PolG-cont6	NA	NA	41914925	90.01	ISR	0.00	89.70	male	NA

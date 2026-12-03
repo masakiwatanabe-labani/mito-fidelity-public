@@ -1,0 +1,191 @@
+seed: 20261207
+reps: 6
+n_genes: 10000
+sparsity: 0.1
+array_compression: 0.6
+n_boot: 0
+bayes: true
+noise:
+  mouse_2x2:
+    meanlog: -1.62
+    sdlog: 0.546
+    source: GSE273310 腓腹筋 対照 6（Dataset EV7）、CPM>=1 の遺伝子
+  mouse_den:
+    meanlog: -2.354
+    sdlog: 0.657
+    source: GSE217928 前脛骨筋 sham 4（read.counts の TA_05〜08）、CPM>=1
+  mouse_rnaseq:
+    meanlog: -1.62
+    sdlog: 0.546
+    source: GSE273310 腓腹筋 対照 6（Dataset EV7）、CPM>=1 の遺伝子
+  mouse_array:
+    meanlog: -1.62
+    sdlog: 0.546
+    source: 【代用】マウスのアレイの借り先は未定。GSE273310 の値を使った
+  human_rnaseq:
+    meanlog: -0.608
+    sdlog: 0.329
+    source: GTEx v8 Muscle - Skeletal 803 サンプル、TPM の平均>=1。剖検の筋で、年齢・性別・虚血時間のばらつきを含む
+  human_gpl570:
+    meanlog: -0.67
+    sdlog: 0.286
+    source: GSE47881（GPL570）運動前 45、健常 18〜75 歳。平均が中央値以上のプローブ
+  human_gpl96:
+    meanlog: -1.09
+    sdlog: 0.495
+    source: GSE9676（GPL96）健常 30 人（若年・高齢、男女）、増感前の 1 回目のスキャンのみ。平均が中央値以上のプローブ
+  human_agilent:
+    meanlog: -0.67
+    sdlog: 0.286
+    source: 【代用】Agilent 8x60K（GPL13607）の健常筋データが見つからず、GPL570 の値を使った
+truth:
+  b_mito: 0.5
+  pi_n: 0.5
+  a_myotube: 0.5
+mito_groups:
+- name: Chchd10
+  datasets:
+  - name: GSE273310_gastro_Dele1plus
+    n_case: 6
+    n_ctrl: 6
+    noise: mouse_2x2
+    platform: rnaseq
+- name: Cox10
+  datasets:
+  - name: GSE224780
+    n_case: 6
+    n_ctrl: 6
+    noise: mouse_rnaseq
+    platform: rnaseq
+- name: Twinkle
+  datasets:
+  - name: GSE199201
+    n_case: 4
+    n_ctrl: 4
+    noise: mouse_rnaseq
+    platform: rnaseq
+  - name: GSE18119
+    n_case: 3
+    n_ctrl: 4
+    noise: mouse_array
+    platform: array
+  - name: PRJEB73353_QF
+    n_case: 6
+    n_ctrl: 6
+    noise: mouse_rnaseq
+    platform: rnaseq
+- name: Polg
+  datasets:
+  - name: CRA022003
+    n_case: 6
+    n_ctrl: 6
+    noise: mouse_rnaseq
+    platform: rnaseq
+  - name: GSE21189
+    n_case: 5
+    n_ctrl: 5
+    noise: mouse_array
+    platform: array
+- name: Hypothetical5
+  datasets:
+  - name: hypothetical_6v6
+    n_case: 6
+    n_ctrl: 6
+    noise: mouse_rnaseq
+    platform: rnaseq
+non_primary:
+- name: mdx_GSE156267
+  n_case: 4
+  n_ctrl: 4
+  noise: mouse_2x2
+  platform: rnaseq
+- name: den_GSE217928
+  n_case: 4
+  n_ctrl: 4
+  noise: mouse_den
+  platform: rnaseq
+- name: C26_GSE330085
+  n_case: 8
+  n_ctrl: 8
+  noise: mouse_rnaseq
+  platform: rnaseq
+targets:
+  human_mito:
+  - name: GSE43698_4v4
+    species: human
+    platform: array
+    noise: human_agilent
+    n_case: 4
+    n_ctrl: 4
+  - name: GSE129811_4v8
+    species: human
+    platform: rnaseq
+    noise: human_rnaseq
+    n_case: 4
+    n_ctrl: 8
+  - name: GSE18715_6v12
+    species: human
+    platform: array
+    noise: human_gpl570
+    n_case: 6
+    n_ctrl: 12
+  human_dystrophy:
+  - name: DMD_GSE6011
+    species: human
+    platform: array
+    noise: human_gpl96
+    n_case: 23
+    n_ctrl: 14
+  - name: DMD_GSE38417
+    species: human
+    platform: array
+    noise: human_gpl570
+    n_case: 16
+    n_ctrl: 6
+  - name: DMD_GSE109178
+    species: human
+    platform: array
+    noise: human_gpl570
+    n_case: 17
+    n_ctrl: 6
+  human_internal:
+    name: GSE43698_mito8_vs_dys14
+    noise: human_agilent
+    n_mito: 8
+    n_dys: 14
+    platform: array
+  myotube:
+    name: GSE132234_placeholder_4v4
+    n_case: 4
+    n_ctrl: 4
+    noise: mouse_rnaseq
+    platform: rnaseq
+  exercise:
+    name: exercise_placeholder_5v5
+    n_case: 5
+    n_ctrl: 5
+    noise: mouse_rnaseq
+    platform: rnaseq
+grid:
+  blocks:
+  - rho:
+    - 0.5
+    latent:
+    - 0.0
+    - 0.2
+    effect:
+    - 1.0
+    specific:
+    - 1.0
+    a_sd:
+    - 0.3
+    var_mult:
+    - 1.0
+    n_groups:
+    - 4
+    platform:
+    - ledger
+    pi_h:
+    - 0.3
+    conserved:
+    - 0.8

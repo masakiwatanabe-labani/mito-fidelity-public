@@ -1,0 +1,18 @@
+Series_title: Mitochondrial mutations alter endurance exercise response and determinants in mice
+Series_geo_accession: GSE198229
+Series_status: Public on Apr 01 2022
+Series_submission_date: Mar 09 2022
+Series_last_update_date: Jun 23 2022
+Series_pubmed_id: 35482926
+Series_summary: RNA Sequencing of skeletal muscle and heart of mice with distinct mitochondrial mutations revealed a differential transcriptomic response to endurance exercise training and altered determinants of exercise capacity and response.
+Series_overall_design: We studied five mouse strains with distinct mitochondrial mutations on the C57BL/6Eij (Nnt+/+) background. Control B6 mice, ND5 mice (ND5 m.12352C>T, ND5S204F), ND6 mice (ND6 m.13997G>A, ND6P25L), CO1 mice (CO1m.6589T>C , CO1V421A) and ANT1 mice (ANT1, Slc25a4-/-). Mice were exercise trained (50% of maximal running capacity, every 2nd day, 45min, for a total of 8 weeks) or non-exercised, exercise capacity was tested prior and following that time period and mice were sacrificed (cervical dislocation) 6 days after the last training session. The soleus muscle and heart were flash frozen and RNASeq was performed. Differential gene expression and GSEA between strains and between exercised and non-exercised for each strain was performed. In addition, expression data of every mouse were correlated to the exercise capacity (running time and VO2max) and exercise response ( delta running time and delta VO2max). For heart, RNASeq was correlated to ejection fraction of every mouse measured by echocardiography.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE198nnn/GSE198229/suppl/GSE198229_heart_expected_counts_matrix.tsv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE198nnn/GSE198229/suppl/GSE198229_heart_fpkm_matrix.tsv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE198nnn/GSE198229/suppl/GSE198229_skeletal_muscle_expected_counts_matrix.tsv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE198nnn/GSE198229/suppl/GSE198229_skeletal_muscle_fpkm_matrix.tsv.gz
+Series_platform_id: GPL21103
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA814544
+PLATFORM GPL21103: Illumina HiSeq 4000 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 120

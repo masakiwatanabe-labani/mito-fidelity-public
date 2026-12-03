@@ -1,0 +1,17 @@
+Series_title: Transfer of mitochondrial DNA into the nuclear genome during gene editing [ND5.3 PEM-seq]
+Series_geo_accession: GSE248511
+Series_status: Public on Sep 24 2024
+Series_submission_date: Nov 22 2023
+Series_last_update_date: Sep 25 2024
+Series_summary: Mitochondria serve as the cellular powerhouse, and their distinct DNA makes them a prospective target for gene editing to treat genetic disorders. However, the impact of genome editing on mitochondrial DNA (mtDNA) stability remains a mystery. Our study reveals previously unknown risks of genome editing that both nuclear and mitochondrial editing cause broad transfer of mitochondrial DNA segments into the nuclear genome in various cell types including human cell lines, primary T cells, and mouse embryos. Furthermore, drug-induced mitochondrial stresses and mtDNA breaks exacerbate this transfer of mtDNA into the nuclear genome. Notably, we observe that mitochondrial targeting editors, mitoTALEN and recently developed base editor DdCBE, can also induce widespread mtDNA integrations. However, we provide a practical solution to suppress mtDNA transfer by co-expressing TREX1 or TREX2 exonucleases during DdCBE editing. These findings also shed light on the origins of mitochondrial-nuclear DNA segments.
+Series_overall_design: We employed primer-extension-mediated sequencing (PEM-seq) to study the level of mitochondrial DNA integration into the nuclear genome caused by genome editing.
+Series_type: Other
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE248nnn/GSE248511/suppl/GSE248511_RAW.tar
+Series_platform_id: GPL16791
+Series_platform_organism: Homo sapiens
+Series_platform_taxid: 9606
+Series_sample_organism: Homo sapiens
+Series_sample_taxid: 9606
+Series_relation: SubSeries of: GSE226884 | BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1044153
+PLATFORM GPL16791: Illumina HiSeq 2500 (Homo sapiens) [high-throughput sequencing] Homo sapiens
+n_samples: 6

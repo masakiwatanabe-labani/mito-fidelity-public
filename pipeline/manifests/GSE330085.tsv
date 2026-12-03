@@ -1,0 +1,17 @@
+#dataset	run	gsm	title	layout	avg_length	size_MB	group	sex
+GSE330085	SRR38403946	GSM9717697	Tibialis anterior, Pre-cachexia, Female, C26 tumour-bearing, 26	PAIRED	300	2477	C26 pre-cachexia	female
+GSE330085	SRR38403945	GSM9717698	Tibialis anterior, Pre-cachexia, Female, C26 tumour-bearing, 27	PAIRED	300	2393	C26 pre-cachexia	female
+GSE330085	SRR38403944	GSM9717699	Tibialis anterior, Pre-cachexia, Female, C26 tumour-bearing, 28	PAIRED	300	2462	C26 pre-cachexia	female
+GSE330085	SRR38403943	GSM9717700	Tibialis anterior, Pre-cachexia, Female, C26 tumour-bearing, 29	PAIRED	300	2589	C26 pre-cachexia	female
+GSE330085	SRR38403942	GSM9717701	Tibialis anterior, Pre-cachexia, Male, C26 tumour-bearing, 6	PAIRED	300	2686	C26 pre-cachexia	male
+GSE330085	SRR38403941	GSM9717702	Tibialis anterior, Pre-cachexia, Male, C26 tumour-bearing, 7	PAIRED	300	2990	C26 pre-cachexia	male
+GSE330085	SRR38403940	GSM9717703	Tibialis anterior, Pre-cachexia, Male, C26 tumour-bearing, 8	PAIRED	300	2583	C26 pre-cachexia	male
+GSE330085	SRR38403939	GSM9717704	Tibialis anterior, Pre-cachexia, Male, C26 tumour-bearing, 9	PAIRED	300	2251	C26 pre-cachexia	male
+GSE330085	SRR38403938	GSM9717705	Tibialis anterior, Sham, Female, Sham control, 21	PAIRED	300	2303	sham	female
+GSE330085	SRR38403937	GSM9717706	Tibialis anterior, Sham, Female, Sham control, 22	PAIRED	300	2483	sham	female
+GSE330085	SRR38403936	GSM9717707	Tibialis anterior, Sham, Female, Sham control, 23	PAIRED	300	2522	sham	female
+GSE330085	SRR38403935	GSM9717708	Tibialis anterior, Sham, Female, Sham control, 24	PAIRED	300	2669	sham	female
+GSE330085	SRR38403934	GSM9717709	Tibialis anterior, Sham, Male, Sham control, 1	PAIRED	300	2276	sham	male
+GSE330085	SRR38403933	GSM9717710	Tibialis anterior, Sham, Male, Sham control, 2	PAIRED	300	2971	sham	male
+GSE330085	SRR38403932	GSM9717711	Tibialis anterior, Sham, Male, Sham control, 3	PAIRED	300	2873	sham	male
+GSE330085	SRR38403931	GSM9717712	Tibialis anterior, Sham, Male, Sham control, 4	PAIRED	300	3047	sham	male

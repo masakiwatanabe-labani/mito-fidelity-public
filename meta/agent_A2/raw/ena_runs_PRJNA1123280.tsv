@@ -1,0 +1,5 @@
+run_accession	library_strategy	library_source	instrument_model	sample_title
+SRR29379422	WGS	GENOMIC	Illumina NovaSeq X Plus	2X-DdCBE
+SRR29379424	WGS	GENOMIC	Illumina NovaSeq X Plus	5X-DdCBE
+SRR29379423	WGS	GENOMIC	Illumina NovaSeq X Plus	GFP
+SRR29379425	WGS	GENOMIC	Illumina NovaSeq X Plus	10X-DdCBE

@@ -1,0 +1,17 @@
+Series_title: Mutant CHCHD10 causes an extensive metabolic rewiring that precedes OXPHOS dysfunction in a murine model of mitochondiral cardiomyopathy
+Series_geo_accession: GSE193801
+Series_status: Public on Jan 18 2022
+Series_submission_date: Jan 17 2022
+Series_last_update_date: Jan 20 2022
+Series_summary: The goal of this study was to analyze the molecular changes that occur over the time course of disease in a mutant CHCHD10-related mouse model of primary mitochondrial cardiomyopathy.
+Series_overall_design: Libraries were sequenced with single-end 86 bps on an Illumina NextSeq500 sequencer |  | >>>Raw data are unavailble for these samples because the fastq files were not provided by the core facility where the sequencing was performed.<<<
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193801/suppl/GSE193801_RAW.tar
+Series_platform_id: GPL19057
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA798009
+PLATFORM GPL19057: Illumina NextSeq 500 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 39

@@ -1,0 +1,18 @@
+Series_title: An integrated multiorgan feed-forward metabolic response exacerbates muscle wasting and lipid accumulation in human mitochondrial myopathies
+Series_geo_accession: GSE224780
+Series_status: Public on May 08 2023
+Series_submission_date: Feb 07 2023
+Series_last_update_date: Aug 07 2023
+Series_pubmed_id: 37222423
+Series_summary: Mitochondrial diseases are a heterogeneous group of monogenic disorders that result from impaired oxidative phosphorylation (OXPHOS). As neuromuscular tissues are highly energy-dependent, mitochondrial diseases often affect skeletal muscle. Although genetic and bioenergetic causes of OXPHOS impairment in human mitochondrial myopathies are well established, there is a limited understanding of metabolic drivers of muscle degeneration. This knowledge gap contributes to the lack of effective treatments for these disorders. Here, we discovered fundamental muscle metabolic remodeling mechanisms shared by mitochondrial disease patients and a mouse model of mitochondrial myopathy. This metabolic remodeling is triggered by a starvation-like response that evokes accelerated oxidation of amino acids through a truncated Krebs cycle. While initially adaptive, this response evolves in an integrated multiorgan catabolic signaling, lipid store mobilization, and intramuscular lipid accumulation. We show that this multiorgan feed-forward metabolic response involves leptin and glucocorticoid signaling. This study elucidates systemic metabolic dyshomeostasis mechanisms that underlie human mitochondrial myopathies and identifies potential new targets for metabolic intervention.
+Series_overall_design: Libraries were sequenced with single-end 86 bps on an Illumina NextSeq500 sequencer
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE224nnn/GSE224780/suppl/GSE224780_RAW.tar
+Series_platform_id: GPL19057
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA932452
+PLATFORM GPL19057: Illumina NextSeq 500 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 32

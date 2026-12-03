@@ -1,0 +1,30 @@
+# 大きなデータと実行ファイルは入れない（再現に要る版・取得元・ランの一覧・チェックサムは入れる）
+pipeline/quant/
+pipeline/gene_level/
+pipeline/sra/
+pipeline/fastq/
+pipeline/gsa/
+pipeline/allele/
+pipeline/ref/*/*
+!pipeline/ref/*/MD5SUMS
+!pipeline/ref/*/salmon.version.txt
+!pipeline/ref/*/index.log
+!pipeline/ref/*/decoys.txt
+env/*/
+!env/stan_test/
+env/micromamba_bin
+sim/variance_sources/*.gz
+sim/variance_sources/*.gct*
+meta/geo_soft/
+meta/lin2024_suppl/
+*.sra
+*.fastq
+*.fastq.gz
+.DS_Store
+__pycache__/
+# 論文の補足ファイルなど、取得元から取り直せる第三者のファイル
+meta/agent_v6_proteome/dl_*/
+meta/gene_sets/quiros2017/*.zip
+sim/variance_sources/EV*_length_scaled_counts.tsv
+meta/epmc/
+meta/files/*.html

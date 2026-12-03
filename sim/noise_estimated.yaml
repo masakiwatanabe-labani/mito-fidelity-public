@@ -1,0 +1,48 @@
+mouse_rnaseq_GSE273310_ctrl:
+  meanlog: -1.62
+  sdlog: 0.546
+  median_sd: 0.195
+  q10: 0.102
+  q90: 0.389
+  n_samples: 6
+  n_genes: 11966
+  source: GSE273310 腓腹筋 対照 6（Dataset EV7）、CPM>=1 の遺伝子
+mouse_rnaseq_GSE156267_ctrl:
+  status: 使えない
+  reason: GEO の count_table.txt.gz は 830 行（遺伝子の一部）だけ。FASTQ からの再処理後に推定する
+mouse_rnaseq_GSE217928_sham:
+  meanlog: -2.354
+  sdlog: 0.657
+  median_sd: 0.097
+  q10: 0.042
+  q90: 0.21
+  n_samples: 4
+  n_genes: 12425
+  source: GSE217928 前脛骨筋 sham 4（read.counts の TA_05〜08）、CPM>=1
+human_rnaseq_GTEx_muscle:
+  meanlog: -0.608
+  sdlog: 0.329
+  median_sd: 0.514
+  q10: 0.379
+  q90: 0.849
+  n_samples: 803
+  n_genes: 13517
+  source: GTEx v8 Muscle - Skeletal 803 サンプル、TPM の平均>=1。剖検の筋で、年齢・性別・虚血時間のばらつきを含む
+human_array_GPL570_GSE47881_pre:
+  meanlog: -0.67
+  sdlog: 0.286
+  median_sd: 0.489
+  q10: 0.373
+  q90: 0.756
+  n_samples: 45
+  n_genes: 27338
+  source: GSE47881（GPL570）運動前 45、健常 18〜75 歳。平均が中央値以上のプローブ
+human_array_GPL96_GSE9676:
+  meanlog: -1.09
+  sdlog: 0.495
+  median_sd: 0.337
+  q10: 0.183
+  q90: 0.617
+  n_samples: 30
+  n_genes: 11108
+  source: GSE9676（GPL96）健常 30 人（若年・高齢、男女）、増感前の 1 回目のスキャンのみ。平均が中央値以上のプローブ

@@ -1,0 +1,17 @@
+Series_title: Knockout of Pseudouridine synthase 1 (PUS1) in mice. [M2-Muscle]
+Series_geo_accession: GSE77822
+Series_status: Public on May 16 2016
+Series_submission_date: Feb 11 2016
+Series_last_update_date: Feb 02 2018
+Series_summary: In an effort to produce a mouse model of Mitochondrial Myopathy with Lactic acidosis and Sideroblastic Anemia (MLASA), we knocked out the gene for Pseudouridine synthase 1 (PUS1), an enzyme that modifies uridine to pseudouridine in many cytoplasmic and mitochondrial tRNAs, as well as other cellular RNAs. The Pus1-/- mice are viable, are born at the expected Mendelian frequency, and are non-dysmorphic. The PUS1 mRNA and certain pseudouridine modifications are absent in cytoplasmic and mitochondrial tRNAs in the Pus1-/- mice. The Pus1-/- mice display reduce exercise capacity at 14 weeks, with alterations in muscle morphology, histology, and physiology. Red gastrocnemius muscle from Pus1-/- mice shows reduced number and size of mitochondria and reduced Cytochrome C oxidase activity.
+Series_overall_design: Two-condition, two-color experiment:  Mouse wild type PUS1 and homozygous mutant PUS1 M2-skeletal muscle (white, fast) tissue samples: 4 biological replicates each.
+Series_type: Expression profiling by array
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE77nnn/GSE77822/suppl/GSE77822_US10130359_252800516692_S01_GE2_107_Sep09_1_1.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE77nnn/GSE77822/suppl/GSE77822_US10130359_252800516692_S01_GE2_107_Sep09_1_2.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE77nnn/GSE77822/suppl/GSE77822_US10130359_252800516692_S01_GE2_107_Sep09_1_3.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE77nnn/GSE77822/suppl/GSE77822_US10130359_252800516692_S01_GE2_107_Sep09_1_4.txt.gz
+Series_platform_id: GPL10787
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: SubSeries of: GSE77823 | BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA311634
+PLATFORM GPL10787: Agilent-028005 SurePrint G3 Mouse GE 8x60K Microarray (Probe Name version) [in situ oligonucleotide] Mus musculus
+n_samples: 8

@@ -1,0 +1,17 @@
+run	gsm	title	group_ledger	sex_registered	n_reads	pct_mapped	lib_format	Xist_TPM	Y4_TPM_sum	sex_from_reads	sex_match
+SRR22273943	GSM6730055	Whole muscle (TA), DEN, rep 1	DEN_whole	NA	68499127	92.02	SR	0.00	78.56	male	NA
+SRR22273942	GSM6730056	Whole muscle (TA), DEN, rep 2	DEN_whole	NA	73094021	92.73	SR	0.00	72.85	male	NA
+SRR22273941	GSM6730057	Whole muscle (TA), DEN, rep 3	DEN_whole	NA	63232341	92.61	SR	0.00	73.27	male	NA
+SRR22273940	GSM6730058	Whole muscle (TA), DEN, rep 4	DEN_whole	NA	58175095	92.33	SR	0.00	79.50	male	NA
+SRR22273939	GSM6730059	Whole muscle (TA), sham, rep 1	sham_whole	NA	63872587	93.42	SR	0.00	51.43	male	NA
+SRR22273938	GSM6730060	Whole muscle (TA), sham, rep 2	sham_whole	NA	54514327	93.34	SR	0.00	46.08	male	NA
+SRR22273937	GSM6730061	Whole muscle (TA), sham, rep 3	sham_whole	NA	71789314	92.64	SR	0.00	48.68	male	NA
+SRR22273936	GSM6730062	Whole muscle (TA), sham, rep 4	sham_whole	NA	69680940	92.5	SR	0.00	39.02	male	NA
+SRR22273935	GSM6730063	Muscle fibers (EDL), DEN, rep 1	DEN_fiber	NA	62819053	87.85	SR	0.00	93.56	male	NA
+SRR22273934	GSM6730064	Muscle fibers (EDL), DEN, rep 2	DEN_fiber	NA	69362530	89.32	SR	0.05	93.65	male	NA
+SRR22273933	GSM6730065	Muscle fibers (EDL), DEN, rep 3	DEN_fiber	NA	68129188	88.9	SR	0.01	105.25	male	NA
+SRR22273932	GSM6730066	Muscle fibers (EDL), DEN, rep 4	DEN_fiber	NA	61558487	90.44	SR	0.01	88.64	male	NA
+SRR22273931	GSM6730067	Muscle fibers (EDL), sham, rep 1	sham_fiber	NA	57231906	90.29	SR	0.00	49.62	male	NA
+SRR22273930	GSM6730068	Muscle fibers (EDL), sham, rep 2	sham_fiber	NA	59638029	89.84	SR	0.02	70.89	male	NA
+SRR22273929	GSM6730069	Muscle fibers (EDL), sham, rep 3	sham_fiber	NA	68594679	89.95	SR	0.00	57.12	male	NA
+SRR22273928	GSM6730070	Muscle fibers (EDL), sham, rep 4	sham_fiber	NA	65340566	90.69	SR	0.00	57.55	male	NA

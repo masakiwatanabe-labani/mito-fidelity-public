@@ -1,0 +1,17 @@
+Series_title: Mitochondrial DNA mutation triggers early-onset intestinal epithelial cell dysfunction during acute colitis [scRNA-Seq]
+Series_geo_accession: GSE318902
+Series_status: Public on Jul 30 2026
+Series_submission_date: Feb 09 2026
+Series_last_update_date: Jul 31 2026
+Series_summary: Mitochondrial DNA (mtDNA) mutations cause multisystem disorders, involving gastrointestinal (GI) dysfunction. However, the mechanism underlying the selection against mutant mtDNA and the impact of pathogenic mtDNA mutations on intestinal epithelial cells (IECs) remain unclear. Here, we employed mitochondrial single-cell assay for transposase-accessible chromatin with sequencing (mtscATAC-seq) to examine the heteroplasmy of IECs in m.G5081A (mt-tRNA) and m.G12918A (mt-mRNA) mutant mouse models over a two-year lifespan. Our findings reveal age-dependent purifying selection against mutant mtDNA across nine IEC subtypes, a process originating in intestinal stem cells (ISCs) that does not strengthen during cellular differentiation. Combining the analysis of single-cell RNA sequencing, we found that young mice with high m.G5081A mutation loads exhibit IEC dysfunction, including impaired enterocyte differentiation and defective Paneth cell granule formation. The m.G5081A mutant mice exhibit increased susceptibility to DSS-induced acute colitis due to compromised intestinal barrier function and impaired wound healing caused by the mtDNA mutation. Collectively, our findings reveal the cellular dynamics of mtDNA selection in IECs and demonstrate the functional consequences of mitochondrial dysfunction on intestinal health, providing insights relevant to mitochondrial disease pathogenesis and management.
+Series_overall_design: Single cells were sorted through FACS and the library was constructed with 10x Chromium Next GEM Single Cell 3' Reagent Kit.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE318nnn/GSE318902/suppl/GSE318902_RAW.tar
+Series_platform_id: GPL34290
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1420795
+PLATFORM GPL34290: Illumina NovaSeq X Plus (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 4

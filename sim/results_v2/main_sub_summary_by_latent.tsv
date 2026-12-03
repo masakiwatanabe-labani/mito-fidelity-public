@@ -1,0 +1,3 @@
+latent	b2_P1_null	b2_P2_null	b2_P3h_null	b2_P5_null	b2_P2_alt	b2_P3h_alt	b2_cv_mm_A	b2_cv_hm_A	b2_cv_ic_A	b2_cv_hdn_A	bn_P1_null	bn_P2_null	bn_P3h_null	bn_P5_null	bn_P2_alt	bn_P3h_alt	bn_cv_mm_A	bn_cv_hm_A	bn_cv_ic_A	bn_cv_hdn_A
+0.000	0.032	0.017	0.017	0.036	0.926	0.856	1.000	0.996	0.992	0.926	0.034	0.034	0.023	0.027	0.973	0.933	0.843	0.922	0.955	0.920
+0.200	0.029	0.018	0.017	0.034	0.923	0.862	0.988	0.986	0.986	0.927	0.055	0.031	0.023	0.024	0.969	0.933	0.562	0.847	0.914	0.924

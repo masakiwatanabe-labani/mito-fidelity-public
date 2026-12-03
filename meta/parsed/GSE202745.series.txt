@@ -1,0 +1,18 @@
+Series_title: RNA-seq study on muscles of LGMD-R12 patients and controls
+Series_geo_accession: GSE202745
+Series_status: Public on May 13 2022
+Series_submission_date: May 11 2022
+Series_last_update_date: May 16 2022
+Series_pubmed_id: 35563815
+Series_summary: Limb-girdle muscular dystrophy R12 (LGMD-R12) is caused by two recessive mutations in the anoctamin-5 gene. Our main aim was to identify genes and pathways that underlie LGMD-R12 and explain differences in the molecular predisposition and susceptibility between three different thigh muscles that are severely (semimembranosus), moderately (vastus lateralis) or mildly (rectus femoris) affected in this disease.
+Series_overall_design: We performed transcriptomics on these three differently affected muscles in 16 male LGMD-R12 patients and 15 age-matched male controls.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE202nnn/GSE202745/suppl/GSE202745_exp3105-x2-switched-RawCountsTable.txt.gz
+Series_platform_id: GPL24676
+Series_platform_organism: Homo sapiens
+Series_platform_taxid: 9606
+Series_sample_organism: Homo sapiens
+Series_sample_taxid: 9606
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA837196
+PLATFORM GPL24676: Illumina NovaSeq 6000 (Homo sapiens) [high-throughput sequencing] Homo sapiens
+n_samples: 84

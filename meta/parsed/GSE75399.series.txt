@@ -1,0 +1,18 @@
+Series_title: Gene expression profile of sendai virus infected primary MEFs.
+Series_geo_accession: GSE75399
+Series_status: Public on May 31 2017
+Series_submission_date: Nov 25 2015
+Series_last_update_date: Feb 02 2018
+Series_pubmed_id: 28710430
+Series_summary: To investivate the role of mitochondrial-mediate antiviral innate immunity in MEFs, we performed Sendai virus (SeV) infection experiments at the different cultured conditions of the cells.  We analyzed the gene expression profile of MEFs that infected or uninfected with SeV either cultured the cells under glucose or galactose medium, and investigate its differences.  We found that the both cultured conditions of cells showed normal antiviral responses.
+Series_overall_design: Primary mouse embryo fibroblasts (pMEFs) were infected with Sendai virus for 6 h and their gene expressions were analyzed.
+Series_type: Expression profiling by array
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE75nnn/GSE75399/suppl/GSE75399_RAW.tar
+Series_platform_id: GPL10787
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA304114
+PLATFORM GPL10787: Agilent-028005 SurePrint G3 Mouse GE 8x60K Microarray (Probe Name version) [in situ oligonucleotide] Mus musculus
+n_samples: 4

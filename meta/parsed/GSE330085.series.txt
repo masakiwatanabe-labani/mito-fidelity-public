@@ -1,0 +1,19 @@
+Series_title: Sex-divergent skeletal muscle remodelling emerges early in cancer cachexia
+Series_geo_accession: GSE330085
+Series_status: Public on Aug 24 2026
+Series_submission_date: May 06 2026
+Series_last_update_date: Aug 24 2026
+Series_pubmed_id: 42463245
+Series_web_link: https://journals.physiology.org/doi/full/10.1152/ajpcell.00271.2026?utm_term=ajpcellphys&utm_campaign=&utm_medium=twitter&utm_source=hootsuite&utm_content=95a96b7b-3a57-4155-93e8-03b1326ac808
+Series_summary: Cancer cachexia is often studied after overt weight and muscle loss are established, limiting insight into early initiating mechanisms and sex-dependent trajectories. This dataset profiles pre-cachectic skeletal muscle transcriptional remodelling in a stage-resolved Colon-26 (C26) model in male and female BALB/c mice. Tibialis anterior muscle was collected at the pre-cachectic stage (tumour palpable, prior to overt hindlimb muscle mass loss) from tumour-bearing mice and sex-matched sham controls (n=4/group; 16 samples total). Poly(A)-selected stranded bulk RNA sequencing (150 bp paired-end; Illumina NovaSeq X Plus) was performed to identify early tumour-associated gene expression changes and sexually dimorphic responses. Reads were aligned to the Mus musculus reference genome (mm39/GRCm39) and gene-level counts were generated for differential expression analysis. Differential expression was assessed using edgeR with TMM normalisation and false discovery rate (FDR) < 0.05. The dataset reveals extensive pre-cachectic transcriptional reprogramming with strong sex specificity, including early regulation of proteostasis, innate immune, extracellular matrix, and metabolic/insulin-related pathways. This resource supports interrogation of early, sex-divergent skeletal muscle adaptations during cachexia initiation and identification of candidate biomarkers and therapeutic targets before overt wasting is established.
+Series_overall_design: Bulk RNA-seq of tibialis anterior muscle from male and female BALB/c mice bearing subcutaneous C26 tumours at the pre-cachectic stage versus sex-matched sham controls (4 groups; n=4/group).
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE330nnn/GSE330085/suppl/GSE330085_gene_counts.txt.gz
+Series_platform_id: GPL34290
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1462702
+PLATFORM GPL34290: Illumina NovaSeq X Plus (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 16

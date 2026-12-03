@@ -1,0 +1,4 @@
+rho	L_A_boot_cv	L_A_an_cv	L_A_comb_cv	hm_A_boot_cv	hm_A_an_cv	hm_A_comb_cv	ic_A_an_cv	L_B_boot_pos	L_B_an_pos	L_B_comb_pos	hm_A0_boot_pos	hm_A0_an_pos	hm_A0_comb_pos	ic_A0_an_pos	ic_A0_comb_pos	spec_m_C_comb_pos	hm_A_an_pos	hm_A_comb_pos	ic_A_an_pos	ic_A_comb_pos	r_c	r_loo_pairs	r_loo_pairs_B	rel_c_A	rel_c_B
+0.000	0.136	0.278	0.334	0.817	0.920	0.972	0.958	0.002	0.015	0.001	0.070	0.026	0.007	0.023	0.007	0.675	1.000	1.000	1.000	1.000	0.892	0.914	0.751	0.781	0.312
+0.500	0.132	0.396	0.426	0.722	0.915	0.952	0.960	0.006	0.075	0.003	0.117	0.030	0.013	0.028	0.012	0.608	1.000	1.000	0.998	0.998	0.877	0.900	0.736	0.756	0.284
+0.900	0.131	0.248	0.305	0.819	0.920	0.973	0.957	0.000	0.042	0.000	0.068	0.026	0.008	0.022	0.005	0.244	1.000	0.998	0.989	0.968	0.921	0.936	0.751	0.837	0.312

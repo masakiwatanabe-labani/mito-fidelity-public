@@ -1,0 +1,316 @@
+[ {
+  "accession" : "PXD064057",
+  "title" : "Heart mitochondrial differential solubilisation in CHCD10 (S55L) and control mice",
+  "projectDescription" : "Mutations in CHCHD10, a mitochondrial protein implicated in proteostasis and cristae maintenance, cause autosomal dominant mitochondrial diseases characterized by cardiomyopathy and neurodegeneration. Heterozygous Chchd10 S55L knock-in mice (modeling the human S59L variant) develop progressive mitochondrial cardiomyopathy driven by CHCHD10 aggregation, which is associated with chronic activation of the mitochondrial integrated stress response (mtISR). Here, we demonstrate that cardiac dysfunction is affected by biological sex and is associated with dual defects originating at the onset of disease: (1) early respiratory chain failure linked to cytochrome c depletion and impaired copper homeostasis and (2) maladaptive mtISR signaling via the OMA1-DELE1-HRI axis. Genetic inactivation of OMA1 delays cardiomyopathy without rescuing CHCHD10 insolubility, proteomic remodeling, cristae defects or OXPHOS impairment, demonstrating that mtISR can be uncoupled from the bioenergetic collapse triggered by CHCHD10 protein aggregation. Proteomic profiling of soluble and insoluble mitochondrial proteins reveals wide-spread disruptions of mitochondrial proteostasis, including IMS proteins involved in cytochrome c biogenesis. Defective respiration in mutant mitochondria could be rescued by the exogenous addition of cytochrome c, pinpointing IMS proteostasis disruption as a key pathogenic mechanism. Our work reveals that CHCHD10 insolubility and aggregation compromises metabolic resilience by impairing both electron transport and stress adaptation within the IMS, offering new perspectives for the development of therapeutic targets.  This repository is connected to PXD064045. The internal idetnfier is: DECTXuxSGj Please note that we had to rename the raw file containing ++ and +- to WT and HET, respectively due to character contstrains in PRIDE submission.",
+  "dataProcessingProtocol" : "Raw files were analyzed using Spectronaut 19.1.240806.62635 in direct DIA mode using the Uniprot Mus musculus (Mouse) UP000005640 proteome – one fasta sequence per gene, reviewed, 21,984 protein sequences). Trypsin/P was selected as the cleavage rule using a specific digest type. The minimal peptide length was set to 7 and a total of 2 missed cleavages were allowed. The peptide spectrum match (PSM), peptide, and protein group FDR were controlled to 0.01. The mass tolerances were used with default settings (Dynamic,1). The directDIA+(deep) workflow was selected and cross-run normalization (only for the whole proteome analysis) was enabled.  For whole proteome analysis (total fraction), the protein group file was exported and LFQ intensities (MaxLFQ algorithm) were log2 transformed. Statistically significant different proteins were identified using a two-sided t-test followed by a permutation-based FDR calculation (s0=0.1, number permutations=500, FDR< 0.05) using Instant Clue. For solubility proteome analysis, the iBAQ (intensity based absolute quantification) intensity was used. Noteably, the peptide sum was used for protein group intensity calculations. The individual fractions (total, pellet, supernatant) were median normalized within the groups. Then the pellet fraction was calculated as iBAQ total / iBAQ pellet. The ratio was then log2 transformed and subjected to pairwise t-test statistic (unpaired).",
+  "sampleProcessingProtocol" : "Mitochondrial Aggregation Assay  To obtain soluble and insoluble mitochondrial protein fractions, 150 µg of mitochondria were pelleted at 20,000 g for 5 min at 4C in two separate tubes. One pellet was resuspended in 45 µL 2X Laemmli buffer (total fraction). The second pellet was resuspended in 37.5 µL Fractionation Buffer A (10 mM TRIS-HCl, pH=8; 1 mM EDTA; 1% Triton X-100 (1% v/v); cOmplete protease inhibitor ( Roche)) and incubated at 4C for 10 min. After centrifugation at 20,000 g for 10 min at 4C. 37.5 µL of the supernatant was transferred to a fresh tube (soluble fraction) and supplemented with 7.5 µL 4X Laemmli buffer. The insoluble pellet was washed twice with 150 µL Fractionation Buffer A and subsequently centrifuged at 20,000 g for 10 min at 4C. The supernatant was discarded and the pellet was resuspended in 45 µL Urea  sample buffer (125 mM TRIS-HCl, pH=6.8; 6M Urea, 6%SDS; 0.5% -mecraptoethanol; 0.01% bromphenol blue) . (Samples were incubated at 40°C for 10 min prior to electrophoresis).  Protein Digestion  One third of each fraction (total, pellet, supernatant) were subjected for trypsin digestion. In detail, proteins were reduced (10 mM TCEP) and alkylated (20 mM CAA) in the dark for 45 min at 45 °C. Samples were subjected to an SP3-based digestion. Washed SP3 beads (SP3 beads (Sera-Mag(TM) Magnetic Carboxylate Modified Particles (Hydrophobic, GE44152105050250),  Sera-Mag(TM) Magnetic Carboxylate Modified Particles (Hydrophilic, GE24152105050250) from Sigma Aldrich) were mixed equally, and 3 µL of bead slurry were added to each sample. Acetonitrile was added to a final concentration of 50% and washed twice using 70 % ethanol (V=200 µL) on an in-house manufactured magnet. After an additional acetonitrile wash (V=200µL), 5 µL digestion solution (10 mM HEPES pH = 8.5 containing 0.5µg Trypsin (Sigma) and 0.5µg LysC (Wako)) was added to each sample and incubated overnight at 37°C. Peptides were desalted on a magnet using 2 x 200 µL acetonitrile. Peptides were eluted in 10 µL 5% DMSO in LC-MS water (Sigma Aldrich) in an ultrasonic bath for 10 min. Eluted tryptic peptides subjected to further peptide purification using the StageTip technique using the SDB material. Samples were stored at -20°C and 10 µL of 2.5% formic acid and 2% acetonitrile were added. 3 µL were used for a LC-MS/MS run.    Liquid Chromatography and Mass Spectrometry  LC-MS/MS instrumentation consisted of an Easy-LC 1200 (Thermo Fisher Scientific) coupled via a nano-electrospray ionization source to an Exploris 480 mass spectrometer (Thermo Fisher Scientific, Bremen, Germany). An Aurora Frontier column (60 cm length, 1.7 µm particle diameter, 75 µm inner diameter, Ionopticks). A binary buffer system (A: 0.1 % formic acid and B: 0.1 % formic acid in 80% acetonitrile) based gradient was utilized as follows at a flow rate of 185 nL/min; a linear increase of buffer B from 4% to 28% within 100 min, followed by a linear increase to 40% within 10 min. The buffer B content was further ramped to 50 % within 4 minutes and then to 65 % within 3 minutes. 95 % buffer B was kept for a further 3 min to wash the column.  The RF Lens amplitude was set to 45%, the capillary temperature was 275°C and the polarity was set to positive. MS1 profile spectra were acquired using a resolution of 30,000 (at 200 m/z) at a mass range of 450-850 m/z and an AGC target of 1 × 106.  For MS/MS independent spectra acquisition, 34 equally spaced windows were acquired at an isolation m/z range of 7 Th, and the isolation windows overlapped by 1 Th. The fixed first mass was 200 m/z. The isolation center range covered a mass range of 500–740 m/z. Fragmentation spectra were acquired at a resolution of 30,000 at 200 m/z using a maximal injection time setting of ‘auto’ and stepped normalized collision energies (NCE) of 24, 28, and 30. The default charge state was set to 3. The AGC target was set to 3e6 (900% - Exploris 480). MS2 spectra were acquired in centroid mode. FAIMS was enabled using an inner electrode temperature of 100°C and an outer electrode temperature of 90°C. The compensation voltage was set to -45V.",
+  "projectTags" : [ ],
+  "keywords" : [ "Heart", "Mus musculus", "Mitochondria" ],
+  "doi" : "",
+  "otherOmicsLinks" : [ "px:PXD064045", "arrayexpress:E-MTAB-15305", "arrayexpress:E-MTAB-15304", "pride.project:PXD064045" ],
+  "submissionType" : "PARTIAL",
+  "publicationDate" : "2025-11-07",
+  "updatedDate" : "2025-05-19",
+  "submissionDate" : "2025-05-19",
+  "downloadCount" : 62,
+  "avgDownloadsPerFile" : 1.9375,
+  "percentile" : 4,
+  "yearlyDownloads" : [ {
+    "year" : "2025",
+    "count" : 30
+  }, {
+    "year" : "2026",
+    "count" : 32
+  } ],
+  "submitters" : [ "Hendrik Nolte" ],
+  "labPIs" : [ "Thomas Langer" ],
+  "affiliations" : [ "Max-Planck-Institute for Biology of Ageing Department of Mitochondrial Proteostasis Joseph-Stelzmann-Str. 9b 50931 Cologne" ],
+  "instruments" : [ "Orbitrap Exploris 480" ],
+  "softwares" : [ "Spectronaut" ],
+  "quantificationMethods" : [ ],
+  "sampleAttributes" : [ "Mus musculus (Mouse)", "heart" ],
+  "organisms" : [ "Mus musculus (mouse)" ],
+  "organismsPart" : [ "Heart" ],
+  "diseases" : [ ],
+  "references" : [ "Campos-Ribeiro MA, Donnarumma E, Nolte H, Cobine P, Vimont E, Milenkovic D, Hernandez-Camacho JD, Langa-Vives F, Kornobis E, Pénard E, Yde S, Langer T, Paquis-Flucklinger V, Wai T. Mutant CHCHD10 disrupts cytochrome c oxidation and activates mitochondrial retrograde signaling. EMBO Mol Med. 2026 18(2):542-574--pubMed:41420107--doi: 10.1038/s44321-025-00358-5" ],
+  "experimentTypes" : [ "Data-independent acquisition" ],
+  "projectFileNames" : [ "20240827_DECTXuxSGj_DoDi_15_Chchd10_KI_S55L_wt_supernatant_108_Jwae.raw", "20240827_DECTXuxSGj_DoDi_16_Chchd10_KI_S55L_het_total_97_6gaX_20240906171417.raw", "20240827_DECTXuxSGj_DoDi_20_Chchd10_KI_S55L_wt_pellet_7_9Gtt_20240907081821.raw", "20240827_DECTXuxSGj_DoDi_13_Chchd10_KI_S55L_wt_total_108_HkCL_20240907015040.raw", "20240827_DECTXuxSGj_DoDi_09_Chchd10_KI_S55L_wt_supernatant_94_qOQc.raw", "20240827_DECTXuxSGj_DoDi_07_Chchd10_KI_S55L_wt_total_94_9YPk.raw", "20240827_DECTXuxSGj_DoDi_11_Chchd10_KI_S55L_het_pellet_106_rwCZ.raw", "20240827_DECTXuxSGj_DoDi_24_Chchd10_KI_S55L_het_supernatant_104_EeJD.raw", "20240827_DECTXuxSGj_DoDi_26_Chchd10_KI_S55L_wt_pellet_99_MmRU_20240906213225.raw", "20240827_DECTXuxSGj_DoDi_02_Chchd10_KI_S55L_wt_pellet_91_UbdO_20240906192323.raw", "20240827_DECTXuxSGj_DoDi_04_Chchd10_KI_S55L_het_total_109_8r55.raw", "20240827_DECTXuxSGj_DoDi_14_Chchd10_KI_S55L_wt_pellet_108_Defa.raw", "20240827_DECTXuxSGj_DoDi_28_Chchd10_KI_S55L_het_total_107_CdIR.raw", "20240827_DECTXuxSGj_DoDi_23_Chchd10_KI_S55L_het_pellet_104_vMmM.raw", "20240827_DECTXuxSGj_DoDi_10_Chchd10_KI_S55L_het_total_106_1MuG.raw", "20240827_DECTXuxSGj_DoDi_29_Chchd10_KI_S55L_het_pellet_107_ZlHp_20240907035950.raw", "20240827_DECTXuxSGj_DoDi_08_Chchd10_KI_S55L_wt_pellet_94_9iNG.raw", "20240827_DECTXuxSGj_DoDi_25_Chchd10_KI_S55L_wt_total_99_TGXo_20240906234131.raw", "20240827_DECTXuxSGj_DoDi_22_Chchd10_KI_S55L_het_total_104_3qMd.raw", "20240827_DECTXuxSGj_DoDi_27_Chchd10_KI_S55L_wt_supernatant_99_pwtQ.raw", "20240827_DECTXuxSGj_DoDi_06_Chchd10_KI_S55L_het_supernatant_109_TW14.raw", "20240827_DECTXuxSGj_DoDi_18_Chchd10_KI_S55L_het_supernatant_97_Lwhr_20240907060904.raw", "PXD064057_community_annotated.sdrf.tsv", "20240827_DECTXuxSGj_DoDi_12_Chchd10_KI_S55L_het_supernatant_106_Znzf.raw", "20240827_DECTXuxSGj_DoDi_30_Chchd10_KI_S55L_het_supernatant_107_htFl_20240906150518.raw", "20240827_DECTXuxSGj_DoDi_05_Chchd10_KI_S55L_het_pellet_109_Hs4A.raw", "20240827_DECTXuxSGj_DoDi_17_Chchd10_KI_S55L_het_pellet_97_IXpK.raw", "20240827_DECTXuxSGj_DoDi_21_Chchd10_KI_S55L_wt_supernatant_7_ntbz.raw", "20240827_DECTXuxSGj_DoDi_01_Chchd10_KI_S55L_wt_total_91_Ddm8.raw", "20240827_DECTXuxSGj_DoDi_19_Chchd10_KI_S55L_wt_total_7_VhFw.raw", "20240827_DECTXuxSGj_DoDi_03_Chchd10_KI_S55L_wt_supernatant_91_Kaf6.raw", "SEARCH_DECTXuxSGj.zip" ],
+  "highlights" : {
+    "projectDescription" : [ "dual defects originating at the onset of disease: (1) early respiratory chain failure linked to cytochrome c depletion and impaired copper homeostasis and (2) maladaptive mtISR signaling via the OMA1-<em>DELE1</em>" ],
+    "prideArchiveType" : [ "<em>MS</em>" ]
+  }
+}, {
+  "accession" : "PXD064045",
+  "title" : "Heart mitochondrial proteome of Chchd10(S55L), Oma1(E324A), Chchd10(S55L)/Oma1(E324A) and WT",
+  "projectDescription" : "Mutations in CHCHD10, a mitochondrial protein implicated in proteostasis and cristae maintenance, cause autosomal dominant mitochondrial diseases characterized by cardiomyopathy and neurodegeneration. Heterozygous Chchd10 S55L knock-in mice (modeling the human S59L variant) develop progressive mitochondrial cardiomyopathy driven by CHCHD10 aggregation, which is associated with chronic activation of the mitochondrial integrated stress response (mtISR). Here, we demonstrate that cardiac dysfunction is affected by biological sex and is associated with dual defects originating at the onset of disease: (1) early respiratory chain failure linked to cytochrome c depletion and impaired copper homeostasis and (2) maladaptive mtISR signaling via the OMA1-DELE1-HRI axis. Genetic inactivation of OMA1 delays cardiomyopathy without rescuing CHCHD10 insolubility, proteomic remodeling, cristae defects or OXPHOS impairment, demonstrating that mtISR can be uncoupled from the bioenergetic collapse triggered by CHCHD10 protein aggregation. Proteomic profiling of soluble and insoluble mitochondrial proteins reveals wide-spread disruptions of mitochondrial proteostasis, including IMS proteins involved in cytochrome c biogenesis. Defective respiration in mutant mitochondria could be rescued by the exogenous addition of cytochrome c, pinpointing IMS proteostasis disruption as a key pathogenic mechanism. Our work reveals that CHCHD10 insolubility and aggregation compromises metabolic resilience by impairing both electron transport and stress adaptation within the IMS, offering new perspectives for the development of therapeutic targets.  This repository contains the heart whole proteome of the four different genotypes. a) whole proteome dataset is indicated by the identifier: KmUUbGabck",
+  "dataProcessingProtocol" : "Raw files were analyzed using Spectronaut 19.3.241023.62635 in direct DIA mode using the Uniprot Mus musculus (Mouse) UP000005640 proteome – one fasta sequence per gene, reviewed, 21,984 protein sequences). Trypsin/P was selected as the cleavage rule using a specific digest type. The minimal peptide length was set to 7 and a total of 2 missed cleavages were allowed. The peptide spectrum match (PSM), peptide, and protein group FDR were controlled to 0.01. The mass tolerances were used with default settings (Dynamic,1). The directDIA+(deep) workflow was selected and cross-run normalization (only for the whole proteome analysis) was enabled.  For whole proteome analysis (total fraction), the protein group file was exported and LFQ intensities (MaxLFQ algorithm) were log2 transformed. Statistically significant different proteins were identified using a two-sided t-test followed by a permutation-based FDR calculation (s0=0.1, number permutations=500, FDR< 0.05) using Instant Clue.",
+  "sampleProcessingProtocol" : "Protein Digestion  20 µg mitochondria were subjected for trypsin digestion. In detail, proteins were reduced (10 mM TCEP) and alkylated (20 mM CAA) in the dark for 45 min at 45 °C. Samples were subjected to an SP3-based digestion. Washed SP3 beads (SP3 beads (Sera-Mag(TM) Magnetic Carboxylate Modified Particles (Hydrophobic, GE44152105050250),  Sera-Mag(TM) Magnetic Carboxylate Modified Particles (Hydrophilic, GE24152105050250) from Sigma Aldrich) were mixed equally, and 3 µL of bead slurry were added to each sample. Acetonitrile was added to a final concentration of 50% and washed twice using 70 % ethanol (V=200 µL) on an in-house manufactured magnet. After an additional acetonitrile wash (V=200µL), 5 µL digestion solution (10 mM HEPES pH = 8.5 containing 0.5µg Trypsin (Sigma) and 0.5µg LysC (Wako)) was added to each sample and incubated overnight at 37°C. Peptides were desalted on a magnet using 2 x 200 µL acetonitrile. Peptides were eluted in 10 µL 5% DMSO in LC-MS water (Sigma Aldrich) in an ultrasonic bath for 10 min. Eluted tryptic peptides subjected to further peptide purification using the StageTip technique using the SDB material. Samples were stored at -20°C and 10 µL of 2.5% formic acid and 2% acetonitrile were added. 3 µL were used for a LC-MS/MS run.    Liquid Chromatography and Mass Spectrometry  LC-MS/MS instrumentation consisted of an Easy-LC 1200 (Thermo Fisher Scientific) coupled via a nano-electrospray ionization source to an Exploris 480 mass spectrometer (Thermo Fisher Scientific, Bremen, Germany). An Aurora Frontier column (60 cm length, 1.7 µm particle diameter, 75 µm inner diameter, Ionopticks). A binary buffer system (A: 0.1 % formic acid and B: 0.1 % formic acid in 80% acetonitrile) based gradient was utilized as follows at a flow rate of 185 nL/min; a linear increase of buffer B from 4% to 28% within 100 min, followed by a linear increase to 40% within 10 min. The buffer B content was further ramped to 50 % within 4 minutes and then to 65 % within 3 minutes. 95 % buffer B was kept for a further 3 min to wash the column.  The RF Lens amplitude was set to 45%, the capillary temperature was 275°C and the polarity was set to positive. MS1 profile spectra were acquired using a resolution of 30,000 (at 200 m/z) at a mass range of 450-850 m/z and an AGC target of 1 × 106.  For MS/MS independent spectra acquisition, 34 equally spaced windows were acquired at an isolation m/z range of 7 Th, and the isolation windows overlapped by 1 Th. The fixed first mass was 200 m/z. The isolation center range covered a mass range of 500–740 m/z. Fragmentation spectra were acquired at a resolution of 30,000 at 200 m/z using a maximal injection time setting of ‘auto’ and stepped normalized collision energies (NCE) of 24, 28, and 30. The default charge state was set to 3. The AGC target was set to 3e6 (900% - Exploris 480). MS2 spectra were acquired in centroid mode. FAIMS was enabled using an inner electrode temperature of 100°C and an outer electrode temperature of 90°C. The compensation voltage was set to -45V.",
+  "projectTags" : [ ],
+  "keywords" : [ "Mitochondria", "Mouse", "Solubilisation" ],
+  "doi" : "",
+  "otherOmicsLinks" : [ "px:PXD064057", "arrayexpress:E-MTAB-15305", "arrayexpress:E-MTAB-15304", "pride.project:PXD064057" ],
+  "submissionType" : "PARTIAL",
+  "publicationDate" : "2025-11-07",
+  "updatedDate" : "2025-05-19",
+  "submissionDate" : "2025-05-19",
+  "downloadCount" : 85,
+  "avgDownloadsPerFile" : 3.5416667,
+  "percentile" : 4,
+  "yearlyDownloads" : [ {
+    "year" : "2025",
+    "count" : 41
+  }, {
+    "year" : "2026",
+    "count" : 44
+  } ],
+  "submitters" : [ "Hendrik Nolte" ],
+  "labPIs" : [ "Thomas Langer" ],
+  "affiliations" : [ "Max-Planck-Institute for Biology of Ageing Department of Mitochondrial Proteostasis Joseph-Stelzmann-Str. 9b 50931 Cologne Germany" ],
+  "instruments" : [ "Orbitrap Exploris 480" ],
+  "softwares" : [ "Spectronaut" ],
+  "quantificationMethods" : [ ],
+  "sampleAttributes" : [ "Mus musculus (Mouse)", "heart" ],
+  "organisms" : [ "Mus musculus (mouse)" ],
+  "organismsPart" : [ "Heart" ],
+  "diseases" : [ ],
+  "references" : [ "Campos-Ribeiro MA, Donnarumma E, Nolte H, Cobine P, Vimont E, Milenkovic D, Hernandez-Camacho JD, Langa-Vives F, Kornobis E, Pénard E, Yde S, Langer T, Paquis-Flucklinger V, Wai T. Mutant CHCHD10 disrupts cytochrome c oxidation and activates mitochondrial retrograde signaling. EMBO Mol Med. 2026 18(2):542-574--pubMed:41420107--doi: 10.1038/s44321-025-00358-5" ],
+  "experimentTypes" : [ "Data-independent acquisition" ],
+  "projectFileNames" : [ "20241115_KmUUbGabck_DoDi_14_Chchd10_KI_S55L_WT_Oma1_KI_E324A_MMTa.raw", "20241115_KmUUbGabck_DoDi_10_Chchd10_KI_S55L_hetero_qZEJ.raw", "20241115_KmUUbGabck_DoDi_18_Chchd10_KI_S55L_hetero_Oma1_KI_E324A_5dyw.raw", "20241115_KmUUbGabck_DoDi_20_Chchd10_KI_S55L_hetero_Oma1_KI_E324A_1yQR.raw", "20241115_KmUUbGabck_DoDi_19_Chchd10_KI_S55L_hetero_Oma1_KI_E324A_UXdL.raw", "20241115_KmUUbGabck_DoDi_15_Chchd10_KI_S55L_WT_Oma1_KI_E324A_38qB.raw", "20241115_KmUUbGabck_DoDi_01_Chchd10_KI_S55L_WT_njXF.raw", "20241115_KmUUbGabck_DoDi_05_Chchd10_KI_S55L_WT_lzDS.raw", "20241115_KmUUbGabck_DoDi_17_Chchd10_KI_S55L_hetero_Oma1_KI_E324A_hLbp.raw", "20241115_KmUUbGabck_DoDi_16_Chchd10_KI_S55L_hetero_Oma1_KI_E324A_LyMT.raw", "20241115_KmUUbGabck_DoDi_09_Chchd10_KI_S55L_hetero_Y4wm.raw", "20241115_KmUUbGabck_DoDi_08_Chchd10_KI_S55L_hetero_oYvq.raw", "20241115_KmUUbGabck_DoDi_04_Chchd10_KI_S55L_WT_r3ey.raw", "20241115_KmUUbGabck_DoDi_02_Chchd10_KI_S55L_WT_eMRH.raw", "20241115_KmUUbGabck_DoDi_03_Chchd10_KI_S55L_WT_TzZG.raw", "20241115_KmUUbGabck_DoDi_13_Chchd10_KI_S55L_WT_Oma1_KI_E324A_1akj.raw", "20241119_KmUUbGabck_PCA_color_update.pdf", "20241115_KmUUbGabck_DoDi_11_Chchd10_KI_S55L_WT_Oma1_KI_E324A_FSMR.raw", "20241115_KmUUbGabck_DoDi_12_Chchd10_KI_S55L_WT_Oma1_KI_E324A_T6hp.raw", "20241115_KmUUbGabck_DoDi_06_Chchd10_KI_S55L_hetero_9bql.raw", "20241115_KmUUbGabck_DoDi_07_Chchd10_KI_S55L_hetero_NcW5.raw", "PXD064045_community_annotated.sdrf.tsv", "20241119_102329_KmUUbGabck_Report.xlsx", "SEARC_KmUUbGabck.zip" ],
+  "highlights" : {
+    "projectDescription" : [ "dual defects originating at the onset of disease: (1) early respiratory chain failure linked to cytochrome c depletion and impaired copper homeostasis and (2) maladaptive mtISR signaling via the OMA1-<em>DELE1</em>" ],
+    "prideArchiveType" : [ "<em>MS</em>" ]
+  }
+}, {
+  "accession" : "PXD063587",
+  "title" : "Association of heme bound HRI with S-DELE1 promotes structural re-arrangements within the HRI kinase domain",
+  "projectDescription" : "This dataset assesses structural changes occurring in human, heme-bound HRI upon association with S-DELE1. To this end, human HRI and S-DELE1 were expressed EIF2alpha phosphorylation-resistent cells supplemented with hemin. HRI was affinity purified, crosslinked with DSS, and structural changes in HRI were assessed by MS. The data set identifies S-DELE1 induced structural changes in the C-terminal region and the kinase insert of HRI, as well as domains of HRI that are in structural proximity to S-DELE1.",
+  "dataProcessingProtocol" : "Data analysis Raw data were analyzed using Proteome Discoverer (version 2.5.0.400), incorporating XlinkX/PD nodes (Klykov et al., 2018). Crosslinked peptides were identified via database search against a FASTA file containing the relevant protein sequences. DSS/BS3 was selected as the crosslinking reagent. Carbamidomethylation of cysteines was set as a static modification, while oxidation of methionines and N-terminal acetylation were defined as variable modifications. Trypsin/P was used as the specified protease, allowing for up to two missed cleavages. Peptide identifications were accepted with a minimum score of 40 and a delta score of at least 4. A 1% false discovery rate (FDR) at the peptide level was applied for filtering.",
+  "sampleProcessingProtocol" : "In vitro crosslinking and XL-MS To assess confirmational changes occurring in HRI upon heme displacement and kinase activation by S-DELE1, Strep-tagged HRI purified from human cells in presence or absence of S-DELE1 was crosslinked for 30 minutes at room temperature with 125uM DSS. The crosslinking reaction was terminated by addition of 25mM TRIS/HCl pH7.5 for ten minutes on ice. Samples were snap frozen in liquid nitrogen and subjected to XL-MS analysis. Sample preparation  Crosslinked proteins were denatured by the addition of 4 M urea in 50 mM Tris buffer. To reduce and alkylate disulfides, 10 mM tris(2-carboxyethyl)phosphine (TCEP, Thermo Fisher Scientific) and 40 mM 2-chloroacetamide (CAA, Sigma-Aldrich) were added. The samples were incubated at 37°C for 20 minutes. Following incubation, they were diluted 1:3 with MS-grade water (VWR). Proteins were enzymatically digested overnight at 37°C using 1 µg of LysC and 2 µg of trypsin (Promega). After digestion, the reaction was acidified to a final concentration of 1% trifluoroacetic acid (TFA, Merck), and peptides were desalted using Sep-Pak C18 1cc vacuum cartridges (Waters). A total of 200 ng of peptides was loaded onto Evotips Pure (Evosep). LC-MS/MS data acquisition Peptides were then eluted from the Evotips onto a 15-cm PepSep C18 column (15 cm × 150 µm, 1.5 µm particle size, Bruker Daltonics) using the Evosep One HPLC system, employing the 30 samples per day (SPD) method. Mass spectrometry analysis was carried out on an Orbitrap Exploris 480 (Thermo Fisher), operated in data-dependent acquisition mode. Full MS scans were collected from m/z 300 to 1650 Th at a resolution of 60,000 (at m/z 200 Th). The top 15 most intense precursor ions were selected for fragmentation using stepped higher-energy C-trap dissociation (HCD) at normalized collision energies of 19, 27, and 35. MS2 spectra were acquired with a resolution of 30,000 (at m/z 200 Th) across a dynamic m/z range. Normalized automatic gain control (AGC) targets were set to 300% for MS1 and 100% for MS2, with a maximum injection time of 25 ms for MS1 and \"auto\" for MS2. Ions with a charge state of +2 were excluded to prioritize crosslinked precursors.",
+  "projectTags" : [ ],
+  "keywords" : [ "Xl-ms", "Heme", "Dele1", "Hri" ],
+  "doi" : "",
+  "otherOmicsLinks" : [ "pride.project:PXD062916", "px:PXD074030", "px:PXD062916", "bioproject:PRJNA1263803" ],
+  "submissionType" : "PARTIAL",
+  "publicationDate" : "2026-05-07",
+  "updatedDate" : "2025-05-04",
+  "submissionDate" : "2025-05-04",
+  "downloadCount" : 0,
+  "avgDownloadsPerFile" : 0.0,
+  "percentile" : 0,
+  "submitters" : [ "Barbara Steigenberger" ],
+  "labPIs" : [ "Lucas Jae" ],
+  "affiliations" : [ "Gene Center and Department of Biochemistry, Ludwig-Maximilians-Universität München, Feodor-Lynen-Strasse 25, 81377 Munich, Germany" ],
+  "instruments" : [ "Orbitrap Exploris 480" ],
+  "softwares" : [ "Proteome Discoverer" ],
+  "quantificationMethods" : [ "Relative quantification" ],
+  "sampleAttributes" : [ "Homo sapiens (Human)" ],
+  "organisms" : [ "Homo sapiens (human)" ],
+  "organismsPart" : [ ],
+  "diseases" : [ ],
+  "references" : [ "Zhang X, Schuler MH, Çetin G, Eckl EM, Rheinemann L, Mergner J, Steigenberger B, Pichlmair A, Jae LT. An ancient mitochondrial program tunes translation to haem availability. Nature. 2026 657(8133):1027-1034--pubMed:42557333--doi: 10.1038/s41586-026-10885-x" ],
+  "experimentTypes" : [ "Chemical cross-linking coupled with mass spectrometry proteomics" ],
+  "projectFileNames" : [ "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample03_Crosslinks.txt", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample06.raw", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample08_Crosslinks.txt", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample06_Crosslinks.txt", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample08.raw", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample04.raw", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample02_Crosslinks.txt", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample02.raw", "PXD063587_community_annotated.sdrf.tsv", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample05.raw", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample04_Crosslinks.txt", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample07.raw", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample07_Crosslinks.txt", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample03.raw", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample05_Crosslinks.txt", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample01_Crosslinks.txt", "202401217_EXPL6_Neo_BaSt_SA_Orbi5445_sample01.raw" ],
+  "highlights" : {
+    "projectDescription" : [ "The data set identifies S-<em>DELE1</em> induced structural changes in the C-terminal region and the kinase insert of HRI, as well as domains of HRI that are in structural proximity to S-<em>DELE1</em>." ],
+    "sampleProcessingProtocol" : [ "of S-<em>DELE1</em> was crosslinked for 30 minutes at room temperature with 125uM DSS." ],
+    "keywords" : [ "<em>Dele1</em>" ],
+    "title" : [ "Association of heme bound HRI with S-<em>DELE1</em> promotes structural re-arrangements within the HRI kinase domain" ],
+    "prideArchiveType" : [ "<em>MS</em>" ]
+  }
+}, {
+  "accession" : "PXD062916",
+  "title" : "Association of heme-bound HRI with S-DELE1 promotes HRI auto-phosphorylation",
+  "projectDescription" : "This dataset assesses the effects of S-DELE1 association on the auto-phosphorylation of human, heme-bound HRI. Human HRI and DELE1 were expressed in EIF2alpha-phospho-resistant cells supplemented with hemin. HRI was affinity purified, the elution subjected to denaturing  gel electrophoresis, and HRI phosphorylation was assessed by MS. The data set identifies S-DELE1 induced phosphorylation sites in the N-terminal domain of HRI, its two kinase domains, and the kinase insert.",
+  "dataProcessingProtocol" : "Raw MS data files were processed with MaxQuant (version 2.4.0.0) using the default settings and intensity Based Absolute Quantification (iBAQ) enabled (protein FDR = 0.01, PSM FDR = 0.01, site FDR = 0.01, max. Missed trypsin site = 2) enabled. Phosphorylation of Ser, Thr, Tyr residues (“Phospho (STY)”) was included as a variable modification and “Match between runs” was activated. Spectra were searched against forward and reverse sequences of the human reference proteome including isoforms (Uniprot UP000005640, Taxon ID 9606).",
+  "sampleProcessingProtocol" : "HEK293T EIF2⍺ phospho-resistant cells were transfected with Strep-tagged HRI and empty vector or DELE1 and grown in the presence of 20  μM hemin or solvent. 48 hours post-transfection, cells were harvested, washed with PBS, and lysed with DISC buffer (150mM NaCl, 20mM HEPES pH 7.5, 10% Glycerol) supplemented with 1x protease, 1x phosphatase inhibitor, and 0.02% Digitonin for 30 minutes on ice. Cell debris was removed twice by centrifugation at 21.000xg for 15 minutes at 4C, and cytosolic extracts were incubated with Strep-Tactin®️ Sepharose®️ resin (IBA, 2-1201-010) for 1.5 hours at 4C. Beads were washed six times with lysis buffer and Strep-tagged HRI was eluted with sample buffer (60mM TRIS/HCl pH6.8, 0.01% bromophenol blue sodium salt, 10% Glycerol, 1% SDS, 2% beta-mercaptoethanol) for 10 minutes at 95C. Samples were subjected to denaturing gel electrophoresis and bands for HRI and DELE1 were cut out. Gel bands were cut and in-gel digested with trypsin (10 ng/µl, Promega) overnight at 37 °C. Peptides were extracted with acetonitrile and dried using a SpeedVac centrifuge (Eppendorf, Concentrator Plus). The samples were resuspended in 0.1% FA prior to LC-MS/MS analysis. Liquid chromatography-coupled mass spectrometry (LC-MS/MS) analysis was performed on an Eclipse mass spectrometer (Thermo Fisher Scientific) coupled on-line to a Dionex Ultimate 3000 RSLCnano system using a 50 min linear gradient and data dependent acquisition mode.",
+  "projectTags" : [ ],
+  "keywords" : [ "" ],
+  "doi" : "",
+  "otherOmicsLinks" : [ "px:PXD074030", "bioproject:PRJNA1263803", "px:PXD063587", "pride.project:PXD063587" ],
+  "submissionType" : "PARTIAL",
+  "publicationDate" : "2026-06-09",
+  "updatedDate" : "2025-04-14",
+  "submissionDate" : "2025-04-14",
+  "downloadCount" : 0,
+  "avgDownloadsPerFile" : 0.0,
+  "percentile" : 0,
+  "submitters" : [ "Lara Rheinemann" ],
+  "labPIs" : [ "Andreas Pichlmair" ],
+  "affiliations" : [ "Institute of Virology - Viral Immunopathology, Faculty of Medicine, Technical University Munich" ],
+  "instruments" : [ "Orbitrap Eclipse" ],
+  "softwares" : [ "MaxQuant" ],
+  "quantificationMethods" : [ "MS1 intensity based label-free quantification method" ],
+  "sampleAttributes" : [ "cell culture", "Homo sapiens (Human)" ],
+  "organisms" : [ "Homo sapiens (human)" ],
+  "organismsPart" : [ "Cell culture" ],
+  "diseases" : [ ],
+  "references" : [ "Zhang X, Schuler MH, Çetin G, Eckl EM, Rheinemann L, Mergner J, Steigenberger B, Pichlmair A, Jae LT. An ancient mitochondrial program tunes translation to haem availability. Nature. 2026 657(8133):1027-1034--pubMed:42557333--doi: 10.1038/s41586-026-10885-x" ],
+  "experimentTypes" : [ "Data-dependent acquisition", "Bottom-up proteomics" ],
+  "projectFileNames" : [ "V0088-01_S008176_HRI_heme_EV_2.raw", "V0088-01_S008170_HRI_solv_EV_4.raw", "V0088-01_S008180_DELE1_2.raw", "V0088-01_S008182_DELE1_4.raw", "V0088-01_S008169_HRI_solv_EV_3.raw", "V0088-01_S008177_HRI_heme_EV_3.raw", "V0088-01_S008167_HRI_solv_EV_1.raw", "V0088-01_S008173_HRI_heme_DELE1_3.raw", "MaxQuant_2.4.0.0.zip", "V0088-01_S008178_HRI_heme_EV_4.raw", "V0088-01_S008168_HRI_solv_EV_2.raw", "V0088-01_S008174_HRI_heme_DELE1_4.raw", "txt.zip", "V0088-01_S008181_DELE1_3.raw", "V0088-01_S008171_HRI_heme_DELE1_1.raw", "V0088-01_S008179_DELE1_1.raw", "V0088-01_S008172_HRI_heme_DELE1_2.raw", "V0088-01_S008175_HRI_heme_EV_1.raw", "uniprot-proteome_UP000005640_9606_Homo_sapiens_75777_20210123.fasta" ],
+  "qcAvailable" : "Run QC available",
+  "qcAcquisitionMethods" : [ "Data-dependent acquisition" ],
+  "qcMs2Resolutions" : [ "High resolution" ],
+  "qcRunDuration" : 59.995,
+  "qcMs1Spectra" : 6626.5,
+  "qcMs2Spectra" : 61346.5,
+  "highlights" : {
+    "projectDescription" : [ "Human HRI and <em>DELE1</em> were expressed in EIF2alpha-phospho-resistant cells supplemented with hemin." ],
+    "sampleProcessingProtocol" : [ "HEK293T EIF2⍺ phospho-resistant cells were transfected with Strep-tagged HRI and empty vector or <em>DELE1</em> and grown in the presence of 20  μM hemin or solvent. 48 hours post-transfection, cells were harvested" ],
+    "title" : [ "Association of heme-bound HRI with S-<em>DELE1</em> promotes HRI auto-phosphorylation" ],
+    "prideArchiveType" : [ "<em>MS</em>" ]
+  }
+}, {
+  "accession" : "PXD036595",
+  "title" : "The mitochondrial protease OMA1 acts as a metabolic safeguard upon nuclear DNA damage",
+  "projectDescription" : "The metabolic plasticity of mitochondria supports cell development and differentiation and ensures cell survival under stress. The peptidase OMA1 regulates mitochondrial morphology and stress signaling and orchestrates tumorigenesis and cell fate decisions in a cell and tissue-specific manner. Here, we have used unbiased systemic approaches to demonstrate that OMA1-dependent cell fate decisions are under metabolic control. A metabolism-focus CRISPR screen combined with an integrated analysis of human expression data unraveled a protective role of OMA1 against DNA damage. Nucleotide deficiencies induced by chemotherapeutic agents promote the selective, p53-dependent apoptosis of cells lacking OMA1. The protective effect of OMA1 does not depend on OMA1 activation nor on OMA1-mediated OPA1 and DELE1 processing. OMA1-deficient cells have reduced glycolytic capacity and accumulate OXPHOS proteins upon DNA damage. OXPHOS inhibition restores glycolysis and confers resistance against DNA damage. Thus, metabolic cues determine cell fate decisions by OMA1, which sheds new light on the role of OMA1 in cancerogenesis.",
+  "dataProcessingProtocol" : "Proteomics Data Analysis  DIA-NN (Data-Independent Acquisition by Neural Networks)  v 1.8  (Demichev et al., 2020) was used to analyze data-independent raw files. The spectral library was created using the reviewed-only Uniport reference protein (Mus Musculus, 17029 entries, downloaded September 2019) with the ‘Deep learning-based spectra and RTs prediction’ turned on. Protease was set to Trypsin and a maximum of 1 miss cleavage was allowed. N-term M excision was set as a variable modification and carbamidomethylation at cysteine residues was set as a fixed modification. The peptide length was set to 7 – 30 amino acids and the precursor m/z range was defined from 340 – 1200 m/z. The option ‘Quantitative matrices’ was enabled. The FDR was set to 1 % and the mass accuracy (MS2 and MS1) as well as the scan window was set to 0 (automatic inference via DIA-NN). Match between runs (MBR) was enabled. The Neuronal network classifier worked in ‘double pass mode’ and protein interference was set to ‘Isoform IDs’. The quantification strategy was set to ‘robust LC (high accuracy)’ and cross-run normalization was defined as ‘RT-dependent’.  The ‘pg’ (protein group) output (MaxLFQ intensities (Cox et al., 2014)) was further processed using Instant Clue (Nolte et al., 2018) including principal component analysis and pairwise comparison using a t-test or one-way ANOVA followed by a permutation-based FDR correction (5%).",
+  "sampleProcessingProtocol" : "Cell Culture  WT and Oma1-/- MEFs were grown at 37 ˚C and 5% CO2 in DMEM GlutaMAX (Life Technologies) with 4.5 g/l glucose supplemented with 10% fetal bovine serum (Biochrom) and 1 mM sodium pyruvate (Gibco). After treatment with HU (150 µM) or vehicle (DMSO) for 16 h, cells were harvested and washed with PBS.  Protein Digestion  40 µL of 4% SDS in 100 mM HEPES (ph = 8.5) was pre-heated to 70°C and added to the MEF cell pellet for further 10 min incubation at 70°C on a ThermoMixer (shaking: 550 rpm).  The protein concentration was determined using the 660 nm Protein Assay (Thermo Fisher Scientific, #22660). 20 µg of protein was subjected to tryptic digestion. Proteins were reduced (10 mM TCEP) and alkylated (20 mM CAA) in the dark for 45 min at 45 °C. Samples were subjected to an SP3-based digestion (Hughes et al., 2014). Washed SP3 beads (SP3 beads (Sera-Mag(TM) Magnetic Carboxylate Modified Particles (Hydrophobic, GE44152105050250),  Sera-Mag(TM) Magnetic Carboxylate Modified Particles (Hydrophilic, GE24152105050250) from Sigma Aldrich) were mixed equally, and 3 µL of bead slurry were added to each sample. Acetonitrile was added to a final concentration of 50% and washed twice using 70 % ethanol (V=200 µL) on an in-house made magnet. After an additional acetonitrile wash (V=200µL), 5 µL digestion solution (10 mM HEPES pH = 8.5 containing 0.5µg Trypsin (Sigma) and 0.5µg LysC (Wako)) was added to each sample and incubated overnight at 37°C. Peptides were desalted on a magnet using 2 x 200 µL acetonitrile. Peptides were eluted in 10 µL 5% DMSO in LC-MS water (Sigma Aldrich) in an ultrasonic bath for 10 min. Formic acid and acetonitrile were added to a final concentration of 2.5% and 2%, respectively. Samples were stored at -20°C before subjection to LC-MS/MS analysis.",
+  "projectTags" : [ ],
+  "keywords" : [ "Mitochondria", "Oma1", "Dia", "Mef" ],
+  "doi" : "",
+  "submissionType" : "PARTIAL",
+  "publicationDate" : "2023-04-04",
+  "updatedDate" : "2022-09-08",
+  "submissionDate" : "2022-09-08",
+  "downloadCount" : 1423,
+  "avgDownloadsPerFile" : 83.70588,
+  "botCount" : 381,
+  "hubCount" : 1005,
+  "organicCount" : 37,
+  "percentile" : 47,
+  "yearlyDownloads" : [ {
+    "year" : "2023",
+    "count" : 226
+  }, {
+    "year" : "2024",
+    "count" : 107
+  }, {
+    "year" : "2025",
+    "count" : 1022
+  }, {
+    "year" : "2026",
+    "count" : 68
+  } ],
+  "submitters" : [ "Hendrik Nolte" ],
+  "labPIs" : [ "Thomas Langer" ],
+  "affiliations" : [ "Max-Planck-Institute for Biology of Ageing Department of Mitochondrial Proteostasis Joseph-Stelzmann-Str. 9b 50931 Cologne" ],
+  "instruments" : [ "Orbitrap Exploris 480" ],
+  "softwares" : [ "DIA-NN" ],
+  "quantificationMethods" : [ ],
+  "sampleAttributes" : [ "cell culture", "Mus musculus (Mouse)" ],
+  "organisms" : [ "Mus musculus (mouse)" ],
+  "organismsPart" : [ "Cell culture" ],
+  "diseases" : [ ],
+  "references" : [ "Rivera-Mejías P, Narbona-Pérez ÁJ, Hasberg L, Kroczek L, Bahat A, Lawo S, Folz-Donahue K, Schumacher AL, Ahola S, Mayer FC, Giavalisco P, Nolte H, Lavandero S, Langer T. The mitochondrial protease OMA1 acts as a metabolic safeguard upon nuclear DNA damage. Cell Rep. 2023 42(4):112332--pubMed:37002921--doi: 10.1016/j.celrep.2023.112332" ],
+  "experimentTypes" : [ "SWATH MS" ],
+  "projectFileNames" : [ "20210825_DD_0140_PaRi_wholeP_sample_04.raw", "20210825_DD_0140_PaRi_wholeP_sample_12.raw", "20210825_DD_0140_PaRi_wholeP_sample_06.raw", "20210825_DD_0140_PaRi_wholeP_sample_15.raw", "20210825_DD_0140_PaRi_wholeP_sample_01.raw", "20210825_DD_0140_PaRi_wholeP_sample_02.raw", "20210825_DD_0140_PaRi_wholeP_sample_14.raw", "20210825_DD_0140_PaRi_wholeP_sample_08.raw", "0140_SEARCH.zip", "20210825_DD_0140_PaRi_wholeP_sample_10.raw", "20210825_DD_0140_PaRi_wholeP_sample_11.raw", "20210825_DD_0140_PaRi_wholeP_sample_05.raw", "20210825_DD_0140_PaRi_wholeP_sample_03.raw", "20210825_DD_0140_PaRi_wholeP_sample_16.raw", "20210825_DD_0140_PaRi_wholeP_sample_13.raw", "20210825_DD_0140_PaRi_wholeP_sample_07.raw", "20210825_DD_0140_PaRi_wholeP_sample_09.raw" ],
+  "highlights" : {
+    "projectDescription" : [ "The protective effect of OMA1 does not depend on OMA1 activation nor on OMA1-mediated OPA1 and <em>DELE1</em> processing." ],
+    "prideArchiveType" : [ "<em>MS</em>" ]
+  }
+}, {
+  "accession" : "PXD031641",
+  "title" : "Mouse heart proteomics in Oma1 and Cox10 deficient mice",
+  "projectDescription" : "Cardiomyopathy and heart failure are common manifestations in mitochondrial disease caused by deficiencies in the oxidative phosphorylation system of mitochondria (OXPHOS). Here, we demonstrate that the cardiac-specific loss of the assembly factor Cox10 of the cytochrome c oxidase causes mitochondrial cardiomyopathy in mice, which is associated with OXPHOS deficiency, lysosomal defects and an aberrant mitochondrial morphology and ultrastructure. We demonstrate activation of the mitochondrial peptidase Oma1 in Cox10-/- mice, which results in mitochondrial fragmentation and induction of the integrated stress response (ISR) along the Oma1-Dele1-Atf4 signalling axis. Ablation of Oma1 or Dele1 in Cox10-/- mice aggravates cardiomyopathy. ISR inhibition impairs the cardiac glutathione metabolism, decreases the levels of the glutathione peroxidase Gpx4 and increases lipid peroxidation in the heart, ultimately culminating in ferroptosis. Our results demonstrate a protective role of the Oma1-mediated ISR in mitochondrial cardiomyopathy and link ferroptosis to OXPHOS deficiency and mitochondrial disease.",
+  "dataProcessingProtocol" : "Data analysis for proteomics  For proteomics data acquired mass spectra were subjected to MaxQuant (2.0.3.0) based analysis using the implemented Andromeda search engine. The input Fasta file contained reviewed Uniprot protein entries of the Mus Musculus reference proteome (downloaded 12.2021, 17,029 protein entries). TMT MS2 Quantification was selected using the first channel (126) as a reference (all intensities values are normalized to this value by division) since it contained a pool protein digest from all samples. Oxidation at methionine residues and protein N-term acetylation were defined as variable modifications. The false discovery rate (FDR) was controlled to 1 % at the protein and peptide-spectrum-match level using the implemented ‘revert’ algorithm. The mass tolerances were used as defined by default for FTMS instruments:  20 ppm at MS/MS level. The match between runs algorithm was enabled using default settings. A set of common contaminants were included and filtered out from the proteinGroup txt file output. Two-sided t-test were performed followed by permutation-based FDR correction were performed to identify significant differently expressed proteins.",
+  "sampleProcessingProtocol" : "Protein Digestion for proteomics  For lysis of heart samples, 4% SDS in 100 mM HEPES ph = 8.5 was used as a buffer system and the Precellys tissue homogenizer was utilized for mechanical disruption of the tissue following the manufacture’s instructions. The protein concentration was determined. 10 µg of protein was subjected for tryptic digestion. Proteins were reduced (10 mM TCEP) and alkylated (20 mM CAA) in the dark for 45 min at 45 °C. Samples were subjected to SP3 based digestion including a pooled set consisting of all heart samples utilized which served as an internal standard for each TMT batch (n=2 using 126 Channel). Washed SP3 beads (SP3 beads (Sera-Mag(TM) Magnetic Carboxylate Modified Particles (Hydrophobic),  Sera-Mag(TM) Magnetic Carboxylate Modified Particles (Hydrophylic) from Thermo Fisher Scientific) were mixed equally, and 3 µL of bead slurry were added to each sample. Acetonitrile was added to a final concentration of 50% and washed twice using 70 % ethanol (V=200 µL) on an in-house made magnet. After an additional acetonitrile wash (V=200µL), 5 µL digestion solution (10 mM HEPES pH = 8.5 containing 0.5µg Trypsin (Sigma) and 0.5µg LysC (Wako)) was added to each sample and incubated overnight at 37°C. Peptides were desalted on a magnet using 2 x 200 µL acetonitrile and labelled with TMT (11 plex) on SP3 beads in 10 µL 100 mM HEPES pH=8.5 for 1h at 37°C. 0.4 mg TMT reaction reagent in acetonitrile was used per sample. The reaction was stopped using 0.5 % final concentration of hydroxylamine for 30 min at room temperature. Beads were pooled and peptides were eluted together using 5% DMSO.  Next, we performed high pH offline peptide fractionation for mouse heart samples. In total, 50 µg of pooled TMT labelled peptides were utilized. The sample was desalted using the StageTip technique, dried in a SpeedVac completely and resuspended in 10 µL of 10 mM ammonium hydroxide in 5% acetonitrile.  The instrumentation consisted out of a ZirconiumTM Ultra HPLC and a PAL RTC autosampler system using the binary buffer system. A) 10 mM ammonium hydroxide and B) 80% acetonitrile and 10 mM ammonium hydroxide. Peptides were separated according to their hydrophobicity using an in-house packed column (length = 40 cm, inner diameter = 175 µm, 2.7-µm beads, PoroShell, Agilent Technologies) column. The instruments communicated and were controlled using the software Chronos (Axel Semrau GmbH). The total gradient length was 40 min and in total 36 fractions were collected (1/30 s) and subsequently concentrated using a SpeedVac to complete dryness.   Liquid Chromatography and Mass Spectrometry for heart proteomics  Eluted peptides in each fraction were dissolved in 10 µL of 2% formic acid and 2% acetonitrile in LC-MS H2O. 3 µL were injected for each fraction. The instrumentation consisted out of a nanoLC 1200 (Thermo Fisher) coupled via a nano-electrospray ionization source to a QExactive HF-x mass spectrometer. Peptides were separated on a 20cm in-house packed column (75µm inner diameter, PoroShell 2.7 µm beads) using a binary buffer system: A) 0.1% formic acid and B) 0.1% formic acid in 80% acetonitrile. The gradient time was 25 min.  MS1 spectra were acquired using a mass range from 250 to 1650 Th, a resolution (at 200 m/z) of 60,000 and an AGC target of 3e6 allowing a maximum injection time of 20 ms using profile mode. MS2 spectra were acquired at a resolution of 45,000 using a maximum injection time of 96 ms. The AGC target was to 1e5. The normalized collision energy was set to 32. The isolation window was set to 0.8 m/z. The fixed first mass was set to 110 m/z. The spectra were acquired in centroid mode.",
+  "projectTags" : [ ],
+  "keywords" : [ "Heart", "Oma", "Mouse", "Cardiomyopathy", "Cox10" ],
+  "doi" : "",
+  "submissionType" : "PARTIAL",
+  "publicationDate" : "2022-07-27",
+  "updatedDate" : "2022-02-13",
+  "submissionDate" : "2022-02-13",
+  "downloadCount" : 3498,
+  "avgDownloadsPerFile" : 45.42857,
+  "botCount" : 1142,
+  "hubCount" : 1812,
+  "organicCount" : 544,
+  "percentile" : 72,
+  "yearlyDownloads" : [ {
+    "year" : "2022",
+    "count" : 42
+  }, {
+    "year" : "2023",
+    "count" : 338
+  }, {
+    "year" : "2024",
+    "count" : 483
+  }, {
+    "year" : "2025",
+    "count" : 1935
+  }, {
+    "year" : "2026",
+    "count" : 700
+  } ],
+  "submitters" : [ "Hendrik Nolte" ],
+  "labPIs" : [ "Thomas Langer" ],
+  "affiliations" : [ "Max-Planck-Institute for Biology of Ageing Joseph-Stelzmann-Str. 9b 50931 Cologne, Germany" ],
+  "instruments" : [ "Q Exactive HF" ],
+  "softwares" : [ "Andromeda", "MaxQuant" ],
+  "quantificationMethods" : [ "TMT" ],
+  "sampleAttributes" : [ "Mus musculus (Mouse)", "heart" ],
+  "organisms" : [ "Mus musculus (mouse)" ],
+  "organismsPart" : [ "Heart" ],
+  "diseases" : [ ],
+  "references" : [ ],
+  "experimentTypes" : [ "Shotgun proteomics" ],
+  "projectFileNames" : [ "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_21.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_22_20200206101943.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_62.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_37.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_13.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_12.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_71.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_30.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_54.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_04.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_36_20200206110309.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_45.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_55.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_22.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_38.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_63.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_14.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_46.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_64.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_05.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_72.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_31.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_48.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_51.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_10.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_45_20200206114635.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_36.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_65.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_47.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_23.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_19.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_06.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_08.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_49.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_66.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_11.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_25.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_24.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_40.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_53.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_70.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_07.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_67.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_26.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_58.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_17.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_34.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_41.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_50.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_68.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_01.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_27.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_18.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_42.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_59.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_35.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_09.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_15.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_02.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_28.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_60.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_66_20200206093616.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_39.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_54_20200206084820.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_69.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_56.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_43.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_32.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_33.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_03.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_16.raw", "SEARCH_0075.zip", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_61.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_29.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_01_sample_20.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_44.raw", "20200130_DD_0075_SoAh_wholeProteome_exp_02_sample_57.raw" ],
+  "highlights" : {
+    "projectDescription" : [ "Ablation of Oma1 or <em>Dele1</em> in Cox10-/- mice aggravates cardiomyopathy." ],
+    "prideArchiveType" : [ "<em>MS</em>" ]
+  }
+}, {
+  "accession" : "PXD023752",
+  "title" : "RGS10L phosphorylation site determination Top-Down",
+  "projectDescription" : "The phosphorylation sites of 4 recombinant RGS10L variants were determined using Top-Down study.",
+  "dataProcessingProtocol" : "The data were analyzed using ProSight on the Proteome Discoverer platform (Thermo Fisher Scientific) using a RGS10L house-build proteoform database and the E. coli July 2016 proteoform database (Proteinaceous).",
+  "sampleProcessingProtocol" : "each of the purified recombinant RGS10L variants was incubated with the recombinant catalytic subunit of PKA (NEB) at the 500units-to-1µg ratio for 45 minutes at 30°C.  The Top-Down analysis was carried out without further process using an Orbitrap Fusion Lumos mass spectrometer (Thermo Fisher Scientific).  The sample containing 50 ng of RGS10L was injected to a PepSwift monolithic PS-DVB capillary column (Thermo Fisher Scientific) and eluted using the acetonitrile gradient.  The MS method used in this study composed of the MS1 scan with Orbitrap at the 15,000 resolution setting and 3 data-dependent MS2 scans with Orbitrap at the 120,000 resolution setting after ETD for 8 ms.",
+  "projectTags" : [ ],
+  "keywords" : [ "Rgs10l", "Top-down", "Phoshorylation" ],
+  "doi" : "",
+  "otherOmicsLinks" : [ "pride.project:PXD023753" ],
+  "submissionType" : "PARTIAL",
+  "publicationDate" : "2021-11-03",
+  "updatedDate" : "2021-01-22",
+  "submissionDate" : "2021-01-22",
+  "downloadCount" : 1204,
+  "avgDownloadsPerFile" : 57.333332,
+  "percentile" : 42,
+  "yearlyDownloads" : [ {
+    "year" : "2021",
+    "count" : 176
+  }, {
+    "year" : "2022",
+    "count" : 20
+  }, {
+    "year" : "2023",
+    "count" : 6
+  }, {
+    "year" : "2024",
+    "count" : 29
+  }, {
+    "year" : "2025",
+    "count" : 837
+  }, {
+    "year" : "2026",
+    "count" : 136
+  } ],
+  "submitters" : [ "Motoshi Suzuki" ],
+  "labPIs" : [ "Kirk M. Druey" ],
+  "affiliations" : [ "Lung and Vascular Inflammation Section, Laboratory of Allergic Diseases, NIAID/NIH Bethesda, MD 20892, USA" ],
+  "instruments" : [ "Orbitrap Fusion Lumos" ],
+  "softwares" : [ "ProSight", "Proteome Discoverer" ],
+  "quantificationMethods" : [ ],
+  "sampleAttributes" : [ "Escherichia coli", "Mus musculus (Mouse)" ],
+  "organisms" : [ "Mus musculus (mouse)", "Escherichia coli" ],
+  "organismsPart" : [ ],
+  "diseases" : [ ],
+  "references" : [ "Chinn IK, Xie Z, Chan EC, Nagata BM, Koval A, Chen WS, Zhang F, Ganesan S, Hong DN, Suzuki M, Nardone G, Moore IN, Katanaev VL, Balazs AE, Liu C, Lupski JR, Orange JS, Druey KM. Short stature and combined immunodeficiency associated with mutations in RGS10. Sci Signal. 2021 14(693)--pubMed:34315806--doi: 10.1126/scisignal.abc1940" ],
+  "experimentTypes" : [ "Top-down proteomics" ],
+  "projectFileNames" : [ "PI20-24677-L2-delE163K-50ng-LoHi-ETD8.raw", "PI20-24712-L2-S176AK-50ng-LoHi-ETD8.pdResult", "PI20-24677-L2-delE163K-50ng-LoHi-ETD8_2.puf", "PI20-24676-L2-WTK-50ng-LoHi-ETD8.raw", "PI20-24678-L2-A171SK-50ng-LoHi-ETD8.msf", "PI20-24712-L2-S176AK-50ng-LoHi-ETD8_2.puf", "PI20-24677-L2-delE163K-50ng-LoHi-ETD8.msf", "PI20-24676-L2-WTK-50ng-LoHi-ETD8_1.puf", "PI20-24678-L2-A171SK-50ng-LoHi-ETD8.raw", "PI20-24678-L2-A171SK-50ng-LoHi-ETD8.pdResult", "PI20-24677-L2-delE163K-50ng-LoHi-ETD8.pdResult", "PI20-24677-L2-delE163K-50ng-LoHi-ETD8_1.puf", "PI20-24676-L2-WTK-50ng-LoHi-ETD8.pdResult", "PI20-24712-L2-S176AK-50ng-LoHi-ETD8.msf", "PI20-24678-L2-A171SK-50ng-LoHi-ETD8_2.puf", "PXD023752_community_annotated.sdrf.tsv", "PI20-24712-L2-S176AK-50ng-LoHi-ETD8_1.puf", "PI20-24678-L2-A171SK-50ng-LoHi-ETD8_1.puf", "PI20-24676-L2-WTK-50ng-LoHi-ETD8.msf", "PI20-24712-L2-S176AK-50ng-LoHi-ETD8.raw", "PI20-24676-L2-WTK-50ng-LoHi-ETD8_2.puf" ],
+  "highlights" : {
+    "projectFileNames" : [ "PI20-24677-L2-<em>delE163K</em>-50ng-LoHi-ETD8.raw" ],
+    "prideArchiveType" : [ "<em>MS</em>" ]
+  }
+} ]

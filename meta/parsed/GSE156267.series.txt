@@ -1,0 +1,17 @@
+Series_title: The microRNA, miR-133b, functions to slow Duchenne muscular dystrophy pathogenesis
+Series_geo_accession: GSE156267
+Series_status: Public on Aug 15 2020
+Series_submission_date: Aug 14 2020
+Series_last_update_date: Aug 16 2020
+Series_summary: Duchenne muscular dystrophy (DMD) is characterized by progressive skeletal muscle degeneration. No treatments are currently available to prevent the disease. While the muscle enriched microRNA, miR-133b, has been implicated in muscle biogenesis, its role in DMD remains unknown. To assess miR-133b function in DMD-affected skeletal muscles, we genetically ablated miR-133b in the mdx mouse model of DMD. In the absence of miR-133b, the tibialis anterior muscle of juvenile and adult mdx mice is populated by small muscle fibers and exhibits increased fibrosis, characterized by thickened interstitial space. Additional analysis revealed that loss of miR-133b exacerbates DMD-pathogenesis partly by altering satellite cell numbers and through widespread transcriptomic changes. These include known miR-133b targets as well as genes involved in cell proliferation and fibrosis. Altogether, our data demonstrate that skeletal muscles utilize miR-133b to mitigate the deleterious effects of DMD.
+Series_overall_design: Number of replicates for each sample: Control, 4; miR-133b-/-, 4; mdx, 4; mdx/miR-133b-/-, 4
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE156nnn/GSE156267/suppl/GSE156267_count_table.txt.gz
+Series_platform_id: GPL19057
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA657240 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP277526
+PLATFORM GPL19057: Illumina NextSeq 500 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 16

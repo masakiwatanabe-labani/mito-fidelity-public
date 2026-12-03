@@ -1,0 +1,18 @@
+Series_title: Gene expression profile at single cell level of retinal cells of mitochondrial ND6 13997 G>A mutant mouse
+Series_geo_accession: GSE280785
+Series_status: Public on Apr 22 2025
+Series_submission_date: Oct 31 2024
+Series_last_update_date: May 08 2025
+Series_pubmed_id: 40036074
+Series_summary: LHON is a paraLeber hereditary optic neuropathy (LHON) is a paradigm for mitochondrial retinopathy due to mitochondrial DNA (mtDNA) mutations. However, the mechanism underlying retinal cell-specific effects of LHON-linked mtDNA mutations remains poorly understood and there has been no effective treatment or cure for this disorder. We use scRNA-seq to study the retinal cell-specific deficiencies caused by LHON-linked ND6P25L mutation.
+Series_overall_design: Retinas from Wildtype and ND6 mutant mice of 7 month old was dissected and analyzed by scRNA-seq
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE280nnn/GSE280785/suppl/GSE280785_RAW.tar
+Series_platform_id: GPL24247
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1180535
+PLATFORM GPL24247: Illumina NovaSeq 6000 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 2

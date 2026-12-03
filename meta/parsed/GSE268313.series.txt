@@ -1,0 +1,18 @@
+Series_title: MuSC dysfunction contributes to dystrophic progression and impaired regeneration in the mdx mouse [bulk RNA-seq]
+Series_geo_accession: GSE268313
+Series_status: Public on Jan 02 2025
+Series_submission_date: May 24 2024
+Series_last_update_date: Jan 03 2025
+Series_pubmed_id: 39723578
+Series_summary: Duchenne muscular dystrophy (DMD) is a devastating disease characterized by progressive muscle wasting and limitation of life. In addition to the inherent weakness of dystrophin-deficient muscle, the dysfunction of resident muscle stem cells significantly contributes to disease progression. Using the mdx mouse model of DMD, we performed an in-depth characterization of disease progression and muscle stem cell (MuSC) function in dystrophin deficient skeletal muscle using immunohistology, isometric force measurements, transplantation assays, and transcriptomic analysis. Here, we performed bulk RNA-sequencing of wild-type (WT) and mdx myogenic cells in different conditions.
+Series_overall_design: Bulk RNA-sequencing of mogenic cells derived from WT and mdx Pax7-nGFP mice was performed in biological triplicate for 4 conditions (24 libraries total). PAX7 expressing MuSCs were isolated from hindlimb muscles before and 3-days after cardiotoxin injury. Myoblasts and 2-day differentiated myotubes were also collected after in vitro culture of WT and mdx PAX7 expressing cells.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE268nnn/GSE268313/suppl/GSE268313_RAW.tar
+Series_platform_id: GPL19057
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: SubSeries of: GSE268316 | BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1116201
+PLATFORM GPL19057: Illumina NextSeq 500 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 24

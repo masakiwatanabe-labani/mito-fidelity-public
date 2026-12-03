@@ -1,0 +1,49 @@
+human_group	mouse_model	same_gene(yes/no)	functional_class_human	functional_class_mouse	same_class(yes/no)
+単一 mtDNA 大欠失 [GSE1462, GSE43698, GSE129811]	Cox10 筋特異的 KO [GSE224780]	no	mtDNA維持	複合体組立	no
+単一 mtDNA 大欠失 [GSE1462, GSE43698, GSE129811]	Chchd10 G58R [GSE273310, GSE273193]	no	mtDNA維持	タンパク質恒常性	no
+単一 mtDNA 大欠失 [GSE1462, GSE43698, GSE129811]	Twnk K320E 筋特異的 [GSE199201]	no	mtDNA維持	mtDNA維持	yes
+単一 mtDNA 大欠失 [GSE1462, GSE43698, GSE129811]	Twnk Deletor [PRJEB73353, GSE18119]	no	mtDNA維持	mtDNA維持	yes
+単一 mtDNA 大欠失 [GSE1462, GSE43698, GSE129811]	Polg D257A mutator [GSE21189]	no	mtDNA維持	mtDNA維持	yes
+単一 mtDNA 大欠失 [GSE1462, GSE43698, GSE129811]	Polg 誘導型・筋特異的 [CRA022003]	no	mtDNA維持	mtDNA維持	yes
+単一 mtDNA 大欠失 [GSE1462, GSE43698, GSE129811]	Tk2 KO [GSE38449]	no	mtDNA維持	ヌクレオチド代謝	no
+単一 mtDNA 大欠失 [GSE1462, GSE43698, GSE129811]	Pus1 KO [GSE77821, GSE77822]	no	mtDNA維持	mt-tRNA・翻訳	no
+m.3243A>G (MT-TL1; MELAS/PEO) [GSE1462]	Cox10 筋特異的 KO [GSE224780]	no	mt-tRNA・翻訳	複合体組立	no
+m.3243A>G (MT-TL1; MELAS/PEO) [GSE1462]	Chchd10 G58R [GSE273310, GSE273193]	no	mt-tRNA・翻訳	タンパク質恒常性	no
+m.3243A>G (MT-TL1; MELAS/PEO) [GSE1462]	Twnk K320E 筋特異的 [GSE199201]	no	mt-tRNA・翻訳	mtDNA維持	no
+m.3243A>G (MT-TL1; MELAS/PEO) [GSE1462]	Twnk Deletor [PRJEB73353, GSE18119]	no	mt-tRNA・翻訳	mtDNA維持	no
+m.3243A>G (MT-TL1; MELAS/PEO) [GSE1462]	Polg D257A mutator [GSE21189]	no	mt-tRNA・翻訳	mtDNA維持	no
+m.3243A>G (MT-TL1; MELAS/PEO) [GSE1462]	Polg 誘導型・筋特異的 [CRA022003]	no	mt-tRNA・翻訳	mtDNA維持	no
+m.3243A>G (MT-TL1; MELAS/PEO) [GSE1462]	Tk2 KO [GSE38449]	no	mt-tRNA・翻訳	ヌクレオチド代謝	no
+m.3243A>G (MT-TL1; MELAS/PEO) [GSE1462]	Pus1 KO [GSE77821, GSE77822]	no	mt-tRNA・翻訳	mt-tRNA・翻訳	yes
+TK2 欠損 [GSE43698]	Cox10 筋特異的 KO [GSE224780]	no	ヌクレオチド代謝	複合体組立	no
+TK2 欠損 [GSE43698]	Chchd10 G58R [GSE273310, GSE273193]	no	ヌクレオチド代謝	タンパク質恒常性	no
+TK2 欠損 [GSE43698]	Twnk K320E 筋特異的 [GSE199201]	no	ヌクレオチド代謝	mtDNA維持	no
+TK2 欠損 [GSE43698]	Twnk Deletor [PRJEB73353, GSE18119]	no	ヌクレオチド代謝	mtDNA維持	no
+TK2 欠損 [GSE43698]	Polg D257A mutator [GSE21189]	no	ヌクレオチド代謝	mtDNA維持	no
+TK2 欠損 [GSE43698]	Polg 誘導型・筋特異的 [CRA022003]	no	ヌクレオチド代謝	mtDNA維持	no
+TK2 欠損 [GSE43698]	Tk2 KO [GSE38449]	yes	ヌクレオチド代謝	ヌクレオチド代謝	yes
+TK2 欠損 [GSE43698]	Pus1 KO [GSE77821, GSE77822]	no	ヌクレオチド代謝	mt-tRNA・翻訳	no
+POLG 変異 [GSE18715]	Cox10 筋特異的 KO [GSE224780]	no	mtDNA維持	複合体組立	no
+POLG 変異 [GSE18715]	Chchd10 G58R [GSE273310, GSE273193]	no	mtDNA維持	タンパク質恒常性	no
+POLG 変異 [GSE18715]	Twnk K320E 筋特異的 [GSE199201]	no	mtDNA維持	mtDNA維持	yes
+POLG 変異 [GSE18715]	Twnk Deletor [PRJEB73353, GSE18119]	no	mtDNA維持	mtDNA維持	yes
+POLG 変異 [GSE18715]	Polg D257A mutator [GSE21189]	yes	mtDNA維持	mtDNA維持	yes
+POLG 変異 [GSE18715]	Polg 誘導型・筋特異的 [CRA022003]	yes	mtDNA維持	mtDNA維持	yes
+POLG 変異 [GSE18715]	Tk2 KO [GSE38449]	no	mtDNA維持	ヌクレオチド代謝	no
+POLG 変異 [GSE18715]	Pus1 KO [GSE77821, GSE77822]	no	mtDNA維持	mt-tRNA・翻訳	no
+TWNK 変異 [GSE129811]	Cox10 筋特異的 KO [GSE224780]	no	mtDNA維持	複合体組立	no
+TWNK 変異 [GSE129811]	Chchd10 G58R [GSE273310, GSE273193]	no	mtDNA維持	タンパク質恒常性	no
+TWNK 変異 [GSE129811]	Twnk K320E 筋特異的 [GSE199201]	yes	mtDNA維持	mtDNA維持	yes
+TWNK 変異 [GSE129811]	Twnk Deletor [PRJEB73353, GSE18119]	yes	mtDNA維持	mtDNA維持	yes
+TWNK 変異 [GSE129811]	Polg D257A mutator [GSE21189]	no	mtDNA維持	mtDNA維持	yes
+TWNK 変異 [GSE129811]	Polg 誘導型・筋特異的 [CRA022003]	no	mtDNA維持	mtDNA維持	yes
+TWNK 変異 [GSE129811]	Tk2 KO [GSE38449]	no	mtDNA維持	ヌクレオチド代謝	no
+TWNK 変異 [GSE129811]	Pus1 KO [GSE77821, GSE77822]	no	mtDNA維持	mt-tRNA・翻訳	no
+RIRCD m.14674T>C (MT-TE) [EGAS00001004647]	Cox10 筋特異的 KO [GSE224780]	no	mt-tRNA・翻訳	複合体組立	no
+RIRCD m.14674T>C (MT-TE) [EGAS00001004647]	Chchd10 G58R [GSE273310, GSE273193]	no	mt-tRNA・翻訳	タンパク質恒常性	no
+RIRCD m.14674T>C (MT-TE) [EGAS00001004647]	Twnk K320E 筋特異的 [GSE199201]	no	mt-tRNA・翻訳	mtDNA維持	no
+RIRCD m.14674T>C (MT-TE) [EGAS00001004647]	Twnk Deletor [PRJEB73353, GSE18119]	no	mt-tRNA・翻訳	mtDNA維持	no
+RIRCD m.14674T>C (MT-TE) [EGAS00001004647]	Polg D257A mutator [GSE21189]	no	mt-tRNA・翻訳	mtDNA維持	no
+RIRCD m.14674T>C (MT-TE) [EGAS00001004647]	Polg 誘導型・筋特異的 [CRA022003]	no	mt-tRNA・翻訳	mtDNA維持	no
+RIRCD m.14674T>C (MT-TE) [EGAS00001004647]	Tk2 KO [GSE38449]	no	mt-tRNA・翻訳	ヌクレオチド代謝	no
+RIRCD m.14674T>C (MT-TE) [EGAS00001004647]	Pus1 KO [GSE77821, GSE77822]	no	mt-tRNA・翻訳	mt-tRNA・翻訳	yes

@@ -1,0 +1,5 @@
+List of packages in environment: "/Users/lab-ani/mito_fidelity/env/salmon"
+
+  Name    Version  Build       Channel 
+─────────────────────────────────────────
+  salmon  2.12.0   hfc06a8d_0  bioconda

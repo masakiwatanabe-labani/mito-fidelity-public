@@ -1,0 +1,19 @@
+Series_title: Effects of Denervation on Muscle Function
+Series_geo_accession: GSE253469
+Series_status: Public on Oct 31 2024
+Series_submission_date: Jan 17 2024
+Series_last_update_date: Apr 15 2026
+Series_pubmed_id: 41933047
+Series_web_link: https://pubmed.ncbi.nlm.nih.gov/41933047/
+Series_summary: Innervation of skeletal muscle fibers plays a crucial role in the maintenance of muscle tone and normal functioning, but little is known to date about denervated muscle atrophy and its underlying mechanisms. To this end, we performed RNA sequencing of skeletal muscle from sciatic nerve-excised C57BL/6 and BALB/c mice to investigate the underlying mechanisms of denervated skeletal muscle atrophy.
+Series_overall_design: We investigated the important role of the muscle membrane protein α7nAChR in the maintenance of muscle function by denervation.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE253nnn/GSE253469/suppl/GSE253469_RAW.tar | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE253nnn/GSE253469/suppl/GSE253469_mice_muscle_Balbc_GLR_RNA_seq_rpkm.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE253nnn/GSE253469/suppl/GSE253469_mice_muscle_C57_LR_RNA_seq_rpkm.txt.gz
+Series_platform_id: GPL23479
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1065865
+PLATFORM GPL23479: BGISEQ-500 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 12

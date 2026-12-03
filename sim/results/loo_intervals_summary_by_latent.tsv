@@ -1,0 +1,3 @@
+latent	L_A_boot_cv	L_A_an_cv	L_A_comb_cv	hm_A_boot_cv	hm_A_an_cv	hm_A_comb_cv	ic_A_an_cv	L_B_boot_pos	L_B_an_pos	L_B_comb_pos	hm_A0_boot_pos	hm_A0_an_pos	hm_A0_comb_pos	ic_A0_an_pos	ic_A0_comb_pos	spec_m_C_comb_pos	hm_A_an_pos	hm_A_comb_pos	ic_A_an_pos	ic_A_comb_pos	r_c	r_loo_pairs	r_loo_pairs_B	rel_c_A	rel_c_B
+0.000	0.131	0.345	0.385	0.767	0.917	0.958	0.961	0.004	0.064	0.003	0.092	0.027	0.010	0.025	0.010	0.544	1.000	1.000	0.996	0.991	0.889	0.910	0.742	0.777	0.295
+0.200	0.134	0.341	0.382	0.753	0.917	0.961	0.957	0.004	0.050	0.002	0.103	0.030	0.012	0.026	0.009	0.553	1.000	0.999	0.997	0.993	0.889	0.910	0.742	0.778	0.295

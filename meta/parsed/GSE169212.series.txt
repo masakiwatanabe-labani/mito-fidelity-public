@@ -1,0 +1,17 @@
+Series_title: Transcriptomic and epigenetic characterization of PVT neurons in bipolar disorder model mouse.
+Series_geo_accession: GSE169212
+Series_status: Public on Jun 01 2021
+Series_submission_date: Mar 19 2021
+Series_last_update_date: Jun 01 2021
+Series_summary: We have previosuly shown that our Polg(D181A) show spontaneous depressive episodes as a result of mtDNA mutations, but we do not know the cellular mechanisms that link mtDNA mutations to behavioural changes. We hypothesized that mtDNA mutation-induced mitochondrial dysfunction in PVT causes a dysregulation of epigenetics, causing a transcriptional response which ffects neuronal function and ultimately causes the depressive phenotype. We assessed this using a combination of RNA-seq, H3K27Ac ChIP-seq, and ATAC-seq and compared our H3K27Ac results to other brain regions.
+Series_overall_design: RNA-seq: 4 replicates per condition. ChIP- and ATAC seq: 2 replicates per condition.
+Series_type: Expression profiling by high throughput sequencing | Genome binding/occupancy profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169212/suppl/GSE169212_ATAC_raw_counts.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169212/suppl/GSE169212_H3K27Ac_COR_raw_counts.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169212/suppl/GSE169212_H3K27Ac_CP_raw_counts.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169212/suppl/GSE169212_H3K27Ac_NAC_raw_counts.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169212/suppl/GSE169212_H3K27Ac_PVT_raw_counts.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169212/suppl/GSE169212_RNA_raw_counts.txt.gz
+Series_platform_id: GPL24247
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA715725 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP311339
+PLATFORM GPL24247: Illumina NovaSeq 6000 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 44

@@ -1,0 +1,18 @@
+Series_title: Integrative study of mitochondrial dysfunction in murine skeletal muscle during pancreatic cancer cachexia
+Series_geo_accession: GSE226898
+Series_status: Public on Mar 11 2024
+Series_submission_date: Mar 08 2023
+Series_last_update_date: Nov 22 2024
+Series_pubmed_id: 39422661
+Series_summary: Pancreatic Ductal AdenoCarcinoma (PDAC), the most common pancreatic cancer, is a deadly cancer since it is often diagnosed late and resistant to current therapies. A large proportion of PDAC patients are affected by tumor-induced cachexia. This cachexia, characterized by a loss of muscle mass and strength (sarcopenia), contributes to patient frailty and poor therapeutic response. We have shown that mitochondrial metabolism is reprogrammed in PDAC tumors and constitutes a vulnerability, opening new therapeutic avenues. The objective of this work was to study the molecular mechanisms underlying mitochondrial remodeling in PDAC cachectic skeletal muscle. Our study focused on the gastrocnemius muscle of genetically-engineered mice spontaneously developing an autochthonous pancreatic tumor and cachexia (KIC GEMM). We compared KIC mice developing a pancreatic tumor in 9-11 weeks to control littermates. We performed an integrative study combining in vivo functional analyses by non-invasive Magnetic Resonance, and ex-vivo histology, Seahorse, RNA-sequencing, and proteomic mass spectrometry and Western blotting analyses. KIC cachectic PDAC mice exhibit severe sarcopenia with loss of muscle mass and strength associated with reduced muscle fiber’s size and induction of protein degradation processes. Mitochondrial alterations in skeletal muscle play a central role in PDAC-induced cachexia. Muscle atrophy is associated with strong mitochondrial metabolic defects that are not limited to carbohydrates and protein metabolism, but concern also lipids, ROS and nucleic acids. Our data provide a framework to guide towards the most relevant molecular markers that would be affected early in tumor development and could be targeted in the clinic to limit PDAC-induced cachexia at early stages of the pathology.
+Series_overall_design: Comparative gene expression of gastrocnemius skeletal muscle of pancreatic cancer carrying mice versus healthy control using bulk RNA sequencing
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE226nnn/GSE226898/suppl/GSE226898_KIC_vs_control_DEG-results.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE226nnn/GSE226898/suppl/GSE226898_KIC_vs_control_normalized_counts.csv.gz
+Series_platform_id: GPL24247
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA942206
+PLATFORM GPL24247: Illumina NovaSeq 6000 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 8

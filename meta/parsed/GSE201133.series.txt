@@ -1,0 +1,19 @@
+Series_title: NLRP3 inflammasome activation aggravates skeletal muscle atrophy in experimental model of denervation
+Series_geo_accession: GSE201133
+Series_status: Public on Dec 29 2022
+Series_submission_date: Apr 20 2022
+Series_last_update_date: Jan 13 2023
+Series_pubmed_id: 36593964
+Series_summary: The innervation of skeletal myofibers exerts a crucial influence on the maintenance of muscle tone and normal operation, but little is known concerning atrophy and its underlying mechanisms in denervated muscle to date. Here, we reported that activated NOD-like receptor protein 3 (NLRP3) inflammasome with pyroptotic cell death occurred in denervated gastrocnemius in the mouse model of sciatic denervation. This damage causes interleukin 1 beta (IL-1β) release，facilitating the ubiquitin proteasome system (UPS) activation, which was responsible for muscle proteolysis. Conversely, genetic knock-out of muscular NLRP3 inhibited the pyroptosis-associated protein expression and ameliorate muscle atrophy significantly. Meanwhile, co-treatment with shRNA-NLRP3, also remarkably attenuated NLRP3 inflammasome activator (NIA)-induced C2C12 myotube pyroptosis and atrophy. Interestingly, we also observed a correlation between NLRP3 inflammasome activation and muscular apoptosis possibly via caspase 1 mediation after denervation. This work for the first time elucidates on the roles and mechanisms of NLRP3 inflammasome in skeletal muscle atrophy during denervation and suggests the potential contribution to the pathogenesis of neuromuscular diseases.
+Series_overall_design: Examination of 32 different gastrocnemius muscles post denervation
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE201nnn/GSE201133/suppl/GSE201133_fpkm.txt.gz
+Series_citation: You Z, Huang X, Xiang Y, Dai J, Xu L, Jiang J, and Xu J. Ablation of NLRP3 inflammasome attenuates muscle atrophy via inhibiting pyroptosis, proteolysis and apoptosis following denervation. Theranostics 2023; 13(1):374-390. doi:10.7150/thno.74831
+Series_platform_id: GPL24247
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA828530
+PLATFORM GPL24247: Illumina NovaSeq 6000 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 32

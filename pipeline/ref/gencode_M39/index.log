@@ -1,0 +1,97 @@
+[2m2026-12-02T03:03:19.090854Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m replaced 1 non-ACGT base(s) with random bases
+[2m2026-12-02T03:03:19.094296Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m clipped poly-A tails from 4919 transcripts
+[2m2026-12-02T03:03:19.094304Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m removed 1776 transcripts that were exact sequence duplicates (use --keepDuplicates to retain them)
+[2m2026-12-02T03:03:19.095639Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m building compacted dBG (k=31, threads=14)
+[2m2026-12-02T03:03:19.113147Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS at start: current=1598 MB, peak=1598 MB
+[2m2026-12-02T03:03:19.113184Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Phase 1: Counting minimizer frequencies...
+[2m2026-12-02T03:03:19.113684Z[0m [32m INFO[0m [2mcf1_rs::minimizer[0m[2m:[0m Counting minimizer frequencies with m=15, w=17, k=31
+[2m2026-12-02T03:03:21.672062Z[0m [32m INFO[0m [2mcf1_rs::minimizer[0m[2m:[0m Histogram: 417686546 total minimizer occurrences across 65536 non-empty buckets
+[2m2026-12-02T03:03:21.675128Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P1: current=1644 MB, peak=1764 MB
+[2m2026-12-02T03:03:21.675146Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Phase 2: Partitioning minimizers and routing super k-mers...
+[2m2026-12-02T03:03:21.675195Z[0m [32m INFO[0m [2mcf1_rs::minimizer[0m[2m:[0m Partitioned into 128 bins (target 3263176/bin)
+[2m2026-12-02T03:03:21.675321Z[0m [32m INFO[0m [2mcf1_rs::superkmer[0m[2m:[0m Routing super k-mers to 128 bins with m=15, w=17
+[2m2026-12-02T03:03:27.882042Z[0m [32m INFO[0m [2mcf1_rs::superkmer[0m[2m:[0m Finished routing super k-mers to bin files
+[2m2026-12-02T03:03:27.899698Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P2: current=2085 MB, peak=2456 MB
+[2m2026-12-02T03:03:27.899724Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Phase 3: Building global MPHF...
+[2m2026-12-02T03:03:27.902532Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m Reading canonical k-mers from 128 bins
+[2m2026-12-02T03:03:27.906789Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m P3a: RSS before dedup: current=2085 MB, peak=2456 MB
+[2m2026-12-02T03:03:29.864513Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m Building global MPHF by streaming distinct canonical k-mers (offline, clone_threshold=214748364, threads=14)
+[2m2026-12-02T03:04:56.831399Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m Total 2205904574 distinct canonical k-mers across 128 bins (per-bin: min=7332931, max=18107335, avg=17233629)
+[2m2026-12-02T03:04:56.840250Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m P3a: RSS after dedup: current=6289 MB, peak=6295 MB
+[2m2026-12-02T03:04:56.840289Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m MPHF construction complete
+[2m2026-12-02T03:04:56.843462Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P3 MPHF: current=6289 MB, peak=6295 MB
+[2m2026-12-02T03:04:57.192398Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P3 StateVector: current=7691 MB, peak=7691 MB
+[2m2026-12-02T03:04:57.280073Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Phase 4: Classifying k-mer vertices...
+[2m2026-12-02T03:04:57.280094Z[0m [32m INFO[0m [2mcf1_rs::classify[0m[2m:[0m Phase 4: Classifying k-mer vertices
+[2m2026-12-02T03:05:13.406887Z[0m [32m INFO[0m [2mcf1_rs::classify[0m[2m:[0m Classification complete
+[2m2026-12-02T03:05:13.413509Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P4: current=7887 MB, peak=7887 MB
+[2m2026-12-02T03:05:13.413539Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Phase 5: Extracting unitigs and writing output...
+[2m2026-12-02T03:05:13.413543Z[0m [32m INFO[0m [2mcf1_rs::output[0m[2m:[0m Phase 5: Extracting unitigs and writing output
+[2m2026-12-02T03:05:33.795255Z[0m [32m INFO[0m [2mcf1_rs::output[0m[2m:[0m Extracted 26134643 unitigs, 2205904574 vertices, avg length 114
+[2m2026-12-02T03:05:33.805768Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P5: current=9736 MB, peak=9760 MB
+[2m2026-12-02T03:05:33.805998Z[0m [32m INFO[0m [2mcf1_rs::output[0m[2m:[0m Wrote JSON output to /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/cdbg.json
+[2m2026-12-02T03:05:33.806008Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Pipeline complete.
+[2m2026-12-02T03:05:33.806174Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m cDBG: 26134643 unitigs, 2205904574 distinct k-mers
+[2m2026-12-02T03:05:33.806287Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m building piscem index (m=19)
+[2m2026-12-02T03:05:33.806685Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m Parsing segment file: /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/cdbg.cf_seg
+[2m2026-12-02T03:05:38.763083Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m   26134643 segments
+[2m2026-12-02T03:05:38.763658Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m Parsing tilings in /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/cdbg.cf_seq
+[2m2026-12-02T03:05:39.499636Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m   37 short references from JSON
+[2m2026-12-02T03:05:49.744911Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m   480241 references, max_ref_len=195054279
+[2m2026-12-02T03:05:51.062299Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m Building SSHash dictionary (k=31, m=19)
+[2m2026-12-02T03:05:51.067220Z[0m [32m INFO[0m [2mpiscem_rs::index::mem_budget[0m[2m:[0m sshash minimizer-sort RAM budget: 32 GiB (auto-detected; 64 GiB usable)
+[2m2026-12-02T03:05:51.068643Z[0m [32m INFO[0m [2msshash_lib::builder::config[0m[2m:[0m Build Configuration:
+[2m2026-12-02T03:05:51.068692Z[0m [32m INFO[0m [2msshash_lib::builder::config[0m[2m:[0m   k = 31
+[2m2026-12-02T03:05:51.068698Z[0m [32m INFO[0m [2msshash_lib::builder::config[0m[2m:[0m   m = 19
+[2m2026-12-02T03:05:51.068701Z[0m [32m INFO[0m [2msshash_lib::builder::config[0m[2m:[0m   num_threads = 14
+[2m2026-12-02T03:05:51.068705Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m Building SSHash Dictionary
+[2m2026-12-02T03:05:51.068713Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m Step 1: Encoding sequences...
+[2m2026-12-02T03:05:52.273374Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m   Encoded 26134643 sequences
+[2m2026-12-02T03:05:52.273392Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m   Total bases: 2989943864
+[2m2026-12-02T03:05:52.276007Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m Step 2: Extracting and coalescing minimizer tuples (in-memory)...
+[2m2026-12-02T03:06:00.562324Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m   Extracted and coalesced 338472713 tuples
+[2m2026-12-02T03:06:00.564907Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m Step 3: Classifying buckets (in-place)...
+[2m2026-12-02T03:06:01.953106Z[0m [32m INFO[0m [2msshash_lib::builder::buckets[0m[2m:[0m Bucket Statistics:
+[2m2026-12-02T03:06:01.953130Z[0m [32m INFO[0m [2msshash_lib::builder::buckets[0m[2m:[0m   Total buckets: 277727356
+[2m2026-12-02T03:06:01.953135Z[0m [32m INFO[0m [2msshash_lib::builder::buckets[0m[2m:[0m   Total k-mers: 2205904574
+[2m2026-12-02T03:06:01.953139Z[0m [32m INFO[0m [2msshash_lib::builder::buckets[0m[2m:[0m   Total positions: 338472713
+[2m2026-12-02T03:06:01.953143Z[0m [32m INFO[0m [2msshash_lib::builder::buckets[0m[2m:[0m   Singleton buckets: 261161594 (94.04%)
+[2m2026-12-02T03:06:01.953154Z[0m [32m INFO[0m [2msshash_lib::builder::buckets[0m[2m:[0m   Light buckets (2-64): 16481565 (5.93%)
+[2m2026-12-02T03:06:01.953158Z[0m [32m INFO[0m [2msshash_lib::builder::buckets[0m[2m:[0m   Heavy buckets (>64): 84197 (0.03%)
+[2m2026-12-02T03:06:01.953162Z[0m [32m INFO[0m [2msshash_lib::builder::buckets[0m[2m:[0m   Max bucket size: 226390
+[2m2026-12-02T03:06:01.953175Z[0m [32m INFO[0m [2msshash_lib::builder::buckets[0m[2m:[0m   Positions in light buckets: 58825887 (17.38%)
+[2m2026-12-02T03:06:01.953178Z[0m [32m INFO[0m [2msshash_lib::builder::buckets[0m[2m:[0m   Positions in heavy buckets: 18485232 (5.46%)
+[2m2026-12-02T03:06:01.953180Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m Step 4: Building minimizers control map...
+[2m2026-12-02T03:06:01.953183Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m Building PHastR MPHF for 277727356 minimizers (Streaming(Auto { min_keys: 16777216 }))
+[2m2026-12-02T03:06:12.966677Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m   Built MPHF for 277727356 minimizers
+[2m2026-12-02T03:06:12.967001Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m Step 5: Building sparse and skew index...
+[2m2026-12-02T03:06:14.413928Z[0m [32m INFO[0m [2msshash_lib::sparse_and_skew_index[0m[2m:[0m   Pass 1 (EF build): 1.45s — 277727356 buckets, 338472713 total super-kmers, max_bucket_size=226390
+[2m2026-12-02T03:06:16.098639Z[0m [32m INFO[0m [2msshash_lib::sparse_and_skew_index[0m[2m:[0m   Pass 2 (fill offsets): 1.68s — 84197 heavy buckets collected
+[2m2026-12-02T03:06:16.099938Z[0m [32m INFO[0m [2msshash_lib::sparse_and_skew_index[0m[2m:[0m     SkewIndex: max_bucket_size=226390, num_partitions=8
+[2m2026-12-02T03:06:21.964833Z[0m [32m INFO[0m [2msshash_lib::sparse_and_skew_index[0m[2m:[0m   Pass 3 (skew index): 5.87s
+[2m2026-12-02T03:06:21.966038Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m   Index built successfully
+[2m2026-12-02T03:06:21.966062Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m Dictionary Build Complete
+[2m2026-12-02T03:06:21.966258Z[0m [32m INFO[0m [2msshash_lib::builder::dictionary_builder[0m[2m:[0m Total memory: 2266.07 MB
+[2m2026-12-02T03:06:22.096481Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m   Dictionary built: 26134643 strings
+[2m2026-12-02T03:06:22.096509Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m Filling contig entries
+[2m2026-12-02T03:06:28.770776Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m   ContigTable: 26134643 contigs, 375498140 entries
+[2m2026-12-02T03:06:28.770821Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m Building equivalence class table
+[2m2026-12-02T03:06:30.906806Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m   EqClassMap: 26134643 tiles, 6001256 ECs, 68881936 label entries
+[2m2026-12-02T03:06:30.931304Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Saving SSHash dictionary to /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/index.ssi
+[2m2026-12-02T03:06:31.295071Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Saving contig table to /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/index.ctab
+[2m2026-12-02T03:06:31.551880Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Saving reference info to /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/index.refinfo
+[2m2026-12-02T03:06:31.563558Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Saving equivalence class table to /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/index.ectab
+[2m2026-12-02T03:06:31.593632Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Index saved to /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/index
+[2m2026-12-02T03:06:31.596616Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m Index built and saved to /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/index
+[2m2026-12-02T03:06:31.642142Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading SSHash dictionary from /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/index.ssi
+[2m2026-12-02T03:06:32.112475Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   k=31, 26134643 strings
+[2m2026-12-02T03:06:32.112497Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading contig table from /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/index.ctab
+[2m2026-12-02T03:06:32.645852Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   26134643 contigs, 375498140 entries, entry_width=48 bits
+[2m2026-12-02T03:06:32.645877Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading reference info from /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/index.refinfo
+[2m2026-12-02T03:06:32.725433Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   480241 references, max_ref_len=195054279
+[2m2026-12-02T03:06:32.725503Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading equivalence class table from /Users/lab-ani/mito_fidelity/pipeline/ref/gencode_M39/salmon_index_k31_decoy/index.ectab
+[2m2026-12-02T03:06:32.780266Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   26134643 tiles, 6001256 ECs, 68881936 label entries
+[2m2026-12-02T03:06:32.780302Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   ref_shift=29, pos_mask=0xfffffff
+[2m2026-12-02T03:06:32.782528Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m 61 decoy reference(s) (first decoy index 480143); 37 short (sub-k, 0-count) transcript(s) recorded after the decoys
+[2m2026-12-02T03:06:32.845480Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m index built: 480241 references
+indexed 480241 references (k=31, m=19)

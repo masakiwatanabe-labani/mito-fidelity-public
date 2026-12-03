@@ -1,0 +1,18 @@
+Series_title: Age-dependent accumulation of mitochondrial tRNA mutations in mouse kidneys linked to mitochondrial kidney diseases [RNA-Seq]
+Series_geo_accession: GSE282114
+Series_status: Public on Jun 16 2025
+Series_submission_date: Nov 17 2024
+Series_last_update_date: Nov 23 2025
+Series_pubmed_id: 40579478
+Series_summary: Heteroplasmic pathogenic mitochondrial DNA (mtDNA) mutations are known to cause mitochondrial diseases with varied clinical symptoms. The tissue-specific selection of heteroplasmic pathogenic mtDNA mutations and its correlation with clinical and pathological outcomes remains to be elucidated. To date, negative selection of pathogenic mutations has been observed in a limited range of cell types, including female germ cells, blood cells, particularly T cells, and intestinal epithelial cells. However, evidence of positive selection in any tissue or cell type has not been reported. In this study, we utilized the DddA-derived cytosine base editor (DdCBE) technique to generate a heteroplasmic pathogenic mutant mouse model harboring a mutation in the mito-tRNA Glu anticodon arm site. Over a two-year longitudinal investigation, we assessed the mutational selection dynamics in eight solid organs and blood from this model. Our findings reveal a significant positive selection for pathogenic mtDNA in the kidney and liver. Notably, the kidney exhibited mitochondrial kidney disease during aging, reflecting the clinical kidney defects observed in patients with mito-tRNA mutations. Intriguingly, disparate selection patterns emerged within multiple cell types of kidneys, with tubular epithelial cells and podocytes presenting positive selection, whereas immune cells exhibited purifying selection. Leveraging Sc-RNA seq and Stereo-seq, we identified Clu and Spp1 as molecular markers of the high mutant kidney tubular epithelial cells and suggest that up-regulation of these markers may activate the p-AKT pathway, thereby increasing the proliferation of high mutant tubular epithelial cells, hence leads to the positive selection on this site in mutant kidneys during aging. Our comprehensive analysis provides compelling evidence for the significance of tissue-specific selection of pathogenic mtDNA mutations. This study enhances our understanding of the mechanistic links between tissue-specific selection and mitochondrial disease pathogenesis, paving the way for the development of targeted therapeutic strategies in the future.
+Series_overall_design: Kidneys from 100-week-old female mice, including both the TrnE high mutation groups and the control groups, were freshly collected and analyzed using RNA-seq.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE282nnn/GSE282114/suppl/GSE282114_gene-sample-read-counts.txt.gz
+Series_platform_id: GPL28330
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: SubSeries of: GSE282116 | BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1187219
+PLATFORM GPL28330: DNBSEQ-T7 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 6

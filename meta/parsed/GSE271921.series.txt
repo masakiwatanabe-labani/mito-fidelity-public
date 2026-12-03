@@ -1,0 +1,18 @@
+Series_title: Correcting a pathogenic mouse mitochondrial DNA mutation by base editing
+Series_geo_accession: GSE271921
+Series_status: Public on Jan 01 2025
+Series_submission_date: Jul 10 2024
+Series_last_update_date: Apr 02 2025
+Series_pubmed_id: 39879319
+Series_summary: Primary mitochondrial disorders are most often caused by deleterious mutations in the mtDNA. Here, we harnessed a mitochondrial base editor, DdCBE, to introduce a compensatory edit (m.5081G￫A) in a mouse model that carries the pathological m.5024C￫T mutation in the mitochondrial tRNAAla gene. For this, the DdCBE gene construct was packaged in recombinant AAV9 and systemically injected into mice. We found that total mt-tRNAAla levels, which are drastically reduced by the mutation, are restored by the m.5081G￫A edit in a dose-dependent manner. However, an excessive expression of DdCBE also induces extensive mtDNA off-target editing, counteracting this positive outcome. To address this, we optimized the dosage to maximize the amount of compensatory edit generated with minimal off-target editing. These results show that mitochondrial base editors are promising candidates for gene therapy for mitochondrial disorders, but their expression need to be carefully controlled.
+Series_overall_design: tRNA-Seq datasets were generated from mouse embryonic fibriblasts (MEF) and mouse tissues investigate the impact of correcting a pathogenic mutation in the mitochondrial tRNA-Ala gene by base editing.
+Series_type: Other
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE271nnn/GSE271921/suppl/GSE271921_mimtRNAseq_transcriptCounts_MEF.csv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE271nnn/GSE271921/suppl/GSE271921_mimtRNAseq_transcriptCounts_tissue.csv.gz
+Series_platform_id: GPL19057
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1134126
+PLATFORM GPL19057: Illumina NextSeq 500 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 16

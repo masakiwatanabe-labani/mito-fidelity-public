@@ -1,0 +1,29 @@
+25/500 conditions, 420 s
+50/500 conditions, 782 s
+75/500 conditions, 1191 s
+100/500 conditions, 1522 s
+125/500 conditions, 1929 s
+150/500 conditions, 2329 s
+175/500 conditions, 2806 s
+200/500 conditions, 3207 s
+225/500 conditions, 3655 s
+250/500 conditions, 4051 s
+275/500 conditions, 4514 s
+300/500 conditions, 4903 s
+325/500 conditions, 5345 s
+350/500 conditions, 5741 s
+375/500 conditions, 6216 s
+400/500 conditions, 6616 s
+425/500 conditions, 7068 s
+450/500 conditions, 7528 s
+475/500 conditions, 7946 s
+500/500 conditions, 8351 s
+{
+ "n_conditions": 500,
+ "reps": 1000,
+ "n_genes": 10000,
+ "workers": 10,
+ "wall_sec": 8351.368598937988,
+ "cpu_sec_per_condition": 165.63228978919983,
+ "cpu_sec_per_rep": 0.16563228978919983
+}

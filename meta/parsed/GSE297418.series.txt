@@ -1,0 +1,21 @@
+Series_title: MitoPerturb-Seq identifies gene-specific single-cell responses to mitochondrial DNA depletion and heteroplasmy [multiome]
+Series_geo_accession: GSE297418
+Series_status: Public on Jan 27 2026
+Series_submission_date: May 16 2025
+Series_last_update_date: Apr 28 2026
+Series_pubmed_id: 41922875
+Series_web_link: https://pubmed.ncbi.nlm.nih.gov/41922875/
+Series_summary: Mitochondria contain their own genome, the mitochondrial DNA (mtDNA), which is under strict control of the cell nucleus. mtDNA occurs in many copies in each cell, and mutations often only affect a proportion of them, giving rise to heteroplasmy. mtDNA copy number and heteroplasmy level together shape the cell- and tissue-specific impact of mtDNA mutations, ultimately giving rise to rare mitochondrial and common neurodegenerative diseases. However, little is known about how copy number and heteroplasmy interact within single cells, and how this is regulated by the nuclear genes and pathways that sense and control them. Here we describe MitoPerturb-Seq for CRISPR/Cas9-based high-throughput single-cell interrogation of the impact of nuclear gene perturbation on mtDNA copy number and heteroplasmy. We screened a panel of nuclear mtDNA maintenance genes in cells with heteroplasmic mtDNA mutations. This revealed both common and perturbation-specific aspects of the integrated stress-response to mtDNA depletion, that were only partially mediated by Atf4, and caused cell-cycle stage-independent slowing of cell proliferation. MitoPerturb-Seq thus provides novel experimental insight into disease-relevant mito-nuclear interactions, ultimately informing development of novel therapies targeting cell- and tissue-specific vulnerabilities to mitochondrial dysfunction.
+Series_overall_design: Mouse Embryonic Fibroblasts (MEFs) carrying a heteroplasmic mitochondrial (mt)DNA mutation in mt-Ta (m.5024C>T) and stably expressing Cas9 were transduced with a pooled lentiviral CRISPR library targeting 19 genes (three guides per gene) plus three non-targeting control gRNAs using the CROPseq method. 10 days post-transduction cells were flow sorted to select transduced cells based on expression of mRFP, and sorted cells were fixed and permeabilized before being submitted for 10X Genomics single-cell MultiOme ATAC and gene expression (GEX) sequencing. Following library preparation, CROPseq guide mRNA sequences were enriched from the GEX cDNA library using the TAP-seq protocol, and mtDNA sequences were enriched from the final ATACseq library by hybridization capture using a bespoke probeset from IDT
+Series_type: Expression profiling by high throughput sequencing | Genome binding/occupancy profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297418/suppl/GSE297418_MitoPerturbSeq_Combined_ATACseq_peaks.bed.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297418/suppl/GSE297418_MitoPerturbSeq_Combined_mgatk_counts.tsv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297418/suppl/GSE297418_MitoPerturbSeq_Integrated_ATACseq_normalized_feature_counts.tsv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297418/suppl/GSE297418_MitoPerturbSeq_Integrated_metadata.tsv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297418/suppl/GSE297418_MitoPerturbSeq_Integrated_sct_log_counts.tsv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297418/suppl/GSE297418_MitoPerturbSeq_Unintegrated_rna_raw_counts.tsv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297418/suppl/GSE297418_RAW.tar
+Series_platform_id: GPL16417 | GPL24247 | GPL34328
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1263809
+PLATFORM GPL16417: Illumina MiSeq (Mus musculus) [high-throughput sequencing] Mus musculus
+PLATFORM GPL24247: Illumina NovaSeq 6000 (Mus musculus) [high-throughput sequencing] Mus musculus
+PLATFORM GPL34328: Illumina NovaSeq X (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 8

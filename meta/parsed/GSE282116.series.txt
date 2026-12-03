@@ -1,0 +1,21 @@
+Series_title: Age-dependent accumulation of mitochondrial tRNA mutations in mouse kidneys linked to mitochondrial kidney diseases
+Series_geo_accession: GSE282116
+Series_status: Public on Jun 16 2025
+Series_submission_date: Nov 17 2024
+Series_last_update_date: Nov 23 2025
+Series_pubmed_id: 40579478
+Series_web_link: https://doi.org/10.1038/s43587-025-00909-y
+Series_summary: This SuperSeries is composed of the SubSeries listed below.
+Series_overall_design: Refer to individual Series
+Series_type: Expression profiling by high throughput sequencing | Genome binding/occupancy profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE282nnn/GSE282116/suppl/GSE282116_RAW.tar
+Series_platform_id: GPL13112 | GPL28330 | GPL34290
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: SuperSeries of: GSE271868 | SuperSeries of: GSE282114 | SuperSeries of: GSE282115 | BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1187218
+PLATFORM GPL13112: Illumina HiSeq 2000 (Mus musculus) [high-throughput sequencing] Mus musculus
+PLATFORM GPL28330: DNBSEQ-T7 (Mus musculus) [high-throughput sequencing] Mus musculus
+PLATFORM GPL34290: Illumina NovaSeq X Plus (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 13

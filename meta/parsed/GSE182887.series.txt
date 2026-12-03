@@ -1,0 +1,17 @@
+Series_title: Antigen-receptor stimulation drives purifying selection against pathogenic mitochondrial DNA variants that dysregulate lymphocyte responses
+Series_geo_accession: GSE182887
+Series_status: Public on Aug 27 2021
+Series_submission_date: Aug 26 2021
+Series_last_update_date: Aug 29 2021
+Series_summary: Metabolic transcriptomic signatures of CD8+ T cells during timecourse activation were profiled in CD8 T cells isolated from 4 WT and 4 C5024T mice. Mice were age (2-month-old) and sex matched. Briefly, for each mouse, freshly purified (negative selection) splenic naïve CD8+ T cells were seeded at a density of 200,000 cells/well and activated using a 1:1 (bead:cell) ratio with Dynabeads Mouse T-Activator CD3/CD28 for 6 and 96 hr at 37oC (5% CO2) . 200,000 ex vivo purify ed naïve CD8+ T cells were collected for baseline (0 hr) measurement.
+Series_overall_design: 4wt and 4 C5024T mice,from each mice, sub-divided into three groups: naive CD8 T cell, CD8 T cell post_6h activation, CD8 T cell_post 96h activation.
+Series_type: Other
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182887/suppl/GSE182887_RAW.tar
+Series_platform_id: GPL30557
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA758153
+PLATFORM GPL30557: NanoString nCounter Mouse Metabolic Pathways Panel [other] Mus musculus
+n_samples: 23

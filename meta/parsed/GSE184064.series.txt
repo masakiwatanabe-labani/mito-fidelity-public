@@ -1,0 +1,18 @@
+Series_title: Mitochondrial DNA base editing in vivo via viral DdCBE delivery to somatic cells
+Series_geo_accession: GSE184064
+Series_status: Public on Jan 19 2022
+Series_submission_date: Sep 13 2021
+Series_last_update_date: Apr 20 2022
+Series_pubmed_id: 35136065
+Series_summary: We show that delivering the mitochondrial base editor DdCBEs via AAV transduction of somatic cells efficiently produces precise base editing of the intended region.
+Series_overall_design: Base editing of cytosine to thymine of total DNA of mouse heart and cells.
+Series_type: Other
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184064/suppl/GSE184064_GSM5736820-GSM5736891_Supp_Dataset_1.xlsx | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184064/suppl/GSE184064_GSM5736820-GSM5736891_Supp_Dataset_2.xlsx | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184064/suppl/GSE184064_Supp_Dataset_1.xlsx | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184064/suppl/GSE184064_counts_ddCBE.xls.gz
+Series_platform_id: GPL16417
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA762944 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP336894
+PLATFORM GPL16417: Illumina MiSeq (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 122

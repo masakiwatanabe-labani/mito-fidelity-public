@@ -1,0 +1,59 @@
+# term: (13997 OR G13997A OR "ND6 mutation" OR "mt-Nd6" OR "ND6 P25L") AND "Mus musculus"[Organism]
+# count: 56 (retrieved 56)
+accession	taxon	n_samples	gdstype	pdat	pmids	title	summary
+GSE280991	Mus musculus	115	Expression profiling by high throughput sequencing	2025/06/01	41398158	Partial restoration of the mitochondrial dysfunction by AAV-Ant1 (Slc25a4) transduction protects against dilated cardiomyopathy in Slc25a4-/- plus mtDNA mutant mice	Primary mitochondrial disease (PMD) patients manifesting cardiomyopathy are twice as likely to die as other PMD patients. One PMD with cardiomyopathy is caused by null mutations in the heart-muscle isoform of the adenine nucleotide translocator (SLC25A4, ANT1) gene, the severity of the cardiomyopathy being mediated by the mitochondrial DNA (mtDNA). To optimize strategies for addressing mitochondrial cardiomyopathy, we generated an Ant1 null mouse and combined it with the ND6P25L mtDNA mutation to mimic the hypertrophic versus dilated cardiomyopathies observed in patients. Here, we transduce th
+GSE280785	Mus musculus	2	Expression profiling by high throughput sequencing	2025/04/22	40036074	Gene expression profile at single cell level of retinal cells of mitochondrial ND6 13997 G>A mutant mouse	LHON is a paraLeber hereditary optic neuropathy (LHON) is a paradigm for mitochondrial retinopathy due to mitochondrial DNA (mtDNA) mutations. However, the mechanism underlying retinal cell-specific effects of LHON-linked mtDNA mutations remains poorly understood and there has been no effective treatment or cure for this disorder. We use scRNA-seq to study the retinal cell-specific deficiencies caused by LHON-linked ND6P25L mutation.
+GSE235012	Mus musculus	46	Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing	2023/07/03	40754155	Azin2-dependent transcriptional and epigenetic regulation in adipose tissue and adipocyte progenitors	This SuperSeries is composed of the SubSeries listed below.
+GSE234889	Mus musculus	24	Expression profiling by high throughput sequencing	2023/07/03	40754155	HFD versus LFD [RNA-seq]	Obesity alters the transcriptional profile of the adipose tissue. Our aim was to characterize the metabolic adaptations induced by diet-induced obesity in the adipose tissue. To this end wild-type mice were fed for 20 weeks a high-fat diet and subcutaneous adipose tissue was analyzed by RNA sequencing.
+GSE233707	Mus musculus	8	Expression profiling by high throughput sequencing	2023/06/07	37867843	3D culture induction of adipogenic differentiation in 3T3-L1 preadipocytes exhibits adipocyte-specific molecular expression patterns and metabolic functions.	Adipose tissues are closely related to physiological functions and pathological conditions in most organs. Although differentiated 3T3-L1 preadipocytes have been used for in vitro adipose studies, the difference in cellular characteristics of adipogenic differentiation in two-dimensional (2D) culture and three-dimensional (3D) culture remain unclear. In this study, we evaluated gene expression patterns using RNA sequencing and metabolic functions using an extracellular flux analyzer in 3T3-L1 preadipocytes with and without adipogenic induction in 2D culture and 3D culture. In 2D culture, 565 u
+GSE202643	Mus musculus	205	Other	2023/05/24	36470976	MitoKO: A library of base editors for precise ablation of all protein-coding genes in the mouse mitochondrial genome	We design and apply a highly optimized library of double-stranded DNA deaminase (DddA)-derived cytosine base editors (DdCBEs) - MitoKO - to precisely ablate every mtDNA protein coding gene in the mouse mitochondrial genome
+GSE198229	Mus musculus	120	Expression profiling by high throughput sequencing	2022/04/01	35482926	Mitochondrial mutations alter endurance exercise response and determinants in mice	RNA Sequencing of skeletal muscle and heart of mice with distinct mitochondrial mutations revealed a differential transcriptomic response to endurance exercise training and altered determinants of exercise capacity and response.
+GSE127005	Mus musculus	5287	Expression profiling by high throughput sequencing	2019/02/26	31053654	Single cell transcriptomic analysis (InDrops) of mouse mesenchymal stromal cells (mSCs or FAPs, fibro-adipogenic progenitors) isolated from lymph node, muscle and visceral adipose tissue	Regulatory T cells (Tregs) are key brakes on the VAT inflammation that regulates local and systemic metabolic tenor. The cytokine, IL-33, expands and sustains the unique Treg population residing within VAT. Making use of  single-cell RNA sequencing, we identified the major IL-33 producers in VAT to be particular mSC subtypes, related to but distinct from adipocyte progenitor cells. We further characterize these subsets by individually isolating them and performing bulk-RNA sequencing. We explored modulation of the VAT-mSC (VmSC) landscape with physiologic variables such as age and sex, as well
+GSE63198	Mus musculus	6	Expression profiling by array	2015/07/01		High-fat diet decreases expression of genes controlling lipid metabolism, mitochondrial function and skeletal system development in adipose tissue, along with increased expression of extracellular matrix remodeling- and inflammation-related genes	We identified differentially expressed genes in epididymal white adipose tissue of high fat diet(HFD)-fed mice compared to low fat diet-fed mice using microarray analysis. Microarray analysis revealed that genes related to lipolysis, fatty acid metabolism, mitochondrial energy transduction, oxidation-reduction, insulin sensitivity, and skeletal system development were downregulated in HFD-fed mice, and genes associated with extracellular matrix (ECM) components, ECM remodeling, and inflammation were upregulated. The top 10 up- or downregulated genes include Acsm3, mt-Nd6, Fam13a, Cyp2e1, Rgs1,
+GSE30431	Mus musculus	71	Expression profiling by array	2012/12/12		Whole mouse genome analysis of LCMV-specific CD4 and CD8 T cells throughout acute and chronic LCMV infection.	CD4 and CD8 T cells display functional defects during chronic infection such as loss of certain cytokines. Recent studies have suggested that CD4 T cells may actually gain other functions, however. Here, we analyzed gene expression profiles from LCMV-specific CD4 and CD8 T cells throughout the response to either acute LCMV or chronic LCMV infection. This alllowed us to identify CD4-specific changes during chronic infection compared to acute infection but also revealed shared core regulators between CD4 and CD8 T cells.
+GSE27715	Mus musculus	91	Expression profiling by array	2012/02/01	22438826	Gene expression profiles of germ cells, supporting cells, interstitial cells (including steroidogenic precursors), and endothelial cells in the developing testis and ovary at 11.5, 12.5, and 13.5 dpc. (GUDMAP Series ID: 43)	The goal of this study is to determine the complete gene expression profile for each cell type of the developing gonad during the critical window in which it adopts the testis or ovarian fate.
+GDS3995	Mus musculus	91	Expression profiling by array	2012/02/01	22438826	Developing testis and ovary 	Analysis of germ cells, supporting cells, interstitial cells (including steroidogenic precursors), and endothelial cells in the developing gonads at 11.5, 12.5, and 13.5 dpc. Results provide insight into molecular mechanisms underlying the adoption of testis or ovary fate by the developing gonad.
+GSE29846	Mus musculus	25	Expression profiling by array	2011/09/20	21704587	Genomic profiles of mouse liver tissue harboring deletion of RB and/or p53, untreated or post-hepatocarcinogen treatment [expression data]	The retinoblastoma (RB) and p53 tumor suppressors are critical regulators of the cell cycle with profound impact on both normal cell biology and disease etiology. In the context of human cancers, compound inactivation of RB and p53 is a frequent occurrence; however, the cooperation of these tumor suppressors in driving tumorigenesis has proven to be intricate and dependent on both the tissue and type of cancer. Hepatocellular carcinoma (HCC) is a highly complex disease characterized by numerous molecular abnormalities (e.g. p53, RB, TGFβ) and chromosomal aberrations associated with environment
+GSM8608536	Mus musculus			2025/06/01		91d_ANT1_ND6_IN	Heart
+GSM8608535	Mus musculus			2025/06/01		91c_ANT1_ND6_IN	Heart
+GSM8608534	Mus musculus			2025/06/01		61d_ANT1_ND6_IN	Heart
+GSM8608533	Mus musculus			2025/06/01		61c_ANT1_ND6_IN	Heart
+GSM8608532	Mus musculus			2025/06/01		22d_ANT1_ND6_NI	Heart
+GSM8608531	Mus musculus			2025/06/01		22c_ANT1_ND6_NI	Heart
+GSM8608528	Mus musculus			2025/06/01		91b_ANT1_ND6_IN	Heart
+GSM8608527	Mus musculus			2025/06/01		91a_ANT1_ND6_IN	Heart
+GSM8608526	Mus musculus			2025/06/01		61b_ANT1_ND6_IN	Heart
+GSM8608525	Mus musculus			2025/06/01		61a_ANT1_ND6_IN	Heart
+GSM8608524	Mus musculus			2025/06/01		22b_ANT1_ND6_NI	Heart
+GSM8608523	Mus musculus			2025/06/01		22a_ANT1_ND6_NI	Heart
+GSM8608520	Mus musculus			2025/06/01		8d_ANT1_ND6_IN	Heart
+GSM8608519	Mus musculus			2025/06/01		8c_ANT1_ND6_IN	Heart
+GSM8608518	Mus musculus			2025/06/01		5d_ANT1_ND6_IN	Heart
+GSM8608517	Mus musculus			2025/06/01		5c_ANT1_ND6_IN	Heart
+GSM8608504	Mus musculus			2025/06/01		8b_ANT1_ND6_IN	Heart
+GSM8608503	Mus musculus			2025/06/01		8a_ANT1_ND6_IN	Heart
+GSM8608502	Mus musculus			2025/06/01		5b_ANT1_ND6_IN	Heart
+GSM8608501	Mus musculus			2025/06/01		5a_ANT1_ND6_IN	Heart
+GSM8608488	Mus musculus			2025/06/01		21f_ANT1_ND6_NI	Heart
+GSM8608487	Mus musculus			2025/06/01		21e_ANT1_ND6_NI	Heart
+GSM8608486	Mus musculus			2025/06/01		20f_ANT1_ND6_NI	Heart
+GSM8608485	Mus musculus			2025/06/01		20e_ANT1_ND6_NI	Heart
+GSM8608472	Mus musculus			2025/06/01		37h_ANT1_ND6_IN	Heart
+GSM8608471	Mus musculus			2025/06/01		37g_ANT1_ND6_IN	Heart
+GSM8608470	Mus musculus			2025/06/01		37f_ANT1_ND6_IN	Heart
+GSM8608469	Mus musculus			2025/06/01		37e_ANT1_ND6_IN	Heart
+GSM8608464	Mus musculus			2025/06/01		37d_ANT1_ND6_IN	Heart
+GSM8608463	Mus musculus			2025/06/01		37c_ANT1_ND6_IN	Heart
+GSM8608462	Mus musculus			2025/06/01		37b_ANT1_ND6_IN	Heart
+GSM8608461	Mus musculus			2025/06/01		37a_ANT1_ND6_IN	Heart
+GSM8608456	Mus musculus			2025/06/01		21d_ANT1_ND6_NI	Heart
+GSM8608455	Mus musculus			2025/06/01		21c_ANT1_ND6_NI	Heart
+GSM8608454	Mus musculus			2025/06/01		20d_ANT1_ND6_NI	Heart
+GSM8608453	Mus musculus			2025/06/01		20c_ANT1_ND6_NI	Heart
+GSM8608440	Mus musculus			2025/06/01		21b_ANT1_ND6_NI	Heart
+GSM8608439	Mus musculus			2025/06/01		21a_ANT1_ND6_NI	Heart
+GSM8608438	Mus musculus			2025/06/01		20b_ANT1_ND6_NI	Heart
+GSM8608437	Mus musculus			2025/06/01		20a_ANT1_ND6_NI	Heart
+GSM3624947	Mus musculus			2019/02/26		mSC_Muscle_1787	muscle
+GSM754768	Mus musculus			2012/12/12		CD8 Naïve 2	CD8 Naïve
+GSM686221	Mus musculus			2012/02/01		11SryF2	Gonad, 11.5 dpc female supporting cell precursors (follicle cells/pre-Granulosa cells)

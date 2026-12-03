@@ -1,0 +1,188 @@
+gse	tissue	muscle_name	group	n_samples
+GSE109178	skeletal muscle	vastus lateralis	BMD	11
+GSE109178	skeletal muscle	vastus lateralis	CTRL	6
+GSE109178	skeletal muscle	vastus lateralis	DMD	17
+GSE109178	skeletal muscle	vastus lateralis	DYS	8
+GSE109178	skeletal muscle	vastus lateralis	FKRP	7
+GSE115650	muscle biopsy	NA	FSHD	34
+GSE115650	muscle biopsy	NA	control	9
+GSE127929	skeletal muscle	Tibialis anterior	C57Bl/6	6
+GSE127929	skeletal muscle	Tibialis anterior	mdx/mTR	6
+GSE129811	skeletal muscle	vastus lateralis muscle	control_0m_untreated	8
+GSE129811	skeletal muscle	vastus lateralis muscle	control_4m_niacin	8
+GSE129811	skeletal muscle	vastus lateralis muscle	patient_0m_untreated	4
+GSE129811	skeletal muscle	vastus lateralis muscle	patient_10m_niacin	4
+GSE129811	skeletal muscle	vastus lateralis muscle	patient_4m_niacin	5
+GSE132234	C2C12 cells (培養)	NA	24hrs in differentiation media; DMSO; None	3
+GSE132234	C2C12 cells (培養)	NA	24hrs in differentiation media; Oligomycin; None	3
+GSE132234	C2C12 cells (培養)	NA	24hrs in differentiation media; Piericidin; None	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Antimycin; None	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; BAM15; None	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; DMSO; GFP	2
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; DMSO; LbNOX	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; DMSO; None	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Hypoxia_DMSO; None	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Hypoxia_Oligomycin; None	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Oligomycin; GFP	2
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Oligomycin; LbNOX	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Oligomycin; None	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Oligomycin_BAM15; None	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Oligomycin_Piericidin; None	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Piericidin; GFP	2
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Piericidin; LbNOX	3
+GSE132234	C2C12 cells (培養)	NA	Differentiated myotubes; Piericidin; None	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Antimycin; LbNOX	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Antimycin; Luciferase	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Antimycin; mitoLbNOX	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Chloramphenicol; LbNOX	2
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Chloramphenicol; Luciferase	2
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; DMSO48; LbNOX	2
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; DMSO48; Luciferase	2
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; DMSO; LbNOX	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; DMSO; Luciferase	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; DMSO; NDI1	2
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; DMSO; mitoLbNOX	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Oligomycin; LbNOX	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Oligomycin; Luciferase	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Piericidin; LbNOX	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Piericidin; Luciferase	3
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Piericidin; NDI1	2
+GSE132234	C2C12 cells (培養)	NA	Proliferating myoblasts; Piericidin; mitoLbNOX	3
+GSE140261	muscle	NA	FSHD_visitII	27
+GSE140261	muscle	NA	control_visitI	8
+GSE1462	Skeletal muscle biopsy	NA	A3243G-MELAS	4
+GSE1462	Skeletal muscle biopsy	NA	A3243G-PEO	4
+GSE1462	Skeletal muscle biopsy	NA	control	3
+GSE1462	Skeletal muscle biopsy	NA	mtDNA common deletion	4
+GSE156267	skeletal muscle	tibialis anterior	Wild Type	4
+GSE156267	skeletal muscle	tibialis anterior	mdx-/-	4
+GSE156267	skeletal muscle	tibialis anterior	mdx-/-;miR-133b-/-	4
+GSE156267	skeletal muscle	tibialis anterior	miR-133b-/-	4
+GSE175861	Skeletal muscle	NA	BMD	3
+GSE175861	Skeletal muscle	NA	DMD	5
+GSE175861	Skeletal muscle	NA	Hyper CK / BMD	2
+GSE175861	Skeletal muscle	NA	control	1
+GSE18119	skeletal muscle	quadriceps femoris	Deletor	3
+GSE18119	skeletal muscle	quadriceps femoris	WT	4
+GSE184951	skeletal muscle	vastus lateralis	DM1_trained	11
+GSE184951	skeletal muscle	vastus lateralis	DM1_untreated	11
+GSE184951	skeletal muscle	vastus lateralis	control_untreated	10
+GSE18715	skeletal muscle	NA	POLG patient	6
+GSE18715	skeletal muscle	NA	control	12
+GSE198071	skeletal muscle	tibialis anterior	Mfn1/2 dKO_10w	2
+GSE198071	skeletal muscle	tibialis anterior	Mfn1/2 dKO_4w	4
+GSE198071	skeletal muscle	tibialis anterior	Mfn1/2 dKO_6w	4
+GSE198071	skeletal muscle	tibialis anterior	Mfn1/2 dKO_8w	4
+GSE198071	skeletal muscle	tibialis anterior	wild-type_10w	2
+GSE198071	skeletal muscle	tibialis anterior	wild-type_4w	4
+GSE198071	skeletal muscle	tibialis anterior	wild-type_6w	4
+GSE198071	skeletal muscle	tibialis anterior	wild-type_8w	4
+GSE198229	heart	NA	ANT1-/-	12
+GSE198229	heart	NA	B6 control	12
+GSE198229	heart	NA	CO1V421A	12
+GSE198229	heart	NA	ND5S204F	12
+GSE198229	heart	NA	ND6P25L	12
+GSE198229	skeletal muscle	soleus muscle	ANT1-/-	12
+GSE198229	skeletal muscle	soleus muscle	B6 control	12
+GSE198229	skeletal muscle	soleus muscle	CO1V421A	12
+GSE198229	skeletal muscle	soleus muscle	ND5S204F	12
+GSE198229	skeletal muscle	soleus muscle	ND6P25L	12
+GSE199201	skeletal muscle	Tibialis anterior	K320E-skm	4
+GSE199201	skeletal muscle	Tibialis anterior	wild-type	4
+GSE201133	skeletal muscle	gastrocnemius	denervation_Day0	4
+GSE201133	skeletal muscle	gastrocnemius	denervation_Day1	4
+GSE201133	skeletal muscle	gastrocnemius	denervation_Day14	4
+GSE201133	skeletal muscle	gastrocnemius	denervation_Day21	4
+GSE201133	skeletal muscle	gastrocnemius	denervation_Day28	4
+GSE201133	skeletal muscle	gastrocnemius	denervation_Day3	4
+GSE201133	skeletal muscle	gastrocnemius	denervation_Day5	4
+GSE201133	skeletal muscle	gastrocnemius	denervation_Day7	4
+GSE201255	Skeletal Muscle	NA	PeCo	3
+GSE201255	Skeletal Muscle	quadriceps femoris	PeCo	18
+GSE201255	Skeletal Muscle	soleus	CDM	1
+GSE201255	Skeletal Muscle	tibialis anterior	AdCo	2
+GSE201255	Skeletal Muscle	tibialis anterior	DM1	22
+GSE201255	Skeletal Muscle	vastus lateralis	AdCo	5
+GSE201255	Skeletal Muscle	vastus lateralis	CDM	35
+GSE202745	skeletal muscle	rectus femoris	LGMD-R12	14
+GSE202745	skeletal muscle	rectus femoris	control	15
+GSE202745	skeletal muscle	semimembranosus	LGMD-R12	13
+GSE202745	skeletal muscle	semimembranosus	control	14
+GSE202745	skeletal muscle	vastus lateralis	LGMD-R12	14
+GSE202745	skeletal muscle	vastus lateralis	control	14
+GSE21189	skeletal muscle	gastrocnemius	Polg +/+	5
+GSE21189	skeletal muscle	gastrocnemius	Polg D257A/D257A	5
+GSE217928	isolated muscle fibers	NA	DEN_fiber	4
+GSE217928	isolated muscle fibers	NA	sham_fiber	4
+GSE217928	skeletal muscle (whole)	tibialis anterior (Sample_title "TA")	DEN_whole	4
+GSE217928	skeletal muscle (whole)	tibialis anterior (Sample_title "TA")	sham_whole	4
+GSE21961	cerebellum	NA	Deletor	4
+GSE21961	cerebellum	NA	WT	4
+GSE21961	hippocampus	NA	Deletor	4
+GSE21961	hippocampus	NA	WT	4
+GSE224780	Hypothalamus	NA	Cox10 KO	4
+GSE224780	Hypothalamus	NA	Ctrl	4
+GSE224780	Liver	NA	Cox10 KO	6
+GSE224780	Liver	NA	Ctrl	6
+GSE224780	Muscle	calf (gastrocnemius and soleus)	Cox10 KO	6
+GSE224780	Muscle	calf (gastrocnemius and soleus)	Ctrl	6
+GSE226898	skeletal muscle	gastrocnemius	KI control	4
+GSE226898	skeletal muscle	gastrocnemius	KIC (pancreatic cancer)	4
+GSE273187	heart	NA	Chchd10 +/+; Dele1+/-	4
+GSE273187	heart	NA	Chchd10 +/+; Dele1-/-	3
+GSE273187	heart	NA	Chchd10 S59L/+; Dele1+/-	4
+GSE273187	heart	NA	Chchd10 S59L/+; Dele1-/-	4
+GSE273192	heart	NA	Ckmm-cre+/+; Tfamf/+; Dele1+/-	4
+GSE273192	heart	NA	Ckmm-cre+/+; Tfamf/+; Dele1-/-	4
+GSE273192	heart	NA	Ckmm-cretg/+; Tfamf/f; Dele+/-	4
+GSE273192	heart	NA	Ckmm-cretg/+; Tfamf/f; Dele1-/-	4
+GSE273193	skeletal muscle	gastrocnemius	C10WT Dele +	4
+GSE273193	skeletal muscle	gastrocnemius	C10WT Dele KO	4
+GSE273193	skeletal muscle	gastrocnemius	G58R Dele1 +	4
+GSE273193	skeletal muscle	gastrocnemius	G58R Dele1 KO	4
+GSE273310	heart	NA	Chchd10 G58R/+; Dele1+	6
+GSE273310	heart	NA	Chchd10 G58R/+; Dele1-/-	6
+GSE273310	heart	NA	Chchd10+/+; Dele1+	6
+GSE273310	heart	NA	Chchd10+/+; Dele1-/-	6
+GSE273310	skeletal muscle	Gastrocnemius	Chchd10 G58R/+; Dele1+	6
+GSE273310	skeletal muscle	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	6
+GSE273310	skeletal muscle	Gastrocnemius	Chchd10+/+; Dele1+	6
+GSE273310	skeletal muscle	Gastrocnemius	Chchd10+/+; Dele1-/-	6
+GSE273310	skeletal muscle	Tibialis anterior	Chchd10 G58R/+; Dele1+	4
+GSE273310	skeletal muscle	Tibialis anterior	Chchd10 G58R/+; Dele1-/-	4
+GSE273310	skeletal muscle	Tibialis anterior	Chchd10+/+; Dele1+	4
+GSE273310	skeletal muscle	Tibialis anterior	Chchd10+/+; Dele1-/-	4
+GSE330085	skeletal muscle	tibialis anterior	C26 pre-cachexia	8
+GSE330085	skeletal muscle	tibialis anterior	sham	8
+GSE38417	skeletal muscle	NA	DMD	16
+GSE38417	skeletal muscle	NA	control	6
+GSE38449	heart	NA	Tk2 KO	3
+GSE38449	heart	NA	WT	3
+GSE38449	skeletal muscle	hind limb skeletal muscle	Tk2 KO	3
+GSE38449	skeletal muscle	hind limb skeletal muscle	WT	3
+GSE42986	Skeletal muscle	NA	Control Group	10
+GSE42986	Skeletal muscle	NA	Excluded - poor quality	6
+GSE42986	Skeletal muscle	NA	Mito Disease Group	12
+GSE42986	Skeletal muscle	psoas (autopsy)	Mito Disease Group	1
+GSE42986	fibroblast cell line	NA	Control Group	8
+GSE42986	fibroblast cell line	NA	Excluded - poor quality	3
+GSE42986	fibroblast cell line	NA	Excluded - sample outlier	1
+GSE42986	fibroblast cell line	NA	Mito Disease Group	12
+GSE43698	skeletal muscle	NA	Congenital Muscular Dystrophy (non_primary)	3
+GSE43698	skeletal muscle	NA	Duchenne Muscular Dystrophy (non_primary)	3
+GSE43698	skeletal muscle	NA	SUCLA2 (mtDNA depletion)	1
+GSE43698	skeletal muscle	NA	TK2 deficiency (mtDNA depletion)	4
+GSE43698	skeletal muscle	NA	Ullrich Congenital Muscular Dystrophy (non_primary)	8
+GSE43698	skeletal muscle	NA	control	4
+GSE43698	skeletal muscle	NA	mitochondrial myopathy (unspecified)	2
+GSE43698	skeletal muscle	NA	mtDNA large deletion	4
+GSE6011	skeletal muscle	quadriceps	DMD	23
+GSE6011	skeletal muscle	quadriceps	control	14
+GSE77821	skeletal muscle	M1 (red, slow; overall_design)	Pus1 -/-	4
+GSE77821	skeletal muscle	M1 (red, slow; overall_design)	WT	4
+GSE77822	skeletal muscle	M2 (white, fast; overall_design)	Pus1 -/-	4
+GSE77822	skeletal muscle	M2 (white, fast; overall_design)	WT	4
+PRJEB73353	extraocular muscle	extraocular muscles (EOM)	Deletor	5
+PRJEB73353	extraocular muscle	extraocular muscles (EOM)	WT	6
+PRJEB73353	skeletal muscle	quadriceps femoris (QF)	Deletor	6
+PRJEB73353	skeletal muscle	quadriceps femoris (QF)	WT	6

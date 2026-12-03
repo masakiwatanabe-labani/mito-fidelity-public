@@ -1,0 +1,19 @@
+Series_title: Methionine cycle dysregulation mediates REDD1 overexpression-induced muscle atrophy in cancer cachexia
+Series_geo_accession: GSE275001
+Series_status: Public on Oct 11 2024
+Series_submission_date: Aug 16 2024
+Series_last_update_date: Jan 10 2025
+Series_pubmed_id: 39729999
+Series_web_link: https://www.cell.com/cell-metabolism/fulltext/S1550-4131(24)00413-3
+Series_summary: The essential amino acid methionine plays a pivotal role in one-carbon metabolism, facilitating the production of S-adenosylmethionine (SAMe), a critical supplier for DNA methylation. Here we find the disruption of methionine metabolism by rapid SAMe depletion in skeletal muscle in cancer cachexia, leading to endoplasmic reticulum (ER) stress and the overexpression of regulated in development and DNA damage responses (REDD1). Targeting the DNA methylation process via DNA methyltransferases (DNMTs) and REDD1 knockout can alleviate cancer cachexia-induced skeletal muscle atrophy. Methionine supplementation maintains the DNA methylation of DNA damage-inducible transcript 4 (Ddit4) by DNMT3A, thereby inhibiting activating transcription factor 4 (ATF4)-mediated Ddit4 transcription. Our study suggests that methionine or SAMe supplementation can effectively reverse muscle atrophy in cancer cachexia, providing valuable mechanistic insights and a promising therapeutic strategy for clinical application.
+Series_overall_design: Multi-omics studies to explore the transcriptional regulatory mechanisms of muscle tissue in the cachexia model.
+Series_type: Genome binding/occupancy profiling by high throughput sequencing | Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE275nnn/GSE275001/suppl/GSE275001_RAW.tar | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE275nnn/GSE275001/suppl/GSE275001_anno_C2C12_C26_ATAC_seq_norm_107_counts.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE275nnn/GSE275001/suppl/GSE275001_mice_LLC_Cachexia_RNA_seq_fpkm.txt.gz
+Series_platform_id: GPL24247
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1148933
+PLATFORM GPL24247: Illumina NovaSeq 6000 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 12

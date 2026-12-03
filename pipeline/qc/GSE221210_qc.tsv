@@ -1,0 +1,21 @@
+run	gsm	title	group_ledger	sex_registered	n_reads	pct_mapped	lib_format	Xist_TPM	Y4_TPM_sum	sex_from_reads	sex_match
+SRR22793275	GSM6855786	RNAseq, quadriceps, steady-state, WT-untrained, biol rep1	NA	NA	34207562	90.22	SR	0.03	42.92	male	NA
+SRR22793274	GSM6855787	RNAseq, quadriceps, steady-state, WT-untrained, biol rep2	NA	NA	24776091	90.1	SR	0.03	45.38	male	NA
+SRR22793273	GSM6855788	RNAseq, quadriceps, steady-state, WT-untrained, biol rep3	NA	NA	25385628	90.64	SR	0.00	43.11	male	NA
+SRR22793272	GSM6855789	RNAseq, quadriceps, steady-state, WT-untrained, biol rep4	NA	NA	54562931	89.65	SR	0.00	57.37	male	NA
+SRR22793271	GSM6855790	RNAseq, quadriceps, steady-state, WT-untrained, biol rep5	NA	NA	75442253	90.38	SR	0.03	45.54	male	NA
+SRR22793270	GSM6855791	RNAseq, quadriceps, steady-state, WT-trained, biol rep1	NA	NA	18660481	90.96	SR	0.09	26.54	male	NA
+SRR22793269	GSM6855792	RNAseq, quadriceps, steady-state, WT-trained, biol rep2	NA	NA	47028654	88.84	SR	0.00	49.94	male	NA
+SRR22793268	GSM6855793	RNAseq, quadriceps, steady-state, WT-trained, biol rep3	NA	NA	39391346	90.96	SR	0.00	36.75	male	NA
+SRR22793267	GSM6855794	RNAseq, quadriceps, steady-state, WT-trained, biol rep4	NA	NA	43312207	90.56	SR	0.00	38.86	male	NA
+SRR22793266	GSM6855795	RNAseq, quadriceps, steady-state, WT-trained, biol rep5	NA	NA	49041756	90.91	SR	0.00	33.93	male	NA
+SRR22793265	GSM6855796	RNAseq, quadriceps, acute-exercise, WT-untrained-ctrl, biol rep1	NA	NA	26777716	91.59	SR	0.00	29.25	male	NA
+SRR22793264	GSM6855797	RNAseq, quadriceps, acute-exercise, WT-untrained-ctrl, biol rep2	NA	NA	30758444	90.97	SR	0.00	32.63	male	NA
+SRR22793263	GSM6855798	RNAseq, quadriceps, acute-exercise, WT-untrained-ctrl, biol rep3	NA	NA	38860047	89.76	SR	0.00	28.71	male	NA
+SRR22793262	GSM6855799	RNAseq, quadriceps, acute-exercise, WT-untrained-ctrl, biol rep4	NA	NA	30814373	91.46	SR	0.00	27.10	male	NA
+SRR22793261	GSM6855800	RNAseq, quadriceps, acute-exercise, WT-untrained-ctrl, biol rep5	NA	NA	33229866	91.62	SR	0.00	28.05	male	NA
+SRR22793216	GSM6855821	RNAseq, quadriceps, acute-exercise, WT-trained-ctrl, biol rep1	NA	NA	35961977	89.81	SR	0.00	35.84	male	NA
+SRR22793215	GSM6855822	RNAseq, quadriceps, acute-exercise, WT-trained-ctrl, biol rep2	NA	NA	33248423	89.68	SR	0.00	29.60	male	NA
+SRR22793214	GSM6855823	RNAseq, quadriceps, acute-exercise, WT-trained-ctrl, biol rep3	NA	NA	33392985	90.64	SR	0.00	35.23	male	NA
+SRR22793213	GSM6855824	RNAseq, quadriceps, acute-exercise, WT-trained-ctrl, biol rep4	NA	NA	36188474	90.36	SR	0.03	33.02	male	NA
+SRR22793212	GSM6855825	RNAseq, quadriceps, acute-exercise, WT-trained-ctrl, biol rep5	NA	NA	31004433	90.52	SR	0.00	36.25	male	NA

@@ -1,0 +1,18 @@
+Series_title: MRI-informed muscle biopsies correlate MRI with pathology and DUX4 target gene expression in FSHD
+Series_geo_accession: GSE115650
+Series_status: Public on Sep 04 2018
+Series_submission_date: Jun 12 2018
+Series_last_update_date: Mar 27 2019
+Series_pubmed_id: 30312408
+Series_summary: Facioscapulohumeral muscular dystrophy (FSHD) is a common, dominantly inherited disease caused by the epigenetic de-repression of the DUX4 gene, a transcription factor normally repressed in somatic cells. As targeted therapies are now possible in FSHD, a better understanding of the relationship between DUX4 activity, muscle pathology and muscle MRI changes are crucial both to understand disease mechanisms and for the design of future clinical trials. Here, we performed MRIs of the lower extremities in 36 individuals with FSHD, followed by needle muscle biopsies in safely accessible muscles. We examined the correlation between MRI characteristics, muscle pathology, and expression of DUX4 target genes. Results show that the presence of elevated MRI STIR signal has substantial predictive value in identifying muscles with active disease and DUX4 target gene expression. In addition, DUX4 target gene expression was detected only in FSHD-affected muscles and not in control muscles, and higher levels of DUX4 target expression was associated with more advanced muscle pathology. These results support the use of MRI to identify FSHD muscles with active disease as measured by histopathology and DUX4 target gene expression and might be useful for the design of studies of disease progression and response to intervention.
+Series_overall_design: Recruitment for the study included thirty-six subjects (34% female) with genetically confirmed FSHD (34 FSHD1, 2 FSHD2). RNA sequencing was performed on muscle biopsy samples from 34 of the 36 FSHD subjects, and on 9 control quadriceps muscle biopsies from unaffected individuals.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE115nnn/GSE115650/suppl/GSE115650_biopsy.dds.rda.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE115nnn/GSE115650/suppl/GSE115650_biopsy_FPKM.csv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE115nnn/GSE115650/suppl/GSE115650_biopsy_genecounts.csv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE115nnn/GSE115650/suppl/GSE115650_biosy_normalized_genecounts.csv.gz
+Series_platform_id: GPL16791
+Series_platform_organism: Homo sapiens
+Series_platform_taxid: 9606
+Series_sample_organism: Homo sapiens
+Series_sample_taxid: 9606
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA475678 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP150311
+PLATFORM GPL16791: Illumina HiSeq 2500 (Homo sapiens) [high-throughput sequencing] Homo sapiens
+n_samples: 43

@@ -1,0 +1,17 @@
+Series_title: Effects of CHCHD10 G58R and S59L mutations on global gene expression in the presence and absence of OMA1
+Series_geo_accession: GSE189393
+Series_status: Public on Jun 30 2022
+Series_submission_date: Nov 23 2021
+Series_last_update_date: Jul 03 2022
+Series_summary: Differential gene expression in CHCHD10 mutants with OMA1 present or knocked out | This experiment used the Clariom_S_Mouse Microarray from Affymetrix to analyze the effect of CHCHD10 mutations on gene expression, and the effect of congenital OMA1 KO on gene expression in these CHCHD10 mutants.
+Series_overall_design: CHCHD10 WT, CHCHD10 G58R/+, or CHCHD10 S59L/+ mouse hearts on the OMA1+/- or OMA1-/- background. 4 mouse hearts per genotype were analyzed, and there were no technical replicates. The G58R OMA1 cohort was 14 weeks old, and the S59L OMA1 cohort was 20 weeks old.
+Series_type: Expression profiling by array
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE189nnn/GSE189393/suppl/GSE189393_RAW.tar
+Series_platform_id: GPL23038
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA782890
+PLATFORM GPL23038: [Clariom_S_Mouse] Affymetrix Clariom S Assay, Mouse (Includes Pico Assay) [in situ oligonucleotide] Mus musculus
+n_samples: 32

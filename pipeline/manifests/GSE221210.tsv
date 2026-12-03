@@ -1,0 +1,21 @@
+#dataset	run	gsm	title	layout	avg_length	size_MB	characteristics
+GSE221210	SRR22793275	GSM6855786	RNAseq, quadriceps, steady-state, WT-untrained, biol rep1	SINGLE	79	1196	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: untrained, sedentary
+GSE221210	SRR22793274	GSM6855787	RNAseq, quadriceps, steady-state, WT-untrained, biol rep2	SINGLE	59	672	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: untrained, sedentary
+GSE221210	SRR22793273	GSM6855788	RNAseq, quadriceps, steady-state, WT-untrained, biol rep3	SINGLE	63	725	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: untrained, sedentary
+GSE221210	SRR22793272	GSM6855789	RNAseq, quadriceps, steady-state, WT-untrained, biol rep4	SINGLE	95	2297	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: untrained, sedentary
+GSE221210	SRR22793271	GSM6855790	RNAseq, quadriceps, steady-state, WT-untrained, biol rep5	SINGLE	79	2673	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: untrained, sedentary
+GSE221210	SRR22793270	GSM6855791	RNAseq, quadriceps, steady-state, WT-trained, biol rep1	SINGLE	54	458	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: trained
+GSE221210	SRR22793269	GSM6855792	RNAseq, quadriceps, steady-state, WT-trained, biol rep2	SINGLE	82	1712	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: trained
+GSE221210	SRR22793268	GSM6855793	RNAseq, quadriceps, steady-state, WT-trained, biol rep3	SINGLE	87	1508	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: trained
+GSE221210	SRR22793267	GSM6855794	RNAseq, quadriceps, steady-state, WT-trained, biol rep4	SINGLE	51	1013	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: trained
+GSE221210	SRR22793266	GSM6855795	RNAseq, quadriceps, steady-state, WT-trained, biol rep5	SINGLE	54	1215	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: trained
+GSE221210	SRR22793265	GSM6855796	RNAseq, quadriceps, acute-exercise, WT-untrained-ctrl, biol rep1	SINGLE	63	804	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: untrained, sedentary
+GSE221210	SRR22793264	GSM6855797	RNAseq, quadriceps, acute-exercise, WT-untrained-ctrl, biol rep2	SINGLE	63	978	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: untrained, sedentary
+GSE221210	SRR22793263	GSM6855798	RNAseq, quadriceps, acute-exercise, WT-untrained-ctrl, biol rep3	SINGLE	63	1235	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: untrained, sedentary
+GSE221210	SRR22793262	GSM6855799	RNAseq, quadriceps, acute-exercise, WT-untrained-ctrl, biol rep4	SINGLE	63	967	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: untrained, sedentary
+GSE221210	SRR22793261	GSM6855800	RNAseq, quadriceps, acute-exercise, WT-untrained-ctrl, biol rep5	SINGLE	63	1042	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: untrained, sedentary
+GSE221210	SRR22793216	GSM6855821	RNAseq, quadriceps, acute-exercise, WT-trained-ctrl, biol rep1	SINGLE	63	1179	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: trained
+GSE221210	SRR22793215	GSM6855822	RNAseq, quadriceps, acute-exercise, WT-trained-ctrl, biol rep2	SINGLE	63	1100	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: trained
+GSE221210	SRR22793214	GSM6855823	RNAseq, quadriceps, acute-exercise, WT-trained-ctrl, biol rep3	SINGLE	63	1063	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: trained
+GSE221210	SRR22793213	GSM6855824	RNAseq, quadriceps, acute-exercise, WT-trained-ctrl, biol rep4	SINGLE	63	1136	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: trained
+GSE221210	SRR22793212	GSM6855825	RNAseq, quadriceps, acute-exercise, WT-trained-ctrl, biol rep5	SINGLE	63	976	strain: C57Bl6/J; tissue: Skeletal muscle; genotype: wildtype; treatment: trained

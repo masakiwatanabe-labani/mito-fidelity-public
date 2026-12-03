@@ -1,0 +1,20 @@
+Series_title: Transfer of mitochondrial DNA into the nuclear genome during induced DNA breaks
+Series_geo_accession: GSE226884
+Series_status: Public on Sep 24 2024
+Series_submission_date: Mar 07 2023
+Series_last_update_date: Jan 21 2025
+Series_pubmed_id: 39487167
+Series_web_link: https://www.nature.com/articles/s41467-024-53806-0
+Series_summary: This SuperSeries is composed of the SubSeries listed below.
+Series_overall_design: Refer to individual Series
+Series_type: Other
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE226nnn/GSE226884/suppl/GSE226884_RAW.tar
+Series_platform_id: GPL16791 | GPL17021
+Series_platform_organism: Homo sapiens | Mus musculus
+Series_platform_taxid: 9606 | 10090
+Series_sample_organism: Homo sapiens | Mus musculus
+Series_sample_taxid: 9606 | 10090
+Series_relation: SuperSeries of: GSE248164 | SuperSeries of: GSE248509 | SuperSeries of: GSE248510 | SuperSeries of: GSE248511 | SuperSeries of: GSE248512 | SuperSeries of: GSE261861 | SuperSeries of: GSE261864 | SuperSeries of: GSE261865 | SuperSeries of: GSE272360 | SuperSeries of: GSE272364 | BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA941925
+PLATFORM GPL16791: Illumina HiSeq 2500 (Homo sapiens) [high-throughput sequencing] Homo sapiens
+PLATFORM GPL17021: Illumina HiSeq 2500 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 120

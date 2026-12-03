@@ -1,0 +1,18 @@
+Series_title: Transcriptional analysis of skeletal muscles from wild type and mdx/mTR mice
+Series_geo_accession: GSE127929
+Series_status: Public on Mar 06 2019
+Series_submission_date: Mar 06 2019
+Series_last_update_date: Jul 16 2020
+Series_pubmed_id: 32664808
+Series_summary: We report RNA sequencing data from tibialis anterior muscles of 4 month old male wild type C57Bl/6 mice and mdx/mTR mice (generated in the C57Bl/6 background), which lack the dystrophin and telomerase RNA component genes.
+Series_overall_design: Differential expression of mRNAs were evaluated between the tibialis anterior muscles of C57Bl/6 and mdx/mTR mice
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE127nnn/GSE127929/suppl/GSE127929_WT_vs_Mdxmtr.deseq.counts.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE127nnn/GSE127929/suppl/GSE127929_WT_vs_Mdxmtr.deseq.txt.gz
+Series_platform_id: GPL21103
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA525827 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP187730
+PLATFORM GPL21103: Illumina HiSeq 4000 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 12

@@ -1,0 +1,17 @@
+11:27:38 - cmdstanpy - INFO - compiling stan file /Users/lab-ani/mito_fidelity/env/stan_test.stan to exe file /Users/lab-ani/mito_fidelity/env/stan_test
+11:27:39 - cmdstanpy - INFO - compiled model executable: /Users/lab-ani/mito_fidelity/env/stan_test
+11:27:40 - cmdstanpy - INFO - CmdStan start processing
+11:27:40 - cmdstanpy - INFO - Chain [1] start processing
+11:27:40 - cmdstanpy - INFO - Chain [1] done processing
+CmdStan install directory: /Users/lab-ani/mito_fidelity/env/cmdstan
+Installing CmdStan version: 2.40.0
+Downloading CmdStan version 2.40.0
+Download successful, file: /var/folders/c0/5y71k5xj23x7y8rnxxg8mmpc0000gn/T/tmpcw9p3zyh
+Extracting distribution
+Unpacked download as cmdstan-2.40.0
+Building version cmdstan-2.40.0, may take several minutes, depending on your system.
+Installed cmdstan-2.40.0
+Test model compilation
+install_cmdstan: True
+/Users/lab-ani/mito_fidelity/env/cmdstan/cmdstan-2.40.0 (2, 40)
+stan OK: beta 0.589 tau 0.303 sec 1.3

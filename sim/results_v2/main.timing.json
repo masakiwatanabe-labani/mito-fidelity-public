@@ -1,0 +1,7 @@
+{
+ "n_conditions": 500,
+ "reps": 1000,
+ "workers": 10,
+ "wall_sec": 3159.6975140571594,
+ "cpu_sec_per_rep": 0.0626903398718834
+}

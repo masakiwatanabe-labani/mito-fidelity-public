@@ -1,0 +1,20 @@
+arrayexpress	"mito-mice"	0	
+ALL	"mito-mice"	7	S-EPMC4160931;S-EPMC6219885;S-EPMC1622791;S-EPMC9458463;S-EPMC3387115;S-EPMC3939884;S-EPMC9818230
+arrayexpress	"mito-miceDelta" OR "mito-miceΔ" OR "mito-mice Δ"	0	
+ALL	"mito-miceDelta" OR "mito-miceΔ" OR "mito-mice Δ"	2	S-EPMC3572082;S-EPMC6219885
+arrayexpress	"mtDNA deletion" AND mouse AND muscle	0	
+ALL	"mtDNA deletion" AND mouse AND muscle	5	S-EPMC7985047;S-EPMC5847875;S-EPMC10729859;S-EPMC4203351;S-EPMC7998189
+arrayexpress	"large-scale deletion" AND mtDNA AND mouse	0	
+ALL	"large-scale deletion" AND mtDNA AND mouse	1	S-EPMC3572082
+arrayexpress	"7731G>A" OR "G7731A"	0	
+ALL	"7731G>A" OR "G7731A"	1	S-EPMC3939884
+arrayexpress	"5024C>T" OR "C5024T"	0	
+ALL	"5024C>T" OR "C5024T"	7	S-EPMC10883830;S-EPMC8654302;S-EPMC10544217;S-EPMC6225988;S-EPMC8163834;S-EPMC11472161;S-EPMC9851501
+arrayexpress	"13997G>A" OR "G13997A"	0	
+ALL	"13997G>A" OR "G13997A"	3	S-EPMC3387115;S-EPMC8496074;S-EPMC7617742
+arrayexpress	"6589T>C" OR "T6589C"	0	
+ALL	"6589T>C" OR "T6589C"	0	
+arrayexpress	"tRNA-Ala" AND mitochondrial AND mouse AND heteroplasmy	0	
+ALL	"tRNA-Ala" AND mitochondrial AND mouse AND heteroplasmy	0	
+arrayexpress	"heteroplasmy" AND "Mus musculus" AND muscle	1	E-GEOD-36217
+ALL	"heteroplasmy" AND "Mus musculus" AND muscle	5	S-EPMC2771437;S-EPMC1242285;S-EPMC6336879;S-EPMC8163834;E-GEOD-36217

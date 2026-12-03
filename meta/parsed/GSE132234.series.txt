@@ -1,0 +1,19 @@
+Series_title: Distinct mitochondrial defects trigger the integrated stress response depending on the metabolic state of the cell
+Series_geo_accession: GSE132234
+Series_status: Public on May 27 2020
+Series_submission_date: Jun 05 2019
+Series_last_update_date: May 28 2020
+Series_pubmed_id: 32463360
+Series_web_link: https://elifesciences.org/articles/49178
+Series_summary: Mitochondrial dysfunction is associated with activation of the integrated stress response (ISR) but the underlying triggers remain unclear. We systematically combined acute mitochondrial inhibitors with genetic tools for compartment-specific NADH oxidation to trace mechanisms linking different forms of mitochondrial dysfunction to the ISR in proliferating mouse myoblasts and in differentiated myotubes. In myoblasts, we find that impaired NADH oxidation upon electron transport chain (ETC) inhibition depletes asparagine, activating the ISR via the eIF2α kinase GCN2. In myotubes, however, impaired NADH oxidation following ETC inhibition neither depletes asparagine nor activates the ISR, reflecting an altered metabolic state. ATP synthase inhibition in myotubes triggers the ISR via a distinct mechanism related to mitochondrial inner-membrane hyperpolarization. Our work dispels the notion of a universal path linking mitochondrial dysfunction to the ISR, instead revealing multiple paths that depend both on the nature of the mitochondrial defect and on the metabolic state of the cell.
+Series_overall_design: RNA-sequencing was performed on 96 RNA samples isolated from mouse C2C12 myoblasts or myotubes acutely treated with a panel of small-molecule mitochondrial inhibitors. Some of the cells were expressing a suite of genetic tools for compartment-specific oxidation of the NADH/NAD+ ratio. Most of the experimental conditions were assayed and sequenced in triplicate. 
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE132nnn/GSE132234/suppl/GSE132234_mick_counts.txt.gz
+Series_platform_id: GPL19057
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA546570 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP200510
+PLATFORM GPL19057: Illumina NextSeq 500 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 96

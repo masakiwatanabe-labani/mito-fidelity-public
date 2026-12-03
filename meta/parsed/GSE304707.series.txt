@@ -1,0 +1,19 @@
+Series_title: Gene expression profile of mutant mouse bearing nuclear YARS2 G186V,mitochondrial COI V421A, and  double muations
+Series_geo_accession: GSE304707
+Series_status: Public on Aug 31 2026
+Series_submission_date: Aug 06 2025
+Series_last_update_date: Nov 30 2026
+Series_pubmed_id: 41666992
+Series_web_link: https://pubmed.ncbi.nlm.nih.gov/41666992/
+Series_summary: Leber hereditary optic neuropathy (LHON) is a paradigm for inherited retinal disorders. Nuclear modifier Yars2 was proposed to modify the phenotypic manifestation of LHON-associated mitochondrial DNA (mtDNA) mutations. However, the mechanism underlying retinal-specific effects of LHON-linked mitochondrial-nuclear interactions remains poorly understood and there has been no effective treatment or cure for this disorder.  We use RNA-seq to investigate the retinal deficiencies caused by LHON-linked mtDNA (COI V421A) and nDNA (YARS2 G186V) mutations.
+Series_overall_design: Retinas from mice bearing either Yars2 G186V or COI V421A mutation alone or both Yars2 G186V and COI V421A mutations of 12 month old was dissected and analyzed by bulk RNA-seq
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE304nnn/GSE304707/suppl/GSE304707_gene_count_matrix.csv.gz
+Series_platform_id: GPL21103
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1302374
+PLATFORM GPL21103: Illumina HiSeq 4000 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 12

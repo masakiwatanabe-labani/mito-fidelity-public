@@ -1,0 +1,29 @@
+# 環境の記録
+
+2026-12-02。Mac（arm64、18 コア、64 GB）、macOS の Command Line Tools の clang。
+
+| 追加したもの | 版 | 場所 |
+|---|---|---|
+| Python 仮想環境（システムの Python 3.9.6 から） | | `env/venv/` |
+| numpy | 2.0.2 | venv |
+| scipy | 1.13.1 | venv |
+| PyYAML | 6.0.3 | venv |
+| numpyro | 0.19.0 | venv |
+| jax / jaxlib | 0.4.30 | venv |
+| cmdstanpy | 1.3.2 | venv |
+| CmdStan | 2.40.0 | `env/cmdstan/cmdstan-2.40.0/`（ソースからビルド） |
+| pandas | 2.3.3 | venv（Dataset EV の読み込み、要約） |
+| xlrd | 2.0.2 | venv（GSE217928 の xls） |
+| matplotlib | 3.9.4 | venv（シミュレーションの図） |
+| micromamba | 2.10.0 | `env/micromamba_bin/`（パッケージの置き場は `env/mamba_root/`） |
+| salmon | 2.12.0 | `env/salmon/`（micromamba の環境。全パッケージは `env/salmon.packages.txt`） |
+| fastp | 1.4.0 | `env/fastp/`（micromamba の環境、conda-forge・bioconda。全パッケージは `env/fastp.packages.txt`、導入の記録は `env/fastp.install.log`）。アダプターとポリ A の除去に使う（2026-12-03 に追加） |
+| sra-tools（vdb-validate、fasterq-dump） | 3.4.1 | `env/sratools/`（同。`env/sratools.packages.txt`） |
+| pigz | 2.8 | `env/sratools/` |
+
+- 全パッケージの版は `env/requirements.lock.txt`（pip freeze）。
+- `env/stan_install.log` は CmdStan の導入と試験モデルの記録。`env/stan_test.stan` は試験用。
+- R は 4.6.1 があるが、GEOquery、limma、edgeR、DESeq2、rstan、cmdstanr はどれも入っていない。Phase 3 で差次的発現に R を使うなら追加が要る。
+- 台帳づくりのスクリプト（`scripts/`）はシステムの Python と標準ライブラリだけで動く。
+- 参照配列は GENCODE M39（GRCm39）。場所と作り方は `pipeline/README.md` と `pipeline/00_reference.sh`。
+- **作業ディレクトリの外にできたファイルが 1 つある**：`~/.ncbi/user-settings.mkfg`（sra-tools が初回の実行で自動で作る設定ファイル）。

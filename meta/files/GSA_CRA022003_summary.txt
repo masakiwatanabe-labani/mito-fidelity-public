@@ -1,0 +1,6 @@
+取得: 2026-12-02、ブラウザで https://ngdc.cncb.ac.cn/gsa/browse/CRA022003 を表示して読んだ（curl ではブラウザ確認のページが返る）
+CRA022003 / PRJCA034779 / 公開 2025-03-01 / ファイル 24 個 / 44.27 GB
+題: Bond ST et al Nature Comm 2025（PMID 40057508）
+12 実験・12 ラン: "RNA-seq of TA muscle PolG-cont1..6"（CRX1337027-032 / CRR1454612-617）、"RNA-seq of TA muscle PolG-mut1..6"（CRX1337021-026 / CRR1454606-611）
+Mus musculus、Illumina NovaSeq 6000、各ラン r1/r2 の fastq.gz（ペア）
+リード長・性別・週齢はこのページにない（メタデータ CRA022003.xlsx は未取得）。カウント表はない

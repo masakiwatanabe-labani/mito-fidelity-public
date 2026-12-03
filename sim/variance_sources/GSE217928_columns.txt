@@ -1,0 +1,20 @@
+Unnamed: 0
+EnsemblGeneID
+GeneName
+description
+TA_01
+TA_02
+TA_03
+TA_04
+TA_05
+TA_06
+TA_07
+TA_08
+EDL_09
+EDL_10
+EDL_11
+EDL_12
+EDL_13
+EDL_14
+EDL_15
+EDL_16

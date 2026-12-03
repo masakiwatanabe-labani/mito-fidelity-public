@@ -1,0 +1,18 @@
+Series_title: Elucidation of the expression profile of independent clones of mutant mtBALB and wild type control mtB6 murine cybrid cells
+Series_geo_accession: GSE21855
+Series_status: Public on Jun 26 2012
+Series_submission_date: May 15 2010
+Series_last_update_date: May 10 2018
+Series_pubmed_id: 22705584
+Series_summary: We generated murine fibroblast cybrid cell lines that have identical nuclear genomes and differ only in their mtDNA. We observed increased cellular proliferation and resistance to apoptosis in the mtBALB compared to the mtB6 cybrid cells, phenotypes seen in malignant cells. Based on these observations we investigated whether these phenotypic differences could be caused by a unique spectrum of nuclear gene expression alterations induced by the mtDNA changes. Microarray analysis (Agilent, 44K mouse whole genome chip) was conducted in order to elucidate the expression profile of three independent clones of mtBALB and mtB6 cybrid cells.
+Series_overall_design: Two-condition experiment, mtB6 vs. mtBALB cells. Biological replicates: 4 control replicates, 4 mutant replicates.
+Series_type: Expression profiling by array
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE21nnn/GSE21855/suppl/GSE21855_RAW.tar
+Series_platform_id: GPL4134
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA127073
+PLATFORM GPL4134: Agilent-014868 Whole Mouse Genome Microarray 4x44K G4122F (Feature Number version) [in situ oligonucleotide] Mus musculus
+n_samples: 4

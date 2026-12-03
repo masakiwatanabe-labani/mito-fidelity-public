@@ -1,0 +1,4 @@
+n_groups	L_A_an_cv	L_A_comb_cv	hm_A_an_cv	hm_A_comb_cv	ic_A_an_cv	L_B_boot_pos	L_B_an_pos	L_B_comb_pos	hm_A0_an_pos	hm_A0_comb_pos	ic_A0_an_pos	ic_A0_comb_pos	spec_m_C_comb_pos	hm_A_an_pos	hm_A_comb_pos	ic_A_an_pos	ic_A_comb_pos	r_c	r_loo_pairs	r_loo_pairs_B	rel_c_A	rel_c_B
+3	0.490	1.000	0.920	1.000	0.970	0.000	0.000	0.000	0.025	0.000	0.030	0.000	0.000	1.000	0.000	1.000	0.000	0.859	0.822	0.584	0.722	0.235
+4	0.345	1.000	0.925	1.000	0.958	0.000	0.047	0.000	0.029	0.000	0.023	0.000	0.000	1.000	0.000	0.997	0.000	0.890	0.914	0.747	0.780	0.297
+5	0.325	1.000	0.980	1.000	0.970	0.000	0.000	0.000	0.010	0.000	0.020	0.000	0.000	1.000	0.000	1.000	0.000	0.909	0.947	0.822	0.813	0.338

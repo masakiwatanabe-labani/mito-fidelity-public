@@ -1,0 +1,18 @@
+Series_title: Aerobic training induces physiological and cellular benefits in myotonic dystrophy type 1 patients
+Series_geo_accession: GSE184951
+Series_status: Public on Apr 01 2022
+Series_submission_date: Sep 28 2021
+Series_last_update_date: Jul 08 2022
+Series_pubmed_id: 35316212
+Series_summary: Myotonic dystrophy type 1 (DM1) is a progressive life-limiting neuromuscular disorder with no available cure. In the current study, we examined the extent to which 12-weeks of cycle ergometry can recuperate clinical and physiological metrics in DM1 patients. Furthermore, we studied the underlying mechanisms through which exercise elicits benefits in skeletal muscle. DM1 was associated with impaired muscle function, fitness, lung capacity, and mitochondrial function. Exercise training induced several clinical, physical, and metabolic advantages in DM1 patients. We highlight that exercise-induced molecular and cellular alterations in patients do not conform with previously published data in murine models and propose an alternative mechanism. Lastly, we briefly outline the involvement of small nucleolar RNAs as a novel component within the DM1 pathophysiology. Taken together, our data supports the efficacy of aerobic training to mitigate the relentless progression of DM1 in individuals affected.
+Series_overall_design: 11 DM1 replicates pre and post 12-weeks of cycle ergomety. 10 controls matched by age, weight, height, and body mass index.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184951/suppl/GSE184951_Post-Control.SE.MATS.JC.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184951/suppl/GSE184951_Pre-Control.SE.MATS.JC.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184951/suppl/GSE184951_Pre-Post.SE.MATS.JC.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184951/suppl/GSE184951_RAW.tar
+Series_platform_id: GPL24676
+Series_platform_organism: Homo sapiens
+Series_platform_taxid: 9606
+Series_sample_organism: Homo sapiens
+Series_sample_taxid: 9606
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA767087 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP339165
+PLATFORM GPL24676: Illumina NovaSeq 6000 (Homo sapiens) [high-throughput sequencing] Homo sapiens
+n_samples: 32

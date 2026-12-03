@@ -1,0 +1,114 @@
+method	quantity	min	mean	median	max	frac_cond_ge090	frac_cond_le005
+analytic	P1_null	0.000	0.107	0.100	0.300		0.226
+analytic	P2_null	0.000	0.032	0.020	0.140		0.800
+analytic	P3m_null	0.000	0.002	0.000	0.060		0.996
+analytic	P3h_null	0.000	0.024	0.020	0.100		0.880
+analytic	P5_null	0.000	0.025	0.020	0.100		0.870
+analytic	P1_alt	0.980	1.000	1.000	1.000		
+analytic	P2_alt	0.140	0.957	1.000	1.000		
+analytic	P3m_alt	0.560	0.994	1.000	1.000		
+analytic	P3h_alt	0.140	0.901	1.000	1.000		
+analytic	P5_alt	0.980	1.000	1.000	1.000		
+analytic	cover_m0_A	0.000	0.508	0.500	1.000	0.084	
+analytic	cover_h1_A	0.020	0.777	0.840	1.000	0.384	
+analytic	cover_mm_A	0.000	0.200	0.160	0.940	0.008	
+analytic	cover_hm_A	0.000	0.664	0.720	1.000	0.216	
+analytic	cover_ic_A	0.060	0.784	0.840	1.000	0.400	
+analytic	cover_hdn_A	0.860	0.971	0.980	1.000	0.992	
+analytic	cover_mm_B	0.480	0.797	0.780	1.000	0.296	
+analytic	cover_hm_B	0.840	0.954	0.960	1.000	0.976	
+analytic	width_mm_A	0.007	0.027	0.023	0.405		
+analytic	width_hm_A	0.027	0.062	0.065	0.177		
+analytic	width_ic_A	0.032	0.078	0.080	0.364		
+perm	P1_null	0.040	0.149	0.140	0.320		0.016
+perm	P2_null	0.000	0.069	0.060	0.200		0.386
+perm	P3h_null	0.000	0.061	0.040	0.280		0.538
+perm	P5_null	0.000	0.053	0.040	0.240		0.572
+perm	P1_alt	1.000	1.000	1.000	1.000		
+perm	P2_alt	0.180	0.966	1.000	1.000		
+perm	P3h_alt	0.140	0.920	1.000	1.000		
+perm	P5_alt	0.980	1.000	1.000	1.000		
+boot2_pct	P1_null	0.000	0.030	0.020	0.200		0.778
+boot2_pct	P2_null	0.000	0.018	0.020	0.140		0.914
+boot2_pct	P3m_null	0.000	0.006	0.000	0.120		0.966
+boot2_pct	P3h_null	0.000	0.017	0.000	0.140		0.882
+boot2_pct	P5_null	0.000	0.035	0.020	0.240		0.774
+boot2_pct	P1_alt	1.000	1.000	1.000	1.000		
+boot2_pct	P2_alt	0.020	0.924	1.000	1.000		
+boot2_pct	P3m_alt	0.620	0.994	1.000	1.000		
+boot2_pct	P3h_alt	0.000	0.859	1.000	1.000		
+boot2_pct	P5_alt	0.880	0.998	1.000	1.000		
+boot2_pct	cover_m0_A	0.920	0.993	1.000	1.000	1.000	
+boot2_pct	cover_h1_A	0.880	0.989	1.000	1.000	0.998	
+boot2_pct	cover_mm_A	0.940	0.994	1.000	1.000	1.000	
+boot2_pct	cover_hm_A	0.900	0.991	1.000	1.000	1.000	
+boot2_pct	cover_ic_A	0.920	0.989	1.000	1.000	1.000	
+boot2_pct	cover_hdn_A	0.700	0.926	0.940	1.000	0.764	
+boot2_pct	cover_mm_B	0.820	0.951	0.960	1.000	0.900	
+boot2_pct	cover_hm_B	0.860	0.976	0.980	1.000	0.996	
+boot2_pct	width_mm_A	0.046	0.694	0.406	3.137		
+boot2_pct	width_hm_A	0.035	0.456	0.269	2.291		
+boot2_pct	width_ic_A	0.039	0.445	0.240	2.614		
+boot2_basic	P1_null	0.000	0.021	0.000	0.200		0.848
+boot2_basic	P2_null	0.000	0.012	0.000	0.140		0.932
+boot2_basic	P3m_null	0.000	0.005	0.000	0.140		0.966
+boot2_basic	P3h_null	0.000	0.010	0.000	0.160		0.940
+boot2_basic	P5_null	0.000	0.031	0.020	0.180		0.780
+boot2_basic	P1_alt	0.000	0.490	0.240	1.000		
+boot2_basic	P2_alt	0.000	0.485	0.160	1.000		
+boot2_basic	P3m_alt	0.000	0.490	0.240	1.000		
+boot2_basic	P3h_alt	0.000	0.472	0.080	1.000		
+boot2_basic	P5_alt	0.940	0.999	1.000	1.000		
+boot2_basic	cover_m0_A	0.600	0.942	0.980	1.000	0.794	
+boot2_basic	cover_h1_A	0.640	0.945	0.980	1.000	0.822	
+boot2_basic	cover_mm_A	0.620	0.950	1.000	1.000	0.814	
+boot2_basic	cover_hm_A	0.620	0.946	0.980	1.000	0.806	
+boot2_basic	cover_ic_A	0.600	0.946	0.980	1.000	0.844	
+boot2_basic	cover_hdn_A	0.720	0.928	0.940	1.000	0.740	
+boot2_basic	cover_mm_B	0.820	0.965	1.000	1.000	0.900	
+boot2_basic	cover_hm_B	0.820	0.985	1.000	1.000	0.994	
+boot2_basic	width_mm_A	0.046	0.694	0.406	3.137		
+boot2_basic	width_hm_A	0.035	0.456	0.269	2.291		
+boot2_basic	width_ic_A	0.039	0.445	0.240	2.614		
+boot2_norm	P1_null	0.000	0.021	0.000	0.220		0.846
+boot2_norm	P2_null	0.000	0.011	0.000	0.120		0.950
+boot2_norm	P3m_null	0.000	0.004	0.000	0.140		0.976
+boot2_norm	P3h_null	0.000	0.010	0.000	0.160		0.948
+boot2_norm	P5_null	0.000	0.028	0.020	0.200		0.828
+boot2_norm	P1_alt	0.000	0.504	0.430	1.000		
+boot2_norm	P2_alt	0.000	0.497	0.290	1.000		
+boot2_norm	P3m_alt	0.000	0.502	0.380	1.000		
+boot2_norm	P3h_alt	0.000	0.485	0.170	1.000		
+boot2_norm	P5_alt	0.540	0.975	1.000	1.000		
+boot2_norm	cover_m0_A	0.900	0.991	1.000	1.000	1.000	
+boot2_norm	cover_h1_A	0.900	0.989	1.000	1.000	1.000	
+boot2_norm	cover_mm_A	0.920	0.992	1.000	1.000	1.000	
+boot2_norm	cover_hm_A	0.900	0.990	1.000	1.000	1.000	
+boot2_norm	cover_ic_A	0.880	0.989	1.000	1.000	0.998	
+boot2_norm	cover_hdn_A	0.720	0.939	0.960	1.000	0.792	
+boot2_norm	cover_mm_B	0.840	0.969	1.000	1.000	0.934	
+boot2_norm	cover_hm_B	0.820	0.988	1.000	1.000	0.998	
+boot2_norm	width_mm_A	0.048	1.948	0.551	74.583		
+boot2_norm	width_hm_A	0.036	4.224	0.348	717.942		
+boot2_norm	width_ic_A	0.040	3.699	0.340	171.139		
+bayes_normal	P1_null	0.000	0.045	0.040	0.280		0.668
+bayes_normal	P2_null	0.000	0.033	0.020	0.140		0.778
+bayes_normal	P3m_null	0.000	0.021	0.000	0.260		0.856
+bayes_normal	P3h_null	0.000	0.023	0.020	0.120		0.878
+bayes_normal	P5_null	0.000	0.025	0.020	0.100		0.852
+bayes_normal	P1_alt	1.000	1.000	1.000	1.000		
+bayes_normal	P2_alt	0.180	0.971	1.000	1.000		
+bayes_normal	P3m_alt	0.840	0.999	1.000	1.000		
+bayes_normal	P3h_alt	0.220	0.933	1.000	1.000		
+bayes_normal	P5_alt	1.000	1.000	1.000	1.000		
+bayes_normal	cover_m0_A	0.400	0.823	0.870	1.000	0.442	
+bayes_normal	cover_h1_A	0.700	0.912	0.920	1.000	0.702	
+bayes_normal	cover_mm_A	0.200	0.703	0.720	1.000	0.208	
+bayes_normal	cover_hm_A	0.540	0.884	0.900	1.000	0.558	
+bayes_normal	cover_ic_A	0.740	0.934	0.940	1.000	0.806	
+bayes_normal	cover_hdn_A	0.740	0.922	0.940	1.000	0.742	
+bayes_normal	cover_mm_B	0.600	0.937	0.940	1.000	0.858	
+bayes_normal	cover_hm_B	0.820	0.952	0.960	1.000	0.958	
+bayes_normal	width_mm_A	0.012	0.026	0.024	0.065		
+bayes_normal	width_hm_A	0.025	0.051	0.051	0.111		
+bayes_normal	width_ic_A	0.029	0.063	0.065	0.140		

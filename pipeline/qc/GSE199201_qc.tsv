@@ -1,0 +1,9 @@
+run	gsm	title	group_ledger	sex_registered	n_reads	pct_mapped	lib_format	Xist_TPM	Y4_TPM_sum	sex_from_reads	sex_match
+SRR18441275	GSM5966617	Tibialis Anterior K320E-skm 1	K320E-skm	male	51256962	89.69	ISR	0.05	51.06	male	yes
+SRR18441274	GSM5966618	Tibialis Anterior K320E-skm 2	K320E-skm	female	46990410	87.5	ISR	12.20	0.16	female	yes
+SRR18441273	GSM5966619	Tibialis Anterior K320E-skm 3	K320E-skm	female	53876136	88.71	ISR	10.27	0.08	female	yes
+SRR18441272	GSM5966620	Tibialis Anterior K320E-skm 4	K320E-skm	male	45263984	83.15	ISR	12.60	0.03	female	NO
+SRR18441271	GSM5966621	Tibialis Anterior wild-type 1	wild-type	male	49715451	84.55	ISR	0.02	49.72	male	yes
+SRR18441270	GSM5966622	Tibialis Anterior wild-type 2	wild-type	female	53286412	84.64	ISR	19.11	0.24	female	yes
+SRR18441269	GSM5966623	Tibialis Anterior wild-type 3	wild-type	male	60372436	86.53	ISR	0.02	49.08	male	yes
+SRR18441268	GSM5966624	Tibialis Anterior wild-type 4	wild-type	female	53263868	89.21	ISR	10.49	0.37	female	yes

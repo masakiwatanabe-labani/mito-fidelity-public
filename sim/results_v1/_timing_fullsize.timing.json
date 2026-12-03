@@ -1,0 +1,9 @@
+{
+ "n_conditions": 2,
+ "reps": 3,
+ "n_genes": 12000,
+ "workers": 1,
+ "wall_sec": 6.058754205703735,
+ "cpu_sec_per_condition": 3.0292729139328003,
+ "cpu_sec_per_rep": 1.0097576379776
+}

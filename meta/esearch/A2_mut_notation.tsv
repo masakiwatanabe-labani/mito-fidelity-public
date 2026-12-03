@@ -1,0 +1,27 @@
+# term: ("m.5024C>T" OR "m.7731G>A" OR "m.6589T>C" OR "m.13997G>A" OR "C5024T" OR "G7731A" OR "T6589C" OR "G13997A") 
+# count: 24 (retrieved 24)
+accession	taxon	n_samples	gdstype	pdat	pmids	title	summary
+GSE182887	Mus musculus	23	Other	2021/08/27		Antigen-receptor stimulation drives purifying selection against pathogenic mitochondrial DNA variants that dysregulate lymphocyte responses	Metabolic transcriptomic signatures of CD8+ T cells during timecourse activation were profiled in CD8 T cells isolated from 4 WT and 4 C5024T mice. Mice were age (2-month-old) and sex matched. Briefly, for each mouse, freshly purified (negative selection) splenic naïve CD8+ T cells were seeded at a density of 200,000 cells/well and activated using a 1:1 (bead:cell) ratio with Dynabeads Mouse T-Activator CD3/CD28 for 6 and 96 hr at 37oC (5% CO2) . 200,000 ex vivo purify ed naïve CD8+ T cells were collected for baseline (0 hr) measurement.
+GSM5542559	Mus musculus			2021/08/27		WT CD8 T cell_post act 6h_Biological repeats_ W4	WT CD8 T cell_post act 6h
+GSM5542558	Mus musculus			2021/08/27		WT CD8 T cell_post act 96h_Biological repeats_ W4	WT CD8 T cell_post act 96h
+GSM5542557	Mus musculus			2021/08/27		WT naive CD8 T cell_Biological repeats_ W4	WT naive CD8 T cell
+GSM5542556	Mus musculus			2021/08/27		WT CD8 T cell_post act 6h_Biological repeats_ W3	WT CD8 T cell_post act 6h
+GSM5542555	Mus musculus			2021/08/27		WT CD8 T cell_post act 96h_Biological repeats_ W3	WT CD8 T cell_post act 96h
+GSM5542554	Mus musculus			2021/08/27		WT naive CD8 T cell_Biological repeats_ W3	WT naive CD8 T cell
+GSM5542553	Mus musculus			2021/08/27		C5024T(Ala) CD8 T cell_post act 6h_Biological repeats_ A4	C5024T(Ala) CD8 T cell_post act 6h
+GSM5542552	Mus musculus			2021/08/27		C5024T(Ala) CD8 T cell_post act 96h_Biological repeats_ A4	C5024T(Ala) CD8 T cell_post act 96h
+GSM5542551	Mus musculus			2021/08/27		C5024T(Ala) naive CD8 T cell_Biological repeats_ A4	C5024T(Ala) naive CD8 T cell
+GSM5542550	Mus musculus			2021/08/27		C5024T(Ala) CD8 T cell_post act 6h_Biological repeats_ A3	C5024T(Ala) CD8 T cell_post act 6h
+GSM5542549	Mus musculus			2021/08/27		C5024T(Ala) CD8 T cell_post act 96h_Biological repeats_ A3	C5024T(Ala) CD8 T cell_post act 96h
+GSM5542548	Mus musculus			2021/08/27		C5024T(Ala) naive CD8 T cell_Biological repeats_ A3	C5024T(Ala) naive CD8 T cell
+GSM5542547	Mus musculus			2021/08/27		WT CD8 T cell_post act 6h_Biological repeats_ W2	WT CD8 T cell_post act 6h
+GSM5542546	Mus musculus			2021/08/27		WT CD8 T cell_post act 96h_Biological repeats_ W2	WT CD8 T cell_post act 96h
+GSM5542545	Mus musculus			2021/08/27		WT naive CD8 T cell_Biological repeats_ W2	WT naive CD8 T cell
+GSM5542544	Mus musculus			2021/08/27		WT CD8 T cell_post act 6h_Biological repeats_ W1	WT CD8 T cell_post act 6h
+GSM5542543	Mus musculus			2021/08/27		WT CD8 T cell_post act 96h_Biological repeats_ W1	WT CD8 T cell_post act 96h
+GSM5542542	Mus musculus			2021/08/27		WT naive CD8 T cell_Biological repeats_ W1	WT naive CD8 T cell
+GSM5542541	Mus musculus			2021/08/27		C5024T(Ala) CD8 T cell_post act 6h_Biological repeats_ A2	C5024T(Ala) CD8 T cell_post act 6h
+GSM5542540	Mus musculus			2021/08/27		C5024T(Ala) CD8 T cell_post act 96h_Biological repeats_ A2	C5024T(Ala) CD8 T cell_post act 96h
+GSM5542539	Mus musculus			2021/08/27		C5024T(Ala) naive CD8 T cell_Biological repeats_ A2	C5024T(Ala) naive CD8 T cell
+GSM5542538	Mus musculus			2021/08/27		C5024T(Ala) CD8 T cell_post act 96h_Biological repeats_ A1	C5024T(Ala) CD8 T cell_post act 96h
+GSM5542537	Mus musculus			2021/08/27		C5024T(Ala) naive CD8 T cell_Biological repeats_ A1	C5024T(Ala) naive CD8 T cell

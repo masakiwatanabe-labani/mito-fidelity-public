@@ -1,0 +1,78 @@
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Using Cached Shard Index for conda-forge/osx-arm64                                                  ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.0 sec)
+Using Flat Repodata for conda-forge/noarch                                                      ✔ Starting
+Using Flat Repodata for conda-forge/noarch                                                ✔ Done (1.8 sec)
+Using Cached Shard Index for conda-forge/osx-arm64                                                  ✔ Done
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.0 sec)
+Using Flat Repodata for conda-forge/osx-arm64                                                   ✔ Starting
+Using Flat Repodata for conda-forge/osx-arm64                                             ✔ Done (2.5 sec)
+Using Cached Shard Index for bioconda/noarch                                                        ✔ Done
+Using Cached Shard Index for bioconda/osx-arm64                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.1 sec)
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Using Cached Shard Index for conda-forge/osx-arm64                                                  ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.1 sec)
+Using Cached Shard Index for bioconda/noarch                                                        ✔ Done
+Using Cached Shard Index for bioconda/osx-arm64                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.0 sec)
+Parsing Packages' Records                                                                 ✔ Done (5.5 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.0 sec)
+
+Transaction
+
+  Prefix: /Users/lab-ani/mito_fidelity/env/fastp
+
+  Updating specs:
+
+   - fastp
+
+
+  Package       Version  Build       Channel           Size
+─────────────────────────────────────────────────────────────
+  Install:
+─────────────────────────────────────────────────────────────
+
+  + fastp         1.4.0  ha1d0559_0  bioconda         226kB
+  + isa-l        2.31.1  h5505292_1  conda-forge      122kB
+  + libcxx       23.1.6  hc645fd0_0  conda-forge     Cached
+  + libdeflate     1.25  he7e0567_1  conda-forge       56kB
+  + libhwy        1.3.0  h48b13b8_1  conda-forge      582kB
+
+  Summary:
+
+  Install: 5 packages
+
+  Total download: 985kB
+
+─────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Linking isa-l-2.31.1-h5505292_1
+Linking libcxx-23.1.6-hc645fd0_0
+Linking libdeflate-1.25-he7e0567_1
+Linking libhwy-1.3.0-h48b13b8_1
+Linking fastp-1.4.0-ha1d0559_0
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    micromamba activate /Users/lab-ani/mito_fidelity/env/fastp
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p /Users/lab-ani/mito_fidelity/env/fastp mycommand
+

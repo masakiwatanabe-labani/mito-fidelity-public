@@ -1,0 +1,8 @@
+# term: GSE198229[ACCN]
+# count: 122 (retrieved 5)
+accession	taxon	n_samples	gdstype	pdat	pmids	title	summary
+GSE198229	Mus musculus	120	Expression profiling by high throughput sequencing	2022/04/01	35482926	Mitochondrial mutations alter endurance exercise response and determinants in mice	RNA Sequencing of skeletal muscle and heart of mice with distinct mitochondrial mutations revealed a differential transcriptomic response to endurance exercise training and altered determinants of exercise capacity and response.
+GPL21103	Mus musculus	162725		2015/11/04		Illumina HiSeq 4000 (Mus musculus)	
+GSM5944872	Mus musculus			2022/04/01		N68 [heart, B6 control]	heart, B6 control
+GSM5944871	Mus musculus			2022/04/01		N62 [heart, B6 control]	heart, B6 control
+GSM5944870	Mus musculus			2022/04/01		N4 [heart, B6 control]	heart, B6 control

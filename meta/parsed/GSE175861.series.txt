@@ -1,0 +1,17 @@
+Series_title: Intron Mutations and Early Transcription Termination in Duchenne and Becker muscular dystrophy
+Series_geo_accession: GSE175861
+Series_status: Public on May 06 2022
+Series_submission_date: Jun 01 2021
+Series_last_update_date: May 07 2022
+Series_summary: Purpose: DMD pathogenic variants for Duchenne and Becker muscular dystrophy are detectable with high sensitivity by standard clinical exome analyses of genomic DNA. However, up to 7% of DMD mutations are deep intronic and analysis of muscle-derived RNA is an important diagnostic step for patients who have negative genomic testing but abnormal dystrophin expression in muscle. In this study, muscle biopsies were evaluated in 19 patients with clinical features of a dystrophinopathy, but negative clinical DMD mutation analysis. | Methods: Reverse transcription PCR (RT-PCR) or high-throughput RNA sequencing (RNA-Seq) methods identified 19 mutations with one of three pathogenic pseudoexon types: deep intronic point mutations, deletions or insertions, and translocations. | Results: In association with point mutations creating intronic splice acceptor sites, we observed the first examples of DMD pseudo 3’-terminal exon mutations causing high efficiency transcription termination within introns. This connection between splicing and premature transcription termination is reminiscent of U1 snRNP-mediating telescripting in sustaining RNA polymerase II elongation across large genes, such as DMD. | Conclusions: We propose a novel classification of three distinct types of mutations identifiable by muscle RNA analysis, each of which differ in potential treatment approaches.  Recognition and appropriate characterization may lead to therapies directed toward full-length dystrophin expression for some patients.
+Series_overall_design: Skeletal muscle mRNA profiles of patients with intronic mutations in the dystrophin gene.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE175nnn/GSE175861/suppl/GSE175861_FEATURECOUNTS_gencodeV31_PCnoMT_GeneCountTable.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE175nnn/GSE175861/suppl/GSE175861_RAW.tar
+Series_platform_id: GPL11154
+Series_platform_organism: Homo sapiens
+Series_platform_taxid: 9606
+Series_sample_organism: Homo sapiens
+Series_sample_taxid: 9606
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA734152 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP322077
+PLATFORM GPL11154: Illumina HiSeq 2000 (Homo sapiens) [high-throughput sequencing] Homo sapiens
+n_samples: 11

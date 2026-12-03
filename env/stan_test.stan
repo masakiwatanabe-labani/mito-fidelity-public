@@ -1,0 +1,1 @@
+data{int N; vector[N] a; vector[N] y; real se;} parameters{real beta; real<lower=0> tau;} model{beta~normal(0,2); tau~normal(0,1); y~normal(beta*a, sqrt(square(tau)+square(se)));}

@@ -1,0 +1,18 @@
+Series_title: DELE1 mitochondrial integrated stress response to CHCHD10 G58R protein misfolding in striated muscle [RNA-seq]
+Series_geo_accession: GSE273310
+Series_status: Public on Jul 31 2024
+Series_submission_date: Jul 29 2024
+Series_last_update_date: Oct 30 2024
+Series_pubmed_id: 39379554
+Series_summary: Transcriptional mitochondrial stress response to CHCHD10 G58R protein misfolding in mouse heart, gastrocnemius, and tibalis anterior muscle the presence and absence of the DELE1 mitochondrial integrated stress responses
+Series_overall_design: Transcriptomics were measured in gastrocnemius, tibialis anterior, and heat muscle from P28 mice of the following genotypes: group 1 (Chchd10+/+; Dele1+), group 2 (Chchd10+/+; Dele1-/-), group 3 (Chchd10 G58R/+; Dele1+), and group 4 (Chchd10 G58R/+; Dele1-/-) by RNA-Seq. Dele1+ indicates either Dele1+/- or Dele1+/+. Chchd10 G58R/+ mouse model has the pathogenic mutation for Autosomal Dominant Inherited Mitochondrial Myopathy (p.G58R) knocked into the equivalent position of the mouse Chchd10 gene.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE273nnn/GSE273310/suppl/GSE273310_G_Analysis_Results_20240604_ancova_adjusted_expression.csv.csv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE273nnn/GSE273310/suppl/GSE273310_H_Analysis_Results_20240604_ancova_adjusted_expression.csv.csv.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE273nnn/GSE273310/suppl/GSE273310_TA_Analysis_Results_20240604_ancova_adjusted_expression.csv.csv.gz
+Series_platform_id: GPL13112
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1141402
+PLATFORM GPL13112: Illumina HiSeq 2000 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 64

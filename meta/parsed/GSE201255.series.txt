@@ -1,0 +1,18 @@
+Series_title: Dynamics and variability of transcriptomic dysregulation in congenital myotonic dystrophy during childhood development
+Series_geo_accession: GSE201255
+Series_status: Public on Nov 17 2022
+Series_submission_date: Apr 21 2022
+Series_last_update_date: Jul 28 2023
+Series_pubmed_id: 36222125
+Series_summary: Myotonic dystrophy type 1 (DM1) is the most common form of adult-onset muscular dystrophy caused by expansion of a CTG repeat microsatellite within DMPK. In 10-20% of individuals with DM1, symptomatic onset begins at birth; these patients are classified as congenital myotonic dystrophy (CDM). While dysregulation of RNA metabolism, specifically alternative splicing, has been linked to disease pathology in adult-onset DM1, little is known about the mechanism of CDM. Biopsies from individuals (CDM), age range 0.04-16 years, were subjected to total RNA-seq to quantify the transcriptomic dysregulation throughout pediatric development. To achieve this, they were compared against age matched pediatric controls which revealed a triphasic pattern of dysregulation not before seen observed in CDM. CDM samples were also compared to adult-onset (DM1) individuals which showcased a shared disease signature to seen in all individuals with myotonic dystrophy irrespective of disease age of onset. 
+Series_overall_design: Total RNA-seq on 36 skeletal muscle biopsies collected from CDM individuals, 22 adult biopsies from individuals with adult-onset DM1, 7 unaffected adult controls (AdCo), and 21 unaffected pediatric controls (PeCo). Biopsies were subjected to RNA-seq and analyzed for alternative splicing and gene expression changes. |  | Updates: [07-28-2023] The sex characteristics was changed for GSM6056748, and the age characteristics was changed for GSM6056756, GSM6056763, GSM6056766, GSM6056768, GSM6056770, GSM6056774, and GSM6056775.
+Series_type: Expression profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE201nnn/GSE201255/suppl/GSE201255_caseVScontrol_SE.MATS.JC.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE201nnn/GSE201255/suppl/GSE201255_raw_counts.txt.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE201nnn/GSE201255/suppl/GSE201255_sample_order.txt.gz
+Series_platform_id: GPL21697
+Series_platform_organism: Homo sapiens
+Series_platform_taxid: 9606
+Series_sample_organism: Homo sapiens
+Series_sample_taxid: 9606
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA830511
+PLATFORM GPL21697: NextSeq 550 (Homo sapiens) [high-throughput sequencing] Homo sapiens
+n_samples: 86

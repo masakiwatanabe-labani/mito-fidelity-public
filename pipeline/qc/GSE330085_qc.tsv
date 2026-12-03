@@ -1,0 +1,17 @@
+run	gsm	title	group_ledger	sex_registered	n_reads	pct_mapped	lib_format	Xist_TPM	Y4_TPM_sum	sex_from_reads	sex_match
+SRR38403946	GSM9717697	Tibialis anterior, Pre-cachexia, Female, C26 tumour-bearing, 26	C26 pre-cachexia	female	29145631	82.47	ISR	11.14	0.00	female	yes
+SRR38403945	GSM9717698	Tibialis anterior, Pre-cachexia, Female, C26 tumour-bearing, 27	C26 pre-cachexia	female	28261407	81.7	ISR	0.33	0.00	ambiguous	NO
+SRR38403944	GSM9717699	Tibialis anterior, Pre-cachexia, Female, C26 tumour-bearing, 28	C26 pre-cachexia	female	28907143	80.23	ISR	5.68	0.00	female	yes
+SRR38403943	GSM9717700	Tibialis anterior, Pre-cachexia, Female, C26 tumour-bearing, 29	C26 pre-cachexia	female	30574227	82.59	ISR	6.93	0.00	female	yes
+SRR38403942	GSM9717701	Tibialis anterior, Pre-cachexia, Male, C26 tumour-bearing, 6	C26 pre-cachexia	male	31690756	81.28	ISR	0.00	86.43	male	yes
+SRR38403941	GSM9717702	Tibialis anterior, Pre-cachexia, Male, C26 tumour-bearing, 7	C26 pre-cachexia	male	35215466	77.78	ISR	0.00	55.26	male	yes
+SRR38403940	GSM9717703	Tibialis anterior, Pre-cachexia, Male, C26 tumour-bearing, 8	C26 pre-cachexia	male	30530169	80.17	ISR	0.00	58.51	male	yes
+SRR38403939	GSM9717704	Tibialis anterior, Pre-cachexia, Male, C26 tumour-bearing, 9	C26 pre-cachexia	male	26485072	80.57	ISR	0.00	66.09	male	yes
+SRR38403938	GSM9717705	Tibialis anterior, Sham, Female, Sham control, 21	sham	female	27188830	80.31	ISR	8.47	0.00	female	yes
+SRR38403937	GSM9717706	Tibialis anterior, Sham, Female, Sham control, 22	sham	female	29084494	79.74	ISR	7.67	0.00	female	yes
+SRR38403936	GSM9717707	Tibialis anterior, Sham, Female, Sham control, 23	sham	female	29863856	82.22	ISR	8.37	0.00	female	yes
+SRR38403935	GSM9717708	Tibialis anterior, Sham, Female, Sham control, 24	sham	female	31477914	80.4	ISR	7.18	0.00	female	yes
+SRR38403934	GSM9717709	Tibialis anterior, Sham, Male, Sham control, 1	sham	male	26822635	77.71	ISR	0.00	47.96	male	yes
+SRR38403933	GSM9717710	Tibialis anterior, Sham, Male, Sham control, 2	sham	male	34608135	75.98	ISR	0.00	56.87	male	yes
+SRR38403932	GSM9717711	Tibialis anterior, Sham, Male, Sham control, 3	sham	male	33632122	74.39	ISR	0.00	49.19	male	yes
+SRR38403931	GSM9717712	Tibialis anterior, Sham, Male, Sham control, 4	sham	male	35739334	77.35	ISR	0.00	54.70	male	yes

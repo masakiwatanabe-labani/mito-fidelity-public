@@ -1,0 +1,18 @@
+Series_title: Gene expression analysis in skeletal muscle and heart of 11 days-old TK2 knockout mice
+Series_geo_accession: GSE38449
+Series_status: Public on Jul 31 2012
+Series_submission_date: Jun 04 2012
+Series_last_update_date: Apr 18 2017
+Series_pubmed_id: 23341978
+Series_summary: TK2 deficiency causes severe mtDNA depeltion in several tissues, including skeletal muscle and heart. TK2 knockout mice grow slower and their skeletal muscles appeared significantly underdeveloped, whereas heart was close to normal size. | We used microarrays in order to compare the transcriptomes in skeletal muscle and heart tissue of 11 days-old TK2 knockout pups with the sames tissues of wild-type pups at the same age.
+Series_overall_design: We collected skeletal muscle from the hind limb and hearts of three 11 days-old TK2 knockout and three wild-type pups and extracted total RNA. These RNA samples were used for hybridization in Affymetrix arrays.
+Series_type: Expression profiling by array
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE38nnn/GSE38449/suppl/GSE38449_RAW.tar
+Series_platform_id: GPL11533
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA167961
+PLATFORM GPL11533: [MoGene-1_1-st] Affymetrix Mouse Gene 1.1 ST Array [transcript (gene) version] [in situ oligonucleotide] Mus musculus
+n_samples: 12

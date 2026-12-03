@@ -1,0 +1,45 @@
+## study | tax_tree(10090) AND (study_title="*mito-mice*" OR study_description="*mito-mice*" OR study_title="*mito-mouse*" OR study_description="*mitomice*") | rows=0
+study_accession	secondary_study_accession	study_title
+## study | tax_tree(10090) AND (study_title="*mtDNA deletion*" OR study_description="*mtDNA deletion*" OR study_title="*deleted mtDNA*" OR study_description="*large-scale deletion*") | rows=0
+study_accession	secondary_study_accession	study_title
+## study | tax_tree(10090) AND (study_title="*5024*" OR study_description="*5024C*" OR study_description="*C5024T*" OR study_title="*tRNA-Ala*" OR study_title="*tRNAAla*") | rows=6
+study_accession	secondary_study_accession	study_title
+PRJNA758153		Antigen-receptor stimulation drives purifying selection against pathogenic mitochondrial DNA variants that dysregulate lymphocyte responses
+PRJNA886981	SRP400925	Cell Lineage Specific Mitochondrial Resilience During Mammalian Organogenesis
+PRJNA1134126	SRP519092	Correcting a pathogenic mouse mitochondrial DNA mutation by base editing
+PRJNA1265079	SRP586250	MitoPerturb-Seq identifies gene-specific single-cell responses to mitochondrial DNA depletion and heteroplasmy [DamID]
+PRJNA1263809	SRP585894	MitoPerturb-Seq identifies gene-specific single-cell responses to mitochondrial DNA depletion and heteroplasmy [multiome]
+PRJNA1263807	SRP585888	MitoPerturb-Seq identifies gene-specific single-cell responses to mitochondrial DNA depletion and heteroplasmy [RNA-Seq]
+## study | tax_tree(10090) AND (study_description="*7731*" OR study_title="*7731*" OR study_description="*13997*" OR study_title="*13997*" OR study_description="*6589*" OR study_title="*6589*") | rows=7
+study_accession	secondary_study_accession	study_title
+PRJNA814544	SRP363385	Mitochondrial mutations alter endurance exercise response and determinants in mice
+PRJDB36433	DRP015110	Rbpms represses translation elongation to maintain adult hematopoietic stem cell quiescence (PRJCA036589)
+PRJNA592561	SRP234038	RNA sequencing of 112kb congenic and C57BL/6J (B6) wild-type littermates reveals differential splicing
+PRJNA986506	SRP445381	Transcriptomic analysis of 30dpp ovaries and 35dpp testes exposed to the cocktails of pharmaceuticals ibuprofen (IBU), 2hydroxyIBU (2hIBU), diclofenac (DCF) and 17a ethinyl-estradiol (EE2) in mice
+PRJNA923235	SRP417156	Gene expression profiles of pre-basophils versus mature basophils stimulated with antigen/IgE- or IL-3-stimulation.
+PRJNA1180535	SRP542384	Gene expression profile at single cell level of retinal cells of mitochondrial ND6 13997 G>A mutant mouse
+PRJNA262621	SRP048517	Genome accessibility is widely preserved and locally modulated during mitosis [Dnase-seq]
+## study | tax_tree(10090) AND (study_title="*heteroplasm*" OR study_description="*heteroplasm*") | rows=20
+study_accession	secondary_study_accession	study_title
+PRJNA1470167	SRP703548	Transcriptomic profiling of mitochondrial heteroplasmy mouse models with directional mtDNA drift
+PRJNA1265079	SRP586250	MitoPerturb-Seq identifies gene-specific single-cell responses to mitochondrial DNA depletion and heteroplasmy [DamID]
+PRJNA368647	SRP097741	Heteroplasmy between wild type mitochondrial DNA variants is detrimental and shorten life span
+PRJNA716597	SRP311812	Oxygen tension modulates the mitochondrial genetic bottleneck and influences the segregation of a heteroplasmic mtDNA variant
+PRJNA1263807	SRP585888	MitoPerturb-Seq identifies gene-specific single-cell responses to mitochondrial DNA depletion and heteroplasmy [RNA-Seq]
+PRJNA1263809	SRP585894	MitoPerturb-Seq identifies gene-specific single-cell responses to mitochondrial DNA depletion and heteroplasmy [multiome]
+PRJNA369337	SRP098626	Higher levels of heteroplasmy at OriL control mtDNA copy number, glucose metabolism and lifespan in mice
+PRJNA902374	SRP408272	Single-Mitochondrion Sequencing Uncovers Distinct Mutational Patterns and Heteroplasmy Landscape in Mouse Astrocytes and Neurons
+PRJNA278857	SRP056327	Preventing transmission of mitochondrial diseases by germline heteroplasmy shift
+PRJNA962123	SRP434713	Mitochondrial DNA mutations drive aerobic glycolysis to enhance checkpoint blockade in melanoma
+PRJNA1420795	SRP675854	Mitochondrial DNA mutation triggers early-onset intestinal epithelial cell dysfunction during acute colitis [scRNA-Seq]
+PRJNA1420796	SRP675863	Mitochondrial DNA mutation triggers early-onset intestinal epithelial cell dysfunction during acute colitis [scMultiome]
+PRJNA1420797	SRP675879	Mitochondrial DNA mutation triggers early-onset intestinal epithelial cell dysfunction during acute colitis [mtscATAC-seq]
+PRJNA945323	SRP427983	Mitochondrial DNA mutations drive aerobic glycolysis to enhance checkpoint blockade in melanoma
+PRJNA886981	SRP400925	Cell Lineage Specific Mitochondrial Resilience During Mammalian Organogenesis
+PRJNA1187220	SRP545698	Age-dependent accumulation of mitochondrial tRNA mutations in mouse kidneys linked to mitochondrial kidney diseases [mtscATAC-Seq]
+PRJNA1307568	SRP609774	Metabolic Adaptation of Regenerative Hematopoiesis Depends on Docking-Independent Mitochondrial Connexin-43
+PRJNA1133774	SRP518892	Age-dependent accumulation of mitochondrial tRNA mutations in mouse kidneys linked to mitochondrial kidney diseases [scRNA-Seq]
+PRJNA1187219	SRP545696	Age-dependent accumulation of mitochondrial tRNA mutations in mouse kidneys linked to mitochondrial kidney diseases [RNA-Seq]
+PRJNA419581	SRP125527	Subcellular genomics shows pervasive within-mitochondrion single nucleotide variant heteroplasmy as revealed by single mitochondrion sequencing
+## study | tax_tree(10090) AND (study_title="*transmitochondrial*" OR study_description="*transmitochondrial*" OR study_title="*trans-mitochondrial*" OR study_description="*trans-mitochondrial*" OR study_title="*mtDNA mutation*" OR study_title="*mitochondrial DNA mutation*") | rows=0
+study_accession	secondary_study_accession	study_title

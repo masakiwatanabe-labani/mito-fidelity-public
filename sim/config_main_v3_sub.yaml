@@ -1,0 +1,206 @@
+# 本番と同じ 500 条件 × 50 反復で、再標本化（boot / boot2、200 回）と階層モデル（正規）の区間を付ける。
+# 実行: OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 env/venv/bin/python sim/interval_methods.py sim/config_main_v3_sub.yaml sim/results_v2/main_sub 8
+seed: 20261206
+reps: 50
+n_genes: 10000
+sparsity: 0.1
+sex_effect_sd: 0.3
+array_compression: 0.6
+n_label_perm: 200
+noise:
+  mouse_2x2:
+    meanlog: -1.62
+    sdlog: 0.546
+    source: GSE273310 腓腹筋 対照 6（Dataset EV7）、CPM>=1 の遺伝子
+  mouse_den:
+    meanlog: -2.354
+    sdlog: 0.657
+    source: GSE217928 前脛骨筋 sham 4（read.counts の TA_05〜08）、CPM>=1
+  mouse_rnaseq:
+    meanlog: -1.62
+    sdlog: 0.546
+    source: GSE273310 腓腹筋 対照 6（Dataset EV7）、CPM>=1 の遺伝子
+  mouse_array:
+    meanlog: -1.62
+    sdlog: 0.546
+    source: 【代用】マウスのアレイの借り先は未定。GSE273310 の値を使った
+  human_rnaseq:
+    meanlog: -0.608
+    sdlog: 0.329
+    source: GTEx v8 Muscle - Skeletal 803 サンプル、TPM の平均>=1。剖検の筋で、年齢・性別・虚血時間のばらつきを含む
+  human_gpl570:
+    meanlog: -0.67
+    sdlog: 0.286
+    source: GSE47881（GPL570）運動前 45、健常 18〜75 歳。平均が中央値以上のプローブ
+  human_gpl96:
+    meanlog: -1.09
+    sdlog: 0.495
+    source: GSE9676（GPL96）健常 30 人（若年・高齢、男女）、増感前の 1 回目のスキャンのみ。平均が中央値以上のプローブ
+  human_agilent:
+    meanlog: -0.67
+    sdlog: 0.286
+    source: 【代用】Agilent 8x60K（GPL13607）の健常筋データが見つからず、GPL570 の値を使った
+truth:
+  pi_n: 0.5
+estimation:
+  injuries:
+  - name: mdx
+    n_case: 4
+    n_ctrl: 4
+    strength: 1.0
+    noise: mouse_2x2
+  - name: den
+    n_case: 4
+    n_ctrl: 4
+    strength: 1.0
+    noise: mouse_den
+  injury_specific_sd: 0.5
+validation:
+  mouse_mito:
+  - name: Cox10_GSE224780
+    species: mouse
+    platform: rnaseq
+    noise: mouse_rnaseq
+    n_case: 6
+    n_ctrl: 6
+  - name: K320E_GSE199201
+    species: mouse
+    platform: rnaseq
+    noise: mouse_rnaseq
+    n_case: 4
+    n_ctrl: 4
+  - name: Deletor_PRJEB73353
+    species: mouse
+    platform: rnaseq
+    noise: mouse_rnaseq
+    n_case: 6
+    n_ctrl: 6
+  - name: PolgD257A_GSE21189
+    species: mouse
+    platform: array
+    noise: mouse_array
+    n_case: 5
+    n_ctrl: 5
+  mouse_non_primary:
+    name: C26_GSE330085
+    species: mouse
+    platform: rnaseq
+    noise: mouse_rnaseq
+    n_case: 8
+    n_ctrl: 8
+  human_mito:
+  - name: GSE43698_4v4
+    species: human
+    platform: array
+    noise: human_agilent
+    n_case: 4
+    n_ctrl: 4
+  - name: GSE129811_4v8
+    species: human
+    platform: rnaseq
+    noise: human_rnaseq
+    n_case: 4
+    n_ctrl: 8
+  - name: GSE18715_6v12
+    species: human
+    platform: array
+    noise: human_gpl570
+    n_case: 6
+    n_ctrl: 12
+  human_ref_index: 1
+  human_drop_index: 2
+  human_dystrophy:
+  - name: DMD_GSE6011
+    species: human
+    platform: array
+    noise: human_gpl96
+    n_case: 23
+    n_ctrl: 14
+  - name: DMD_GSE38417
+    species: human
+    platform: array
+    noise: human_gpl570
+    n_case: 16
+    n_ctrl: 6
+  - name: DMD_GSE109178
+    species: human
+    platform: array
+    noise: human_gpl570
+    n_case: 17
+    n_ctrl: 6
+  human_internal:
+    name: GSE43698_mito8_vs_dys14
+    noise: human_agilent
+    n_mito: 8
+    n_dys: 14
+  mouse_mito_shared:
+    name: GSE198229
+    n_strains: 4
+    n_per_group: 6
+    noise: mouse_rnaseq
+grid:
+  blocks:
+  - rho:
+    - 0.0
+    - 0.3
+    - 0.5
+    - 0.7
+    - 0.9
+    pi_d:
+    - 0.1
+    - 0.2
+    - 0.3
+    - 0.45
+    - 0.6
+    effect:
+    - 0.5
+    - 1.0
+    twobytwo:
+    - - 6
+      - 6
+      - 6
+      - 6
+    - - 4
+      - 4
+      - 4
+      - 4
+    latent:
+    - 0.0
+    - 0.2
+    contamination:
+    - 0.0
+    - 1.0
+    conserved:
+    - 0.8
+  - rho:
+    - 0.0
+    - 0.3
+    - 0.5
+    - 0.7
+    - 0.9
+    pi_d:
+    - 0.1
+    - 0.2
+    - 0.3
+    - 0.45
+    - 0.6
+    effect:
+    - 0.5
+    - 1.0
+    twobytwo:
+    - - 6
+      - 6
+      - 6
+      - 6
+    latent:
+    - 0.0
+    - 0.2
+    contamination:
+    - 0.0
+    conserved:
+    - 0.5
+n_boot: 200
+n_perm: 1000
+bayes: true
+bayes_priors:
+- normal

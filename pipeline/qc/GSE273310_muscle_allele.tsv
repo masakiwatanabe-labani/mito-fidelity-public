@@ -1,0 +1,41 @@
+run	title	group	sex_registered	n_reads	c10_wt	c10_G58R	c10_other	c10_short	d1_wt	d1_del	d1_other	d1_short	frac_G58R	frac_d1_wt	mismatch_reads	mismatch_frac	mismatch_basis	Xist_TPM	Y4_TPM_sum	sex_from_reads
+SRR30018913	G_Control_Rep1	Chchd10+/+; Dele1+	female	75404147	4259	3	18	2534	64	0	0	36	0.0007	1.0000	3	0.0007	G58R reads in Chchd10+/+	4.22	0.12	female
+SRR30018912	G_Control_Rep2	Chchd10+/+; Dele1+	female	27006415	1881	4	6	1044	28	0	0	13	0.0021	1.0000	4	0.0021	G58R reads in Chchd10+/+	2.62	10.65	ambiguous
+SRR30018911	G_Control_Rep3	Chchd10+/+; Dele1+	female	53340557	3113	1	16	1786	39	27	0	21	0.0003	0.5909	1	0.0003	G58R reads in Chchd10+/+	4.62	0.15	female
+SRR30018910	G_Control_Rep4	Chchd10+/+; Dele1+	female	53340491	2857	1	13	1525	71	43	0	85	0.0003	0.6228	1	0.0003	G58R reads in Chchd10+/+	3.01	0.11	female
+SRR30018909	G_Control_Rep5	Chchd10+/+; Dele1+	male	44173435	2682	1	13	1487	61	41	2	45	0.0004	0.5980	1	0.0004	G58R reads in Chchd10+/+	0.33	50.81	male
+SRR30018908	G_Control_Rep6	Chchd10+/+; Dele1+	male	27387949	2188	2	7	1102	56	15	0	25	0.0009	0.7887	2	0.0009	G58R reads in Chchd10+/+	0.03	81.50	male
+SRR30018895	G_Dele1neg_MutMTstress_Rep1	Chchd10 G58R/+; Dele1-/-	female	43385452	1577	1552	32	2181	2	30	0	20	0.4960	0.0625	2	0.0625	wt reads in Dele1-/-	4.52	0.15	female
+SRR30018894	G_Dele1neg_MutMTstress_Rep2	Chchd10 G58R/+; Dele1-/-	female	43223201	1728	1641	34	2380	0	37	0	25	0.4871	0.0000	0	0.0000	wt reads in Dele1-/-	2.94	0.36	female
+SRR30018893	G_Dele1neg_MutMTstress_Rep3	Chchd10 G58R/+; Dele1-/-	female	40971810	1407	1387	24	1910	0	43	2	16	0.4964	0.0000	0	0.0000	wt reads in Dele1-/-	3.07	0.24	female
+SRR30018892	G_Dele1neg_MutMTstress_Rep4	Chchd10 G58R/+; Dele1-/-	male	38025327	1185	1119	20	1667	0	29	3	17	0.4857	0.0000	0	0.0000	wt reads in Dele1-/-	0.99	34.36	male
+SRR30018891	G_Dele1neg_MutMTstress_Rep5	Chchd10 G58R/+; Dele1-/-	male	37943916	1342	1423	14	1984	0	42	0	17	0.5146	0.0000	0	0.0000	wt reads in Dele1-/-	0.42	48.71	male
+SRR30018890	G_Dele1neg_MutMTstress_Rep6	Chchd10 G58R/+; Dele1-/-	male	37719535	655	737	17	1013	0	34	1	17	0.5295	0.0000	0	0.0000	wt reads in Dele1-/-	0.07	126.53	male
+SRR30018907	G_Dele1neg_Rep1	Chchd10+/+; Dele1-/-	female	26180009	1984	1	9	1048	0	38	0	13	0.0005	0.0000	1	0.0005	G58R reads in Chchd10+/+; wt reads in Dele1-/-	3.74	0.20	female
+SRR30018906	G_Dele1neg_Rep2	Chchd10+/+; Dele1-/-	female	67205352	4095	1	22	2439	0	39	1	14	0.0002	0.0000	1	0.0002	G58R reads in Chchd10+/+; wt reads in Dele1-/-	3.79	0.05	female
+SRR30018905	G_Dele1neg_Rep3	Chchd10+/+; Dele1-/-	female	41643043	1954	0	7	1268	0	16	0	8	0.0000	0.0000	0	0.0000	G58R reads in Chchd10+/+; wt reads in Dele1-/-	3.43	0.09	female
+SRR30018904	G_Dele1neg_Rep4	Chchd10+/+; Dele1-/-	male	42950986	2260	6	9	1354	0	38	2	13	0.0026	0.0000	6	0.0026	G58R reads in Chchd10+/+; wt reads in Dele1-/-	0.06	44.18	male
+SRR30018903	G_Dele1neg_Rep5	Chchd10+/+; Dele1-/-	male	42161715	2535	2	11	1433	0	30	0	11	0.0008	0.0000	2	0.0008	G58R reads in Chchd10+/+; wt reads in Dele1-/-	0.11	49.90	male
+SRR30018902	G_Dele1neg_Rep6	Chchd10+/+; Dele1-/-	male	43889251	2672	5	6	1659	0	42	0	17	0.0019	0.0000	5	0.0018	G58R reads in Chchd10+/+; wt reads in Dele1-/-	0.03	49.96	male
+SRR30018901	G_MutMTstress_Rep1	Chchd10 G58R/+; Dele1+	female	46814668	5931	5418	104	8072	80	0	0	40	0.4774	1.0000	NA	NA	not testable	4.90	0.43	female
+SRR30018900	G_MutMTstress_Rep2	Chchd10 G58R/+; Dele1+	female	46621834	3593	3289	71	5091	23	9	1	10	0.4779	0.7188	NA	NA	not testable	4.17	0.06	female
+SRR30018899	G_MutMTstress_Rep3	Chchd10 G58R/+; Dele1+	female	38283617	4451	4003	74	5989	85	0	4	54	0.4735	1.0000	NA	NA	not testable	4.11	0.05	female
+SRR30018898	G_MutMTstress_Rep4	Chchd10 G58R/+; Dele1+	male	48831038	4375	4077	77	5954	59	36	2	70	0.4824	0.6211	NA	NA	not testable	0.10	64.66	male
+SRR30018897	G_MutMTstress_Rep5	Chchd10 G58R/+; Dele1+	male	40084182	2396	2363	50	3817	19	10	0	15	0.4965	0.6552	NA	NA	not testable	0.12	64.83	male
+SRR30018896	G_MutMTstress_Rep6	Chchd10 G58R/+; Dele1+	male	38449361	2360	2210	45	3514	10	15	1	15	0.4836	0.4000	NA	NA	not testable	0.02	53.16	male
+SRR30018865	TA_Control_Rep1	Chchd10+/+; Dele1+	female	32568259	2104	66	12	1270	10	1	0	8	0.0304	0.9091	66	0.0304	G58R reads in Chchd10+/+	3.41	3.04	ambiguous
+SRR30018864	TA_Control_Rep2	Chchd10+/+; Dele1+	male	35834780	2568	13	8	1559	48	0	1	38	0.0050	1.0000	13	0.0050	G58R reads in Chchd10+/+	0.07	45.08	male
+SRR30018863	TA_Control_Rep3	Chchd10+/+; Dele1+	female	37837797	3048	11	7	1678	46	0	1	27	0.0036	1.0000	11	0.0036	G58R reads in Chchd10+/+	1.75	0.78	female
+SRR30018862	TA_Control_Rep4	Chchd10+/+; Dele1+	male	36054942	2750	9	18	1453	70	1	0	37	0.0033	0.9859	9	0.0033	G58R reads in Chchd10+/+	0.06	57.90	male
+SRR30018853	TA_Dele1neg_MutMTstress_Rep1	Chchd10 G58R/+; Dele1-/-	female	34857804	1352	1247	21	1780	0	128	2	61	0.4798	0.0000	0	0.0000	wt reads in Dele1-/-	3.66	0.22	female
+SRR30018852	TA_Dele1neg_MutMTstress_Rep2	Chchd10 G58R/+; Dele1-/-	male	32948919	1252	1265	26	1658	0	105	0	55	0.5026	0.0000	0	0.0000	wt reads in Dele1-/-	0.36	78.31	male
+SRR30018851	TA_Dele1neg_MutMTstress_Rep3	Chchd10 G58R/+; Dele1-/-	female	31413651	1120	948	11	1409	1	84	2	58	0.4584	0.0118	1	0.0118	wt reads in Dele1-/-	4.32	2.99	ambiguous
+SRR30018850	TA_Dele1neg_MutMTstress_Rep4	Chchd10 G58R/+; Dele1-/-	male	18449511	731	743	12	1081	1	29	1	14	0.5041	0.0333	1	0.0333	wt reads in Dele1-/-	0.09	121.13	male
+SRR30018861	TA_Dele1neg_Rep1	Chchd10+/+; Dele1-/-	female	33891539	2713	8	15	1496	0	43	0	16	0.0029	0.0000	8	0.0029	G58R reads in Chchd10+/+; wt reads in Dele1-/-	3.11	0.52	female
+SRR30018860	TA_Dele1neg_Rep2	Chchd10+/+; Dele1-/-	female	29894127	2454	8	14	1448	0	9	2	8	0.0032	0.0000	8	0.0032	G58R reads in Chchd10+/+; wt reads in Dele1-/-	2.32	0.38	female
+SRR30018859	TA_Dele1neg_Rep3	Chchd10+/+; Dele1-/-	male	34533517	3056	5	12	1675	0	31	0	13	0.0016	0.0000	5	0.0016	G58R reads in Chchd10+/+; wt reads in Dele1-/-	0.02	40.25	male
+SRR30018858	TA_Dele1neg_Rep4	Chchd10+/+; Dele1-/-	male	38155479	2825	19	7	1742	0	30	1	9	0.0067	0.0000	19	0.0066	G58R reads in Chchd10+/+; wt reads in Dele1-/-	0.01	44.19	male
+SRR30018857	TA_MutMTstress_Rep1	Chchd10 G58R/+; Dele1+	female	34433776	3863	3417	90	5746	5	1	0	10	0.4694	0.8333	NA	NA	not testable	3.15	1.69	ambiguous
+SRR30018856	TA_MutMTstress_Rep2	Chchd10 G58R/+; Dele1+	male	33605422	4622	4096	98	6372	13	5	0	9	0.4698	0.7222	NA	NA	not testable	0.09	52.79	male
+SRR30018855	TA_MutMTstress_Rep3	Chchd10 G58R/+; Dele1+	female	32848814	4000	3595	67	5271	33	28	2	36	0.4733	0.5410	NA	NA	not testable	2.74	2.04	ambiguous
+SRR30018854	TA_MutMTstress_Rep4	Chchd10 G58R/+; Dele1+	female	34449198	3523	3177	41	4582	83	56	1	69	0.4742	0.5971	NA	NA	not testable	2.74	0.49	female

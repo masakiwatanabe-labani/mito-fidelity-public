@@ -1,0 +1,5 @@
+gsm	title	gpl	type	channels	library_strategy	fields
+GSM8639519	CD8T cells, Input, tRBP	GPL24247	SRA	1	OTHER	source_name_ch1=Spleen ; organism_ch1=Mus musculus ; characteristics_ch1=tissue: Spleen ; relation=BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN44801721 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26760161
+GSM8639520	CD8T cells, mCherry,tRBP	GPL24247	SRA	1	OTHER	source_name_ch1=Spleen ; organism_ch1=Mus musculus ; characteristics_ch1=tissue: Spleen ; relation=BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN44801720 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26760162
+GSM8639521	CD8T cells, Input, R1400	GPL24247	SRA	1	OTHER	source_name_ch1=Spleen ; organism_ch1=Mus musculus ; characteristics_ch1=tissue: Spleen ; relation=BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN44801719 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26760163
+GSM8639522	CD8T cells, mCherry, R1400	GPL24247	SRA	1	OTHER	source_name_ch1=Spleen ; organism_ch1=Mus musculus ; characteristics_ch1=tissue: Spleen ; relation=BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN44801718 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26760164

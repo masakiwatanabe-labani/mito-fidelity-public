@@ -1,0 +1,9 @@
+List of packages in environment: "/Users/lab-ani/mito_fidelity/env/fastp"
+
+  Name        Version  Build       Channel    
+────────────────────────────────────────────────
+  fastp       1.4.0    ha1d0559_0  bioconda   
+  isa-l       2.31.1   h5505292_1  conda-forge
+  libcxx      23.1.6   hc645fd0_0  conda-forge
+  libdeflate  1.25     he7e0567_1  conda-forge
+  libhwy      1.3.0    h48b13b8_1  conda-forge

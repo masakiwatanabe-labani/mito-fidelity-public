@@ -1,0 +1,17 @@
+Series_title: Post-implantation developmental defects induced by mtDNA mutation derive from altered DNA methylome in oocytes
+Series_geo_accession: GSE147547
+Series_status: Public on Dec 31 2020
+Series_submission_date: Mar 25 2020
+Series_last_update_date: Jan 02 2021
+Series_summary: Accumulating evidences suggest a link between mitochondrial dysfunction and female reproduction decline. To directly and systematically figure out the influence of mitochondrial DNA (mtDNA) mutation on oocyte quality and embryo development, we used an mtDNA mutator mouse model (D257A) that harbors a proofreading-deficient version of PolgA. Here we showed that D257A mice developed a profound reduction of fertility at 19-week of age, and accumulated twofold more increase in the levels of point mutations in oocyte mtDNA. Following ovarian hyper-stimulation, we found oocyte numbers retrieved from WT and D257A mice were comparable until 19 weeks of age, while with a half reduced number of oocyte ovulated in D257A mice thereafter. We further found the oocyte quality based on mitochondrial distribution, meiotic spindle assembly, chromosomal segregation and ATP content at 19 weeks of age was identical in both group. Meanwhile, the ovulated oocytes can initiate and sustain early embryo development after in vitro fertilization, and reach the blastocyst stage with no obvious defects compared to WTs. Of note, post-implantation developmental defects were observed in D257A embryos, as revealed by fetal growth retardation and decreased ratios of pups delivered. Furthermore, genome-wide methylation analysis revealed global hypomethylation across the genome of D257A oocytes, with a dramatic reduce in genome repetitive-elements, like DNA transposon, LINEs and SINEs regions. In conclusion, our study presents the direct experimental investigation of the effect of mtDNA mutation on oocyte and embryo competence, and demonstrates altered DNA methylation in oocyte may represent a critical mechanism that mediates the phenotypic defects of mtDNA mutation in post-implantation development.
+Series_overall_design: Two groups with three replicates were used.
+Series_type: Methylation profiling by high throughput sequencing
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE147nnn/GSE147547/suppl/GSE147547_RAW.tar
+Series_platform_id: GPL17021
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA615227 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP254051
+PLATFORM GPL17021: Illumina HiSeq 2500 (Mus musculus) [high-throughput sequencing] Mus musculus
+n_samples: 6

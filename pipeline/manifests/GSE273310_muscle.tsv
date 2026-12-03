@@ -1,0 +1,41 @@
+#dataset	run	gsm	title	muscle	group	sex
+GSE273310	SRR30018913	GSM8425967	G_Control_Rep1	Gastrocnemius	Chchd10+/+; Dele1+	female
+GSE273310	SRR30018912	GSM8425968	G_Control_Rep2	Gastrocnemius	Chchd10+/+; Dele1+	female
+GSE273310	SRR30018911	GSM8425969	G_Control_Rep3	Gastrocnemius	Chchd10+/+; Dele1+	female
+GSE273310	SRR30018910	GSM8425970	G_Control_Rep4	Gastrocnemius	Chchd10+/+; Dele1+	female
+GSE273310	SRR30018909	GSM8425971	G_Control_Rep5	Gastrocnemius	Chchd10+/+; Dele1+	male
+GSE273310	SRR30018908	GSM8425972	G_Control_Rep6	Gastrocnemius	Chchd10+/+; Dele1+	male
+GSE273310	SRR30018895	GSM8425985	G_Dele1neg_MutMTstress_Rep1	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	female
+GSE273310	SRR30018894	GSM8425986	G_Dele1neg_MutMTstress_Rep2	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	female
+GSE273310	SRR30018893	GSM8425987	G_Dele1neg_MutMTstress_Rep3	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	female
+GSE273310	SRR30018892	GSM8425988	G_Dele1neg_MutMTstress_Rep4	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	male
+GSE273310	SRR30018891	GSM8425989	G_Dele1neg_MutMTstress_Rep5	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	male
+GSE273310	SRR30018890	GSM8425990	G_Dele1neg_MutMTstress_Rep6	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	male
+GSE273310	SRR30018907	GSM8425973	G_Dele1neg_Rep1	Gastrocnemius	Chchd10+/+; Dele1-/-	female
+GSE273310	SRR30018906	GSM8425974	G_Dele1neg_Rep2	Gastrocnemius	Chchd10+/+; Dele1-/-	female
+GSE273310	SRR30018905	GSM8425975	G_Dele1neg_Rep3	Gastrocnemius	Chchd10+/+; Dele1-/-	female
+GSE273310	SRR30018904	GSM8425976	G_Dele1neg_Rep4	Gastrocnemius	Chchd10+/+; Dele1-/-	male
+GSE273310	SRR30018903	GSM8425977	G_Dele1neg_Rep5	Gastrocnemius	Chchd10+/+; Dele1-/-	male
+GSE273310	SRR30018902	GSM8425978	G_Dele1neg_Rep6	Gastrocnemius	Chchd10+/+; Dele1-/-	male
+GSE273310	SRR30018901	GSM8425979	G_MutMTstress_Rep1	Gastrocnemius	Chchd10 G58R/+; Dele1+	female
+GSE273310	SRR30018900	GSM8425980	G_MutMTstress_Rep2	Gastrocnemius	Chchd10 G58R/+; Dele1+	female
+GSE273310	SRR30018899	GSM8425981	G_MutMTstress_Rep3	Gastrocnemius	Chchd10 G58R/+; Dele1+	female
+GSE273310	SRR30018898	GSM8425982	G_MutMTstress_Rep4	Gastrocnemius	Chchd10 G58R/+; Dele1+	male
+GSE273310	SRR30018897	GSM8425983	G_MutMTstress_Rep5	Gastrocnemius	Chchd10 G58R/+; Dele1+	male
+GSE273310	SRR30018896	GSM8425984	G_MutMTstress_Rep6	Gastrocnemius	Chchd10 G58R/+; Dele1+	male
+GSE273310	SRR30018865	GSM8426015	TA_Control_Rep1	Tibialis anterior	Chchd10+/+; Dele1+	female
+GSE273310	SRR30018864	GSM8426016	TA_Control_Rep2	Tibialis anterior	Chchd10+/+; Dele1+	male
+GSE273310	SRR30018863	GSM8426017	TA_Control_Rep3	Tibialis anterior	Chchd10+/+; Dele1+	female
+GSE273310	SRR30018862	GSM8426018	TA_Control_Rep4	Tibialis anterior	Chchd10+/+; Dele1+	male
+GSE273310	SRR30018853	GSM8426028	TA_Dele1neg_MutMTstress_Rep1	Tibialis anterior	Chchd10 G58R/+; Dele1-/-	female
+GSE273310	SRR30018852	GSM8426029	TA_Dele1neg_MutMTstress_Rep2	Tibialis anterior	Chchd10 G58R/+; Dele1-/-	male
+GSE273310	SRR30018851	GSM8426031	TA_Dele1neg_MutMTstress_Rep3	Tibialis anterior	Chchd10 G58R/+; Dele1-/-	female
+GSE273310	SRR30018850	GSM8426032	TA_Dele1neg_MutMTstress_Rep4	Tibialis anterior	Chchd10 G58R/+; Dele1-/-	male
+GSE273310	SRR30018861	GSM8426019	TA_Dele1neg_Rep1	Tibialis anterior	Chchd10+/+; Dele1-/-	female
+GSE273310	SRR30018860	GSM8426020	TA_Dele1neg_Rep2	Tibialis anterior	Chchd10+/+; Dele1-/-	female
+GSE273310	SRR30018859	GSM8426021	TA_Dele1neg_Rep3	Tibialis anterior	Chchd10+/+; Dele1-/-	male
+GSE273310	SRR30018858	GSM8426022	TA_Dele1neg_Rep4	Tibialis anterior	Chchd10+/+; Dele1-/-	male
+GSE273310	SRR30018857	GSM8426023	TA_MutMTstress_Rep1	Tibialis anterior	Chchd10 G58R/+; Dele1+	female
+GSE273310	SRR30018856	GSM8426024	TA_MutMTstress_Rep2	Tibialis anterior	Chchd10 G58R/+; Dele1+	male
+GSE273310	SRR30018855	GSM8426026	TA_MutMTstress_Rep3	Tibialis anterior	Chchd10 G58R/+; Dele1+	female
+GSE273310	SRR30018854	GSM8426027	TA_MutMTstress_Rep4	Tibialis anterior	Chchd10 G58R/+; Dele1+	female

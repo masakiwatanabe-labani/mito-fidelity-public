@@ -1,0 +1,19 @@
+Series_title: Effects of sex and age on skeletal muscle gene expression in normal men and women
+Series_geo_accession: GSE9676
+Series_status: Public on Nov 24 2007
+Series_submission_date: Nov 23 2007
+Series_last_update_date: Aug 10 2018
+Series_pubmed_id: 18167544
+Series_summary: Muscle biopsies taken from vastus lateralis muscle of 15 men and 15 women after 3 days of standardized diet and activity to examine effects of sex and age | Subjects were either young adults (7 men and 7 women, 20-29 yr old) or older (8 men and 8 women, 65-75 yr old) | Affymetrix U133A and U133B arrays were scanned both before (S1) and after (S2) antibody enhancement. This file has U133A S1 data. | Effects of age were computed for men and women separately with an alternative method previously and data submitted as GSE362 (men) and GSE674 (women). | Keywords: sex differences, age-related differences
+Series_overall_design: Gene expressions profiles were generated for each individual for a total of 30 profiles (15 male, 15 female, 14 younger, 16 older)
+Series_type: Expression profiling by array
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE9nnn/GSE9676/suppl/GSE9676_RAW.tar
+Series_platform_id: GPL96 | GPL97
+Series_platform_organism: Homo sapiens
+Series_platform_taxid: 9606
+Series_sample_organism: Homo sapiens
+Series_sample_taxid: 9606
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA103565
+PLATFORM GPL96: [HG-U133A] Affymetrix Human Genome U133A Array [in situ oligonucleotide] Homo sapiens
+PLATFORM GPL97: [HG-U133B] Affymetrix Human Genome U133B Array [in situ oligonucleotide] Homo sapiens
+n_samples: 120

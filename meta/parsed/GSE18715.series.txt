@@ -1,0 +1,17 @@
+Series_title: Expression data from POLG1 patients and control subjects muscle
+Series_geo_accession: GSE18715
+Series_status: Public on Jan 01 2016
+Series_submission_date: Oct 23 2009
+Series_last_update_date: Mar 25 2019
+Series_summary: Pathogenic mutations in the catalytic DNA polymerase gamma (POLG1) gene result in the accumulation of mtDNA mutations, deletions and/or decrease of mtDNA copy number. These features interfere with proper functioning of the electron transport chain, mostly affecting metabolically active tissues such as the brain, the heart and the liver. So far, mechanisms underlying POLG pathogenesis are not fully understood. | To identify general pathways influenced by mutant polymerase gamma, skeletal muscle gene expression profiles of six POLG1 patients and twelve controls were compared.
+Series_overall_design: Patient and control subject from three age categories (<10; 11-49; >50) were selected. RNA was extracted from skeletal muscle biopsies and hybridized on Affymetrix microarrays.
+Series_type: Expression profiling by array
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE18nnn/GSE18715/suppl/GSE18715_RAW.tar
+Series_platform_id: GPL570
+Series_platform_organism: Homo sapiens
+Series_platform_taxid: 9606
+Series_sample_organism: Homo sapiens
+Series_sample_taxid: 9606
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA121515
+PLATFORM GPL570: [HG-U133_Plus_2] Affymetrix Human Genome U133 Plus 2.0 Array [in situ oligonucleotide] Homo sapiens
+n_samples: 18

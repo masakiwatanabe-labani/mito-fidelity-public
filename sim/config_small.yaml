@@ -1,0 +1,35 @@
+# 小規模実行（動作確認）。本番は reps を 1000 以上にし、grid を DESIGN.md の全条件に広げる。
+seed: 20261202
+reps: 100
+n_genes: 4000
+n_perm: 200          # 帰無（発現量の分位内で負荷量を並べ替え）
+n_boot: 200          # 遺伝子のブートストラップ（区間用）
+n_expr_bins: 20
+sparsity: 0.10       # 各成分で負荷量が 0 でない遺伝子の割合
+noise:               # 遺伝子ごとの残差 SD（log2）。仮の分布。正常筋データから借りる分布に置き換える（DESIGN.md 3 節）
+  mouse_rnaseq: {meanlog: -1.4, sdlog: 0.5}
+  mouse_array:  {meanlog: -1.8, sdlog: 0.4}
+  human_rnaseq: {meanlog: -0.8, sdlog: 0.5}
+  human_array:  {meanlog: -1.2, sdlog: 0.4}
+array_compression: 0.6   # アレイで変化量が縮む割合（仮）
+sex_effect_sd: 0.3       # 性差のある遺伝子（5%）の効果の SD
+estimation:
+  injuries:              # 非特異的傷害成分の推定用（台帳どおり）
+    - {name: mdx,   n_case: 4, n_ctrl: 4, strength: 1.0}
+    - {name: den,   n_case: 4, n_ctrl: 4, strength: 1.0}
+  injury_specific_sd: 0.5   # 障害ごとの固有の効果（負荷量の SD に対する比）
+grid:
+  rho: [0.0, 0.5, 0.9]              # 成分間の相関
+  effect: [0.5, 1.0]                # 成分の強さ（負荷量の SD、log2）
+  twobytwo: [[6, 6, 6, 6], [6, 6, 7, 5], [4, 4, 4, 4]]   # Control, Dele1neg, G58R, G58R;Dele1neg
+  validation:
+    - {name: mouse_rnaseq_6v6, platform: mouse_rnaseq, n_case: 6, n_ctrl: 6, conserved: 1.0}
+    - {name: mouse_array_5v5,  platform: mouse_array,  n_case: 5, n_ctrl: 5, conserved: 1.0}
+    - {name: mouse_array_3v4,  platform: mouse_array,  n_case: 3, n_ctrl: 4, conserved: 1.0}
+    - {name: human_rnaseq_4v8, platform: human_rnaseq, n_case: 4, n_ctrl: 8, conserved: 0.6}
+    - {name: human_array_4v4,  platform: human_array,  n_case: 4, n_ctrl: 4, conserved: 0.6}
+    - {name: human_array_6v12, platform: human_array,  n_case: 6, n_ctrl: 12, conserved: 0.6}
+  contamination: [0.0, 1.0]         # モデル固有の効果の混入量（負荷量の SD に対する比）
+truth:
+  pi_d_mito: 0.6       # ミトコンドリア病データでの DELE1 依存成分の真の係数
+  pi_n: 0.5            # どのデータにも入る非特異的傷害成分の真の係数

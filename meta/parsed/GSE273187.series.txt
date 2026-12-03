@@ -1,0 +1,19 @@
+Series_title: Expression data from P140 C10 S59L Dele1 mouse hearts
+Series_geo_accession: GSE273187
+Series_status: Public on Jul 31 2024
+Series_submission_date: Jul 26 2024
+Series_last_update_date: Oct 30 2024
+Series_pubmed_id: 39379554
+Series_web_link: https://doi.org/10.1038/s44318-024-00242-x
+Series_summary: Mitochondrial dysfunction causes devastating disorders, including mitochondrial myopathy. Here, we identified that diverse mitochondrial myopathy models elicit a protective mitochondrial integrated stress response (mt-ISR), mediated by OMA1-DELE1 signaling. The response was similar following disruptions in mtDNA maintenance, from knockout of Tfam, and mitochondrial protein unfolding, from disease-causing mutations in CHCHD10 (G58R and S59L). The preponderance of the response was directed at upregulating pathways for aminoacyl-tRNA biosynthesis, the intermediates for protein synthesis, and was similar in heart and skeletal muscle but more limited in brown adipose challenged with cold stress. Strikingly, models with early DELE1 mt-ISR activation failed to grow and survive to adulthood in the absence of Dele1, accounting for some but not all of OMA1’s protection. Notably, the DELE1 mt-ISR did not slow net protein synthesis in stressed striated muscle, but instead prevented loss of translation-associated proteostasis in muscle fibers. Together our findings identify that the DELE1 mt-ISR mediates a stereotyped response to diverse forms of mitochondrial stress and is particularly critical for maintaining growth and survival in early-onset mitochondrial myopathy. | This experiment used the "Clariom S Assay, mouse" from Affymetrix/Applied Biosystems to analyze the effect of Dele1 KO in CHCHD10 S59L mouse model of mitochondrial myopathy/cardiomyopathy.
+Series_overall_design: 15 Total samples were analyzed (4 biological replicates of each of the 4 different genotypes, except C10WT Dele1KO). Genes with an FDR≤0.05 and a fold-change ≥2 were selected.
+Series_type: Expression profiling by array
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE273nnn/GSE273187/suppl/GSE273187_RAW.tar
+Series_platform_id: GPL23038
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1140577
+PLATFORM GPL23038: [Clariom_S_Mouse] Affymetrix Clariom S Assay, Mouse (Includes Pico Assay) [in situ oligonucleotide] Mus musculus
+n_samples: 15

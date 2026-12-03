@@ -1,0 +1,3 @@
+# term: ("mito-mice"[All Fields] OR "mito-mouse"[All Fields] OR "mitomice"[All Fields] OR "mito-miceDelta"[All Fields]) AND "Mus musculus"[Organism]
+# count: 0 (retrieved 0)
+accession	taxon	n_samples	gdstype	pdat	pmids	title	summary

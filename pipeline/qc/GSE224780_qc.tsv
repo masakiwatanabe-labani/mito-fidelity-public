@@ -1,0 +1,13 @@
+run	gsm	title	group_ledger	sex_registered	n_reads	pct_mapped	lib_format	Xist_TPM	Y4_TPM_sum	sex_from_reads	sex_match
+SRR23364302	GSM7032003	200d Ctrl Muscle 1	Ctrl	female	6318194	89.85	SF	18.85	0.00	female	yes
+SRR23364301	GSM7032004	200d Ctrl Muscle 2	Ctrl	female	621724	84.62	SF	36.11	3.80	ambiguous	NO
+SRR23364300	GSM7032005	200d Ctrl Muscle 3	Ctrl	female	308709	86.17	SF	22.55	7.52	ambiguous	NO
+SRR23364299	GSM7032006	200d Ctrl Muscle 4	Ctrl	male	12171655	88.66	SF	0.00	54.39	male	yes
+SRR23364298	GSM7032007	200d Ctrl Muscle 5	Ctrl	male	124052	85.88	SF	0.00	93.87	male	yes
+SRR23364297	GSM7032008	200d Ctrl Muscle 6	Ctrl	male	177201	67.0	SF	25.27	33.69	ambiguous	NO
+SRR23364296	GSM7032009	200d KO Muscle 1	Cox10 KO	female	12686066	89.52	SF	26.42	0.00	female	yes
+SRR23364295	GSM7032010	200d KO Muscle 2	Cox10 KO	female	8153098	90.6	SF	25.86	0.14	female	yes
+SRR23364294	GSM7032011	200d KO Muscle 3	Cox10 KO	female	8887497	89.9	SF	24.53	0.00	female	yes
+SRR23364293	GSM7032012	200d KO Muscle 4	Cox10 KO	male	7925276	89.28	SF	0.00	58.51	male	yes
+SRR23364292	GSM7032013	200d KO Muscle 5	Cox10 KO	male	2419036	89.32	SF	0.00	57.39	male	yes
+SRR23364291	GSM7032014	200d KO Muscle 6	Cox10 KO	male	16482484	89.97	SF	0.20	117.76	male	yes

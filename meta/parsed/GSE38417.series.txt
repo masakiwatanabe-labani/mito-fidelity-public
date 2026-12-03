@@ -1,0 +1,17 @@
+Series_title: Gene expression data from Duchenne muscular dystrophy patients versus controls
+Series_geo_accession: GSE38417
+Series_status: Public on Jul 01 2016
+Series_submission_date: Jun 01 2012
+Series_last_update_date: Dec 09 2019
+Series_summary: gene expression data is from RNA extracted from muscle biopsy samples taken from boys with Duchenne muscular dystrophy (DMD) or pathologically normal controls (CTRL). Each muscle biospy was examined in detail histologically by Dr. Eric P. Hoffman at Children's National Medical Center to determine stage of disease. In addition, the absence or presence of dystrophin was determined via western blot analyses. | We utilized Human U133 2.0 arrays to examine the transcriptome of each muscle, and then we compared differential gene expression between DMD patient muscles and CTRL muscules. We set the FDR p value for significance at 0.05 and at least a 1.5 fold difference in DMD/CTRL
+Series_overall_design: compared differential gene exrpression between DMD versus Control
+Series_type: Expression profiling by array
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE38nnn/GSE38417/suppl/GSE38417_RAW.tar
+Series_platform_id: GPL570
+Series_platform_organism: Homo sapiens
+Series_platform_taxid: 9606
+Series_sample_organism: Homo sapiens
+Series_sample_taxid: 9606
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA167804
+PLATFORM GPL570: [HG-U133_Plus_2] Affymetrix Human Genome U133 Plus 2.0 Array [in situ oligonucleotide] Homo sapiens
+n_samples: 22

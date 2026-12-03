@@ -1,0 +1,41 @@
+run	gsm	title	muscle	group	sex_registered	n_reads	pct_mapped	lib_format	n_genes_compared	pearson_log2_vs_EV	spearman_vs_EV	pearson_log2_other_sample_median	Xist_TPM	Y4_TPM_sum	sex_from_reads	sex_match
+SRR30018913	GSM8425967	G_Control_Rep1	Gastrocnemius	Chchd10+/+; Dele1+	female	75404147	89.83	ISR	20498	0.9577	0.9585	0.9459	4.22	0.12	female	yes
+SRR30018912	GSM8425968	G_Control_Rep2	Gastrocnemius	Chchd10+/+; Dele1+	female	27006415	85.9	ISR	18111	0.9574	0.9612	0.9401	2.62	10.65	ambiguous	NO
+SRR30018911	GSM8425969	G_Control_Rep3	Gastrocnemius	Chchd10+/+; Dele1+	female	53340557	91.38	ISR	19723	0.9594	0.9628	0.9450	4.62	0.15	female	yes
+SRR30018910	GSM8425970	G_Control_Rep4	Gastrocnemius	Chchd10+/+; Dele1+	female	53340491	91.86	ISR	19597	0.9588	0.9624	0.9396	3.01	0.11	female	yes
+SRR30018909	GSM8425971	G_Control_Rep5	Gastrocnemius	Chchd10+/+; Dele1+	male	44173435	91.76	ISR	19162	0.9593	0.9633	0.9415	0.33	50.81	male	yes
+SRR30018908	GSM8425972	G_Control_Rep6	Gastrocnemius	Chchd10+/+; Dele1+	male	27387949	91.43	ISR	18017	0.9583	0.9641	0.9343	0.03	81.50	male	yes
+SRR30018895	GSM8425985	G_Dele1neg_MutMTstress_Rep1	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	female	43385452	90.68	ISR	19085	0.9593	0.9602	0.9314	4.52	0.15	female	yes
+SRR30018894	GSM8425986	G_Dele1neg_MutMTstress_Rep2	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	female	43223201	90.7	ISR	19187	0.9567	0.9594	0.9354	2.94	0.36	female	yes
+SRR30018893	GSM8425987	G_Dele1neg_MutMTstress_Rep3	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	female	40971810	91.6	ISR	18858	0.9587	0.9608	0.9319	3.07	0.24	female	yes
+SRR30018892	GSM8425988	G_Dele1neg_MutMTstress_Rep4	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	male	38025327	91.28	ISR	18357	0.9586	0.9620	0.9301	0.99	34.36	male	yes
+SRR30018891	GSM8425989	G_Dele1neg_MutMTstress_Rep5	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	male	37943916	90.49	ISR	18569	0.9577	0.9594	0.9383	0.42	48.71	male	yes
+SRR30018890	GSM8425990	G_Dele1neg_MutMTstress_Rep6	Gastrocnemius	Chchd10 G58R/+; Dele1-/-	male	37719535	91.14	ISR	18957	0.9599	0.9589	0.9032	0.07	126.53	male	yes
+SRR30018907	GSM8425973	G_Dele1neg_Rep1	Gastrocnemius	Chchd10+/+; Dele1-/-	female	26180009	91.92	ISR	18190	0.9576	0.9632	0.9368	3.74	0.20	female	yes
+SRR30018906	GSM8425974	G_Dele1neg_Rep2	Gastrocnemius	Chchd10+/+; Dele1-/-	female	67205352	91.0	ISR	19892	0.9578	0.9590	0.9455	3.79	0.05	female	yes
+SRR30018905	GSM8425975	G_Dele1neg_Rep3	Gastrocnemius	Chchd10+/+; Dele1-/-	female	41643043	88.89	ISR	19147	0.9578	0.9594	0.9443	3.43	0.09	female	yes
+SRR30018904	GSM8425976	G_Dele1neg_Rep4	Gastrocnemius	Chchd10+/+; Dele1-/-	male	42950986	91.41	ISR	19335	0.9586	0.9623	0.9419	0.06	44.18	male	yes
+SRR30018903	GSM8425977	G_Dele1neg_Rep5	Gastrocnemius	Chchd10+/+; Dele1-/-	male	42161715	90.84	ISR	19385	0.9584	0.9614	0.9418	0.11	49.90	male	yes
+SRR30018902	GSM8425978	G_Dele1neg_Rep6	Gastrocnemius	Chchd10+/+; Dele1-/-	male	43889251	92.07	ISR	19333	0.9580	0.9612	0.9412	0.03	49.96	male	yes
+SRR30018901	GSM8425979	G_MutMTstress_Rep1	Gastrocnemius	Chchd10 G58R/+; Dele1+	female	46814668	91.91	ISR	19639	0.9585	0.9607	0.9396	4.90	0.43	female	yes
+SRR30018900	GSM8425980	G_MutMTstress_Rep2	Gastrocnemius	Chchd10 G58R/+; Dele1+	female	46621834	92.14	ISR	19379	0.9578	0.9599	0.9425	4.17	0.06	female	yes
+SRR30018899	GSM8425981	G_MutMTstress_Rep3	Gastrocnemius	Chchd10 G58R/+; Dele1+	female	38283617	91.28	ISR	18865	0.9582	0.9611	0.9376	4.11	0.05	female	yes
+SRR30018898	GSM8425982	G_MutMTstress_Rep4	Gastrocnemius	Chchd10 G58R/+; Dele1+	male	48831038	92.47	ISR	19348	0.9586	0.9612	0.9416	0.10	64.66	male	yes
+SRR30018897	GSM8425983	G_MutMTstress_Rep5	Gastrocnemius	Chchd10 G58R/+; Dele1+	male	40084182	85.22	ISR	18856	0.9577	0.9586	0.9410	0.12	64.83	male	yes
+SRR30018896	GSM8425984	G_MutMTstress_Rep6	Gastrocnemius	Chchd10 G58R/+; Dele1+	male	38449361	86.75	ISR	18810	0.9596	0.9610	0.9398	0.02	53.16	male	yes
+SRR30018865	GSM8426015	TA_Control_Rep1	Tibialis anterior	Chchd10+/+; Dele1+	female	32568259	84.97	ISR	18416	0.9553	0.9571	0.9348	3.41	3.04	ambiguous	NO
+SRR30018864	GSM8426016	TA_Control_Rep2	Tibialis anterior	Chchd10+/+; Dele1+	male	35834780	89.17	ISR	18334	0.9579	0.9625	0.9392	0.07	45.08	male	yes
+SRR30018863	GSM8426017	TA_Control_Rep3	Tibialis anterior	Chchd10+/+; Dele1+	female	37837797	90.11	ISR	18307	0.9582	0.9611	0.9429	1.75	0.78	female	yes
+SRR30018862	GSM8426018	TA_Control_Rep4	Tibialis anterior	Chchd10+/+; Dele1+	male	36054942	91.8	ISR	18464	0.9584	0.9627	0.9384	0.06	57.90	male	yes
+SRR30018853	GSM8426028	TA_Dele1neg_MutMTstress_Rep1	Tibialis anterior	Chchd10 G58R/+; Dele1-/-	female	34857804	93.72	ISR	18462	0.9572	0.9603	0.9282	3.66	0.22	female	yes
+SRR30018852	GSM8426029	TA_Dele1neg_MutMTstress_Rep2	Tibialis anterior	Chchd10 G58R/+; Dele1-/-	male	32948919	93.49	ISR	17910	0.9601	0.9639	0.9274	0.36	78.31	male	yes
+SRR30018851	GSM8426031	TA_Dele1neg_MutMTstress_Rep3	Tibialis anterior	Chchd10 G58R/+; Dele1-/-	female	31413651	93.03	ISR	18515	0.9585	0.9621	0.9308	4.32	2.99	ambiguous	NO
+SRR30018850	GSM8426032	TA_Dele1neg_MutMTstress_Rep4	Tibialis anterior	Chchd10 G58R/+; Dele1-/-	male	18449511	87.12	ISR	17224	0.9575	0.9619	0.9217	0.09	121.13	male	yes
+SRR30018861	GSM8426019	TA_Dele1neg_Rep1	Tibialis anterior	Chchd10+/+; Dele1-/-	female	33891539	92.14	ISR	18359	0.9589	0.9641	0.9422	3.11	0.52	female	yes
+SRR30018860	GSM8426020	TA_Dele1neg_Rep2	Tibialis anterior	Chchd10+/+; Dele1-/-	female	29894127	90.71	ISR	18313	0.9568	0.9609	0.9381	2.32	0.38	female	yes
+SRR30018859	GSM8426021	TA_Dele1neg_Rep3	Tibialis anterior	Chchd10+/+; Dele1-/-	male	34533517	91.75	ISR	18358	0.9583	0.9634	0.9379	0.02	40.25	male	yes
+SRR30018858	GSM8426022	TA_Dele1neg_Rep4	Tibialis anterior	Chchd10+/+; Dele1-/-	male	38155479	88.58	ISR	18548	0.9569	0.9620	0.9363	0.01	44.19	male	yes
+SRR30018857	GSM8426023	TA_MutMTstress_Rep1	Tibialis anterior	Chchd10 G58R/+; Dele1+	female	34433776	81.2	ISR	18733	0.9575	0.9571	0.9308	3.15	1.69	ambiguous	NO
+SRR30018856	GSM8426024	TA_MutMTstress_Rep2	Tibialis anterior	Chchd10 G58R/+; Dele1+	male	33605422	89.81	ISR	18175	0.9575	0.9606	0.9375	0.09	52.79	male	yes
+SRR30018855	GSM8426026	TA_MutMTstress_Rep3	Tibialis anterior	Chchd10 G58R/+; Dele1+	female	32848814	92.09	ISR	18459	0.9572	0.9607	0.9406	2.74	2.04	ambiguous	NO
+SRR30018854	GSM8426027	TA_MutMTstress_Rep4	Tibialis anterior	Chchd10 G58R/+; Dele1+	female	34449198	93.15	ISR	18339	0.9587	0.9627	0.9367	2.74	0.49	female	yes

@@ -1,0 +1,151 @@
+500 conditions; reps_ok 50 - 50
+{'n_conditions': 500, 'reps': 50, 'workers': 8, 'wall_sec': 11490.87018108368, 'cpu_sec_per_rep': 3.646988449659348}
+      method    quantity  min  mean  median    max  frac_cond_ge090  frac_cond_le005
+    analytic     P1_null 0.00  0.11    0.10   0.30              NaN             0.23
+    analytic     P2_null 0.00  0.03    0.02   0.14              NaN             0.80
+    analytic    P3m_null 0.00  0.00    0.00   0.06              NaN             1.00
+    analytic    P3h_null 0.00  0.02    0.02   0.10              NaN             0.88
+    analytic     P5_null 0.00  0.03    0.02   0.10              NaN             0.87
+    analytic      P1_alt 0.98  1.00    1.00   1.00              NaN              NaN
+    analytic      P2_alt 0.14  0.96    1.00   1.00              NaN              NaN
+    analytic     P3m_alt 0.56  0.99    1.00   1.00              NaN              NaN
+    analytic     P3h_alt 0.14  0.90    1.00   1.00              NaN              NaN
+    analytic      P5_alt 0.98  1.00    1.00   1.00              NaN              NaN
+    analytic  cover_m0_A 0.00  0.51    0.50   1.00             0.08              NaN
+    analytic  cover_h1_A 0.02  0.78    0.84   1.00             0.38              NaN
+    analytic  cover_mm_A 0.00  0.20    0.16   0.94             0.01              NaN
+    analytic  cover_hm_A 0.00  0.66    0.72   1.00             0.22              NaN
+    analytic  cover_ic_A 0.06  0.78    0.84   1.00             0.40              NaN
+    analytic cover_hdn_A 0.86  0.97    0.98   1.00             0.99              NaN
+    analytic  cover_mm_B 0.48  0.80    0.78   1.00             0.30              NaN
+    analytic  cover_hm_B 0.84  0.95    0.96   1.00             0.98              NaN
+    analytic  width_mm_A 0.01  0.03    0.02   0.40              NaN              NaN
+    analytic  width_hm_A 0.03  0.06    0.06   0.18              NaN              NaN
+    analytic  width_ic_A 0.03  0.08    0.08   0.36              NaN              NaN
+        perm     P1_null 0.04  0.15    0.14   0.32              NaN             0.02
+        perm     P2_null 0.00  0.07    0.06   0.20              NaN             0.39
+        perm    P3h_null 0.00  0.06    0.04   0.28              NaN             0.54
+        perm     P5_null 0.00  0.05    0.04   0.24              NaN             0.57
+        perm      P1_alt 1.00  1.00    1.00   1.00              NaN              NaN
+        perm      P2_alt 0.18  0.97    1.00   1.00              NaN              NaN
+        perm     P3h_alt 0.14  0.92    1.00   1.00              NaN              NaN
+        perm      P5_alt 0.98  1.00    1.00   1.00              NaN              NaN
+   boot2_pct     P1_null 0.00  0.03    0.02   0.20              NaN             0.78
+   boot2_pct     P2_null 0.00  0.02    0.02   0.14              NaN             0.91
+   boot2_pct    P3m_null 0.00  0.01    0.00   0.12              NaN             0.97
+   boot2_pct    P3h_null 0.00  0.02    0.00   0.14              NaN             0.88
+   boot2_pct     P5_null 0.00  0.03    0.02   0.24              NaN             0.77
+   boot2_pct      P1_alt 1.00  1.00    1.00   1.00              NaN              NaN
+   boot2_pct      P2_alt 0.02  0.92    1.00   1.00              NaN              NaN
+   boot2_pct     P3m_alt 0.62  0.99    1.00   1.00              NaN              NaN
+   boot2_pct     P3h_alt 0.00  0.86    1.00   1.00              NaN              NaN
+   boot2_pct      P5_alt 0.88  1.00    1.00   1.00              NaN              NaN
+   boot2_pct  cover_m0_A 0.92  0.99    1.00   1.00             1.00              NaN
+   boot2_pct  cover_h1_A 0.88  0.99    1.00   1.00             1.00              NaN
+   boot2_pct  cover_mm_A 0.94  0.99    1.00   1.00             1.00              NaN
+   boot2_pct  cover_hm_A 0.90  0.99    1.00   1.00             1.00              NaN
+   boot2_pct  cover_ic_A 0.92  0.99    1.00   1.00             1.00              NaN
+   boot2_pct cover_hdn_A 0.70  0.93    0.94   1.00             0.76              NaN
+   boot2_pct  cover_mm_B 0.82  0.95    0.96   1.00             0.90              NaN
+   boot2_pct  cover_hm_B 0.86  0.98    0.98   1.00             1.00              NaN
+   boot2_pct  width_mm_A 0.05  0.69    0.41   3.14              NaN              NaN
+   boot2_pct  width_hm_A 0.03  0.46    0.27   2.29              NaN              NaN
+   boot2_pct  width_ic_A 0.04  0.44    0.24   2.61              NaN              NaN
+ boot2_basic     P1_null 0.00  0.02    0.00   0.20              NaN             0.85
+ boot2_basic     P2_null 0.00  0.01    0.00   0.14              NaN             0.93
+ boot2_basic    P3m_null 0.00  0.00    0.00   0.14              NaN             0.97
+ boot2_basic    P3h_null 0.00  0.01    0.00   0.16              NaN             0.94
+ boot2_basic     P5_null 0.00  0.03    0.02   0.18              NaN             0.78
+ boot2_basic      P1_alt 0.00  0.49    0.24   1.00              NaN              NaN
+ boot2_basic      P2_alt 0.00  0.49    0.16   1.00              NaN              NaN
+ boot2_basic     P3m_alt 0.00  0.49    0.24   1.00              NaN              NaN
+ boot2_basic     P3h_alt 0.00  0.47    0.08   1.00              NaN              NaN
+ boot2_basic      P5_alt 0.94  1.00    1.00   1.00              NaN              NaN
+ boot2_basic  cover_m0_A 0.60  0.94    0.98   1.00             0.79              NaN
+ boot2_basic  cover_h1_A 0.64  0.95    0.98   1.00             0.82              NaN
+ boot2_basic  cover_mm_A 0.62  0.95    1.00   1.00             0.81              NaN
+ boot2_basic  cover_hm_A 0.62  0.95    0.98   1.00             0.81              NaN
+ boot2_basic  cover_ic_A 0.60  0.95    0.98   1.00             0.84              NaN
+ boot2_basic cover_hdn_A 0.72  0.93    0.94   1.00             0.74              NaN
+ boot2_basic  cover_mm_B 0.82  0.96    1.00   1.00             0.90              NaN
+ boot2_basic  cover_hm_B 0.82  0.99    1.00   1.00             0.99              NaN
+ boot2_basic  width_mm_A 0.05  0.69    0.41   3.14              NaN              NaN
+ boot2_basic  width_hm_A 0.03  0.46    0.27   2.29              NaN              NaN
+ boot2_basic  width_ic_A 0.04  0.44    0.24   2.61              NaN              NaN
+  boot2_norm     P1_null 0.00  0.02    0.00   0.22              NaN             0.85
+  boot2_norm     P2_null 0.00  0.01    0.00   0.12              NaN             0.95
+  boot2_norm    P3m_null 0.00  0.00    0.00   0.14              NaN             0.98
+  boot2_norm    P3h_null 0.00  0.01    0.00   0.16              NaN             0.95
+  boot2_norm     P5_null 0.00  0.03    0.02   0.20              NaN             0.83
+  boot2_norm      P1_alt 0.00  0.50    0.43   1.00              NaN              NaN
+  boot2_norm      P2_alt 0.00  0.50    0.29   1.00              NaN              NaN
+  boot2_norm     P3m_alt 0.00  0.50    0.38   1.00              NaN              NaN
+  boot2_norm     P3h_alt 0.00  0.48    0.17   1.00              NaN              NaN
+  boot2_norm      P5_alt 0.54  0.97    1.00   1.00              NaN              NaN
+  boot2_norm  cover_m0_A 0.90  0.99    1.00   1.00             1.00              NaN
+  boot2_norm  cover_h1_A 0.90  0.99    1.00   1.00             1.00              NaN
+  boot2_norm  cover_mm_A 0.92  0.99    1.00   1.00             1.00              NaN
+  boot2_norm  cover_hm_A 0.90  0.99    1.00   1.00             1.00              NaN
+  boot2_norm  cover_ic_A 0.88  0.99    1.00   1.00             1.00              NaN
+  boot2_norm cover_hdn_A 0.72  0.94    0.96   1.00             0.79              NaN
+  boot2_norm  cover_mm_B 0.84  0.97    1.00   1.00             0.93              NaN
+  boot2_norm  cover_hm_B 0.82  0.99    1.00   1.00             1.00              NaN
+  boot2_norm  width_mm_A 0.05  1.95    0.55  74.58              NaN              NaN
+  boot2_norm  width_hm_A 0.04  4.22    0.35 717.94              NaN              NaN
+  boot2_norm  width_ic_A 0.04  3.70    0.34 171.14              NaN              NaN
+bayes_normal     P1_null 0.00  0.04    0.04   0.28              NaN             0.67
+bayes_normal     P2_null 0.00  0.03    0.02   0.14              NaN             0.78
+bayes_normal    P3m_null 0.00  0.02    0.00   0.26              NaN             0.86
+bayes_normal    P3h_null 0.00  0.02    0.02   0.12              NaN             0.88
+bayes_normal     P5_null 0.00  0.03    0.02   0.10              NaN             0.85
+bayes_normal      P1_alt 1.00  1.00    1.00   1.00              NaN              NaN
+bayes_normal      P2_alt 0.18  0.97    1.00   1.00              NaN              NaN
+bayes_normal     P3m_alt 0.84  1.00    1.00   1.00              NaN              NaN
+bayes_normal     P3h_alt 0.22  0.93    1.00   1.00              NaN              NaN
+bayes_normal      P5_alt 1.00  1.00    1.00   1.00              NaN              NaN
+bayes_normal  cover_m0_A 0.40  0.82    0.87   1.00             0.44              NaN
+bayes_normal  cover_h1_A 0.70  0.91    0.92   1.00             0.70              NaN
+bayes_normal  cover_mm_A 0.20  0.70    0.72   1.00             0.21              NaN
+bayes_normal  cover_hm_A 0.54  0.88    0.90   1.00             0.56              NaN
+bayes_normal  cover_ic_A 0.74  0.93    0.94   1.00             0.81              NaN
+bayes_normal cover_hdn_A 0.74  0.92    0.94   1.00             0.74              NaN
+bayes_normal  cover_mm_B 0.60  0.94    0.94   1.00             0.86              NaN
+bayes_normal  cover_hm_B 0.82  0.95    0.96   1.00             0.96              NaN
+bayes_normal  width_mm_A 0.01  0.03    0.02   0.07              NaN              NaN
+bayes_normal  width_hm_A 0.03  0.05    0.05   0.11              NaN              NaN
+bayes_normal  width_ic_A 0.03  0.06    0.07   0.14              NaN              NaN
+
+failed resamples (boot2): {'mean': 0.0226614, 'max': 0.1758}  bayes fail: 0.02
+sec per rep: boot 2.11 bayes 1.43
+
+== mean by ['rho']
+      b2_P1_null  b2_P2_null  b2_P3h_null  b2_P5_null  b2_P2_alt  b2_P3h_alt  b2_cv_mm_A  b2_cv_hm_A  b2_cv_ic_A  b2_cv_hdn_A  bn_P1_null  bn_P2_null  bn_P3h_null  bn_P5_null  bn_P2_alt  bn_P3h_alt  bn_cv_mm_A  bn_cv_hm_A  bn_cv_ic_A  bn_cv_hdn_A
+rho                                                                                                                                                                                                                                                   
+0.00        0.03        0.01         0.02        0.04       0.94        0.88        0.99        0.99        0.99         0.92        0.04        0.03         0.02        0.03       0.99        0.94        0.71        0.90        0.93         0.93
+0.30        0.03        0.01         0.02        0.04       0.94        0.88        0.99        0.99        0.99         0.91        0.04        0.03         0.02        0.03       0.98        0.94        0.71        0.90        0.94         0.92
+0.50        0.03        0.02         0.02        0.04       0.94        0.88        1.00        0.99        0.99         0.92        0.04        0.03         0.02        0.03       0.98        0.94        0.70        0.90        0.94         0.92
+0.70        0.03        0.02         0.02        0.03       0.93        0.87        0.99        0.99        0.99         0.93        0.04        0.04         0.02        0.02       0.97        0.94        0.70        0.88        0.93         0.93
+0.90        0.03        0.02         0.01        0.02       0.88        0.79        0.99        0.99        0.99         0.95        0.07        0.04         0.02        0.03       0.94        0.90        0.70        0.85        0.92         0.91
+
+== mean by ['twobytwo', 'effect']
+                 b2_P1_null  b2_P2_null  b2_P3h_null  b2_P5_null  b2_P2_alt  b2_P3h_alt  b2_cv_mm_A  b2_cv_hm_A  b2_cv_ic_A  b2_cv_hdn_A  bn_P1_null  bn_P2_null  bn_P3h_null  bn_P5_null  bn_P2_alt  bn_P3h_alt  bn_cv_mm_A  bn_cv_hm_A  bn_cv_ic_A  bn_cv_hdn_A
+twobytwo effect                                                                                                                                                                                                                                                  
+4-4-4-4  0.50          0.01        0.01         0.01        0.02       0.85        0.73        0.99        0.99        0.99         0.96        0.05        0.03         0.02        0.02       0.95        0.88        0.61        0.87        0.91         0.95
+         1.00          0.05        0.03         0.03        0.06       1.00        0.98        0.99        0.99        0.99         0.89        0.04        0.04         0.02        0.03       1.00        0.99        0.67        0.85        0.94         0.91
+6-6-6-6  0.50          0.01        0.01         0.01        0.02       0.85        0.74        0.99        0.99        0.99         0.96        0.06        0.03         0.02        0.03       0.94        0.87        0.70        0.90        0.93         0.94
+         1.00          0.05        0.03         0.03        0.05       1.00        0.98        0.99        0.99        0.99         0.89        0.04        0.04         0.03        0.02       1.00        0.99        0.79        0.90        0.95         0.89
+
+== mean by ['latent']
+        b2_P1_null  b2_P2_null  b2_P3h_null  b2_P5_null  b2_P2_alt  b2_P3h_alt  b2_cv_mm_A  b2_cv_hm_A  b2_cv_ic_A  b2_cv_hdn_A  bn_P1_null  bn_P2_null  bn_P3h_null  bn_P5_null  bn_P2_alt  bn_P3h_alt  bn_cv_mm_A  bn_cv_hm_A  bn_cv_ic_A  bn_cv_hdn_A
+latent                                                                                                                                                                                                                                                  
+0.00          0.03        0.02         0.02        0.04       0.93        0.86        1.00        1.00        0.99         0.93        0.03        0.03         0.02        0.03       0.97        0.93        0.84        0.92        0.95         0.92
+0.20          0.03        0.02         0.02        0.03       0.92        0.86        0.99        0.99        0.99         0.93        0.05        0.03         0.02        0.02       0.97        0.93        0.56        0.85        0.91         0.92
+
+== mean by ['pi_d']
+      b2_P1_null  b2_P2_null  b2_P3h_null  b2_P5_null  b2_P2_alt  b2_P3h_alt  b2_cv_mm_A  b2_cv_hm_A  b2_cv_ic_A  b2_cv_hdn_A  bn_P1_null  bn_P2_null  bn_P3h_null  bn_P5_null  bn_P2_alt  bn_P3h_alt  bn_cv_mm_A  bn_cv_hm_A  bn_cv_ic_A  bn_cv_hdn_A
+pi_d                                                                                                                                                                                                                                                  
+0.10        0.03        0.02         0.02        0.03       0.68        0.54        0.99        0.98        0.98         0.93        0.03        0.04         0.02        0.03       0.86        0.70        0.81        0.92        0.95         0.92
+0.20        0.03        0.02         0.02        0.03       0.95        0.81        0.99        0.99        0.99         0.92        0.04        0.04         0.02        0.02       0.99        0.96        0.68        0.89        0.94         0.92
+0.30        0.03        0.02         0.02        0.04       0.99        0.95        1.00        0.99        0.99         0.93        0.05        0.03         0.02        0.03       1.00        1.00        0.66        0.87        0.94         0.92
+0.45        0.03        0.02         0.02        0.04       1.00        0.99        1.00        1.00        0.99         0.93        0.05        0.03         0.02        0.03       1.00        1.00        0.66        0.87        0.93         0.92
+0.60        0.03        0.02         0.01        0.04       1.00        1.00        0.99        0.99        0.99         0.93        0.05        0.03         0.02        0.02       1.00        1.00        0.69        0.87        0.92         0.93

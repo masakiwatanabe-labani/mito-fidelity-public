@@ -1,0 +1,132 @@
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:87: RuntimeWarning: divide by zero encountered in matmul
+  N, p = X.shape; B = C.shape[1]; Z = np.stack([Y @ (C * X[:, k:k + 1]) for k in range(p)], 1)       # G × p × B
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:87: RuntimeWarning: overflow encountered in matmul
+  N, p = X.shape; B = C.shape[1]; Z = np.stack([Y @ (C * X[:, k:k + 1]) for k in range(p)], 1)       # G × p × B
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:87: RuntimeWarning: invalid value encountered in matmul
+  N, p = X.shape; B = C.shape[1]; Z = np.stack([Y @ (C * X[:, k:k + 1]) for k in range(p)], 1)       # G × p × B
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:88: RuntimeWarning: divide by zero encountered in matmul
+  yy = Y2 @ C; gam = np.empty((Y.shape[0], B), F); var = np.empty_like(gam); df = N - p
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:88: RuntimeWarning: overflow encountered in matmul
+  yy = Y2 @ C; gam = np.empty((Y.shape[0], B), F); var = np.empty_like(gam); df = N - p
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:88: RuntimeWarning: invalid value encountered in matmul
+  yy = Y2 @ C; gam = np.empty((Y.shape[0], B), F); var = np.empty_like(gam); df = N - p
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:90: RuntimeWarning: divide by zero encountered in matmul
+  XtX = (X * C[:, b:b + 1]).T @ X; inv = np.linalg.pinv(XtX); beta = Z[:, :, b] @ inv
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:90: RuntimeWarning: overflow encountered in matmul
+  XtX = (X * C[:, b:b + 1]).T @ X; inv = np.linalg.pinv(XtX); beta = Z[:, :, b] @ inv
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:90: RuntimeWarning: invalid value encountered in matmul
+  XtX = (X * C[:, b:b + 1]).T @ X; inv = np.linalg.pinv(XtX); beta = Z[:, :, b] @ inv
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:79: RuntimeWarning: divide by zero encountered in matmul
+  n = len(rows); m = E[:, rows] @ C[rows] / n; return m, np.maximum(E2[:, rows] @ C[rows] - n * m * m, 0), n
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:79: RuntimeWarning: overflow encountered in matmul
+  n = len(rows); m = E[:, rows] @ C[rows] / n; return m, np.maximum(E2[:, rows] @ C[rows] - n * m * m, 0), n
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:79: RuntimeWarning: invalid value encountered in matmul
+  n = len(rows); m = E[:, rows] @ C[rows] / n; return m, np.maximum(E2[:, rows] @ C[rows] - n * m * m, 0), n
+/Users/lab-ani/mito_fidelity/sim/check_laplace_vs_nuts.py:35: RuntimeWarning: divide by zero encountered in matmul
+  a = a_vec(idx); lm = a @ post.ravel(); lsd = np.sqrt(a @ cov @ a); x = P.reshape(len(th), -1) @ a
+/Users/lab-ani/mito_fidelity/sim/check_laplace_vs_nuts.py:35: RuntimeWarning: overflow encountered in matmul
+  a = a_vec(idx); lm = a @ post.ravel(); lsd = np.sqrt(a @ cov @ a); x = P.reshape(len(th), -1) @ a
+/Users/lab-ani/mito_fidelity/sim/check_laplace_vs_nuts.py:35: RuntimeWarning: invalid value encountered in matmul
+  a = a_vec(idx); lm = a @ post.ravel(); lsd = np.sqrt(a @ cov @ a); x = P.reshape(len(th), -1) @ a
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:87: RuntimeWarning: divide by zero encountered in matmul
+  N, p = X.shape; B = C.shape[1]; Z = np.stack([Y @ (C * X[:, k:k + 1]) for k in range(p)], 1)       # G × p × B
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:87: RuntimeWarning: overflow encountered in matmul
+  N, p = X.shape; B = C.shape[1]; Z = np.stack([Y @ (C * X[:, k:k + 1]) for k in range(p)], 1)       # G × p × B
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:87: RuntimeWarning: invalid value encountered in matmul
+  N, p = X.shape; B = C.shape[1]; Z = np.stack([Y @ (C * X[:, k:k + 1]) for k in range(p)], 1)       # G × p × B
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:88: RuntimeWarning: divide by zero encountered in matmul
+  yy = Y2 @ C; gam = np.empty((Y.shape[0], B), F); var = np.empty_like(gam); df = N - p
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:88: RuntimeWarning: overflow encountered in matmul
+  yy = Y2 @ C; gam = np.empty((Y.shape[0], B), F); var = np.empty_like(gam); df = N - p
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:88: RuntimeWarning: invalid value encountered in matmul
+  yy = Y2 @ C; gam = np.empty((Y.shape[0], B), F); var = np.empty_like(gam); df = N - p
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:90: RuntimeWarning: divide by zero encountered in matmul
+  XtX = (X * C[:, b:b + 1]).T @ X; inv = np.linalg.pinv(XtX); beta = Z[:, :, b] @ inv
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:90: RuntimeWarning: overflow encountered in matmul
+  XtX = (X * C[:, b:b + 1]).T @ X; inv = np.linalg.pinv(XtX); beta = Z[:, :, b] @ inv
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:90: RuntimeWarning: invalid value encountered in matmul
+  XtX = (X * C[:, b:b + 1]).T @ X; inv = np.linalg.pinv(XtX); beta = Z[:, :, b] @ inv
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:79: RuntimeWarning: divide by zero encountered in matmul
+  n = len(rows); m = E[:, rows] @ C[rows] / n; return m, np.maximum(E2[:, rows] @ C[rows] - n * m * m, 0), n
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:79: RuntimeWarning: overflow encountered in matmul
+  n = len(rows); m = E[:, rows] @ C[rows] / n; return m, np.maximum(E2[:, rows] @ C[rows] - n * m * m, 0), n
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:79: RuntimeWarning: invalid value encountered in matmul
+  n = len(rows); m = E[:, rows] @ C[rows] / n; return m, np.maximum(E2[:, rows] @ C[rows] - n * m * m, 0), n
+/Users/lab-ani/mito_fidelity/sim/check_laplace_vs_nuts.py:35: RuntimeWarning: divide by zero encountered in matmul
+  a = a_vec(idx); lm = a @ post.ravel(); lsd = np.sqrt(a @ cov @ a); x = P.reshape(len(th), -1) @ a
+/Users/lab-ani/mito_fidelity/sim/check_laplace_vs_nuts.py:35: RuntimeWarning: overflow encountered in matmul
+  a = a_vec(idx); lm = a @ post.ravel(); lsd = np.sqrt(a @ cov @ a); x = P.reshape(len(th), -1) @ a
+/Users/lab-ani/mito_fidelity/sim/check_laplace_vs_nuts.py:35: RuntimeWarning: invalid value encountered in matmul
+  a = a_vec(idx); lm = a @ post.ravel(); lsd = np.sqrt(a @ cov @ a); x = P.reshape(len(th), -1) @ a
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:87: RuntimeWarning: divide by zero encountered in matmul
+  N, p = X.shape; B = C.shape[1]; Z = np.stack([Y @ (C * X[:, k:k + 1]) for k in range(p)], 1)       # G × p × B
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:87: RuntimeWarning: overflow encountered in matmul
+  N, p = X.shape; B = C.shape[1]; Z = np.stack([Y @ (C * X[:, k:k + 1]) for k in range(p)], 1)       # G × p × B
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:87: RuntimeWarning: invalid value encountered in matmul
+  N, p = X.shape; B = C.shape[1]; Z = np.stack([Y @ (C * X[:, k:k + 1]) for k in range(p)], 1)       # G × p × B
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:88: RuntimeWarning: divide by zero encountered in matmul
+  yy = Y2 @ C; gam = np.empty((Y.shape[0], B), F); var = np.empty_like(gam); df = N - p
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:88: RuntimeWarning: overflow encountered in matmul
+  yy = Y2 @ C; gam = np.empty((Y.shape[0], B), F); var = np.empty_like(gam); df = N - p
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:88: RuntimeWarning: invalid value encountered in matmul
+  yy = Y2 @ C; gam = np.empty((Y.shape[0], B), F); var = np.empty_like(gam); df = N - p
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:90: RuntimeWarning: divide by zero encountered in matmul
+  XtX = (X * C[:, b:b + 1]).T @ X; inv = np.linalg.pinv(XtX); beta = Z[:, :, b] @ inv
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:90: RuntimeWarning: overflow encountered in matmul
+  XtX = (X * C[:, b:b + 1]).T @ X; inv = np.linalg.pinv(XtX); beta = Z[:, :, b] @ inv
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:90: RuntimeWarning: invalid value encountered in matmul
+  XtX = (X * C[:, b:b + 1]).T @ X; inv = np.linalg.pinv(XtX); beta = Z[:, :, b] @ inv
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:79: RuntimeWarning: divide by zero encountered in matmul
+  n = len(rows); m = E[:, rows] @ C[rows] / n; return m, np.maximum(E2[:, rows] @ C[rows] - n * m * m, 0), n
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:79: RuntimeWarning: overflow encountered in matmul
+  n = len(rows); m = E[:, rows] @ C[rows] / n; return m, np.maximum(E2[:, rows] @ C[rows] - n * m * m, 0), n
+/Users/lab-ani/mito_fidelity/sim/interval_methods.py:79: RuntimeWarning: invalid value encountered in matmul
+  n = len(rows); m = E[:, rows] @ C[rows] / n; return m, np.maximum(E2[:, rows] @ C[rows] - n * m * m, 0), n
+/Users/lab-ani/mito_fidelity/sim/check_laplace_vs_nuts.py:35: RuntimeWarning: divide by zero encountered in matmul
+  a = a_vec(idx); lm = a @ post.ravel(); lsd = np.sqrt(a @ cov @ a); x = P.reshape(len(th), -1) @ a
+/Users/lab-ani/mito_fidelity/sim/check_laplace_vs_nuts.py:35: RuntimeWarning: overflow encountered in matmul
+  a = a_vec(idx); lm = a @ post.ravel(); lsd = np.sqrt(a @ cov @ a); x = P.reshape(len(th), -1) @ a
+/Users/lab-ani/mito_fidelity/sim/check_laplace_vs_nuts.py:35: RuntimeWarning: invalid value encountered in matmul
+  a = a_vec(idx); lm = a @ post.ravel(); lsd = np.sqrt(a @ cov @ a); x = P.reshape(len(th), -1) @ a

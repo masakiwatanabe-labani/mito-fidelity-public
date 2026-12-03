@@ -1,0 +1,18 @@
+Series_title: Mitochondrial DNA mutations induce supression of nuclear encoded mitochondrial Genes in skeletal muscle
+Series_geo_accession: GSE21189
+Series_status: Public on May 01 2010
+Series_submission_date: Apr 04 2010
+Series_last_update_date: Feb 11 2019
+Series_pubmed_id: 20628647
+Series_summary: To identify and analyze mtDNA mutation-responsive genes, a comparison of gastrocnemius muscle tissues from WT (control) and D257A mice was conducted. We examined changes in gene expression in the muscle associated with mtDNA mutations.
+Series_overall_design: 1) Types of experiments: | a) Effect of mitochondrial DNA (mtDNA) mutations | b) Effect of aging | c) WT (13 month-old Polg+/+ mice) vs. D257A (13 month-old PolgD257A/D257A) mice |  | 2) Experimental factors: | a) Type of gene: PolgD257A/D257A | b) Time (age) |  | 3) Number of hybridizations in the study: ~10 |  | 4) A common reference RNA was not used. |  | 5) Quality control measures were not used. No replicates were done. Dye swap was not used.
+Series_type: Expression profiling by array
+Series_supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE21nnn/GSE21189/suppl/GSE21189_RAW.tar
+Series_platform_id: GPL1261
+Series_platform_organism: Mus musculus
+Series_platform_taxid: 10090
+Series_sample_organism: Mus musculus
+Series_sample_taxid: 10090
+Series_relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA126541
+PLATFORM GPL1261: [Mouse430_2] Affymetrix Mouse Genome 430 2.0 Array [in situ oligonucleotide] Mus musculus
+n_samples: 10

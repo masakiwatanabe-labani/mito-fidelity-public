@@ -1,0 +1,13 @@
+run	gsm	title	group_ledger	sex_registered	n_reads	pct_mapped	lib_format	Xist_TPM	Y4_TPM_sum	sex_from_reads	sex_match
+ERR12711171	NA	Del_1_QF (file name)	NA	NA	4072600	87.88	SF	0.00	77.12	male	NA
+ERR12711172	NA	Del_2_QF (file name)	NA	NA	3416120	86.54	SF	0.00	83.89	male	NA
+ERR12711173	NA	Del_3_QF (file name)	NA	NA	4870826	87.61	SF	0.00	89.77	male	NA
+ERR12711174	NA	Del_4_QF (file name)	NA	NA	4904181	87.67	SF	0.00	74.89	male	NA
+ERR12711175	NA	Del_5_QF (file name)	NA	NA	6722922	86.79	SF	0.00	68.36	male	NA
+ERR12711176	NA	Del_6_QF (file name)	NA	NA	4996816	86.56	SF	0.00	70.98	male	NA
+ERR12711177	NA	WT_1_QF (file name)	NA	NA	3232114	87.19	SF	0.35	75.23	male	NA
+ERR12711178	NA	WT_2_QF (file name)	NA	NA	2852034	87.01	SF	0.00	72.13	male	NA
+ERR12711179	NA	WT_3_QF (file name)	NA	NA	2796697	86.02	SF	0.00	73.57	male	NA
+ERR12711180	NA	WT_4_QF (file name)	NA	NA	4685107	86.49	SF	0.00	62.08	male	NA
+ERR12711181	NA	WT_5_QF (file name)	NA	NA	4930608	86.69	SF	0.00	96.40	male	NA
+ERR12711182	NA	WT_6_QF (file name)	NA	NA	3507179	87.17	SF	0.00	103.94	male	NA
