@@ -80,6 +80,7 @@
 | 版 | タグ | コミット | 日時 | prereg/PREREGISTRATION.md の SHA-256 |
 |---|---|---|---|---|
 | 1.0 | `prereg-v1.0` | `05d94b326f5727b313ce54423be39a5f0af51a69` | 2026-12-04T08:36:56+09:00 | `36783d19069ec45180a841f1cad93c896683e088a2407b7818d54b9f55cb2831` |
+| 1.1 | `prereg-v1.1` | `e052cbb0b7fce56efa2dfe9864e33838aaaa01a2` | 2026-12-04T08:55:47+09:00 | `402e9ab2a94ef1bfdd1aa06a6b4f8e09d6f1aa44d77957474e223339f23e3414` |
 
 - リポジトリは 2026-12-04 に `git init` した（それまで git ではなかった）。定量結果、参照配列、.sra、`env/` の実行ファイル、論文の補足や全文などの第三者のファイルは `.gitignore` で外した。参照配列の版と取得元（`pipeline/config.sh`、`pipeline/00_reference.sh`、`pipeline/ref/gencode_M39/MD5SUMS`）、ランの一覧（`pipeline/manifests/`）、チェックサム（`pipeline/checksums/`）は入っている。
 - push と外部への登録は PI が行う。
