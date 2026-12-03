@@ -6,3 +6,4 @@
 - `mh.all.v2026.1.Mm.symbols.gmt`：https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.1.Mm/（MSigDB マウスの Hallmark、2026.1.Mm）
 - オルソログ：`meta/orthologs/`。Ensembl 116 の Compara（https://ftp.ensembl.org/pub/release-116/tsv/ensembl-compara/homologies/mus_musculus/Compara.116.protein_default.homologies.tsv.gz、CHECKSUMS と一致）から、相手がヒトの行を抜いたもの。BioMart は 502 で使えなかった。
 - md5 は `SOURCES.md5`。大きいファイル（HGNC、MitoCarta、展開した gmt）は git に入れていない。
+- `MRK_List2.rpt`：https://www.informatics.jax.org/downloads/reports/MRK_List2.rpt（MGI。マウスの現行記号と旧記号・別名。2026-12-04 取得。git には入れていない）

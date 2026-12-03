@@ -1,0 +1,34 @@
+gene_set	species	listed	current	how
+Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	human	FAM129A	NIBAN1	HGNC prev_symbol
+Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	human	FAM132B	ERFE	HGNC prev_symbol
+Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	human	GARS	GARS1	HGNC prev_symbol
+Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	human	RP11-17A4.1		対応なし（HGNC の承認記号・旧記号・別名にない、または複数に対応）
+Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	human	RP11-382M14.1		対応なし（HGNC の承認記号・旧記号・別名にない、または複数に対応）
+Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	human	RP11-495P10.9		対応なし（HGNC の承認記号・旧記号・別名にない、または複数に対応）
+Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	human	SARS	SARS1	HGNC prev_symbol
+Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	human	WARS	WARS1	HGNC prev_symbol
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5a1	Atp5f1a	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5b	Atp5f1b	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5c1	Atp5f1c	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5d	Atp5f1d	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5e	Atp5f1e	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5g1	Atp5mc1	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5g2	Atp5mc2	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5g3	Atp5mc3	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5h	Atp5pd	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5j	Atp5pf	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5j2	Atp5mf	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5k	Atp5me	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5l	Atp5mg	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5md	Atp5mk	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5mpl	Atp5mj	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atp5o	Atp5po	MGI synonym
+OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	mouse	Atpif1	Atp5if1	MGI synonym
+ミトコンドリア翻訳（MitoPathways「Mitochondrial ribosome」＋「Translation」）	mouse	2810006K23Rik	Mtrfr	MGI synonym
+ミトコンドリア翻訳（MitoPathways「Mitochondrial ribosome」＋「Translation」）	mouse	Gars	Gars1	MGI synonym
+ミトコンドリア翻訳（MitoPathways「Mitochondrial ribosome」＋「Translation」）	mouse	Kars	Kars1	MGI synonym
+アミノ酸代謝（Reactome R-HSA-71291、第 98 版。ヒトの記号）	human	18S rRNA		対応なし（HGNC の承認記号・旧記号・別名にない、または複数に対応）
+アミノ酸代謝（Reactome R-HSA-71291、第 98 版。ヒトの記号）	human	28S rRNA		対応なし（HGNC の承認記号・旧記号・別名にない、または複数に対応）
+アミノ酸代謝（Reactome R-HSA-71291、第 98 版。ヒトの記号）	human	5.8S rRNA		対応なし（HGNC の承認記号・旧記号・別名にない、または複数に対応）
+アミノ酸代謝（Reactome R-HSA-71291、第 98 版。ヒトの記号）	human	5S rRNA		対応なし（HGNC の承認記号・旧記号・別名にない、または複数に対応）
+アミノ酸代謝（Reactome R-HSA-71291、第 98 版。ヒトの記号）	human	NAT8L	ASPNAT	HGNC prev_symbol
