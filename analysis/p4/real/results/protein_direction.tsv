@@ -1,0 +1,4 @@
+set	n	frac_protein_up	median_log2	spearman_with_c_tilde
+c̃ の上位 5%	87	0.7356	0.4928	
+c̃ の下位 5%	50	0.6400	0.1376	
+測られた全部	1419	0.5899	0.1879	0.0745

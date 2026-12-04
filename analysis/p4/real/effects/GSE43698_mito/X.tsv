@@ -4,11 +4,11 @@ GSM1068568	ctrl male	1	0	1
 GSM1068569	ctrl male	1	0	1
 GSM1068570	ctrl male	1	0	1
 GSM1068585	ctrl female	1	0	0
-GSM1068588	case male	1	1	1
+GSM1068588	case female	1	1	0
 GSM1068589	case male	1	1	1
-GSM1068590	case male	1	1	1
+GSM1068590	case female	1	1	0
 GSM1068591	case male	1	1	1
-GSM1068593	case male	1	1	1
+GSM1068593	case female	1	1	0
 GSM1068594	case male	1	1	1
 GSM1068595	case male	1	1	1
 GSM1068596	case female	1	1	0

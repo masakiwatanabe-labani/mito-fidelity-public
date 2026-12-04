@@ -120,7 +120,7 @@ def main():
     # 3f タンパク質の層（PXD020181）: c̃ の上位 5%・下位 5% の遺伝子で、タンパク質の変化（患者 対 対照の log2 の差）が同じ向きか
     pr = T.get('protein', {}); pf = f'{BASE}/protein_log2_ratio.tsv'
     if MODE == 'dry': e = TC[pr['tag']].fit.effect; prot = pd.Series(e.values, index=e.index)
-    elif os.path.exists(pf): x = pd.read_csv(pf, sep='\t'); x['ens'] = x.human_symbol.map(hsym); prot = x.dropna(subset=['ens']).drop_duplicates('ens').set_index('ens').log2_ratio
+    elif os.path.exists(pf): x = pd.read_csv(pf, sep='\t'); x['ens'] = x.human_symbol.map(hsym); prot = x.dropna(subset=['ens', 'log2_ratio']).drop_duplicates('ens').set_index('ens').log2_ratio
     else: prot = None
     if prot is not None:
         g = U.intersection(prot.index); l = cts[g]; p_ = prot[g]; hi = l >= np.quantile(ct, 0.95); lo = l <= np.quantile(ct, 0.05)

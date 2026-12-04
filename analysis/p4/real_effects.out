@@ -1,10 +1,15 @@
 警告メッセージ:
 1: パッケージ ‘edgeR’ はバージョン 4.6.2 の R の下で造られました 
 2: パッケージ ‘limma’ はバージョン 4.6.2 の R の下で造られました 
-GSE43698_mito                      samples 12 genes 15931  median se 0.175  df 10.9
-GSE43698_internal                  samples 22 genes 15931  median se 0.141  df 20.1
-GSE43698_internal_noCMD            samples 19 genes 15931  median se 0.147  df 17.1
-GSE43698_dystrophy                 samples 18 genes 15931  median se 0.168  df 17.0
+GSE43698_mito                      samples 12 genes 15931  median se 0.179  df 11.0
+GSE43698_internal                  samples 22 genes 15931  median se 0.129  df 20.1
+GSE43698_internal_noCMD            samples 19 genes 15931  median se 0.138  df 17.0
+GSE43698_mito_regsex               samples 12 genes 15931  median se 0.175  df 10.9
+GSE43698_internal_regsex           samples 22 genes 15931  median se 0.141  df 20.1
+GSE43698_mito_drop5                samples  9 genes 15931  median se 0.179  df 8.0
+GSE43698_internal_drop5            samples 17 genes 15931  median se 0.162  df 15.1
+GSE43698_internal_dropDMD1         samples 21 genes 15931  median se 0.125  df 19.1
+GSE43698_dystrophy                 samples 18 genes 15931  median se 0.170  df 17.0
 GSE18715                           samples 18 genes 15467  median se 0.312  df 17.7
 GSE6011_DMD                        samples 37 genes 11038  median se 0.081  df 37.6
 GSE38417_DMD                       samples 22 genes 15467  median se 0.124  df 20.8
@@ -139,8 +144,13 @@ GSE132234_3inhibitors_author_counts samples 12 genes 13575  median se 0.119  df 
                 GSE42986                     GSE42986_muscle
                 GSE43698                  GSE43698_dystrophy
                 GSE43698                   GSE43698_internal
+                GSE43698             GSE43698_internal_drop5
+                GSE43698          GSE43698_internal_dropDMD1
                 GSE43698             GSE43698_internal_noCMD
+                GSE43698            GSE43698_internal_regsex
                 GSE43698                       GSE43698_mito
+                GSE43698                 GSE43698_mito_drop5
+                GSE43698                GSE43698_mito_regsex
                  GSE6011                         GSE6011_DMD
  median_cor_same_group median_cor_other_group
                  0.978                  0.910
@@ -160,6 +170,11 @@ GSE132234_3inhibitors_author_counts samples 12 genes 13575  median se 0.119  df 
                  0.968                  0.965
                  0.969                  0.954
                  0.965                  0.957
+                 0.967                  0.957
+                 0.965                  0.958
                  0.960                  0.958
+                 0.965                  0.957
+                 0.961                  0.959
+                 0.965                  0.961
                  0.961                  0.959
                  0.966                  0.956

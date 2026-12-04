@@ -1,0 +1,30 @@
+gsm	group	age	sex_registered	sex_expr	sex_score
+GSM1068568	control	6 years	male	male	-3.4124
+GSM1068569	control	13 years	male	male	-3.3736
+GSM1068570	control	13 years	male	male	-3.215
+GSM1068571	Congenital Muscular Dystrophy (non_primary)	1  year	female	female	7.2126
+GSM1068572	Congenital Muscular Dystrophy (non_primary)	1 year	male	male	-2.7232
+GSM1068573	Congenital Muscular Dystrophy (non_primary)	14 years	female	male	-3.0404
+GSM1068574	Duchenne Muscular Dystrophy (non_primary)	6 years	male	male	-2.8082
+GSM1068575	Duchenne Muscular Dystrophy (non_primary)	4 years	male	female	4.7474
+GSM1068576	Duchenne Muscular Dystrophy (non_primary)	2 years	male	male	-2.7234
+GSM1068577	Ullrich Congenital Muscular Dystrophy (non_primary)	1 year	female	female	7.51
+GSM1068578	Ullrich Congenital Muscular Dystrophy (non_primary)	20 years	female	female	5.0702
+GSM1068579	Ullrich Congenital Muscular Dystrophy (non_primary)	5  years	male	male	-3.27
+GSM1068580	Ullrich Congenital Muscular Dystrophy (non_primary)	7 years	male	male	-3.1772
+GSM1068581	Ullrich Congenital Muscular Dystrophy (non_primary)	3 years	female	female	6.0132
+GSM1068582	Ullrich Congenital Muscular Dystrophy (non_primary)	4 years	male	male	-2.8556
+GSM1068583	Ullrich Congenital Muscular Dystrophy (non_primary)	9 years	female	female	6.744
+GSM1068584	Ullrich Congenital Muscular Dystrophy (non_primary)	3 years	male	male	-3.3184
+GSM1068585	control	1 year	female	female	4.6048
+GSM1068586	mitochondrial myopathy (unspecified)	3 years	female	female	6.6018
+GSM1068587	SUCLA2 (mtDNA depletion)	7 months	female	female	6.841
+GSM1068588	TK2 deficiency (mtDNA depletion)	2 years	male	female	7.339
+GSM1068589	TK2 deficiency (mtDNA depletion)	3 years	male	male	-3.1858
+GSM1068590	TK2 deficiency (mtDNA depletion)	2 years	male	female	6.7104
+GSM1068591	TK2 deficiency (mtDNA depletion)	2 years	male	male	-3.2726
+GSM1068592	mitochondrial myopathy (unspecified)	5 years	male	male	-2.8916
+GSM1068593	mtDNA large deletion	15 years	male	female	6.6998
+GSM1068594	mtDNA large deletion	5 years	male	male	-3.2312
+GSM1068595	mtDNA large deletion	7 years	male	male	-3.6218
+GSM1068596	mtDNA large deletion	30 years	female	female	6.1816
