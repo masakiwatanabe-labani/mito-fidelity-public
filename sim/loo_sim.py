@@ -119,6 +119,8 @@ def one_rep(rng, cfg, cond):
         GB = [gb(g, w) for g in groups]; GS = [gs(g, w) for g in groups]; NB = [x.b(w) for x in nonp]; NS = [x.sig[w] for x in nonp]
         nh, vn = mean_var(NB); nsig = sum(NS) / len(NS); ch, vc = mean_var(GB); csig = sum(GS) / K
         out[f'rel_c_{w}'] = float(1 - vc[:, 0].mean() / (ch[:, 0] ** 2).mean())   # ĉ の分散のうち、誤差でない部分の割合（信頼性）
+        out[f'rel_n_{w}'] = float(1 - vn[:, 0].mean() / (nh[:, 0] ** 2).mean())   # 第 10 版で足した診断（n̂ の信頼性）。乱数は使わない
+        if w == 'A': out['corr_cn_hat'] = float(np.corrcoef(ch[:, 0], nh[:, 0])[0, 1]); spf = []
         if w == 'A':
             out['corr_c'] = float(np.corrcoef(ch[:, 0], csig)[0, 1]); loo = [mean_var([GB[j] for j in range(K) if j != k])[0][:, 0] for k in range(K)]
             out['corr_loo_pairs'] = float(np.mean([np.corrcoef(loo[i], loo[j])[0, 1] for i in range(K) for j in range(i)]))
@@ -129,6 +131,8 @@ def one_rep(rng, cfg, cond):
             tr_idx = [j for j in range(K) if j != k]; chk, vck = mean_var([GB[j] for j in tr_idx]); cs = sum(GS[j] for j in tr_idx) / (K - 1)
             for x in g['ds']:
                 pc, pn, s1, s2 = coef(x.b(w), x.v, chk, nh, vck, vn, se=True); record((w, 'loo_m', k, x.name), pc, pn, truth(x.effect[w], cs, nsig) if w != 'B' else np.zeros(2), (s1, s2))
+                if w == 'A':   # 第 10 版で足した診断: モデル固有の変動の割合（事前登録 17 節の V7 と同じ式）
+                    b0 = x.b(w)[:, 0]; r0 = b0 - pc[0] * chk[:, 0] - pn[0] * nh[:, 0]; w0 = 1 / x.v; spf.append(float(((w0 * r0 * r0).sum() - len(r0)) / ((w0 * b0 * b0).sum() - len(r0))))
         # 1 つ抜き（非ミト）
         if w in ('A', 'C') and not cfg.get('skip_loo_n'):
             for j, x in enumerate(nonp):
@@ -158,6 +162,7 @@ def one_rep(rng, cfg, cond):
         out[f'{name}_est'] = float(pt); out[f'{name}_truth'] = float(tr); out[f'{name}_boot_lo'] = float(lo); out[f'{name}_boot_hi'] = float(hi); out[f'{name}_an_lo'] = float(alo); out[f'{name}_an_hi'] = float(ahi); out[f'{name}_boot_fail'] = float(fail); out[f'{name}_boot_med'] = float(med)
     for w in WL:
         tags = [t for t in est if t[0] == w and t[1] == 'loo_m']; summarize(f'loo_m_{w}', *pooled(tags, groups_of={t: t[2] for t in tags}))
+        if w == 'A': gk = [pooled([t for t in tags if t[2] == k])[0][0] for k in range(K)]; out['loo_sd'] = float(np.std(gk, ddof=1)) if np.all(np.isfinite(gk)) else float('nan'); out['spec_frac'] = float(np.mean(spf))
         for k in range(K):
             tk = [t for t in tags if t[2] == k]; summarize(f'loo_m{k}_{w}', *pooled(tk))
     for w in [w for w in ('A', 'C') if w in WL and not cfg.get('skip_loo_n')]:
@@ -191,7 +196,7 @@ def aggregate(rows, cond):
             if nm.startswith('ex_'): ge = ok & (tr >= 0.3); r[f'{nm}_{m}_lt03_truth_ge03'] = float((hi < 0.3)[ge].mean()) if ge.any() else float('nan'); r[f'{nm}_truth_ge03_frac'] = float(ge.mean())   # 真値（回帰で定義した値）が 0.3 以上の反復だけで見た「成立」の割合＝偽陽性
             r[f'{nm}_{m}_cover'] = float(((lo <= tr) & (tr <= hi))[ok].mean()); r[f'{nm}_{m}_pos'] = float((lo > 0)[ok].mean()); r[f'{nm}_{m}_neg'] = float((hi < 0)[ok].mean()); r[f'{nm}_{m}_width'] = float(np.median((hi - lo)[ok])); r[f'{nm}_{m}_inf'] = float((~np.isfinite(hi - lo))[ok].mean()); r[f'{nm}_{m}_na'] = float(1 - ok.mean())
         r[f'{nm}_truth'] = float(np.nanmean(tr)); r[f'{nm}_est_mean'] = float(np.nanmean(est)); r[f'{nm}_est_median'] = float(np.nanmedian(est)); r[f'{nm}_boot_fail'] = float(np.nanmean(A(nm + '_boot_fail'))); r[f'{nm}_boot_shift'] = float(np.nanmedian(A(nm + '_boot_med') - est))
-    for k in ('corr_c', 'corr_loo_pairs', 'corr_loo_pairs_B', 'rel_c_A', 'rel_c_B', 'rel_c_C', 'sec', 'sec_bayes'):
+    for k in ('corr_c', 'corr_loo_pairs', 'corr_loo_pairs_B', 'rel_c_A', 'rel_c_B', 'rel_c_C', 'rel_n_A', 'rel_n_B', 'corr_cn_hat', 'loo_sd', 'spec_frac', 'sec', 'sec_bayes'):
         if k in rows[0]: r[k] = float(np.nanmean(A(k)))
     for k in rows[0]:
         if k.startswith('bayes_'): r[k] = float(np.nanmean(A(k)))

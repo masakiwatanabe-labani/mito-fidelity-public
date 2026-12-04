@@ -1,0 +1,130 @@
+cond	rho	latent	effect	specific	a_sd	var_mult	pi_h	conserved	a_myotube	platform	prediction	kind	column	value
+5	0.499	0.130	0.778	1.388	0.595	0.883	0.279	0.664	0.791	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.833
+3	0.869	0.065	0.935	0.957	0.514	1.548	0.167	0.778	0.503	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.897
+6	0.732	0.094	0.541	1.358	0.590	0.597	0.268	0.856	0.611	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.890
+9	0.741	0.100	1.069	1.299	0.581	0.934	0.136	0.678	0.470	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.870
+1	0.461	0.021	0.659	1.017	0.688	0.737	0.437	0.957	0.566	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.727
+8	0.786	0.285	0.805	1.172	0.484	1.006	0.455	0.686	0.419	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.890
+13	0.695	0.232	0.467	1.063	0.645	0.646	0.449	0.842	0.248	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.863
+14	0.620	0.147	1.113	1.023	0.529	1.059	0.100	0.878	0.402	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.793
+16	0.799	0.085	0.724	1.069	0.659	1.290	0.410	0.862	0.622	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.850
+22	0.596	0.295	0.755	0.997	0.569	0.856	0.400	0.967	0.214	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.830
+17	0.644	0.215	0.856	1.265	0.680	1.327	0.592	0.826	0.762	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.803
+23	0.800	0.170	0.874	1.467	0.624	1.118	0.161	0.641	0.784	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.883
+28	0.474	0.285	1.161	1.349	0.608	0.822	0.543	0.634	0.497	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.797
+26	0.501	0.206	0.989	1.238	0.495	0.513	0.492	0.939	0.593	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.843
+25	0.436	0.191	1.021	1.214	0.539	1.684	0.359	0.627	0.299	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.850
+33	0.536	0.196	1.141	1.156	0.693	0.623	0.481	0.746	0.333	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.740
+30	0.612	0.078	0.966	1.083	0.548	0.730	0.188	0.733	0.643	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.803
+31	0.412	0.045	0.892	1.279	0.651	1.450	0.125	0.997	0.447	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.803
+32	0.625	0.109	1.097	1.227	0.556	1.788	0.348	0.833	0.337	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.857
+36	0.719	0.056	0.941	1.395	0.634	1.370	0.556	0.915	0.459	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.853
+39	0.423	0.186	1.193	1.122	0.613	0.778	0.518	0.974	0.671	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.803
+37	0.653	0.123	1.121	1.371	0.573	0.680	0.570	0.908	0.734	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.863
+38	0.685	0.039	0.906	1.429	0.462	0.549	0.228	0.889	0.724	ledger	1 Chchd10	cover	loo_m0_A_comb_cover	0.893
+5	0.499	0.130	0.778	1.388	0.595	0.883	0.279	0.664	0.791	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.820
+3	0.869	0.065	0.935	0.957	0.514	1.548	0.167	0.778	0.503	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.893
+6	0.732	0.094	0.541	1.358	0.590	0.597	0.268	0.856	0.611	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.867
+9	0.741	0.100	1.069	1.299	0.581	0.934	0.136	0.678	0.470	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.857
+1	0.461	0.021	0.659	1.017	0.688	0.737	0.437	0.957	0.566	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.730
+11	0.486	0.001	0.454	0.934	0.673	1.506	0.244	0.693	0.268	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.867
+13	0.695	0.232	0.467	1.063	0.645	0.646	0.449	0.842	0.248	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.877
+14	0.620	0.147	1.113	1.023	0.529	1.059	0.100	0.878	0.402	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.843
+19	0.899	0.160	0.565	1.185	0.522	0.529	0.303	0.924	0.228	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.887
+16	0.799	0.085	0.724	1.069	0.659	1.290	0.410	0.862	0.622	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.863
+22	0.596	0.295	0.755	0.997	0.569	0.856	0.400	0.967	0.214	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.843
+17	0.644	0.215	0.856	1.265	0.680	1.327	0.592	0.826	0.762	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.833
+28	0.474	0.285	1.161	1.349	0.608	0.822	0.543	0.634	0.497	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.827
+26	0.501	0.206	0.989	1.238	0.495	0.513	0.492	0.939	0.593	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.853
+25	0.436	0.191	1.021	1.214	0.539	1.684	0.359	0.627	0.299	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.863
+33	0.536	0.196	1.141	1.156	0.693	0.623	0.481	0.746	0.333	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.707
+30	0.612	0.078	0.966	1.083	0.548	0.730	0.188	0.733	0.643	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.850
+31	0.412	0.045	0.892	1.279	0.651	1.450	0.125	0.997	0.447	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.803
+32	0.625	0.109	1.097	1.227	0.556	1.788	0.348	0.833	0.337	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.853
+36	0.719	0.056	0.941	1.395	0.634	1.370	0.556	0.915	0.459	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.843
+39	0.423	0.186	1.193	1.122	0.613	0.778	0.518	0.974	0.671	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.763
+37	0.653	0.123	1.121	1.371	0.573	0.680	0.570	0.908	0.734	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.850
+38	0.685	0.039	0.906	1.429	0.462	0.549	0.228	0.889	0.724	ledger	1 Cox10	cover	loo_m1_A_comb_cover	0.857
+2	0.762	0.180	0.839	0.988	0.380	1.618	0.377	0.700	0.380	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.880
+5	0.499	0.130	0.778	1.388	0.595	0.883	0.279	0.664	0.791	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.740
+3	0.869	0.065	0.935	0.957	0.514	1.548	0.167	0.778	0.503	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.843
+6	0.732	0.094	0.541	1.358	0.590	0.597	0.268	0.856	0.611	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.743
+9	0.741	0.100	1.069	1.299	0.581	0.934	0.136	0.678	0.470	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.790
+4	0.562	0.273	1.059	1.109	0.370	1.087	0.297	0.755	0.360	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.827
+1	0.461	0.021	0.659	1.017	0.688	0.737	0.437	0.957	0.566	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.710
+10	0.711	0.009	0.787	1.036	0.440	1.863	0.141	0.658	0.522	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.877
+11	0.486	0.001	0.454	0.934	0.673	1.506	0.244	0.693	0.268	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.863
+8	0.786	0.285	0.805	1.172	0.484	1.006	0.455	0.686	0.419	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.840
+13	0.695	0.232	0.467	1.063	0.645	0.646	0.449	0.842	0.248	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.760
+14	0.620	0.147	1.113	1.023	0.529	1.059	0.100	0.878	0.402	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.740
+19	0.899	0.160	0.565	1.185	0.522	0.529	0.303	0.924	0.228	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.837
+15	0.539	0.218	0.497	1.449	0.477	0.585	0.326	0.728	0.754	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.823
+16	0.799	0.085	0.724	1.069	0.659	1.290	0.410	0.862	0.622	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.763
+18	0.849	0.072	0.693	0.963	0.502	1.988	0.206	0.615	0.551	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.863
+21	0.835	0.254	0.501	1.319	0.404	0.557	0.317	0.783	0.366	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.887
+22	0.596	0.295	0.755	0.997	0.569	0.856	0.400	0.967	0.214	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.743
+17	0.644	0.215	0.856	1.265	0.680	1.327	0.592	0.826	0.762	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.673
+23	0.800	0.170	0.874	1.467	0.624	1.118	0.161	0.641	0.784	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.793
+24	0.672	0.025	0.523	1.419	0.399	0.793	0.578	0.812	0.686	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.883
+28	0.474	0.285	1.161	1.349	0.608	0.822	0.543	0.634	0.497	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.680
+26	0.501	0.206	0.989	1.238	0.495	0.513	0.492	0.939	0.593	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.760
+27	0.769	0.242	1.015	1.255	0.414	1.273	0.216	0.801	0.240	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.853
+29	0.448	0.137	0.618	1.133	0.467	1.177	0.258	0.770	0.539	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.883
+25	0.436	0.191	1.021	1.214	0.539	1.684	0.359	0.627	0.299	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.767
+34	0.821	0.152	0.720	1.147	0.448	0.994	0.366	0.719	0.436	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.877
+33	0.536	0.196	1.141	1.156	0.693	0.623	0.481	0.746	0.333	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.583
+30	0.612	0.078	0.966	1.083	0.548	0.730	0.188	0.733	0.643	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.707
+31	0.412	0.045	0.892	1.279	0.651	1.450	0.125	0.997	0.447	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.647
+32	0.625	0.109	1.097	1.227	0.556	1.788	0.348	0.833	0.337	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.740
+36	0.719	0.056	0.941	1.395	0.634	1.370	0.556	0.915	0.459	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.800
+39	0.423	0.186	1.193	1.122	0.613	0.778	0.518	0.974	0.671	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.653
+37	0.653	0.123	1.121	1.371	0.573	0.680	0.570	0.908	0.734	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.743
+38	0.685	0.039	0.906	1.429	0.462	0.549	0.228	0.889	0.724	ledger	1 Twinkle	cover	loo_m2_A_comb_cover	0.767
+5	0.499	0.130	0.778	1.388	0.595	0.883	0.279	0.664	0.791	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.730
+3	0.869	0.065	0.935	0.957	0.514	1.548	0.167	0.778	0.503	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.833
+6	0.732	0.094	0.541	1.358	0.590	0.597	0.268	0.856	0.611	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.777
+9	0.741	0.100	1.069	1.299	0.581	0.934	0.136	0.678	0.470	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.787
+4	0.562	0.273	1.059	1.109	0.370	1.087	0.297	0.755	0.360	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.870
+1	0.461	0.021	0.659	1.017	0.688	0.737	0.437	0.957	0.566	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.663
+10	0.711	0.009	0.787	1.036	0.440	1.863	0.141	0.658	0.522	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.850
+11	0.486	0.001	0.454	0.934	0.673	1.506	0.244	0.693	0.268	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.827
+8	0.786	0.285	0.805	1.172	0.484	1.006	0.455	0.686	0.419	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.850
+13	0.695	0.232	0.467	1.063	0.645	0.646	0.449	0.842	0.248	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.747
+14	0.620	0.147	1.113	1.023	0.529	1.059	0.100	0.878	0.402	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.750
+19	0.899	0.160	0.565	1.185	0.522	0.529	0.303	0.924	0.228	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.810
+15	0.539	0.218	0.497	1.449	0.477	0.585	0.326	0.728	0.754	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.843
+16	0.799	0.085	0.724	1.069	0.659	1.290	0.410	0.862	0.622	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.773
+18	0.849	0.072	0.693	0.963	0.502	1.988	0.206	0.615	0.551	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.893
+22	0.596	0.295	0.755	0.997	0.569	0.856	0.400	0.967	0.214	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.760
+17	0.644	0.215	0.856	1.265	0.680	1.327	0.592	0.826	0.762	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.723
+23	0.800	0.170	0.874	1.467	0.624	1.118	0.161	0.641	0.784	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.830
+24	0.672	0.025	0.523	1.419	0.399	0.793	0.578	0.812	0.686	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.887
+28	0.474	0.285	1.161	1.349	0.608	0.822	0.543	0.634	0.497	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.697
+26	0.501	0.206	0.989	1.238	0.495	0.513	0.492	0.939	0.593	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.790
+27	0.769	0.242	1.015	1.255	0.414	1.273	0.216	0.801	0.240	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.863
+29	0.448	0.137	0.618	1.133	0.467	1.177	0.258	0.770	0.539	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.867
+25	0.436	0.191	1.021	1.214	0.539	1.684	0.359	0.627	0.299	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.740
+34	0.821	0.152	0.720	1.147	0.448	0.994	0.366	0.719	0.436	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.847
+33	0.536	0.196	1.141	1.156	0.693	0.623	0.481	0.746	0.333	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.620
+30	0.612	0.078	0.966	1.083	0.548	0.730	0.188	0.733	0.643	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.680
+31	0.412	0.045	0.892	1.279	0.651	1.450	0.125	0.997	0.447	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.677
+32	0.625	0.109	1.097	1.227	0.556	1.788	0.348	0.833	0.337	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.780
+36	0.719	0.056	0.941	1.395	0.634	1.370	0.556	0.915	0.459	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.753
+39	0.423	0.186	1.193	1.122	0.613	0.778	0.518	0.974	0.671	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.703
+37	0.653	0.123	1.121	1.371	0.573	0.680	0.570	0.908	0.734	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.723
+38	0.685	0.039	0.906	1.429	0.462	0.549	0.228	0.889	0.724	ledger	1 Polg	cover	loo_m3_A_comb_cover	0.807
+1	0.461	0.021	0.659	1.017	0.688	0.737	0.437	0.957	0.566	ledger	2	cover	hm_A_comb_cover	0.897
+17	0.644	0.215	0.856	1.265	0.680	1.327	0.592	0.826	0.762	ledger	2	cover	hm_A_comb_cover	0.853
+33	0.536	0.196	1.141	1.156	0.693	0.623	0.481	0.746	0.333	ledger	2	cover	hm_A_comb_cover	0.870
+39	0.423	0.186	1.193	1.122	0.613	0.778	0.518	0.974	0.671	ledger	2	cover	hm_A_comb_cover	0.820
+37	0.653	0.123	1.121	1.371	0.573	0.680	0.570	0.908	0.734	ledger	2	cover	hm_A_comb_cover	0.880
+17	0.644	0.215	0.856	1.265	0.680	1.327	0.592	0.826	0.762	ledger	2（GSE18715 なし）	cover	hm_no18715_A_comb_cover	0.890
+39	0.423	0.186	1.193	1.122	0.613	0.778	0.518	0.974	0.671	ledger	2（GSE18715 なし）	cover	hm_no18715_A_comb_cover	0.847
+5	0.499	0.130	0.778	1.388	0.595	0.883	0.279	0.664	0.791	ledger	6	cover	myo_A_comb_cover	0.883
+1	0.461	0.021	0.659	1.017	0.688	0.737	0.437	0.957	0.566	ledger	6	cover	myo_A_comb_cover	0.850
+17	0.644	0.215	0.856	1.265	0.680	1.327	0.592	0.826	0.762	ledger	6	cover	myo_A_comb_cover	0.847
+30	0.612	0.078	0.966	1.083	0.548	0.730	0.188	0.733	0.643	ledger	6	cover	myo_A_comb_cover	0.873
+39	0.423	0.186	1.193	1.122	0.613	0.778	0.518	0.974	0.671	ledger	6	cover	myo_A_comb_cover	0.873
+1	0.461	0.021	0.659	1.017	0.688	0.737	0.437	0.957	0.566	ledger	7	cover	ex_E5_comb_cover	0.850
+17	0.644	0.215	0.856	1.265	0.680	1.327	0.592	0.826	0.762	ledger	7	cover	ex_E5_comb_cover	0.870
+33	0.536	0.196	1.141	1.156	0.693	0.623	0.481	0.746	0.333	ledger	7	cover	ex_E5_comb_cover	0.873
