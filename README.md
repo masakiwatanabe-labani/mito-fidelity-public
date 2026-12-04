@@ -41,6 +41,9 @@ Exploratory analyses added after the decisions are kept apart in `analysis/explo
 | `analysis/v2/` | Post hoc mouse analyses after Phase 3 (GSE156267 regrouping, one-component design) |
 | `analysis/p4/` | Phase 4 (held-out data): `01_target_effects.R`, `02_phase4.py`, `inputs_real.R`, `targets_*.yaml`; `dry/` = end-to-end rehearsal on stand-in data, `real/` = the actual run (`qc/`, `effects/`, `results/`) |
 | `analysis/exploratory/` | Exploratory analyses added after the Phase 4 decisions |
+| `figures/` | Figure and table generators (`make_figures.py`, `make_tables.py`), output in `figures/out/` (PDF and PNG), and the record of source files and commits (`SOURCES_figures.md`, `SOURCES_tables.md`) |
+| `tables/` | Tables 1–2 and supplementary tables (`TABLES.md`, `*.tsv`); `dataset_roles.tsv` holds the hand-written role descriptions |
+| `manuscript/` | Drafts of the Methods section and the figure legends |
 | `env/` | Software versions (`README.md`, lock files, install logs). The environments themselves are not tracked |
 
 ## Tags
@@ -71,6 +74,7 @@ The work was done on one Mac (arm64, macOS). Versions are in `env/README.md`.
    - `OMP_NUM_THREADS=6 env/venv/bin/python analysis/p4/02_phase4.py real` (decisions, secondary and sensitivity analyses; bootstrap seeds are fixed in `analysis/lib_components.py`)
    - Replace `real` by `dry` to run the rehearsal on stand-in data, which needs no held-out data.
 5. **Exploratory.** `Rscript analysis/exploratory/p3_age.R`, then `OMP_NUM_THREADS=6 env/venv/bin/python analysis/exploratory/explore.py`.
+6. **Figures and tables.** `env/venv/bin/python figures/make_figures.py` and `env/venv/bin/python figures/make_tables.py`. All numbers are read from result files.
 
 Not tracked and therefore to be regenerated: FASTQ/SRA files, salmon output, per-sample expression matrices and bootstrap arrays of each contrast (`E.tsv.gz`, `W.tsv.gz`, `boot.npy`), downloaded held-out files, third-party supplementary files.
 
