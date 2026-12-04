@@ -1,0 +1,165 @@
+警告メッセージ:
+1: パッケージ ‘edgeR’ はバージョン 4.6.2 の R の下で造られました 
+2: パッケージ ‘limma’ はバージョン 4.6.2 の R の下で造られました 
+GSE43698_mito                      samples 12 genes 15931  median se 0.175  df 10.9
+GSE43698_internal                  samples 22 genes 15931  median se 0.141  df 20.1
+GSE43698_internal_noCMD            samples 19 genes 15931  median se 0.147  df 17.1
+GSE43698_dystrophy                 samples 18 genes 15931  median se 0.168  df 17.0
+GSE18715                           samples 18 genes 15467  median se 0.312  df 17.7
+GSE6011_DMD                        samples 37 genes 11038  median se 0.081  df 37.6
+GSE38417_DMD                       samples 22 genes 15467  median se 0.124  df 20.8
+GSE109178_DMD                      samples 23 genes 15467  median se 0.146  df 23.0
+GSE1462                            samples 15 genes 11037  median se 0.419  df 19.6
+GSE42986_muscle                    samples 20 genes 15919  median se 0.113  df 20.8
+calcNormFactors has been renamed to normLibSizes
+voomLmFit is now recommended over voom
+GSE129811_0m                       samples 12 genes 11831  median se 0.242  df 15.1
+calcNormFactors has been renamed to normLibSizes
+voomLmFit is now recommended over voom
+GSE115650_FSHD                     samples 43 genes 13692  median se 0.199  df 44.3
+calcNormFactors has been renamed to normLibSizes
+voomLmFit is now recommended over voom
+GSE184951_DM1                      samples 21 genes 12269  median se 0.129  df 23.1
+calcNormFactors has been renamed to normLibSizes
+voomLmFit is now recommended over voom
+GSE201255_CDM                      samples 57 genes 13149  median se 0.093  df 57.1
+calcNormFactors has been renamed to normLibSizes
+voomLmFit is now recommended over voom
+GSE201255_DM1                      samples 29 genes 13068  median se 0.145  df 29.3
+calcNormFactors has been renamed to normLibSizes
+voomLmFit is now recommended over voom
+GSE202745_LGMD                     samples 30 genes 13185  median se 0.132  df 32.4
+calcNormFactors has been renamed to normLibSizes
+voomLmFit is now recommended over voom
+GSE221210_steady                   samples 10 genes 15770  median se 0.151  df 10.9
+calcNormFactors has been renamed to normLibSizes
+voomLmFit is now recommended over voom
+GSE221210_acute_controls           samples 10 genes 15013  median se 0.152  df 10.9
+calcNormFactors has been renamed to normLibSizes
+voomLmFit is now recommended over voom
+GSE132234_3inhibitors              samples 12 genes 13756  median se 0.162  df 12.3
+GSE132234_piericidin               samples 12 genes 13756  median se 0.203  df 12.3
+GSE132234_antimycin                samples 12 genes 13756  median se 0.191  df 12.3
+GSE132234_oligomycin               samples 12 genes 13756  median se 0.198  df 12.3
+calcNormFactors has been renamed to normLibSizes
+voomLmFit is now recommended over voom
+GSE132234_3inhibitors_author_counts samples 12 genes 13575  median se 0.119  df 14.6
+警告メッセージ:
+1: パッケージ ‘AnnotationDbi’ はバージョン 4.6.2 の R の下で造られました 
+2: パッケージ ‘BiocGenerics’ はバージョン 4.6.2 の R の下で造られました 
+3: パッケージ ‘IRanges’ はバージョン 4.6.2 の R の下で造られました 
+4: パッケージ ‘S4Vectors’ はバージョン 4.6.2 の R の下で造られました 
+   dataset                                   item value
+  GSE43698                        log2 に直したか FALSE
+  GSE43698                               プローブ 62973
+  GSE43698                     記号が付くプローブ 58717
+  GSE43698             現行の記号に直せたプローブ 41942
+  GSE43698                           ヒトの遺伝子 19403
+  GSE43698        1 対 1 のオルソログがある遺伝子 15931
+  GSE43698 解析に使う集合のうち測られている遺伝子  9413
+  GSE18715                        log2 に直したか FALSE
+  GSE18715                               プローブ 54675
+  GSE18715                     記号が付くプローブ 43119
+  GSE18715             現行の記号に直せたプローブ 42381
+  GSE18715                           ヒトの遺伝子 20168
+  GSE18715        1 対 1 のオルソログがある遺伝子 15467
+  GSE18715 解析に使う集合のうち測られている遺伝子  9362
+   GSE6011                        log2 に直したか FALSE
+   GSE6011                               プローブ 22283
+   GSE6011                     記号が付くプローブ 20218
+   GSE6011             現行の記号に直せたプローブ 20173
+   GSE6011                           ヒトの遺伝子 12611
+   GSE6011        1 対 1 のオルソログがある遺伝子 11038
+   GSE6011 解析に使う集合のうち測られている遺伝子  7319
+  GSE38417                        log2 に直したか FALSE
+  GSE38417                               プローブ 54675
+  GSE38417                     記号が付くプローブ 43119
+  GSE38417             現行の記号に直せたプローブ 42381
+  GSE38417                           ヒトの遺伝子 20168
+  GSE38417        1 対 1 のオルソログがある遺伝子 15467
+  GSE38417 解析に使う集合のうち測られている遺伝子  9362
+ GSE109178                        log2 に直したか  TRUE
+ GSE109178                               プローブ 54675
+ GSE109178                     記号が付くプローブ 43119
+ GSE109178             現行の記号に直せたプローブ 42381
+ GSE109178                           ヒトの遺伝子 20168
+ GSE109178        1 対 1 のオルソログがある遺伝子 15467
+ GSE109178 解析に使う集合のうち測られている遺伝子  9362
+   GSE1462                        log2 に直したか  TRUE
+   GSE1462                               プローブ 22283
+   GSE1462                     記号が付くプローブ 20218
+   GSE1462             現行の記号に直せたプローブ 20173
+   GSE1462                           ヒトの遺伝子 12611
+   GSE1462        1 対 1 のオルソログがある遺伝子 11038
+   GSE1462 解析に使う集合のうち測られている遺伝子  7319
+  GSE42986                        log2 に直したか FALSE
+  GSE42986                               プローブ 20788
+  GSE42986                     記号が付くプローブ 20677
+  GSE42986             現行の記号に直せたプローブ 20556
+  GSE42986                           ヒトの遺伝子 20549
+  GSE42986        1 対 1 のオルソログがある遺伝子 15919
+  GSE42986 解析に使う集合のうち測られている遺伝子  9390
+  GSE42986         筋の試料（除外の印のないもの）    23
+  GSE42986                                   個体    20
+ GSE129811                         カウント表の行 58395
+ GSE129811        1 対 1 のオルソログがある遺伝子 16291
+ GSE129811     解析に使う集合のうち表にある遺伝子  9482
+ GSE115650                         カウント表の行 27506
+ GSE115650        1 対 1 のオルソログがある遺伝子 15062
+ GSE115650     解析に使う集合のうち表にある遺伝子  9460
+ GSE184951                         カウント表の行 63682
+ GSE184951        1 対 1 のオルソログがある遺伝子 16154
+ GSE184951     解析に使う集合のうち表にある遺伝子  9441
+ GSE201255                         カウント表の行 60623
+ GSE201255        1 対 1 のオルソログがある遺伝子 16303
+ GSE201255     解析に使う集合のうち表にある遺伝子  9482
+ GSE202745                           表の試料の列    85
+ GSE202745                 GEO の試料に対応した列    84
+ GSE202745                                   個体    30
+ GSE202745                         カウント表の行 58233
+ GSE202745        1 対 1 のオルソログがある遺伝子 16275
+ GSE202745     解析に使う集合のうち表にある遺伝子  9480
+
+試料ごとの品質:  analysis/p4/real/qc/sample_qc.tsv 
+                 dataset                            contrast
+               GSE109178                       GSE109178_DMD
+               GSE115650                      GSE115650_FSHD
+               GSE129811                        GSE129811_0m
+               GSE132234               GSE132234_3inhibitors
+ GSE132234_author_counts GSE132234_3inhibitors_author_counts
+                 GSE1462                             GSE1462
+               GSE184951                       GSE184951_DM1
+                GSE18715                            GSE18715
+               GSE201255                       GSE201255_CDM
+               GSE201255                       GSE201255_DM1
+               GSE202745                      GSE202745_LGMD
+               GSE221210            GSE221210_acute_controls
+               GSE221210                    GSE221210_steady
+                GSE38417                        GSE38417_DMD
+                GSE42986                     GSE42986_muscle
+                GSE43698                  GSE43698_dystrophy
+                GSE43698                   GSE43698_internal
+                GSE43698             GSE43698_internal_noCMD
+                GSE43698                       GSE43698_mito
+                 GSE6011                         GSE6011_DMD
+ median_cor_same_group median_cor_other_group
+                 0.978                  0.910
+                 0.963                  0.962
+                 0.954                  0.955
+                 0.977                  0.970
+                 0.987                  0.980
+                 0.947                  0.946
+                 0.975                  0.947
+                 0.926                  0.941
+                 0.969                  0.963
+                 0.972                  0.956
+                 0.980                  0.973
+                 0.976                  0.971
+                 0.974                  0.973
+                 0.985                  0.945
+                 0.968                  0.965
+                 0.969                  0.954
+                 0.965                  0.957
+                 0.960                  0.958
+                 0.961                  0.959
+                 0.966                  0.956

@@ -1,6 +1,6 @@
-# Phase 4 の本番の入力。analysis/p4/01_target_effects.R real から source される。**PI の指示があるまで実行しない。**
+# Phase 4 の本番の入力。analysis/p4/01_target_effects.R real から source される。PI の指示（2026-12-04）で実行。
 # 対比の定義は事前登録 第 1.2 版（3.2 節、6 節、9 節、11 節、17 節）と台帳（ledger/samples.tsv の group 列）による。
-# 「【形式】」と書いた箇所だけ、取得したファイルの見出しに合わせて直す（列名、ID の種類）。推定・判定のコードには手を入れない。
+# 列名と ID の読み替えは、取得したファイルの見出しと GEO のメタデータ（meta/parsed/）に合わせて書いた。推定・判定のコードには手を入れていない。
 HD <- "analysis/p4/heldout"   # pipeline/10_fetch_heldout.sh の取得先
 sm <- function(gse, suffix = "") file.path(HD, sprintf("%s%s_series_matrix.txt.gz", gse, suffix))
 # ---- ヒトのアレイ（GEO の処理済みの値）
@@ -17,12 +17,29 @@ s <- ledger("GSE6011"); M <- human_array("GSE6011", sm("GSE6011"), "GPL96"); two
 s <- ledger("GSE38417"); M <- human_array("GSE38417", sm("GSE38417"), "GPL570"); two_group("GSE38417", "GSE38417_DMD", M, "array", s, "DMD", "control")
 s <- ledger("GSE109178"); M <- human_array("GSE109178", sm("GSE109178"), "GPL570"); two_group("GSE109178", "GSE109178_DMD", M, "array", s, "DMD", "CTRL")
 s <- ledger("GSE1462"); M <- human_array("GSE1462", sm("GSE1462"), "GPL96"); two_group("GSE1462", "GSE1462", M, "array", s, c("A3243G-MELAS", "A3243G-PEO", "mtDNA common deletion"), "control")   # 感度分析 6（併記のみ）
-# GSE42986（GPL16240、独自の CDF）: 【形式】プローブ → 遺伝子の対応をプラットフォームの表から作る。筋だけ、「Excluded」は除く。PI の確認待ち（同じ個体の重複の扱い）
-# ---- ヒトの RNA-seq（著者のカウント表）
-# GSE129811: 0 か月の患者 4 対 対照 8。【形式】HTSeq のカウント表の ID の種類（Ensembl か記号か）と列名 → GSM の対応
-# GSE115650: FSHD 34 対 対照 9。GSE184951: DM1（運動前）11 対 対照 10（試料ごとの geneCounts）。GSE201255・GSE202745: PI の確認待ち（下）
-# 例: cnt <- as.matrix(read.delim(file.path(HD, "GSE129811_AWVM29samples.HTSeq.counts.tsv.gz"), row.names = 1, check.names = FALSE)); s <- ledger("GSE129811"); colnames(cnt) <- <GSM に読み替え>
-#     x <- human_counts("GSE129811", cnt, "ensembl"); two_group("GSE129811", "GSE129811_0m", x, "counts", s, "patient_0m_untreated", "control_0m_untreated")
+# GSE42986（GPL16240、独自の CDF。感度分析 6、併記のみ）: 筋だけ、「Excluded」は除く。同じ個体の重複（凍結の方法だけが違う 2 本）は個体ごとに平均（18 節の 7）。個体 = 題名の診断の部分・性別・年齢が同じもの
+meta <- function(gse) { s <- read.delim(sprintf("meta/parsed/%s.samples.tsv", gse), stringsAsFactors = FALSE, quote = ""); s$description <- ifelse(grepl("description=", s$fields), sub(" [;|].*$", "", sub("^.*description=", "", s$fields)), NA); s }
+s <- ledger("GSE42986"); md <- meta("GSE42986"); s$title <- md$title[match(s$gsm, md$gsm)]; s <- s[grepl("^Skeletal", s$tissue) & s$group %in% c("Mito Disease Group", "Control Group"), ]
+M <- human_array("GSE42986", sm("GSE42986"), "GPL16240"); s$ind <- paste(sub("^[^_]*_[^_]*_", "", s$title), s$sex, s$age); id <- match(s$ind, unique(s$ind)); Mi <- sapply(split(s$gsm, id), function(g) rowMeans(M[, g, drop = FALSE])); colnames(Mi) <- paste0("ind", seq_len(ncol(Mi)))
+si <- s[!duplicated(id), ]; si$sample <- paste0("ind", id[!duplicated(id)]); MAP <- rbind(MAP, data.frame(dataset = "GSE42986", item = c("筋の試料（除外の印のないもの）", "個体"), value = as.character(c(nrow(s), nrow(si))))); two_group("GSE42986", "GSE42986_muscle", Mi, "array", si, "Mito Disease Group", "Control Group")
+# ---- ヒトの RNA-seq（著者のカウント表。18 節の 4）
+# GSE129811: 0 か月の患者 4 対 対照 8。列名は GEO の description（AWVMxx_...）。行は Ensembl ID
+a <- read.delim(file.path(HD, "GSE129811_AWVM29samples.HTSeq.counts.tsv.gz"), check.names = FALSE); a <- a[!grepl("^__", a$GeneID), ]; x <- as.matrix(a[, -(1:2)]); rownames(x) <- a$GeneID
+s <- ledger("GSE129811"); md <- meta("GSE129811"); s$col <- md$description[match(s$gsm, md$gsm)]; stopifnot(all(s$col %in% colnames(x))); x <- x[, s$col]; colnames(x) <- s$gsm
+two_group("GSE129811", "GSE129811_0m", human_counts("GSE129811", x, "ensembl"), "hcounts", s, "patient_0m_untreated", "control_0m_untreated")
+# GSE115650: FSHD 34 対 対照 9。列名は GEO の題名
+a <- read.csv(file.path(HD, "GSE115650_biopsy_genecounts.csv.gz"), check.names = FALSE, row.names = 1); x <- as.matrix(a); s <- ledger("GSE115650"); md <- meta("GSE115650"); s$col <- md$title[match(s$gsm, md$gsm)]; stopifnot(all(s$col %in% colnames(x))); x <- x[, s$col]; colnames(x) <- s$gsm
+two_group("GSE115650", "GSE115650_FSHD", human_counts("GSE115650", x, "ensembl"), "hcounts", s, "FSHD", "control")
+# GSE184951: DM1（運動前）11 対 対照 10。試料ごとの geneCounts（ID、記号、カウント）
+s <- ledger("GSE184951"); s <- s[s$group %in% c("DM1_untreated", "control_untreated"), ]; fl <- list.files(file.path(HD, "GSE184951"), full.names = TRUE); rd <- lapply(s$gsm, function(g) read.delim(fl[grepl(paste0("^", g, "_"), basename(fl))], header = FALSE, stringsAsFactors = FALSE)); stopifnot(all(sapply(rd, function(d) identical(d$V1, rd[[1]]$V1))))
+x <- sapply(rd, function(d) d$V3); rownames(x) <- rd[[1]]$V1; colnames(x) <- s$gsm; two_group("GSE184951", "GSE184951_DM1", human_counts("GSE184951", x, "ensembl"), "hcounts", s, "DM1_untreated", "control_untreated")
+# GSE201255: 先天性 DM 対 小児の対照、DM1 対 成人の対照（18 節の 7）。列名は GEO の題名
+a <- read.delim(file.path(HD, "GSE201255_raw_counts.txt.gz"), check.names = FALSE, row.names = 1); x <- as.matrix(a); s <- ledger("GSE201255"); md <- meta("GSE201255"); s$col <- md$title[match(s$gsm, md$gsm)]; stopifnot(all(s$col %in% colnames(x))); x <- x[, s$col]; colnames(x) <- s$gsm; hx <- human_counts("GSE201255", x, "ensembl")
+two_group("GSE201255", "GSE201255_CDM", hx, "hcounts", s, "CDM", "PeCo"); two_group("GSE201255", "GSE201255_DM1", hx, "hcounts", s, "DM1", "AdCo")
+# GSE202745: LGMD-R12 対 対照。同じ人の 3 つの筋のカウントを個体ごとに足す（18 節の 7）。列名の先頭が GEO の description。GEO に登録のない列は使わない
+a <- read.delim(file.path(HD, "GSE202745_exp3105-x2-switched-RawCountsTable.txt.gz"), check.names = FALSE, quote = ""); s <- ledger("GSE202745"); md <- meta("GSE202745"); s$desc <- md$description[match(s$gsm, md$gsm)]; cn <- colnames(a); s$col <- sapply(s$desc, function(d) { k <- cn[startsWith(cn, paste0(d, "@"))]; stopifnot(length(k) == 1); k })
+x <- as.matrix(a[, s$col]); rownames(x) <- a[["Gene ID"]]; s$ind <- paste(s$group, s$patient_or_animal_id); xi <- t(rowsum(t(x), s$ind)); si <- s[!duplicated(s$ind), ]; si$sample <- si$ind
+MAP <- rbind(MAP, data.frame(dataset = "GSE202745", item = c("表の試料の列", "GEO の試料に対応した列", "個体"), value = as.character(c(sum(grepl("@T@", cn)), nrow(s), nrow(si))))); two_group("GSE202745", "GSE202745_LGMD", human_counts("GSE202745", xi, "ensembl"), "hcounts", si, "LGMD-R12", "control")
 # ---- マウスの RNA-seq（統一パイプラインで定量したもの）
 # GSE221210（予測 7）: steady-state の訓練 5 対 非訓練 5。急性運動の実験の対照どうし（感度分析 15、併記のみ）
 m <- read.delim("pipeline/manifests/GSE221210.tsv", stringsAsFactors = FALSE, check.names = FALSE); s <- ledger("GSE221210"); m$group <- s$group[match(m$gsm, s$gsm)]; m$sample <- m$run; cnt <- gl("GSE221210", "length_scaled"); mouse_sex("GSE221210", "GSE221210", m$run)
@@ -32,5 +49,7 @@ m <- read.delim("pipeline/manifests/GSE132234_main12.tsv", stringsAsFactors = FA
 cnt <- sumruns("length_scaled"); arm <- m$treatment[match(colnames(cnt), m$gsm)]; ord <- c("Piericidin", "Antimycin", "Oligomycin")   # multi_arm の処理群の順は、対照のあとに出てくる順。下で明示的に並べ替える
 o <- order(match(arm, c("DMSO", ord))); cnt <- cnt[, o]; arm <- arm[o]; nr <- sumruns("numreads")[, colnames(cnt)]
 multi_arm("GSE132234", cnt, arm, "DMSO", list(GSE132234_3inhibitors = rep(1 / 3, 3), GSE132234_piericidin = c(1, 0, 0), GSE132234_antimycin = c(0, 1, 0), GSE132234_oligomycin = c(0, 0, 1)), numreads = nr)
-# 感度分析 15: 著者のカウント表（GSE132234_mick_counts.txt.gz、kallisto、Ensembl の遺伝子 ID）。【形式】列名 → GSM の対応
-# ---- タンパク質（PXD020181）: 【形式】補足の表（EMBJ-39-e105364-s004.xls）から、遺伝子記号と、患者 3 対 対照 3 の正規化した値の log2 の平均の差を analysis/p4/real/protein_log2_ratio.tsv（human_symbol, log2_ratio）に書く
+# 感度分析 15: 著者のカウント表（GSE132234_mick_counts.txt.gz、Ensembl の遺伝子 ID）。列名は GEO の題名（マニフェストの title）
+a <- read.delim(file.path(HD, "GSE132234_mick_counts.txt.gz"), check.names = FALSE, quote = ""); x <- as.matrix(a[, -(1:2)]); rownames(x) <- a$Gene_ID; x <- x[grepl("^ENSMUSG", rownames(x)), ]; mm <- m[!duplicated(m$gsm), ]; stopifnot(all(mm$title %in% colnames(x))); x <- x[, mm$title]; arm2 <- mm$treatment; o <- order(match(arm2, c("DMSO", ord)))
+multi_arm("GSE132234_author_counts", x[, o], arm2[o], "DMSO", list(GSE132234_3inhibitors_author_counts = rep(1 / 3, 3)))
+# ---- タンパク質（PXD020181）: analysis/p4/00_protein_table.py が analysis/p4/real/protein_log2_ratio.tsv を作る

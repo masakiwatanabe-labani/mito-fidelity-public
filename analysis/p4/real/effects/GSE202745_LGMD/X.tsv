@@ -1,0 +1,32 @@
+# contrast: 0,1
+sample	strata	(Intercept)	condcase
+LGMD-R12 1	case	1	1
+control C1	ctrl	1	0
+control C2	ctrl	1	0
+control C3	ctrl	1	0
+control C4	ctrl	1	0
+control C5	ctrl	1	0
+control C6	ctrl	1	0
+control C7	ctrl	1	0
+control C8	ctrl	1	0
+control C9	ctrl	1	0
+control C10	ctrl	1	0
+control C11	ctrl	1	0
+control C12	ctrl	1	0
+control C13	ctrl	1	0
+control C14	ctrl	1	0
+control C15	ctrl	1	0
+LGMD-R12 2	case	1	1
+LGMD-R12 3	case	1	1
+LGMD-R12 4	case	1	1
+LGMD-R12 5	case	1	1
+LGMD-R12 6	case	1	1
+LGMD-R12 7	case	1	1
+LGMD-R12 8	case	1	1
+LGMD-R12 9	case	1	1
+LGMD-R12 10	case	1	1
+LGMD-R12 11	case	1	1
+LGMD-R12 12	case	1	1
+LGMD-R12 13	case	1	1
+LGMD-R12 14	case	1	1
+LGMD-R12 15	case	1	1

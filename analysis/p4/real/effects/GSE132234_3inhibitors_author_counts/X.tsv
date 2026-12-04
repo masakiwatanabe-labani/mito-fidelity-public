@@ -1,0 +1,14 @@
+# contrast: 0,0.333333333333333,0.333333333333333,0.333333333333333
+sample	strata	(Intercept)	Piericidin	Antimycin	Oligomycin
+Tubes_DMSO_None_3	DMSO	1	0	0	0
+Tubes_DMSO_None_2	DMSO	1	0	0	0
+Tubes_DMSO_None_1	DMSO	1	0	0	0
+Tubes_Pier_None_3	Piericidin	1	1	0	0
+Tubes_Pier_None_2	Piericidin	1	1	0	0
+Tubes_Pier_None_1	Piericidin	1	1	0	0
+Tubes_Anti_None_3	Antimycin	1	0	1	0
+Tubes_Anti_None_2	Antimycin	1	0	1	0
+Tubes_Anti_None_1	Antimycin	1	0	1	0
+Tubes_Oligo_None_1	Oligomycin	1	0	0	1
+Tubes_Oligo_None_3	Oligomycin	1	0	0	1
+Tubes_Oligo_None_2	Oligomycin	1	0	0	1

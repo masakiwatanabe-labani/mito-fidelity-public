@@ -1,0 +1,25 @@
+run	gsm	title	group_ledger	sex_registered	n_reads	pct_mapped	lib_format	Xist_TPM	Y4_TPM_sum	sex_from_reads	sex_match
+SRR9204003	GSM3854577	Tubes_Oligo_None_1	Differentiated myotubes; Oligomycin; None	NA	5871275	89.28	IU	69.16	0.02	female	NA
+SRR9204004	GSM3854577	Tubes_Oligo_None_1	Differentiated myotubes; Oligomycin; None	NA	5532494	91.36	IU	71.59	0.04	female	NA
+SRR9204077	GSM3854614	Tubes_DMSO_None_3	Differentiated myotubes; DMSO; None	NA	5837074	88.56	IU	52.02	0.00	female	NA
+SRR9204078	GSM3854614	Tubes_DMSO_None_3	Differentiated myotubes; DMSO; None	NA	5547914	90.72	IU	61.22	0.00	female	NA
+SRR9204099	GSM3854625	Tubes_DMSO_None_2	Differentiated myotubes; DMSO; None	NA	6277875	88.72	IU	53.26	0.00	female	NA
+SRR9204100	GSM3854625	Tubes_DMSO_None_2	Differentiated myotubes; DMSO; None	NA	5916937	90.74	IU	56.19	0.00	female	NA
+SRR9204101	GSM3854626	Tubes_Pier_None_3	Differentiated myotubes; Piericidin; None	NA	6276708	88.39	IU	63.93	0.04	female	NA
+SRR9204102	GSM3854626	Tubes_Pier_None_3	Differentiated myotubes; Piericidin; None	NA	5916991	90.45	IU	68.37	0.00	female	NA
+SRR9204121	GSM3854636	Tubes_DMSO_None_1	Differentiated myotubes; DMSO; None	NA	5565280	88.34	IU	50.59	0.05	female	NA
+SRR9204122	GSM3854636	Tubes_DMSO_None_1	Differentiated myotubes; DMSO; None	NA	5259806	90.35	IU	40.16	0.03	female	NA
+SRR9204123	GSM3854637	Tubes_Pier_None_2	Differentiated myotubes; Piericidin; None	NA	5708742	87.61	IU	68.10	0.00	female	NA
+SRR9204124	GSM3854637	Tubes_Pier_None_2	Differentiated myotubes; Piericidin; None	NA	5450199	89.71	IU	59.73	0.04	female	NA
+SRR9204125	GSM3854638	Tubes_Anti_None_3	Differentiated myotubes; Antimycin; None	NA	5097608	88.29	IU	71.75	0.00	female	NA
+SRR9204126	GSM3854638	Tubes_Anti_None_3	Differentiated myotubes; Antimycin; None	NA	4826784	90.48	IU	67.55	0.00	female	NA
+SRR9204145	GSM3854648	Tubes_Pier_None_1	Differentiated myotubes; Piericidin; None	NA	3772588	87.85	IU	48.75	0.00	female	NA
+SRR9204146	GSM3854648	Tubes_Pier_None_1	Differentiated myotubes; Piericidin; None	NA	3402422	89.85	IU	63.18	0.00	female	NA
+SRR9204147	GSM3854649	Tubes_Anti_None_2	Differentiated myotubes; Antimycin; None	NA	7852526	87.75	IU	64.15	0.08	female	NA
+SRR9204148	GSM3854649	Tubes_Anti_None_2	Differentiated myotubes; Antimycin; None	NA	7426570	89.89	IU	52.60	0.03	female	NA
+SRR9204149	GSM3854650	Tubes_Oligo_None_3	Differentiated myotubes; Oligomycin; None	NA	5634518	88.64	IU	66.45	0.33	female	NA
+SRR9204150	GSM3854650	Tubes_Oligo_None_3	Differentiated myotubes; Oligomycin; None	NA	5314013	90.65	IU	63.87	0.04	female	NA
+SRR9204169	GSM3854660	Tubes_Anti_None_1	Differentiated myotubes; Antimycin; None	NA	7788471	88.73	IU	75.92	0.02	female	NA
+SRR9204170	GSM3854660	Tubes_Anti_None_1	Differentiated myotubes; Antimycin; None	NA	7366004	90.79	IU	64.22	0.00	female	NA
+SRR9204171	GSM3854661	Tubes_Oligo_None_2	Differentiated myotubes; Oligomycin; None	NA	6928620	86.59	IU	49.26	0.08	female	NA
+SRR9204172	GSM3854661	Tubes_Oligo_None_2	Differentiated myotubes; Oligomycin; None	NA	6477569	88.58	IU	56.29	0.00	female	NA

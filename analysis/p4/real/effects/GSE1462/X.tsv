@@ -1,0 +1,17 @@
+# contrast: 0,1
+sample	strata	(Intercept)	condcase
+GSM24652	ctrl	1	0
+GSM24653	ctrl	1	0
+GSM24654	ctrl	1	0
+GSM24655	case	1	1
+GSM24656	case	1	1
+GSM24657	case	1	1
+GSM24658	case	1	1
+GSM24659	case	1	1
+GSM24660	case	1	1
+GSM24661	case	1	1
+GSM24662	case	1	1
+GSM24663	case	1	1
+GSM24664	case	1	1
+GSM24665	case	1	1
+GSM24666	case	1	1

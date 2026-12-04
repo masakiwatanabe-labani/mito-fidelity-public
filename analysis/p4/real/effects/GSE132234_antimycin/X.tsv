@@ -1,0 +1,14 @@
+# contrast: 0,0,1,0
+sample	strata	(Intercept)	Piericidin	Antimycin	Oligomycin
+GSM3854614	DMSO	1	0	0	0
+GSM3854625	DMSO	1	0	0	0
+GSM3854636	DMSO	1	0	0	0
+GSM3854626	Piericidin	1	1	0	0
+GSM3854637	Piericidin	1	1	0	0
+GSM3854648	Piericidin	1	1	0	0
+GSM3854638	Antimycin	1	0	1	0
+GSM3854649	Antimycin	1	0	1	0
+GSM3854660	Antimycin	1	0	1	0
+GSM3854577	Oligomycin	1	0	0	1
+GSM3854650	Oligomycin	1	0	0	1
+GSM3854661	Oligomycin	1	0	0	1

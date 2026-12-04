@@ -58,6 +58,7 @@ read_series_matrix <- function(f) { l <- readLines(gzfile(f)); b <- grep("^!seri
 log2_if_needed <- function(x, tag) { q <- quantile(x, c(0, 0.25, 0.5, 0.75, 0.99, 1), na.rm = TRUE); lin <- (q[5] > 100) || (q[6] - q[1] > 50 && q[2] > 0); MAP <<- rbind(MAP, data.frame(dataset = tag, item = "log2 に直したか", value = as.character(lin))); if (lin) { x[x <= 0] <- NA; x <- log2(x) }; x }
 probe_symbols <- function(gpl) {   # プローブ → ヒトの遺伝子記号（1 つの遺伝子だけに対応するプローブ）
   if (gpl %in% c("GPL570", "GPL96")) { pk <- c(GPL570 = "hgu133plus2.db", GPL96 = "hgu133a.db")[[gpl]]; suppressMessages(library(pk, character.only = TRUE)); a <- suppressMessages(AnnotationDbi::select(get(pk), keys = AnnotationDbi::keys(get(pk)), columns = "SYMBOL")); a <- a[!is.na(a$SYMBOL), ]; n <- table(a$PROBEID); a <- a[a$PROBEID %in% names(n)[n == 1], ]; setNames(a$SYMBOL, a$PROBEID)
+  } else if (gpl == "GPL16240") { suppressMessages(library(org.Hs.eg.db)); a <- suppressMessages(AnnotationDbi::select(org.Hs.eg.db, keys = AnnotationDbi::keys(org.Hs.eg.db), columns = "SYMBOL")); a <- a[!is.na(a$SYMBOL), ]; setNames(a$SYMBOL, paste0(a$ENTREZID, "_at"))   # 独自の CDF（ID は Entrez の遺伝子 ID ＋ "_at"）
   } else if (gpl == "GPL13607") { l <- readLines("meta/platforms/GPL13607.full.txt"); b <- grep("^!platform_table_begin", l); e <- grep("^!platform_table_end", l); a <- read.delim(text = l[(b + 1):(e - 1)], stringsAsFactors = FALSE, quote = ""); a <- a[a$ControlType == 0 & a$GeneName != "", ]; setNames(a$GeneName, as.character(a$ID))
   } else stop("注釈のないプラットフォーム: ", gpl)
 }
@@ -85,7 +86,7 @@ two_group <- function(dataset, tag, M, kind, S, case, ctrl, use_sex = TRUE, age 
   if (age && any(is.na(s$age_years))) { MAP <<- rbind(MAP, data.frame(dataset = tag, item = "年齢が欠けている試料があるので、年齢を共変量から外した（18 節の 2）。欠けている試料の数", value = as.character(sum(is.na(s$age_years))))); age <- FALSE }
   d <- design2(cond, sex, if (age) s$age_years else NULL); x <- M[, s$sample, drop = FALSE]; sr <- if (is.null(sex)) NA else sex
   if (kind == "array") arrayfit(dataset, tag, x, cond, d$X, d$contrast, d$strata, sex_reg = sr)
-  else if (isTRUE(all.equal(x, round(x), check.attributes = FALSE))) rnaseq(dataset, tag, x, cond, d$X, d$contrast, d$strata, sex_reg = sr)
+  else if (kind == "counts" || isTRUE(all.equal(x, round(x), check.attributes = FALSE))) rnaseq(dataset, tag, x, cond, d$X, d$contrast, d$strata, sex_reg = sr)
   else trendfit(dataset, tag, x, cond, d$X, d$contrast, d$strata, sex_reg = sr)
 }
 # 複数の処理群が対照を共有する対比（予測 6）。tags: 名前つきの対比ベクトル（処理群の順）。遺伝子の採否は全群を group にして 1 回
@@ -95,7 +96,7 @@ multi_arm <- function(dataset, cnt, arm, ctrl_name, tags, numreads = cnt) {
   for (t in names(tags)) out(t, v$E, v$weights, X, c(0, tags[[t]]), as.character(st), fit)
   qc(dataset, names(tags)[1], v$E, as.character(st), round(colSums(numreads)), colSums(numreads >= 1), colSums(numreads >= 10), w = signif(colMeans(v$weights), 4))
 }
-ledger <- function(gse) { S <- read.delim("ledger/samples.tsv", stringsAsFactors = FALSE, quote = ""); s <- S[S$gse == gse, ]; s$sample <- s$gsm; s$age_years <- suppressWarnings(as.numeric(sub("^\\s*([0-9.]+).*$", "\\1", s$age))); s }
+ledger <- function(gse) { S <- read.delim("ledger/samples.tsv", stringsAsFactors = FALSE, quote = ""); s <- S[S$gse == gse, ]; s$sample <- s$gsm; s$age_years <- suppressWarnings(as.numeric(sub("^\\s*([0-9.]+).*$", "\\1", s$age))) / ifelse(grepl("month", s$age), 12, 1); s }
 # =====================================================================================================
 if (MODE == "dry") {
   # 代役。どれも、すでに発現値を見たデータ（推定用のマウスのデータと、分散の借り先）。群は代役用に作ったもので、結果に意味はない。コードが最後まで通ることだけを確かめる。
@@ -112,7 +113,7 @@ if (MODE == "dry") {
   ps <- probe_symbols("GPL13607"); m <- human_to_mouse(unname(ps), "symbol"); MAP <- rbind(MAP, data.frame(dataset = "GPL13607（注釈だけ）", item = c("対照でないプローブ", "現行の記号に直せたプローブ", "1 対 1 のオルソログがある遺伝子", "解析に使う集合のうち載っている遺伝子"), value = as.character(c(length(ps), sum(!is.na(fix_symbol(unname(ps)))), length(unique(na.omit(m))), sum(unique(na.omit(m)) %in% UT$ens[UT$universe == "True"])))))
   # ヒトの RNA-seq のカウント表の代役: マウスの CRA022003 のカウントの行名をヒトの Ensembl ID に付け替えたもの（対応の処理を通す）
   D <- read.delim("analysis/design.tsv", stringsAsFactors = FALSE); x <- D[D$dataset == "CRA022003", ]; cnt <- gl("CRA022003", "numreads")[, x$column]; M2H <- setNames(names(H2M), H2M); k <- rownames(cnt) %in% names(M2H); hc <- cnt[k, ]; rownames(hc) <- M2H[rownames(cnt)[k]]
-  hm <- human_counts("STANDIN_human_counts", hc, "ensembl"); two_group("STANDIN_human_counts", "standin_hm_C", hm, "counts", data.frame(sample = x$column, group = x$condition, stringsAsFactors = FALSE), "case", "ctrl"); two_group("STANDIN_human_counts", "standin_nonint", hm * 0.7, "counts", data.frame(sample = x$column, group = x$condition, stringsAsFactors = FALSE), "case", "ctrl")   # 整数でないカウント表の規則の確認
+  hm <- human_counts("STANDIN_human_counts", hc, "ensembl"); two_group("STANDIN_human_counts", "standin_hm_C", hm, "hcounts", data.frame(sample = x$column, group = x$condition, stringsAsFactors = FALSE), "case", "ctrl"); two_group("STANDIN_human_counts", "standin_nonint", hm * 0.7, "hcounts", data.frame(sample = x$column, group = x$condition, stringsAsFactors = FALSE), "case", "ctrl")   # 整数でないカウント表の規則の確認
   # 運動の代役: PRJEB73353（6 対 6）。筋管の代役: GSE198229 の 3 系統（ANT1 欠損を除く）対 共有の対照
   x <- D[D$dataset == "PRJEB73353", ]; cnt <- gl("PRJEB73353", "numreads")[, x$column]; mouse_sex("STANDIN_exercise", "PRJEB73353", x$column); two_group("STANDIN_exercise", "standin_exercise", cnt, "counts", data.frame(sample = x$column, group = x$condition, stringsAsFactors = FALSE), "case", "ctrl")
   m <- read.delim("pipeline/manifests/GSE198229_trimmed.tsv", stringsAsFactors = FALSE, check.names = FALSE); m <- m[m$strain != "ANT1-/-", ]; cnt <- gl("GSE198229_trimmed", "length_scaled")[, m$run]; arms <- setdiff(unique(m$strain), "B6 control")

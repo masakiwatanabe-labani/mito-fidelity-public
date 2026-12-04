@@ -1,0 +1,22 @@
+# contrast: 0,1,0
+sample	strata	(Intercept)	condcase	sexmale
+ind1	ctrl female	1	0	0
+ind2	case male	1	1	1
+ind3	case female	1	1	0
+ind4	case female	1	1	0
+ind5	ctrl female	1	0	0
+ind6	ctrl male	1	0	1
+ind7	case female	1	1	0
+ind8	case female	1	1	0
+ind9	ctrl female	1	0	0
+ind10	case male	1	1	1
+ind11	ctrl female	1	0	0
+ind12	case female	1	1	0
+ind13	case female	1	1	0
+ind14	case male	1	1	1
+ind15	case female	1	1	0
+ind16	case female	1	1	0
+ind17	ctrl female	1	0	0
+ind18	ctrl female	1	0	0
+ind19	ctrl male	1	0	1
+ind20	case female	1	1	0

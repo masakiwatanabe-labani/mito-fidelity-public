@@ -1,0 +1,6 @@
+manifest fetch finished: ok=24 errors=0
+manifest quant finished: ok=48 errors=0
+/Users/lab-ani/mito_fidelity/pipeline/03b_gene_level.py:24: RuntimeWarning: Mean of empty slice
+  with np.errstate(all='ignore'): ml = np.nanmean(LEN, axis=1)
+GSE132234 24 of 24 runs -> pipeline/qc/GSE132234_qc.tsv
+EXIT 0

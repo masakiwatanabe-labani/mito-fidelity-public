@@ -1,0 +1,20 @@
+# contrast: 0,1,0
+sample	strata	(Intercept)	condcase	sexmale
+GSM464614	case male	1	1	1
+GSM464615	case female	1	1	0
+GSM464616	case female	1	1	0
+GSM464617	case female	1	1	0
+GSM464618	case female	1	1	0
+GSM464619	case female	1	1	0
+GSM464620	ctrl female	1	0	0
+GSM464621	ctrl female	1	0	0
+GSM464622	ctrl female	1	0	0
+GSM464623	ctrl female	1	0	0
+GSM464624	ctrl male	1	0	1
+GSM464625	ctrl male	1	0	1
+GSM464626	ctrl male	1	0	1
+GSM464627	ctrl male	1	0	1
+GSM464628	ctrl male	1	0	1
+GSM464629	ctrl male	1	0	1
+GSM464630	ctrl female	1	0	0
+GSM464631	ctrl male	1	0	1
