@@ -46,6 +46,12 @@ rnaseq <- function(dataset, tag, cnt, group, X, contrast, strata, sex_reg = NA, 
 arrayfit <- function(dataset, tag, E, group, X, contrast, strata, sex_reg = NA, sex_data = NA) {
   E <- E[rowSums(is.na(E)) == 0, , drop = FALSE]; fit <- eBayes(lmFit(E, X)); W <- matrix(1, nrow(E), ncol(E), dimnames = dimnames(E)); out(tag, E, W, X, contrast, strata, fit); qc(dataset, tag, E, group, sex_reg = sex_reg, sex_data = sex_data)
 }
+# カウント表が整数でないとき（18 節の 4）: log2(値 + 1)、全試料で 0 の遺伝子だけ除く、lmFit → eBayes(trend = TRUE)。重みは 1
+trendfit <- function(dataset, tag, x, group, X, contrast, strata, sex_reg = NA) {
+  MAP <<- rbind(MAP, data.frame(dataset = tag, item = "カウント表が整数でないので、log2(値 + 1) と limma の trend で処理した（18 節の 4）", value = "TRUE"))
+  x <- x[rowSums(x > 0) > 0, , drop = FALSE]; E <- log2(x + 1); fit <- eBayes(lmFit(E, X), trend = TRUE); W <- matrix(1, nrow(E), ncol(E), dimnames = dimnames(E)); out(tag, E, W, X, contrast, strata, fit)
+  qc(dataset, tag, E, group, round(colSums(x)), colSums(x >= 1), colSums(x >= 10), sex_reg = sex_reg)
+}
 # ---------------- 入力の読み込み（形式ごと）
 read_series_matrix <- function(f) { l <- readLines(gzfile(f)); b <- grep("^!series_matrix_table_begin", l); e <- grep("^!series_matrix_table_end", l); m <- read.delim(text = l[(b + 1):(e - 1)], check.names = FALSE, stringsAsFactors = FALSE, quote = "\""); x <- as.matrix(m[, -1]); rownames(x) <- m[[1]]; mode(x) <- "numeric"; x }
 # 処理済みの値が対数でないときだけ log2 に直す（GEO2R と同じ判定。値を見る前に決めた規則）: 99% 点 > 100、または（最大 − 最小 > 50 かつ 25% 点 > 0）なら対数でないとみなし、0 以下を欠測にして log2
@@ -76,8 +82,11 @@ mouse_sex <- function(dataset, f, cols) { tpm <- gl(f, "tpm")[, cols, drop = FAL
 # 2 群の対比（アレイ・カウントのどちらでも）
 two_group <- function(dataset, tag, M, kind, S, case, ctrl, use_sex = TRUE, age = FALSE, group_col = "group") {
   s <- S[S[[group_col]] %in% c(case, ctrl), ]; stopifnot(all(s$sample %in% colnames(M))); cond <- ifelse(s[[group_col]] %in% case, "case", "ctrl"); sex <- if (use_sex && "sex" %in% names(s)) ifelse(s$sex %in% c("male", "female"), s$sex, NA) else NULL
-  d <- design2(cond, sex, if (age) s$age_years else NULL); x <- M[, s$sample, drop = FALSE]
-  if (kind == "array") arrayfit(dataset, tag, x, cond, d$X, d$contrast, d$strata, sex_reg = if (is.null(sex)) NA else sex) else rnaseq(dataset, tag, x, cond, d$X, d$contrast, d$strata, sex_reg = if (is.null(sex)) NA else sex)
+  if (age && any(is.na(s$age_years))) { MAP <<- rbind(MAP, data.frame(dataset = tag, item = "年齢が欠けている試料があるので、年齢を共変量から外した（18 節の 2）。欠けている試料の数", value = as.character(sum(is.na(s$age_years))))); age <- FALSE }
+  d <- design2(cond, sex, if (age) s$age_years else NULL); x <- M[, s$sample, drop = FALSE]; sr <- if (is.null(sex)) NA else sex
+  if (kind == "array") arrayfit(dataset, tag, x, cond, d$X, d$contrast, d$strata, sex_reg = sr)
+  else if (isTRUE(all.equal(x, round(x), check.attributes = FALSE))) rnaseq(dataset, tag, x, cond, d$X, d$contrast, d$strata, sex_reg = sr)
+  else trendfit(dataset, tag, x, cond, d$X, d$contrast, d$strata, sex_reg = sr)
 }
 # 複数の処理群が対照を共有する対比（予測 6）。tags: 名前つきの対比ベクトル（処理群の順）。遺伝子の採否は全群を group にして 1 回
 multi_arm <- function(dataset, cnt, arm, ctrl_name, tags, numreads = cnt) {
@@ -97,12 +106,13 @@ if (MODE == "dry") {
   # ヒトのアレイ GPL96 の代役: GSE9676（1 回目のスキャンの 30 本）。高齢 対 若年、性別を共変量。内部対比の代役は 女 対 男 で年齢を共変量
   s <- par("meta/parsed/GSE9676.samples.tsv"); s <- s[s$gpl == "GPL96" & grepl("before antibody enrichment scan 1", s$title), ]; s$sex <- ifelse(grepl("^Female", s$title), "female", "male"); s$age_years <- as.numeric(sub("^\\S+ ([0-9.]+) yr.*", "\\1", s$title)); s$group <- ifelse(s$age_years >= 50, "old", "young"); s$sexgroup <- s$sex
   M <- human_array("STANDIN_GPL96", "sim/variance_sources/GSE9676-GPL96_series_matrix.txt.gz", "GPL96"); s <- s[s$sample %in% colnames(M), ]
-  two_group("STANDIN_GPL96", "standin_hm_B", M, "array", s, "old", "young"); two_group("STANDIN_GPL96", "standin_dmd_B", M, "array", s[seq(1, nrow(s), 2), ], "old", "young"); two_group("STANDIN_GPL96", "standin_ic", M, "array", s, "female", "male", use_sex = FALSE, age = TRUE, group_col = "sexgroup")
+  two_group("STANDIN_GPL96", "standin_hm_B", M, "array", s, "old", "young"); two_group("STANDIN_GPL96", "standin_dmd_B", M, "array", s[seq(1, nrow(s), 2), ], "old", "young"); two_group("STANDIN_GPL96", "standin_ic", M, "array", s, "female", "male", use_sex = FALSE, age = TRUE, group_col = "sexgroup"); two_group("STANDIN_GPL96", "standin_ic_sub", M, "array", s[-(1:3), ], "female", "male", use_sex = FALSE, age = TRUE, group_col = "sexgroup")   # 感度分析 21 の代役
+  s2 <- s; s2$age_years[2] <- NA; two_group("STANDIN_GPL96", "standin_ic_ageNA", M, "array", s2, "female", "male", use_sex = FALSE, age = TRUE, group_col = "sexgroup")   # 年齢が欠けたときの規則の確認
   # GPL13607（Agilent）は代役のデータがない。注釈の対応だけ確かめる
   ps <- probe_symbols("GPL13607"); m <- human_to_mouse(unname(ps), "symbol"); MAP <- rbind(MAP, data.frame(dataset = "GPL13607（注釈だけ）", item = c("対照でないプローブ", "現行の記号に直せたプローブ", "1 対 1 のオルソログがある遺伝子", "解析に使う集合のうち載っている遺伝子"), value = as.character(c(length(ps), sum(!is.na(fix_symbol(unname(ps)))), length(unique(na.omit(m))), sum(unique(na.omit(m)) %in% UT$ens[UT$universe == "True"])))))
   # ヒトの RNA-seq のカウント表の代役: マウスの CRA022003 のカウントの行名をヒトの Ensembl ID に付け替えたもの（対応の処理を通す）
   D <- read.delim("analysis/design.tsv", stringsAsFactors = FALSE); x <- D[D$dataset == "CRA022003", ]; cnt <- gl("CRA022003", "numreads")[, x$column]; M2H <- setNames(names(H2M), H2M); k <- rownames(cnt) %in% names(M2H); hc <- cnt[k, ]; rownames(hc) <- M2H[rownames(cnt)[k]]
-  hm <- human_counts("STANDIN_human_counts", hc, "ensembl"); two_group("STANDIN_human_counts", "standin_hm_C", hm, "counts", data.frame(sample = x$column, group = x$condition, stringsAsFactors = FALSE), "case", "ctrl")
+  hm <- human_counts("STANDIN_human_counts", hc, "ensembl"); two_group("STANDIN_human_counts", "standin_hm_C", hm, "counts", data.frame(sample = x$column, group = x$condition, stringsAsFactors = FALSE), "case", "ctrl"); two_group("STANDIN_human_counts", "standin_nonint", hm * 0.7, "counts", data.frame(sample = x$column, group = x$condition, stringsAsFactors = FALSE), "case", "ctrl")   # 整数でないカウント表の規則の確認
   # 運動の代役: PRJEB73353（6 対 6）。筋管の代役: GSE198229 の 3 系統（ANT1 欠損を除く）対 共有の対照
   x <- D[D$dataset == "PRJEB73353", ]; cnt <- gl("PRJEB73353", "numreads")[, x$column]; mouse_sex("STANDIN_exercise", "PRJEB73353", x$column); two_group("STANDIN_exercise", "standin_exercise", cnt, "counts", data.frame(sample = x$column, group = x$condition, stringsAsFactors = FALSE), "case", "ctrl")
   m <- read.delim("pipeline/manifests/GSE198229_trimmed.tsv", stringsAsFactors = FALSE, check.names = FALSE); m <- m[m$strain != "ANT1-/-", ]; cnt <- gl("GSE198229_trimmed", "length_scaled")[, m$run]; arms <- setdiff(unique(m$strain), "B6 control")

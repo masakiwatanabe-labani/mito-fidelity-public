@@ -13,6 +13,7 @@ STANDIN_GPL96	現行の記号に直せたプローブ	20163
 STANDIN_GPL96	ヒトの遺伝子	12611
 STANDIN_GPL96	1 対 1 のオルソログがある遺伝子	11038
 STANDIN_GPL96	解析に使う集合のうち測られている遺伝子	7319
+standin_ic_ageNA	年齢が欠けている試料があるので、年齢を共変量から外した（18 節の 2）。欠けている試料の数	1
 GPL13607（注釈だけ）	対照でないプローブ	58717
 GPL13607（注釈だけ）	現行の記号に直せたプローブ	41942
 GPL13607（注釈だけ）	1 対 1 のオルソログがある遺伝子	15931
@@ -20,3 +21,6 @@ GPL13607（注釈だけ）	解析に使う集合のうち載っている遺伝�
 STANDIN_human_counts	カウント表の行	16335
 STANDIN_human_counts	1 対 1 のオルソログがある遺伝子	16335
 STANDIN_human_counts	解析に使う集合のうち表にある遺伝子	9487
+standin_hm_C	カウント表が整数でないので、log2(値 + 1) と limma の trend で処理した（18 節の 4）	TRUE
+standin_nonint	カウント表が整数でないので、log2(値 + 1) と limma の trend で処理した（18 節の 4）	TRUE
+standin_exercise	カウント表が整数でないので、log2(値 + 1) と limma の trend で処理した（18 節の 4）	TRUE

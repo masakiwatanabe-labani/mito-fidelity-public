@@ -3,6 +3,7 @@ P2: [GSE43698_mito, GSE129811_0m, GSE18715]
 P2_drop_for_sensitivity: GSE18715
 P2_extra: [GSE1462, GSE42986_muscle]
 P3: GSE43698_internal
+P3_noCMD: GSE43698_internal_noCMD   # 感度分析 21
 P5: [GSE6011_DMD, GSE38417_DMD, GSE109178_DMD]
 P6: GSE132234_3inhibitors
 P6_arms: [GSE132234_piericidin, GSE132234_antimycin, GSE132234_oligomycin]

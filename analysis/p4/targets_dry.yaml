@@ -3,6 +3,7 @@ P2: [standin_hm_A, standin_hm_B, standin_hm_C]
 P2_drop_for_sensitivity: standin_hm_C        # 本番では GSE18715
 P2_extra: [standin_dmd_A]                    # 本番では GSE1462、GSE42986（感度分析 6。併記のみ）
 P3: standin_ic
+P3_noCMD: standin_ic_sub
 P5: [standin_dmd_A, standin_dmd_B, standin_hm_C]
 P6: standin_myotube
 P6_arms: [standin_myotube_arm1, standin_myotube_arm2, standin_myotube_arm3]

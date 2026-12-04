@@ -6,10 +6,12 @@ sm <- function(gse, suffix = "") file.path(HD, sprintf("%s%s_series_matrix.txt.g
 # ---- ヒトのアレイ（GEO の処理済みの値）
 # GSE43698（Agilent 8x60K、GPL13607）: 予測 2 = ミト 8（TK2 4 ＋ mtDNA 大欠失 4）対 対照 4。予測 3 = ミト 8 対 ジストロフィー（内部対比。年齢を共変量）。SUCLA2 1 例と遺伝子型不明 2 例は入れない
 s <- ledger("GSE43698"); M <- human_array("GSE43698", sm("GSE43698"), "GPL13607")   # 【形式】series matrix の ID が GPL13607 の ID（Feature Number）であること
-MITO8 <- c("TK2 deficiency (mtDNA depletion)", "mtDNA large deletion"); DYS <- P3_DYSTROPHY_GROUPS   # P3_DYSTROPHY_GROUPS は下の「PI の確認待ち」で決まる
+UCMD <- "Ullrich Congenital Muscular Dystrophy (non_primary)"; CMD <- "Congenital Muscular Dystrophy (non_primary)"; DMDg <- "Duchenne Muscular Dystrophy (non_primary)"
+MITO8 <- c("TK2 deficiency (mtDNA depletion)", "mtDNA large deletion"); DYS <- c(UCMD, CMD, DMDg)   # 18 節の 1: ジストロフィー側は 14 例（UCMD 8、CMD 3、DMD 3）。CMD を外した 11 例は感度分析 21
 two_group("GSE43698", "GSE43698_mito", M, "array", s, MITO8, "control")
 s$ic <- ifelse(s$group %in% MITO8, "mito", ifelse(s$group %in% DYS, "dys", NA)); two_group("GSE43698", "GSE43698_internal", M, "array", s[!is.na(s$ic), ], "mito", "dys", age = TRUE, group_col = "ic")
-two_group("GSE43698", "GSE43698_dystrophy", M, "array", s, c("Ullrich Congenital Muscular Dystrophy (non_primary)", "Congenital Muscular Dystrophy (non_primary)", "Duchenne Muscular Dystrophy (non_primary)"), "control")   # 記述（係数の一覧）
+two_group("GSE43698", "GSE43698_internal_noCMD", M, "array", s[!is.na(s$ic) & s$group != CMD, ], "mito", "dys", age = TRUE, group_col = "ic")   # 感度分析 21
+two_group("GSE43698", "GSE43698_dystrophy", M, "array", s, DYS, "control")   # 記述（係数の一覧）
 s <- ledger("GSE18715"); M <- human_array("GSE18715", sm("GSE18715"), "GPL570"); two_group("GSE18715", "GSE18715", M, "array", s, "POLG patient", "control")
 s <- ledger("GSE6011"); M <- human_array("GSE6011", sm("GSE6011"), "GPL96"); two_group("GSE6011", "GSE6011_DMD", M, "array", s, "DMD", "control")
 s <- ledger("GSE38417"); M <- human_array("GSE38417", sm("GSE38417"), "GPL570"); two_group("GSE38417", "GSE38417_DMD", M, "array", s, "DMD", "control")

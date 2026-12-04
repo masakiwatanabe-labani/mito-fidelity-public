@@ -11,9 +11,12 @@
   "standin_hm_B",
   "standin_hm_C",
   "standin_ic",
+  "standin_ic_ageNA",
+  "standin_ic_sub",
   "standin_myotube",
   "standin_myotube_arm1",
   "standin_myotube_arm2",
-  "standin_myotube_arm3"
+  "standin_myotube_arm3",
+  "standin_nonint"
  ]
 }
