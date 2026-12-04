@@ -1,0 +1,10 @@
+# contrast: 0,1
+sample	strata	(Intercept)	condcase
+SRR12454338	ctrl	1	0
+SRR12454340	case	1	1
+SRR12454342	ctrl	1	0
+SRR12454344	case	1	1
+SRR12454346	ctrl	1	0
+SRR12454348	case	1	1
+SRR12454350	ctrl	1	0
+SRR12454352	case	1	1

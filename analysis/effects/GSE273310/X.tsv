@@ -1,0 +1,14 @@
+# contrast: 0,1,0
+sample	strata	(Intercept)	condcase	sexmale
+G_Control_Rep1	ctrl female	1	0	0
+G_Control_Rep2	ctrl female	1	0	0
+G_Control_Rep3	ctrl female	1	0	0
+G_Control_Rep4	ctrl female	1	0	0
+G_Control_Rep5	ctrl male	1	0	1
+G_Control_Rep6	ctrl male	1	0	1
+G_MutMTstress_Rep1	case female	1	1	0
+G_MutMTstress_Rep2	case female	1	1	0
+G_MutMTstress_Rep3	case female	1	1	0
+G_MutMTstress_Rep4	case male	1	1	1
+G_MutMTstress_Rep5	case male	1	1	1
+G_MutMTstress_Rep6	case male	1	1	1

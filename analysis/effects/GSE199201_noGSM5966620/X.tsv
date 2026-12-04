@@ -1,0 +1,9 @@
+# contrast: 0,1,0
+sample	strata	(Intercept)	condcase	sexmale
+SRR18441275	case male	1	1	1
+SRR18441274	case female	1	1	0
+SRR18441273	case female	1	1	0
+SRR18441271	ctrl male	1	0	1
+SRR18441270	ctrl female	1	0	0
+SRR18441269	ctrl male	1	0	1
+SRR18441268	ctrl female	1	0	0

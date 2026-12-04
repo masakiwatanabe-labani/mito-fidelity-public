@@ -1,0 +1,26 @@
+# contrast: 0,0,0,0,1
+sample	strata	(Intercept)	mut	ko	sexm	mut_x_ko
+G_Control_Rep1	0 0 0	1	0	0	0	0
+G_Control_Rep2	0 0 0	1	0	0	0	0
+G_Control_Rep3	0 0 0	1	0	0	0	0
+G_Control_Rep4	0 0 0	1	0	0	0	0
+G_Control_Rep5	0 0 1	1	0	0	1	0
+G_Control_Rep6	0 0 1	1	0	0	1	0
+G_Dele1neg_MutMTstress_Rep1	1 1 0	1	1	1	0	1
+G_Dele1neg_MutMTstress_Rep2	1 1 0	1	1	1	0	1
+G_Dele1neg_MutMTstress_Rep3	1 1 0	1	1	1	0	1
+G_Dele1neg_MutMTstress_Rep4	1 1 1	1	1	1	1	1
+G_Dele1neg_MutMTstress_Rep5	1 1 1	1	1	1	1	1
+G_Dele1neg_MutMTstress_Rep6	1 1 1	1	1	1	1	1
+G_Dele1neg_Rep1	0 1 0	1	0	1	0	0
+G_Dele1neg_Rep2	0 1 0	1	0	1	0	0
+G_Dele1neg_Rep3	0 1 0	1	0	1	0	0
+G_Dele1neg_Rep4	0 1 1	1	0	1	1	0
+G_Dele1neg_Rep5	0 1 1	1	0	1	1	0
+G_Dele1neg_Rep6	0 1 1	1	0	1	1	0
+G_MutMTstress_Rep1	1 0 0	1	1	0	0	0
+G_MutMTstress_Rep2	1 0 0	1	1	0	0	0
+G_MutMTstress_Rep3	1 0 0	1	1	0	0	0
+G_MutMTstress_Rep4	1 0 1	1	1	0	1	0
+G_MutMTstress_Rep5	1 0 1	1	1	0	1	0
+G_MutMTstress_Rep6	1 0 1	1	1	0	1	0

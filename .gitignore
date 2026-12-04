@@ -34,3 +34,7 @@ meta/gene_sets/modules/Mouse.MitoCarta3.0.xls
 meta/gene_sets/modules/ReactomePathways.gmt
 env/Rlib/
 meta/gene_sets/modules/MRK_List2.rpt
+pipeline/arrays/
+analysis/effects/*/boot.npy
+analysis/effects/*/E.tsv.gz
+analysis/effects/*/W.tsv.gz

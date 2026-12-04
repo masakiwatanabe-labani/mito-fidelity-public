@@ -1,0 +1,41 @@
+sample	group	d1_wt	d1_del	zygosity_from_reads
+G_Control_Rep1	Chchd10+/+; Dele1+	64	0	wt
+G_Control_Rep2	Chchd10+/+; Dele1+	28	0	wt
+G_Control_Rep3	Chchd10+/+; Dele1+	39	27	het
+G_Control_Rep4	Chchd10+/+; Dele1+	71	43	het
+G_Control_Rep5	Chchd10+/+; Dele1+	61	41	het
+G_Control_Rep6	Chchd10+/+; Dele1+	56	15	het
+G_Dele1neg_MutMTstress_Rep1	Chchd10 G58R/+; Dele1-/-	2	30	het
+G_Dele1neg_MutMTstress_Rep2	Chchd10 G58R/+; Dele1-/-	0	37	het
+G_Dele1neg_MutMTstress_Rep3	Chchd10 G58R/+; Dele1-/-	0	43	het
+G_Dele1neg_MutMTstress_Rep4	Chchd10 G58R/+; Dele1-/-	0	29	het
+G_Dele1neg_MutMTstress_Rep5	Chchd10 G58R/+; Dele1-/-	0	42	het
+G_Dele1neg_MutMTstress_Rep6	Chchd10 G58R/+; Dele1-/-	0	34	het
+G_Dele1neg_Rep1	Chchd10+/+; Dele1-/-	0	38	het
+G_Dele1neg_Rep2	Chchd10+/+; Dele1-/-	0	39	het
+G_Dele1neg_Rep3	Chchd10+/+; Dele1-/-	0	16	het
+G_Dele1neg_Rep4	Chchd10+/+; Dele1-/-	0	38	het
+G_Dele1neg_Rep5	Chchd10+/+; Dele1-/-	0	30	het
+G_Dele1neg_Rep6	Chchd10+/+; Dele1-/-	0	42	het
+G_MutMTstress_Rep1	Chchd10 G58R/+; Dele1+	80	0	wt
+G_MutMTstress_Rep2	Chchd10 G58R/+; Dele1+	23	9	het
+G_MutMTstress_Rep3	Chchd10 G58R/+; Dele1+	85	0	wt
+G_MutMTstress_Rep4	Chchd10 G58R/+; Dele1+	59	36	het
+G_MutMTstress_Rep5	Chchd10 G58R/+; Dele1+	19	10	het
+G_MutMTstress_Rep6	Chchd10 G58R/+; Dele1+	10	15	het
+TA_Control_Rep1	Chchd10+/+; Dele1+	10	1	wt
+TA_Control_Rep2	Chchd10+/+; Dele1+	48	0	wt
+TA_Control_Rep3	Chchd10+/+; Dele1+	46	0	wt
+TA_Control_Rep4	Chchd10+/+; Dele1+	70	1	wt
+TA_Dele1neg_MutMTstress_Rep1	Chchd10 G58R/+; Dele1-/-	0	128	het
+TA_Dele1neg_MutMTstress_Rep2	Chchd10 G58R/+; Dele1-/-	0	105	het
+TA_Dele1neg_MutMTstress_Rep3	Chchd10 G58R/+; Dele1-/-	1	84	het
+TA_Dele1neg_MutMTstress_Rep4	Chchd10 G58R/+; Dele1-/-	1	29	het
+TA_Dele1neg_Rep1	Chchd10+/+; Dele1-/-	0	43	het
+TA_Dele1neg_Rep2	Chchd10+/+; Dele1-/-	0	9	het
+TA_Dele1neg_Rep3	Chchd10+/+; Dele1-/-	0	31	het
+TA_Dele1neg_Rep4	Chchd10+/+; Dele1-/-	0	30	het
+TA_MutMTstress_Rep1	Chchd10 G58R/+; Dele1+	5	1	wt
+TA_MutMTstress_Rep2	Chchd10 G58R/+; Dele1+	13	5	het
+TA_MutMTstress_Rep3	Chchd10 G58R/+; Dele1+	33	28	het
+TA_MutMTstress_Rep4	Chchd10 G58R/+; Dele1+	83	56	het

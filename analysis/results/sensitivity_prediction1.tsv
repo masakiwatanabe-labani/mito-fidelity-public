@@ -1,0 +1,21 @@
+analysis	n_genes	n_groups	n_lower_gt_0	cor_c_tilde_with_main	Chchd10	Chchd10_lo	Chchd10_hi	Cox10	Cox10_lo	Cox10_hi	Twinkle	Twinkle_lo	Twinkle_hi	Polg	Polg_lo	Polg_hi	mtDNA_GSE198229	mtDNA_GSE198229_lo	mtDNA_GSE198229_hi
+0 主の解析	10237	4	0	1.0000	1.1704	-inf	inf	0.6822	-inf	inf	0.3916	-inf	inf	-0.0836	-inf	inf			
+1 Chchd10 のグループを外す	10240	3	0	0.9416					-inf	inf	0.1635	-inf	inf	-0.1397	-inf	inf			
+2 RNA-seq だけ（アレイ 2 件を外す）	10669	4	0	0.9845	1.0612	-inf	inf	1.1895	-inf	inf	0.4577	-inf	inf	0.4386	-inf	inf			
+3 グループ内を精度で重みづけた平均	10237	4	0	0.9951	0.9991	-inf	inf	0.7582	-inf	inf	0.3169	-inf	inf	-0.0828	-inf	inf			
+4 GSE198229 を 5 つめのグループに	10231	5	0	0.9741	2.0361	-inf	inf	1.1108	-inf	inf	0.3763	-inf	inf	-0.0236	-inf	inf	1.4971	-inf	inf
+4 同、ANT1 欠損を除く	10231	5	0	0.9845	2.0490	-inf	inf	0.9483	-inf	inf	0.4309	-inf	inf	-0.0486	-inf	inf	0.6977	-inf	inf
+5 Dele1 の接合型を共変量に	10237	4	0	0.9998	1.2985	-inf	inf	0.6936	-inf	inf	0.3883	-inf	inf	-0.0743	-inf	inf			
+7 G_Control_Rep2 を除く	10238	4	0	0.9996	1.1593	-inf	inf	0.6699	-inf	inf	0.3890	-inf	inf	-0.0747	-inf	inf			
+7 GSM5966620 を除く	10239	4	0	0.9996	1.1786	-inf	inf	0.7152	-inf	inf	0.4197	-inf	inf	-0.0784	-inf	inf			
+8 性染色体の遺伝子を除く	9922	4	0	1.0000	1.1782	-inf	inf	0.6951	-inf	inf	0.4059	-inf	inf	-0.0840	-inf	inf			
+9 n̂ を mdx だけで	10336	4	4	0.3961	1.1802	0.6912	1.3900	1.8720	1.5423	2.3247	0.3073	0.1966	0.3778	0.2265	0.1228	0.3221			
+9 n̂ を除神経だけで	10408	4	4	0.6558	1.2446	0.6465	1.4711	1.5767	1.2733	2.0626	0.3097	0.1714	0.4032	0.2322	0.1208	0.3295			
+9 n̂ を C26 だけで	10284	4	4	0.5307	1.1488	0.6249	1.3794	1.9030	1.5240	2.4253	0.3271	0.2000	0.4149	0.1838	0.0931	0.2763			
+10 GSE273310 を Dataset EV7 のカウントで	10154	4	0	0.9944	1.0565	-inf	inf	0.6771	-inf	inf	0.2998	-inf	inf	-0.0677	-inf	inf			
+13 GSE21189 を Polg から外す	10237	4	0	0.9907	1.0966	-inf	inf	0.8068	-inf	inf	0.2843	-inf	inf	0.4461	-inf	inf			
+14a GSE224780 の 100 万未満の対照 4 本を除く	10985	4	0	0.9871	0.7845	-inf	inf	-0.0474	-inf	inf	0.6549	-inf	inf	-0.4200	-inf	inf			
+14b Cox10 のグループを外す	11649	3	0	0.9028		-inf	inf				0.0107	-inf	inf	0.0969	-inf	inf			
+14c GSE224780 を共通の深度に間引く	1122	4	0	0.9745	1.8419	-inf	inf	0.3832	-inf	inf	0.7349	-inf	inf	-0.2779	-inf	inf			
+16 GSE224780 の遺伝子を旧基準で絞る	7434	4	0	0.9990	1.3015	-inf	inf	0.7529	-inf	inf	0.4353	-inf	inf	-0.1219	-inf	inf			
+17 PRJEB73353 を Twinkle に入れる	7870	4	0	0.9929	1.2597	-inf	inf	0.9277	-inf	inf	0.6235	-inf	inf	-0.0736	-inf	inf			
