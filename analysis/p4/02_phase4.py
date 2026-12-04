@@ -150,7 +150,8 @@ def main():
          ('10 GSE273310 を Dataset EV7 のカウントで', dict(groups=sub('GSE273310', 'GSE273310_EV7counts'))), ('11 借り先のない分散を 0.5 倍・2 倍', None), ('12 ミトコンドリアストレス共通応答を Reactome R-HSA-380994 に', None),
          ('13 GSE21189 を Polg から外す', dict(groups=drop('GSE21189'))), ('14a GSE224780 の 100 万未満の対照 4 本を除く', dict(groups=sub('GSE224780', 'GSE224780_drop_lt1M'))), ('14b Cox10 のグループを外す', dict(groups=wo('Cox10'))), ('14c GSE224780 を共通の深度に間引く', dict(groups=sub('GSE224780', 'GSE224780_thinned'))),
          ('15 GSE132234 を著者のカウント表で／GSE221210 の急性運動の実験の対照どうし', 'alt'), ('16 GSE224780 の遺伝子を旧基準で絞る', dict(restrict=OLD)), ('17 PRJEB73353 を Twinkle に入れる', dict(groups=dict(GROUPS, Twinkle=['GSE199201', 'GSE18119', 'PRJEB73353']))),
-         ('18 n̂ を mdx（組み直し）と除神経の 2 モデルで', dict(nonp=[MDX, 'GSE217928'])), ('19 GSE156267 を外す（n̂ は除神経と C26）', dict(nonp=['GSE217928', 'GSE330085'])), ('20 1 成分の設計で予測 2、3、6、7', None), ('21 内部対比のジストロフィー側から CMD 3 例を外す（11 例）', 'p3alt')]
+         ('18 n̂ を mdx（組み直し）と除神経の 2 モデルで', dict(nonp=[MDX, 'GSE217928'])), ('19 GSE156267 を外す（n̂ は除神経と C26）', dict(nonp=['GSE217928', 'GSE330085'])), ('20 1 成分の設計で予測 2、3、6、7', None), ('21 内部対比のジストロフィー側から CMD 3 例を外す（11 例）', 'p3alt'),
+         ('22 GSE43698 で登録の性別を共変量に', 'S22'), ('23 GSE43698 から性別の食い違う 5 本を除く', 'S23'), ('24 GSE43698 から GSM1068575 だけを除く', 'S24')]
     allr = [R.assign(n_genes_model=len(U))]; notes = {'6 GSE18715 を除く／GSE1462・GSE42986 を加える': '主解析の表の「2（GSE18715 を除く。併記）」「2 に GSE1462・GSE42986 を加えた統合」の行', '11 借り先のない分散を 0.5 倍・2 倍': 'シミュレーションの設定についての項目で、実データには借りた分散がない（該当なし）', '12 ミトコンドリアストレス共通応答を Reactome R-HSA-380994 に': '副次解析 (c) の表の Reactome の行', '20 1 成分の設計で予測 2、3、6、7': '主解析の表の「1 成分（感度分析 20）」の行'}
     for name, spec in S:
         if spec is None: say(f'{name}: {notes[name]}'); continue
@@ -164,6 +165,10 @@ def main():
         if spec == 'p3alt':
             if not (T.get('P3_noCMD') and has(T['P3_noCMD'])): say(f'{name}: 入力がない'); continue
             r, _ = predictions(M, name, dict(T, P3=T['P3_noCMD'])); allr.append(r[r.prediction == '3'].assign(n_genes_model=len(U))); continue
+        if isinstance(spec, str):
+            o = T.get(spec)
+            if not o or not has(*(o.get('P2', []) + [o['P3']])): say(f'{name}: 入力がない'); continue
+            r, _ = predictions(M, name, dict(T, **o)); keep = (['2', '2（GSE18715 を除く。併記）'] if 'P2' in o else []) + ['3']; allr.append(r[r.prediction.isin(keep)].assign(n_genes_model=len(U))); continue
         m = model(**spec); r, _ = predictions(m, name); allr.append(r.assign(n_genes_model=len(m.U)))
     A = pd.concat(allr, ignore_index=True); A.to_csv(f'{OUT}/sensitivity_predictions.tsv', sep='\t', index=False, float_format='%.4f')
     key = A[A.prediction.isin(['2', '3', '5', '6', '7']) & (A.design == '2 成分（主）')].copy(); key['cell'] = [f'{e:.2f} [{l:.2f}, {u:.2f}] {v.split("（")[0]}' if np.isfinite(e) else '計算できない' for e, l, u, v in zip(key.estimate, key.lower, key.upper, key.verdict)]

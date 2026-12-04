@@ -7,10 +7,16 @@ sm <- function(gse, suffix = "") file.path(HD, sprintf("%s%s_series_matrix.txt.g
 # GSE43698（Agilent 8x60K、GPL13607）: 予測 2 = ミト 8（TK2 4 ＋ mtDNA 大欠失 4）対 対照 4。予測 3 = ミト 8 対 ジストロフィー（内部対比。年齢を共変量）。SUCLA2 1 例と遺伝子型不明 2 例は入れない
 s <- ledger("GSE43698"); M <- human_array("GSE43698", sm("GSE43698"), "GPL13607")   # 【形式】series matrix の ID が GPL13607 の ID（Feature Number）であること
 UCMD <- "Ullrich Congenital Muscular Dystrophy (non_primary)"; CMD <- "Congenital Muscular Dystrophy (non_primary)"; DMDg <- "Duchenne Muscular Dystrophy (non_primary)"
+# 性別（18.1 節）: 主解析は発現からの判定。点数 = XIST − Y 染色体の 5 遺伝子の平均、> 0.94 を女
+sx <- SEX[SEX$dataset == "GSE43698", ]; sv <- function(g) { d <- sx[sx$gene == g, ]; setNames(d$value, d$sample)[s$gsm] }; s$sex_score <- sv("XIST") - rowMeans(sapply(c("RPS4Y1", "DDX3Y", "KDM5D", "UTY", "EIF1AY"), sv)); s$sex_registered <- s$sex; s$sex_expr <- ifelse(s$sex_score > 0.94, "female", "male")
+write.table(s[, c("gsm", "group", "age", "sex_registered", "sex_expr", "sex_score")], file.path(OUT, "qc/GSE43698_sex_call.tsv"), sep = "\t", quote = FALSE, row.names = FALSE); DISC <- s$gsm[s$sex_registered != s$sex_expr]; stopifnot(length(DISC) == 5); s$sex <- s$sex_expr
 MITO8 <- c("TK2 deficiency (mtDNA depletion)", "mtDNA large deletion"); DYS <- c(UCMD, CMD, DMDg)   # 18 節の 1: ジストロフィー側は 14 例（UCMD 8、CMD 3、DMD 3）。CMD を外した 11 例は感度分析 21
 two_group("GSE43698", "GSE43698_mito", M, "array", s, MITO8, "control")
 s$ic <- ifelse(s$group %in% MITO8, "mito", ifelse(s$group %in% DYS, "dys", NA)); two_group("GSE43698", "GSE43698_internal", M, "array", s[!is.na(s$ic), ], "mito", "dys", age = TRUE, group_col = "ic")
 two_group("GSE43698", "GSE43698_internal_noCMD", M, "array", s[!is.na(s$ic) & s$group != CMD, ], "mito", "dys", age = TRUE, group_col = "ic")   # 感度分析 21
+sr <- s; sr$sex <- sr$sex_registered; two_group("GSE43698", "GSE43698_mito_regsex", M, "array", sr, MITO8, "control"); two_group("GSE43698", "GSE43698_internal_regsex", M, "array", sr[!is.na(sr$ic), ], "mito", "dys", age = TRUE, group_col = "ic")   # 感度分析 22
+sd5 <- s[!s$gsm %in% DISC, ]; two_group("GSE43698", "GSE43698_mito_drop5", M, "array", sd5, MITO8, "control"); two_group("GSE43698", "GSE43698_internal_drop5", M, "array", sd5[!is.na(sd5$ic), ], "mito", "dys", age = TRUE, group_col = "ic")   # 感度分析 23
+two_group("GSE43698", "GSE43698_internal_dropDMD1", M, "array", s[!is.na(s$ic) & s$gsm != "GSM1068575", ], "mito", "dys", age = TRUE, group_col = "ic")   # 感度分析 24
 two_group("GSE43698", "GSE43698_dystrophy", M, "array", s, DYS, "control")   # 記述（係数の一覧）
 s <- ledger("GSE18715"); M <- human_array("GSE18715", sm("GSE18715"), "GPL570"); two_group("GSE18715", "GSE18715", M, "array", s, "POLG patient", "control")
 s <- ledger("GSE6011"); M <- human_array("GSE6011", sm("GSE6011"), "GPL96"); two_group("GSE6011", "GSE6011_DMD", M, "array", s, "DMD", "control")
