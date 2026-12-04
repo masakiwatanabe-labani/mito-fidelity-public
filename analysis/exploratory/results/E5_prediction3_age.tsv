@@ -1,0 +1,5 @@
+analysis	est	lower	upper	reading	pi_n	one_component	one_lo	one_hi
+main (registered): GEO age + sex from expression	0.3453	0.1194	0.5808	支持				
+post hoc: age at biopsy from Kalko 2014 Table 1 for the 8 mito patients (others: GEO age) + sex	0.3332	0.1005	0.5839	支持	-0.1026	0.2385	0.1116	0.3532
+post hoc: no age covariate (sex only)	0.3602	0.1132	0.6010	支持	-0.1532	0.2192	0.1121	0.3368
+post hoc: no covariates	0.3609	0.1241	0.6208	支持	-0.1507	0.2225	0.1112	0.3541

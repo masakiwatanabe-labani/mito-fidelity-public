@@ -1,0 +1,4 @@
+subset	n	pearson_pc_pn	spearman_pc_pn	pearson_pc_one	slope_pc_on_pn
+all independent contrasts	26	-0.744	-0.749	0.312	-0.643
+human contrasts only	15	-0.925	-0.911	0.634	-0.973
+held-out targets only (human, myotubes pooled, exercise)	17	-0.943	-0.936	0.750	-1.074

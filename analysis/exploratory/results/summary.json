@@ -1,0 +1,18 @@
+{
+ "n_genes": 10230,
+ "components": {
+  "rel_c": 0.7475013369629466,
+  "rel_n": 0.5660826884076735,
+  "corr_c_n": 0.4526813780447154
+ },
+ "sets": {
+  "ISRmt (Quiros 2017, 59)": 36,
+  "DELE1-dependent (Lin 2024, union)": 100,
+  "OXPHOS (MitoCarta3.0)": 146,
+  "Mitochondrial translation (MitoCarta3.0)": 147,
+  "Amino-acid metabolism (Reactome R-HSA-71291)": 226,
+  "One-carbon metabolism (MitoCarta3.0)": 18,
+  "Rest (in none of the six sets)": 9599,
+  "All genes": 10230
+ }
+}

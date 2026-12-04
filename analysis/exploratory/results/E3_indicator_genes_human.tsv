@@ -1,0 +1,166 @@
+dataset	gene	status	log2FC	lower	upper
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	FGF21	tested	2.012	0.180	3.843
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	GDF15	tested	4.856	1.623	8.088
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	ATF4	tested	-0.455	-0.744	-0.166
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	ATF5	tested	1.808	0.560	3.057
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	DDIT3	tested	0.503	-0.748	1.753
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	ASNS	tested	1.568	-0.572	3.708
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	PSAT1	tested	1.249	0.070	2.427
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	PHGDH	tested	1.039	0.313	1.764
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	MTHFD2	tested	-0.061	-0.959	0.838
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	SHMT2	tested	1.049	-0.062	2.161
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	TRIB3	tested	3.805	1.375	6.234
+Human mito: GSE129811 (0 months)	FGF21	tested	6.874	5.609	8.139
+Human mito: GSE129811 (0 months)	GDF15	tested	5.675	4.243	7.108
+Human mito: GSE129811 (0 months)	ATF4	tested	-0.125	-0.483	0.232
+Human mito: GSE129811 (0 months)	ATF5	tested	2.138	1.362	2.913
+Human mito: GSE129811 (0 months)	DDIT3	tested	0.632	0.169	1.096
+Human mito: GSE129811 (0 months)	ASNS	not measured or filtered out			
+Human mito: GSE129811 (0 months)	PSAT1	not measured or filtered out			
+Human mito: GSE129811 (0 months)	PHGDH	tested	1.670	0.862	2.478
+Human mito: GSE129811 (0 months)	MTHFD2	tested	0.657	-0.030	1.343
+Human mito: GSE129811 (0 months)	SHMT2	tested	0.623	0.270	0.975
+Human mito: GSE129811 (0 months)	TRIB3	tested	3.876	2.692	5.059
+Human mito: GSE18715 (POLG)	FGF21	tested	0.484	-0.890	1.858
+Human mito: GSE18715 (POLG)	GDF15	tested	1.545	0.078	3.012
+Human mito: GSE18715 (POLG)	ATF4	tested	0.247	-0.369	0.864
+Human mito: GSE18715 (POLG)	ATF5	tested	0.552	-0.170	1.275
+Human mito: GSE18715 (POLG)	DDIT3	tested	0.117	-0.324	0.559
+Human mito: GSE18715 (POLG)	ASNS	tested	1.686	0.494	2.878
+Human mito: GSE18715 (POLG)	PSAT1	tested	1.247	-0.264	2.758
+Human mito: GSE18715 (POLG)	PHGDH	tested	0.363	-0.209	0.935
+Human mito: GSE18715 (POLG)	MTHFD2	tested	0.254	-0.363	0.872
+Human mito: GSE18715 (POLG)	SHMT2	tested	-0.134	-0.604	0.336
+Human mito: GSE18715 (POLG)	TRIB3	tested	1.075	0.183	1.968
+Human mito (extra): GSE1462	FGF21	tested	0.602	-0.172	1.377
+Human mito (extra): GSE1462	GDF15	tested	2.040	0.541	3.538
+Human mito (extra): GSE1462	ATF4	tested	-0.348	-1.151	0.456
+Human mito (extra): GSE1462	ATF5	tested	1.177	-0.030	2.385
+Human mito (extra): GSE1462	DDIT3	tested	-0.039	-0.666	0.588
+Human mito (extra): GSE1462	ASNS	tested	1.347	-0.509	3.203
+Human mito (extra): GSE1462	PSAT1	tested	0.043	-0.913	0.999
+Human mito (extra): GSE1462	PHGDH	tested	0.310	-0.446	1.066
+Human mito (extra): GSE1462	MTHFD2	tested	0.454	-0.637	1.544
+Human mito (extra): GSE1462	SHMT2	tested	0.449	-0.467	1.365
+Human mito (extra): GSE1462	TRIB3	tested	1.835	0.330	3.340
+Human mito (extra): GSE42986 muscle	FGF21	tested	0.307	-0.373	0.987
+Human mito (extra): GSE42986 muscle	GDF15	tested	0.167	-0.314	0.648
+Human mito (extra): GSE42986 muscle	ATF4	tested	-0.026	-0.238	0.186
+Human mito (extra): GSE42986 muscle	ATF5	tested	-0.009	-0.454	0.435
+Human mito (extra): GSE42986 muscle	DDIT3	tested	-0.025	-0.334	0.285
+Human mito (extra): GSE42986 muscle	ASNS	tested	0.440	-0.198	1.078
+Human mito (extra): GSE42986 muscle	PSAT1	tested	0.126	-0.349	0.601
+Human mito (extra): GSE42986 muscle	PHGDH	tested	-0.099	-0.356	0.157
+Human mito (extra): GSE42986 muscle	MTHFD2	tested	0.683	-0.216	1.583
+Human mito (extra): GSE42986 muscle	SHMT2	tested	0.361	-0.110	0.831
+Human mito (extra): GSE42986 muscle	TRIB3	tested	0.148	-0.262	0.558
+Human internal contrast: GSE43698 mito vs dystrophy	FGF21	tested	2.211	1.301	3.120
+Human internal contrast: GSE43698 mito vs dystrophy	GDF15	tested	4.985	3.465	6.505
+Human internal contrast: GSE43698 mito vs dystrophy	ATF4	tested	-0.027	-0.283	0.229
+Human internal contrast: GSE43698 mito vs dystrophy	ATF5	tested	1.385	0.716	2.054
+Human internal contrast: GSE43698 mito vs dystrophy	DDIT3	tested	1.125	0.435	1.816
+Human internal contrast: GSE43698 mito vs dystrophy	ASNS	tested	2.596	1.639	3.552
+Human internal contrast: GSE43698 mito vs dystrophy	PSAT1	tested	0.995	0.446	1.543
+Human internal contrast: GSE43698 mito vs dystrophy	PHGDH	tested	0.074	-0.781	0.930
+Human internal contrast: GSE43698 mito vs dystrophy	MTHFD2	tested	0.658	0.292	1.024
+Human internal contrast: GSE43698 mito vs dystrophy	SHMT2	tested	1.192	0.649	1.734
+Human internal contrast: GSE43698 mito vs dystrophy	TRIB3	tested	3.870	2.682	5.057
+Human dystrophy: GSE43698 dystrophies vs control	FGF21	tested	-0.114	-0.405	0.177
+Human dystrophy: GSE43698 dystrophies vs control	GDF15	tested	0.210	-0.699	1.119
+Human dystrophy: GSE43698 dystrophies vs control	ATF4	tested	-0.431	-0.778	-0.085
+Human dystrophy: GSE43698 dystrophies vs control	ATF5	tested	0.559	-0.100	1.218
+Human dystrophy: GSE43698 dystrophies vs control	DDIT3	tested	-0.532	-0.974	-0.090
+Human dystrophy: GSE43698 dystrophies vs control	ASNS	tested	-0.806	-1.483	-0.129
+Human dystrophy: GSE43698 dystrophies vs control	PSAT1	tested	0.443	0.094	0.792
+Human dystrophy: GSE43698 dystrophies vs control	PHGDH	tested	1.268	0.101	2.434
+Human dystrophy: GSE43698 dystrophies vs control	MTHFD2	tested	-0.538	-1.237	0.161
+Human dystrophy: GSE43698 dystrophies vs control	SHMT2	tested	-0.031	-0.415	0.353
+Human dystrophy: GSE43698 dystrophies vs control	TRIB3	tested	0.202	-0.606	1.011
+Human dystrophy: GSE6011 DMD	FGF21	tested	-0.032	-0.226	0.162
+Human dystrophy: GSE6011 DMD	GDF15	tested	-0.065	-0.181	0.051
+Human dystrophy: GSE6011 DMD	ATF4	tested	-0.213	-0.477	0.050
+Human dystrophy: GSE6011 DMD	ATF5	tested	0.085	-0.082	0.252
+Human dystrophy: GSE6011 DMD	DDIT3	tested	-0.098	-0.267	0.072
+Human dystrophy: GSE6011 DMD	ASNS	tested	0.033	-0.094	0.161
+Human dystrophy: GSE6011 DMD	PSAT1	tested	0.001	-0.112	0.115
+Human dystrophy: GSE6011 DMD	PHGDH	tested	0.074	-0.142	0.290
+Human dystrophy: GSE6011 DMD	MTHFD2	tested	0.443	0.058	0.828
+Human dystrophy: GSE6011 DMD	SHMT2	tested	0.084	-0.053	0.222
+Human dystrophy: GSE6011 DMD	TRIB3	tested	-0.078	-0.234	0.077
+Human dystrophy: GSE38417 DMD	FGF21	tested	-0.083	-0.142	-0.024
+Human dystrophy: GSE38417 DMD	GDF15	tested	0.028	-0.043	0.099
+Human dystrophy: GSE38417 DMD	ATF4	tested	-0.779	-0.940	-0.618
+Human dystrophy: GSE38417 DMD	ATF5	tested	0.877	0.180	1.575
+Human dystrophy: GSE38417 DMD	DDIT3	tested	-0.336	-0.599	-0.073
+Human dystrophy: GSE38417 DMD	ASNS	tested	0.932	0.371	1.494
+Human dystrophy: GSE38417 DMD	PSAT1	tested	1.865	1.353	2.376
+Human dystrophy: GSE38417 DMD	PHGDH	tested	0.838	0.307	1.370
+Human dystrophy: GSE38417 DMD	MTHFD2	tested	1.095	0.661	1.530
+Human dystrophy: GSE38417 DMD	SHMT2	tested	0.373	0.070	0.676
+Human dystrophy: GSE38417 DMD	TRIB3	tested	-0.044	-0.096	0.008
+Human dystrophy: GSE109178 DMD	FGF21	tested	-0.672	-1.430	0.085
+Human dystrophy: GSE109178 DMD	GDF15	tested	0.209	-0.342	0.761
+Human dystrophy: GSE109178 DMD	ATF4	tested	-0.664	-0.817	-0.511
+Human dystrophy: GSE109178 DMD	ATF5	tested	1.659	1.073	2.245
+Human dystrophy: GSE109178 DMD	DDIT3	tested	-0.015	-0.241	0.212
+Human dystrophy: GSE109178 DMD	ASNS	tested	0.886	0.489	1.283
+Human dystrophy: GSE109178 DMD	PSAT1	tested	0.349	0.097	0.600
+Human dystrophy: GSE109178 DMD	PHGDH	tested	2.130	1.437	2.823
+Human dystrophy: GSE109178 DMD	MTHFD2	tested	0.958	0.591	1.324
+Human dystrophy: GSE109178 DMD	SHMT2	tested	0.374	0.105	0.642
+Human dystrophy: GSE109178 DMD	TRIB3	tested	0.271	0.040	0.501
+Human non-primary: GSE115650 FSHD	FGF21	not measured or filtered out			
+Human non-primary: GSE115650 FSHD	GDF15	tested	2.801	1.353	4.249
+Human non-primary: GSE115650 FSHD	ATF4	tested	-0.337	-0.661	-0.013
+Human non-primary: GSE115650 FSHD	ATF5	tested	0.629	0.300	0.958
+Human non-primary: GSE115650 FSHD	DDIT3	tested	-0.320	-0.642	0.003
+Human non-primary: GSE115650 FSHD	ASNS	tested	0.878	0.507	1.249
+Human non-primary: GSE115650 FSHD	PSAT1	tested	0.449	-0.452	1.350
+Human non-primary: GSE115650 FSHD	PHGDH	tested	1.198	0.088	2.308
+Human non-primary: GSE115650 FSHD	MTHFD2	tested	0.015	-0.346	0.377
+Human non-primary: GSE115650 FSHD	SHMT2	tested	0.011	-0.183	0.205
+Human non-primary: GSE115650 FSHD	TRIB3	tested	1.248	0.687	1.809
+Human non-primary: GSE184951 DM1	FGF21	not measured or filtered out			
+Human non-primary: GSE184951 DM1	GDF15	not measured or filtered out			
+Human non-primary: GSE184951 DM1	ATF4	tested	-1.232	-1.552	-0.913
+Human non-primary: GSE184951 DM1	ATF5	tested	-0.100	-0.438	0.238
+Human non-primary: GSE184951 DM1	DDIT3	tested	0.448	0.152	0.743
+Human non-primary: GSE184951 DM1	ASNS	tested	0.345	0.037	0.652
+Human non-primary: GSE184951 DM1	PSAT1	not measured or filtered out			
+Human non-primary: GSE184951 DM1	PHGDH	tested	-0.334	-0.924	0.256
+Human non-primary: GSE184951 DM1	MTHFD2	tested	0.944	0.568	1.319
+Human non-primary: GSE184951 DM1	SHMT2	tested	-0.530	-0.719	-0.341
+Human non-primary: GSE184951 DM1	TRIB3	tested	0.461	-0.108	1.029
+Human non-primary: GSE201255 congenital DM	FGF21	not measured or filtered out			
+Human non-primary: GSE201255 congenital DM	GDF15	not measured or filtered out			
+Human non-primary: GSE201255 congenital DM	ATF4	tested	-0.258	-0.487	-0.029
+Human non-primary: GSE201255 congenital DM	ATF5	tested	0.175	-0.070	0.420
+Human non-primary: GSE201255 congenital DM	DDIT3	tested	0.454	0.263	0.644
+Human non-primary: GSE201255 congenital DM	ASNS	tested	0.231	-0.052	0.514
+Human non-primary: GSE201255 congenital DM	PSAT1	tested	-0.389	-0.933	0.155
+Human non-primary: GSE201255 congenital DM	PHGDH	tested	-0.222	-0.694	0.250
+Human non-primary: GSE201255 congenital DM	MTHFD2	tested	-0.986	-1.326	-0.647
+Human non-primary: GSE201255 congenital DM	SHMT2	tested	0.065	-0.047	0.178
+Human non-primary: GSE201255 congenital DM	TRIB3	tested	-0.236	-0.559	0.087
+Human non-primary: GSE201255 DM1	FGF21	not measured or filtered out			
+Human non-primary: GSE201255 DM1	GDF15	tested	1.660	0.305	3.015
+Human non-primary: GSE201255 DM1	ATF4	tested	-0.791	-1.051	-0.531
+Human non-primary: GSE201255 DM1	ATF5	tested	0.622	0.113	1.131
+Human non-primary: GSE201255 DM1	DDIT3	tested	0.636	0.310	0.963
+Human non-primary: GSE201255 DM1	ASNS	tested	0.133	-0.540	0.806
+Human non-primary: GSE201255 DM1	PSAT1	tested	1.323	0.425	2.222
+Human non-primary: GSE201255 DM1	PHGDH	tested	0.710	-0.190	1.611
+Human non-primary: GSE201255 DM1	MTHFD2	tested	0.633	0.049	1.217
+Human non-primary: GSE201255 DM1	SHMT2	tested	0.185	-0.012	0.381
+Human non-primary: GSE201255 DM1	TRIB3	tested	0.126	-0.591	0.844
+Human non-primary: GSE202745 LGMD-R12	FGF21	not measured or filtered out			
+Human non-primary: GSE202745 LGMD-R12	GDF15	not measured or filtered out			
+Human non-primary: GSE202745 LGMD-R12	ATF4	tested	-0.644	-1.120	-0.168
+Human non-primary: GSE202745 LGMD-R12	ATF5	tested	0.385	0.067	0.702
+Human non-primary: GSE202745 LGMD-R12	DDIT3	tested	-0.217	-0.419	-0.015
+Human non-primary: GSE202745 LGMD-R12	ASNS	tested	0.456	0.104	0.808
+Human non-primary: GSE202745 LGMD-R12	PSAT1	tested	1.479	0.757	2.200
+Human non-primary: GSE202745 LGMD-R12	PHGDH	tested	0.943	0.315	1.571
+Human non-primary: GSE202745 LGMD-R12	MTHFD2	tested	0.169	-0.144	0.482
+Human non-primary: GSE202745 LGMD-R12	SHMT2	tested	-0.014	-0.198	0.170
+Human non-primary: GSE202745 LGMD-R12	TRIB3	tested	0.481	-0.271	1.234

@@ -1,0 +1,30 @@
+dataset	cls	n_genes	pi_c	pi_c_lo	pi_c_hi	pi_n	pi_n_lo	pi_n_hi	pi_n_boot_lo	pi_n_boot_hi	one_component	one_lo	one_hi	boot_corr_pc_pn	boot_fail	specific_frac
+Human mito: GSE43698 (TK2 + mtDNA deletion vs control)	human mito (prediction 2)	9405	-0.0257	-0.2612	0.2457	0.0240	-0.0167	0.0648	-0.1989	0.2305	-0.0039	-0.1079	0.1122	-0.9289	0.0000	1.0007
+Human mito: GSE129811 (0 months)	human mito (prediction 2)	9195	-0.2775	-0.6437	0.1105	0.2942	0.2375	0.3509	-0.0131	0.6186	-0.0147	-0.2037	0.1527	-0.8980	0.0000	1.5014
+Human mito: GSE18715 (POLG)	human mito (prediction 2)	9354	-0.4498	-0.8085	-0.0902	0.3870	0.3124	0.4617	0.1583	0.6727	-0.0970	-0.2922	0.0914	-0.8748	0.0000	1.0809
+Human mito (extra): GSE1462	human mito (sensitivity 6)	7313	0.0181	-0.3688	0.4162	0.0969	0.0368	0.1569	-0.1267	0.3220	0.1092	-0.0950	0.3272	-0.9212	0.0000	1.0043
+Human mito (extra): GSE42986 muscle	human mito (sensitivity 6)	9381	0.1976	-0.0040	0.4880	-0.1012	-0.1359	-0.0666	-0.3189	0.0403	0.1023	-0.0009	0.2476	-0.8841	0.0000	1.0237
+Human internal contrast: GSE43698 mito vs dystrophy	human internal contrast (prediction 3)	9405	0.3453	0.1194	0.5808	-0.1277	-0.1757	-0.0796	-0.3260	0.0653	0.2273	0.1058	0.3360	-0.8645	0.0000	1.0027
+Human dystrophy: GSE43698 dystrophies vs control	human dystrophy	9405	-0.3605	-0.6416	-0.0907	0.2155	0.1497	0.2813	0.0234	0.4535	-0.1684	-0.2801	-0.0643	-0.9439	0.0000	1.0454
+Human dystrophy: GSE6011 DMD	human dystrophy	7314	-0.1907	-0.3225	-0.0642	0.2601	0.2054	0.3147	0.1843	0.3671	0.0336	-0.0421	0.0870	-0.8846	0.0000	1.0905
+Human dystrophy: GSE38417 DMD	human dystrophy	9354	-0.3356	-inf	inf	0.3659	-0.3432	1.0750			-0.0250	-0.1251	0.0390	-0.9955	0.0610	1.0762
+Human dystrophy: GSE109178 DMD	human dystrophy	9354	-1.0707	-1.6502	-0.5349	1.2042	1.0210	1.3874	0.8741	1.6961	-0.0354	-0.5719	0.2399	-0.8296	0.0000	1.1019
+Human non-primary: GSE115650 FSHD	human other non-primary	9412	-0.4614	-0.9679	-0.0707	0.6263	0.5334	0.7192	0.3191	1.1184	0.0445	-0.1982	0.2098	-0.9119	0.0000	1.1084
+Human non-primary: GSE184951 DM1	human other non-primary	9257	-0.5977	-1.1055	-0.0577	0.3010	0.1940	0.4079	-0.1406	0.8231	-0.3326	-0.5140	-0.1380	-0.9306	0.0000	1.0098
+Human non-primary: GSE201255 congenital DM	human other non-primary	9385	-0.1352	-0.3328	0.0787	-0.0144	-0.0500	0.0212	-0.2165	0.1797	-0.1473	-0.2514	-0.0400	-0.8660	0.0000	0.9745
+Human non-primary: GSE201255 DM1	human other non-primary	9378	-0.6355	-1.0626	-0.2884	0.5754	0.4910	0.6598	0.2956	0.9791	-0.1533	-0.2996	-0.0358	-0.9219	0.0000	1.1366
+Human non-primary: GSE202745 LGMD-R12	human other non-primary	9381	-0.5736	-1.0007	-0.2434	0.5182	0.4418	0.5946	0.2617	0.9132	-0.1258	-0.3127	-0.0110	-0.9407	0.0000	1.1884
+Myotubes: 3 inhibitors pooled	myotubes (prediction 6)	9625	0.5812	0.3541	0.8408	-0.2846	-0.3861	-0.1831	-0.4542	-0.1534	0.2742	0.2080	0.3392	-0.9519	0.0000	1.0320
+Myotubes: piericidin	myotubes (prediction 6)	9625	0.2278	0.1109	0.3651	-0.1609	-0.2242	-0.0975	-0.2508	-0.1028	0.0513	0.0112	0.0916	-0.9473	0.0000	1.0385
+Myotubes: antimycin	myotubes (prediction 6)	9625	0.4188	0.2359	0.6333	-0.2581	-0.3470	-0.1691	-0.3921	-0.1593	0.1392	0.0866	0.1911	-0.9503	0.0000	1.0650
+Myotubes: oligomycin	myotubes (prediction 6)	9625	1.1244	0.7286	1.5806	-0.4419	-0.6193	-0.2644	-0.7450	-0.2038	0.6594	0.5216	0.7853	-0.9476	0.0000	0.9370
+Exercise training: GSE221210	exercise (prediction 7)	10228	0.4931	0.2184	0.7626	-0.3808	-0.4268	-0.3348	-0.6505	-0.1654	0.1403	0.0226	0.2478	-0.8824	0.0000	1.2826
+Mouse mito (leave-one-out): Chchd10 GSE273310	mouse mito, leave-one-out	10230	1.4068	0.5855	2.0683	-0.2304	-0.3137	-0.1472	-0.7302	0.3574	1.1923	0.6971	1.3908	-0.9207	0.0000	0.7615
+Mouse mito (leave-one-out): Cox10 GSE224780	mouse mito, leave-one-out	10230	1.2458	0.8013	1.9899	0.6539	0.5857	0.7221	0.0214	0.9955	1.8466	1.5186	2.3005	-0.8347	0.0000	0.5738
+Mouse mito (leave-one-out): Twinkle GSE199201	mouse mito, leave-one-out	10230	0.6038	0.0147	1.1542	-0.0231	-0.0730	0.0269	-0.6444	0.6035	0.5838	0.3801	0.7192	-0.9603	0.0000	0.5634
+Mouse mito (leave-one-out): Twinkle GSE18119	mouse mito, leave-one-out	10230	0.0838	-0.0406	0.2222	-0.0683	-0.0962	-0.0404	-0.2589	0.0984	0.0309	-0.0594	0.1040	-0.7977	0.0000	0.9621
+Mouse mito (leave-one-out): Polg CRA022003	mouse mito, leave-one-out	10230	0.4566	0.2447	0.6960	-0.1097	-0.1354	-0.0841	-0.3225	0.0799	0.3717	0.2574	0.4764	-0.8833	0.0000	0.7345
+Mouse mito (leave-one-out): Polg GSE21189	mouse mito, leave-one-out	10230	-0.0865	-0.2536	0.0877	0.2606	0.2106	0.3106	0.0266	0.5293	0.0864	-0.0717	0.2377	-0.5351	0.0000	1.0228
+Mouse non-primary: mdx (regrouped) GSE156267	mouse non-primary (used to build n-hat)	10230	-1.5136	-3.1499	-0.9071	1.9934	1.8057	2.1810	1.6483	3.4480	0.3359	-0.1183	0.5862	-0.9612	0.0000	1.6523
+Mouse non-primary: denervation GSE217928	mouse non-primary (used to build n-hat)	10230	-1.7349	-3.6829	-0.6563	3.6594	3.4349	3.8839	3.0160	5.3333	1.5199	1.0150	1.7363	-0.9527	0.0000	1.1140
+Mouse non-primary: C26 cachexia GSE330085	mouse non-primary (used to build n-hat)	10230	0.0026	-0.5125	0.2822	0.6848	0.6237	0.7459	0.4621	1.2078	0.6083	0.3869	0.8154	-0.8353	0.0000	0.8640

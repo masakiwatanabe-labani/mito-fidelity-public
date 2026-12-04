@@ -44,3 +44,6 @@ analysis/p4/*/effects/*/boot.npy
 analysis/p4/*/effects/*/E.tsv.gz
 analysis/p4/*/effects/*/W.tsv.gz
 meta/platforms/
+analysis/exploratory/effects/*/boot.npy
+analysis/exploratory/effects/*/E.tsv.gz
+analysis/exploratory/effects/*/W.tsv.gz

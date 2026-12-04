@@ -1,0 +1,33 @@
+dataset	sample	group	sex_registered	age_registered	n_controls	pi_c	pi_c_lo	pi_c_hi	pi_n	pi_n_lo	pi_n_hi	log2diff_GDF15	log2diff_FGF21	log2diff_TRIB3	log2diff_ATF5	sex_from_expression
+GSE43698 mito	GSM1068588	TK2 deficiency (mtDNA depletion)	male	2 years	4	-0.388	-0.534	-0.241	0.361	0.223	0.500	6.011	0.894	3.568	1.459	female
+GSE43698 mito	GSM1068589	TK2 deficiency (mtDNA depletion)	male	3 years	4	-0.149	-0.227	-0.071	0.113	0.046	0.179	7.068	3.159	5.177	2.256	male
+GSE43698 mito	GSM1068590	TK2 deficiency (mtDNA depletion)	male	2 years	4	0.174	0.072	0.277	0.178	0.085	0.270	9.464	4.868	7.269	3.472	female
+GSE43698 mito	GSM1068591	TK2 deficiency (mtDNA depletion)	male	2 years	4	-0.228	-0.347	-0.110	0.281	0.170	0.392	7.673	3.531	6.168	3.394	male
+GSE43698 mito	GSM1068593	mtDNA large deletion	male	15 years	4	-0.027	-0.095	0.041	0.030	-0.025	0.084	3.578	0.795	2.894	1.402	female
+GSE43698 mito	GSM1068594	mtDNA large deletion	male	5 years	4	0.222	0.137	0.306	-0.166	-0.237	-0.096	0.821	0.059	0.721	0.548	male
+GSE43698 mito	GSM1068595	mtDNA large deletion	male	7 years	4	0.113	0.013	0.213	-0.203	-0.295	-0.111	3.151	1.251	3.220	1.229	male
+GSE43698 mito	GSM1068596	mtDNA large deletion	female	30 years	4	0.119	0.043	0.196	-0.103	-0.171	-0.035	2.968	1.846	2.278	1.123	female
+GSE43698 dystrophy	GSM1068571	Congenital Muscular Dystrophy (non_primary)	female	1  year	4	-0.417	-0.527	-0.306	0.335	0.236	0.434	0.522	-0.260	0.699	1.521	female
+GSE43698 dystrophy	GSM1068572	Congenital Muscular Dystrophy (non_primary)	male	1 year	4	-0.607	-0.749	-0.465	0.387	0.274	0.500	-0.257	-0.187	0.113	1.568	male
+GSE43698 dystrophy	GSM1068573	Congenital Muscular Dystrophy (non_primary)	female	14 years	4	-0.358	-0.465	-0.252	0.250	0.163	0.338	0.296	-0.297	0.307	0.707	male
+GSE43698 dystrophy	GSM1068574	Duchenne Muscular Dystrophy (non_primary)	male	6 years	4	-0.485	-0.596	-0.373	0.225	0.136	0.314	1.152	-0.164	-0.826	0.454	male
+GSE43698 dystrophy	GSM1068575	Duchenne Muscular Dystrophy (non_primary)	male	4 years	4	0.161	0.075	0.246	-0.253	-0.332	-0.175	-0.511	0.279	-0.756	-0.366	female
+GSE43698 dystrophy	GSM1068576	Duchenne Muscular Dystrophy (non_primary)	male	2 years	4	-0.397	-0.505	-0.288	0.223	0.136	0.309	-0.084	0.435	-0.880	0.555	male
+GSE43698 dystrophy	GSM1068577	Ullrich Congenital Muscular Dystrophy (non_primary)	female	1 year	4	-0.768	-0.952	-0.583	0.604	0.443	0.764	2.778	-0.002	0.871	0.693	female
+GSE43698 dystrophy	GSM1068578	Ullrich Congenital Muscular Dystrophy (non_primary)	female	20 years	4	-0.190	-0.256	-0.124	0.062	0.006	0.118	0.495	0.168	-0.216	0.214	female
+GSE43698 dystrophy	GSM1068579	Ullrich Congenital Muscular Dystrophy (non_primary)	male	5  years	4	-0.583	-0.728	-0.437	0.483	0.356	0.610	0.307	-0.417	0.830	0.876	male
+GSE43698 dystrophy	GSM1068580	Ullrich Congenital Muscular Dystrophy (non_primary)	male	7 years	4	-0.146	-0.212	-0.080	0.105	0.049	0.162	-0.223	-0.192	0.694	-0.040	male
+GSE43698 dystrophy	GSM1068581	Ullrich Congenital Muscular Dystrophy (non_primary)	female	3 years	4	-0.463	-0.579	-0.348	0.336	0.243	0.429	0.432	-0.369	0.548	1.241	female
+GSE43698 dystrophy	GSM1068582	Ullrich Congenital Muscular Dystrophy (non_primary)	male	4 years	4	-0.198	-0.278	-0.117	0.107	0.047	0.168	-0.006	0.107	1.231	-0.013	male
+GSE43698 dystrophy	GSM1068583	Ullrich Congenital Muscular Dystrophy (non_primary)	female	9 years	4	-0.353	-0.442	-0.264	0.209	0.136	0.281	0.060	-0.131	-0.060	0.270	female
+GSE43698 dystrophy	GSM1068584	Ullrich Congenital Muscular Dystrophy (non_primary)	male	3 years	4	-0.140	-0.202	-0.078	0.053	0.003	0.103	-0.374	-0.286	0.604	0.517	male
+GSE129811	GSM3722449	patient_0m_untreated			8	-0.438	-0.544	-0.333	0.279	0.197	0.360	5.036	5.745	3.224	1.125	
+GSE129811	GSM3722450	patient_0m_untreated			8	-0.116	-0.209	-0.024	0.208	0.134	0.281	5.656	6.618	3.620	2.355	
+GSE129811	GSM3722451	patient_0m_untreated			8	-0.613	-0.780	-0.446	0.654	0.532	0.775	7.199	8.259	5.418	3.540	
+GSE129811	GSM3722452	patient_0m_untreated			8	0.079	0.010	0.149	0.045	-0.011	0.101	4.647	6.762	3.132	1.519	
+GSE18715	GSM464614	POLG patient	male	36 (age group: middle)	12	-0.231	-0.321	-0.140	0.129	0.055	0.203	0.496	1.089	0.317	0.109	
+GSE18715	GSM464615	POLG patient	female	23 (age group: middle)	12	0.136	0.056	0.216	-0.090	-0.158	-0.023	1.015	0.708	0.261	0.093	
+GSE18715	GSM464616	POLG patient	female	0 (age group: young)	12	-0.375	-0.496	-0.255	0.394	0.298	0.491	-1.240	0.473	0.794	-0.167	
+GSE18715	GSM464617	POLG patient	female	68 (age group: old)	12	-0.245	-0.342	-0.148	0.251	0.170	0.332	1.214	-1.265	0.142	-0.017	
+GSE18715	GSM464618	POLG patient	female	50 (age group: old)	12	-0.039	-0.145	0.067	0.214	0.132	0.296	4.173	2.628	3.362	1.594	
+GSE18715	GSM464619	POLG patient	female	4 (age group: young)	12	-0.260	-0.370	-0.150	0.316	0.229	0.404	2.964	0.654	2.224	1.417	
