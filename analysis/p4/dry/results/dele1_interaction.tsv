@@ -1,0 +1,5 @@
+target	component	n_genes	pi_c	lower	upper	pi_n	pearson_c_tilde	spearman_c_tilde
+GSE273310_interaction	全グループの ĉ	10230	-0.8265	-1.3882	-0.1495	0.3376	-0.1625	-0.0788
+GSE273310_interaction	Chchd10 を抜いた ĉ	10230	-0.2064	-0.7493	0.4481	0.0286	-0.0155	0.0286
+GSE273310_interaction_noGSM8425985	全グループの ĉ	10230	-0.8327	-1.4073	-0.1766	0.3146	-0.1689	-0.0829
+GSE273310_interaction_noGSM8425985	Chchd10 を抜いた ĉ	10230	-0.2367	-0.7953	0.3884	0.0190	-0.0248	0.0210

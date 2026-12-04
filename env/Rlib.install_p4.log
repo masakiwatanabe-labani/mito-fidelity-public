@@ -1,0 +1,94 @@
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'hgu133plus2.db', 'hgu133a.db'
+依存対象 (dependency) ‘org.Hs.eg.db’ もインストールします
+
+ソースパッケージ ‘org.Hs.eg.db’, ‘hgu133plus2.db’, ‘hgu133a.db’ をインストール中です
+
+URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/org.Hs.eg.db_3.24.6.tar.gz' を試しています 
+URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/hgu133plus2.db_3.13.0.tar.gz' を試しています 
+URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/hgu133a.db_3.13.0.tar.gz' を試しています 
+* installing *source* package ‘org.Hs.eg.db’ ...
+** this is package ‘org.Hs.eg.db’ version ‘3.24.6’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+警告メッセージ:
+1: パッケージ ‘AnnotationDbi’ はバージョン 4.6.2 の R の下で造られました 
+2: パッケージ ‘BiocGenerics’ はバージョン 4.6.2 の R の下で造られました 
+3: パッケージ ‘IRanges’ はバージョン 4.6.2 の R の下で造られました 
+4: パッケージ ‘S4Vectors’ はバージョン 4.6.2 の R の下で造られました 
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+警告: パッケージ ‘AnnotationDbi’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘BiocGenerics’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘IRanges’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘S4Vectors’ はバージョン 4.6.2 の R の下で造られました
+** testing if installed package can be loaded from final location
+警告: パッケージ ‘AnnotationDbi’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘BiocGenerics’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘IRanges’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘S4Vectors’ はバージョン 4.6.2 の R の下で造られました
+** testing if installed package keeps a record of temporary installation path
+* DONE (org.Hs.eg.db)
+* installing *source* package ‘hgu133plus2.db’ ...
+** this is package ‘hgu133plus2.db’ version ‘3.13.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+警告メッセージ:
+1: パッケージ ‘AnnotationDbi’ はバージョン 4.6.2 の R の下で造られました 
+2: パッケージ ‘BiocGenerics’ はバージョン 4.6.2 の R の下で造られました 
+3: パッケージ ‘IRanges’ はバージョン 4.6.2 の R の下で造られました 
+4: パッケージ ‘S4Vectors’ はバージョン 4.6.2 の R の下で造られました 
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+警告: パッケージ ‘AnnotationDbi’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘BiocGenerics’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘IRanges’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘S4Vectors’ はバージョン 4.6.2 の R の下で造られました
+** testing if installed package can be loaded from final location
+警告: パッケージ ‘AnnotationDbi’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘BiocGenerics’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘IRanges’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘S4Vectors’ はバージョン 4.6.2 の R の下で造られました
+** testing if installed package keeps a record of temporary installation path
+* DONE (hgu133plus2.db)
+* installing *source* package ‘hgu133a.db’ ...
+** this is package ‘hgu133a.db’ version ‘3.13.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+警告メッセージ:
+1: パッケージ ‘AnnotationDbi’ はバージョン 4.6.2 の R の下で造られました 
+2: パッケージ ‘BiocGenerics’ はバージョン 4.6.2 の R の下で造られました 
+3: パッケージ ‘IRanges’ はバージョン 4.6.2 の R の下で造られました 
+4: パッケージ ‘S4Vectors’ はバージョン 4.6.2 の R の下で造られました 
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+警告: パッケージ ‘AnnotationDbi’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘BiocGenerics’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘IRanges’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘S4Vectors’ はバージョン 4.6.2 の R の下で造られました
+** testing if installed package can be loaded from final location
+警告: パッケージ ‘AnnotationDbi’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘BiocGenerics’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘IRanges’ はバージョン 4.6.2 の R の下で造られました
+警告: パッケージ ‘S4Vectors’ はバージョン 4.6.2 の R の下で造られました
+** testing if installed package keeps a record of temporary installation path
+* DONE (hgu133a.db)
+
+ダウンロードされたパッケージは、以下にあります
+	‘/private/var/folders/c0/5y71k5xj23x7y8rnxxg8mmpc0000gn/T/Rtmp9qbunI/downloaded_packages’
+hgu133plus2.db 3.13.0 
+hgu133a.db 3.13.0 
+org.Hs.eg.db 3.24.6 
+AnnotationDbi 1.76.1 

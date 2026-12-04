@@ -38,3 +38,9 @@ pipeline/arrays/
 analysis/effects/*/boot.npy
 analysis/effects/*/E.tsv.gz
 analysis/effects/*/W.tsv.gz
+# Phase 4
+analysis/p4/heldout/
+analysis/p4/*/effects/*/boot.npy
+analysis/p4/*/effects/*/E.tsv.gz
+analysis/p4/*/effects/*/W.tsv.gz
+meta/platforms/

@@ -1,0 +1,14 @@
+# Phase 4 の本番。タグは analysis/p4/inputs_real.R が作る対比の名前。
+P2: [GSE43698_mito, GSE129811_0m, GSE18715]
+P2_drop_for_sensitivity: GSE18715
+P2_extra: [GSE1462, GSE42986_muscle]
+P3: GSE43698_internal
+P5: [GSE6011_DMD, GSE38417_DMD, GSE109178_DMD]
+P6: GSE132234_3inhibitors
+P6_arms: [GSE132234_piericidin, GSE132234_antimycin, GSE132234_oligomycin]
+P7: GSE221210_steady
+alt:
+  P6: GSE132234_3inhibitors_author_counts
+  P7: GSE221210_acute_controls
+descriptive: {GSE43698 ジストロフィー群 対 対照: GSE43698_dystrophy, GSE115650 FSHD: GSE115650_FSHD, GSE184951 DM1（運動前）: GSE184951_DM1, GSE201255: GSE201255, GSE202745 LGMD-R12: GSE202745_LGMD}
+protein: {file: meta/agent_v6_proteome/dl_hathazi/EMBJ-39-e105364-s004.xls, tag: PXD020181}

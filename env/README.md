@@ -31,3 +31,7 @@
 ## R のパッケージ（Phase 3、2026-12-04）
 
 R 4.6.1（/usr/local/bin/R）。パッケージは `env/Rlib/` に入れた（`R_LIBS_USER=env/Rlib`）。Bioconductor 3.24：limma 4.0.0、edgeR 5.0.0、affy 1.92.0、mouse4302cdf 2.18.0、BiocManager 1.30.27。記録は `env/Rlib.install.log`。
+
+## Phase 4 の準備（2026-12-04）
+
+Bioconductor 3.24：hgu133plus2.db 3.13.0、hgu133a.db 3.13.0、org.Hs.eg.db 3.24.6、AnnotationDbi 1.76.1（ヒトのアレイのプローブ → 遺伝子記号。記録は `env/Rlib.install_p4.log`）。GPL13607（Agilent 8x60K）の注釈は GEO のプラットフォームの表（`meta/platforms/GPL13607.full.txt`、2026-12-04 取得。git には入れない）。
