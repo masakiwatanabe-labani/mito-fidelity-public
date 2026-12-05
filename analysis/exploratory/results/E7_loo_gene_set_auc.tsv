@@ -1,0 +1,66 @@
+loading	gene_set	n_in_universe	auc	boot_2.5	boot_97.5	n_boot
+all four groups	Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	36	0.7793	0.7384	0.8071	1000
+all four groups	Reactome R-HSA-380994 の 27（感度分析。ヒトの記号）	22	0.7375	0.6701	0.7645	1000
+all four groups	Lin 2024 腓腹筋 98	79	0.9092	0.8877	0.9160	1000
+all four groups	Lin 2024 前脛骨筋 92	75	0.9234	0.9050	0.9314	1000
+all four groups	Lin 2024 共通 69	54	0.9744	0.9451	0.9817	1000
+all four groups	OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	146	0.7509	0.6394	0.8010	1000
+all four groups	ミトコンドリア翻訳（MitoPathways「Mitochondrial ribosome」＋「Translation」）	147	0.7339	0.6520	0.7661	1000
+all four groups	一炭素代謝（MitoPathways「Folate and 1-C metabolism」）	18	0.5961	0.5366	0.6461	1000
+all four groups	アミノ酸代謝（Reactome R-HSA-71291、第 98 版。ヒトの記号）	226	0.6380	0.5799	0.6742	1000
+all four groups	タンパク質恒常性（MSigDB Hallmark UNFOLDED_PROTEIN_RESPONSE、2026.1.Mm）	102	0.6395	0.5999	0.6849	1000
+all four groups	炎症（MSigDB Hallmark INFLAMMATORY_RESPONSE、2026.1.Mm）	88	0.3965	0.3519	0.4495	1000
+all four groups	線維化（MSigDB Hallmark EPITHELIAL_MESENCHYMAL_TRANSITION、2026.1.Mm）	139	0.3290	0.2852	0.4233	1000
+all four groups	筋再生（MSigDB Hallmark MYOGENESIS、2026.1.Mm）	178	0.5033	0.4471	0.5698	1000
+without Chchd10	Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	36	0.7459	0.6921	0.7770	1000
+without Chchd10	Reactome R-HSA-380994 の 27（感度分析。ヒトの記号）	22	0.6668	0.6150	0.7041	1000
+without Chchd10	Lin 2024 腓腹筋 98	79	0.8660	0.8098	0.8770	1000
+without Chchd10	Lin 2024 前脛骨筋 92	75	0.8897	0.8454	0.8946	1000
+without Chchd10	Lin 2024 共通 69	54	0.9324	0.8723	0.9433	1000
+without Chchd10	OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	146	0.7566	0.6364	0.8001	1000
+without Chchd10	ミトコンドリア翻訳（MitoPathways「Mitochondrial ribosome」＋「Translation」）	147	0.7032	0.6043	0.7414	1000
+without Chchd10	一炭素代謝（MitoPathways「Folate and 1-C metabolism」）	18	0.5278	0.4675	0.5960	1000
+without Chchd10	アミノ酸代謝（Reactome R-HSA-71291、第 98 版。ヒトの記号）	226	0.5906	0.5223	0.6490	1000
+without Chchd10	タンパク質恒常性（MSigDB Hallmark UNFOLDED_PROTEIN_RESPONSE、2026.1.Mm）	102	0.6136	0.5661	0.6699	1000
+without Chchd10	炎症（MSigDB Hallmark INFLAMMATORY_RESPONSE、2026.1.Mm）	88	0.4352	0.3838	0.5036	1000
+without Chchd10	線維化（MSigDB Hallmark EPITHELIAL_MESENCHYMAL_TRANSITION、2026.1.Mm）	139	0.3807	0.3190	0.4762	1000
+without Chchd10	筋再生（MSigDB Hallmark MYOGENESIS、2026.1.Mm）	178	0.5053	0.4347	0.5979	1000
+without Cox10	Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	36	0.7856	0.7373	0.8122	1000
+without Cox10	Reactome R-HSA-380994 の 27（感度分析。ヒトの記号）	22	0.8256	0.7498	0.8491	1000
+without Cox10	Lin 2024 腓腹筋 98	79	0.8937	0.8884	0.9057	1000
+without Cox10	Lin 2024 前脛骨筋 92	75	0.9044	0.8957	0.9168	1000
+without Cox10	Lin 2024 共通 69	54	0.9526	0.9451	0.9660	1000
+without Cox10	OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	146	0.6387	0.4861	0.7338	1000
+without Cox10	ミトコンドリア翻訳（MitoPathways「Mitochondrial ribosome」＋「Translation」）	147	0.7016	0.5989	0.7465	1000
+without Cox10	一炭素代謝（MitoPathways「Folate and 1-C metabolism」）	18	0.6916	0.6153	0.7360	1000
+without Cox10	アミノ酸代謝（Reactome R-HSA-71291、第 98 版。ヒトの記号）	226	0.6505	0.5992	0.6741	1000
+without Cox10	タンパク質恒常性（MSigDB Hallmark UNFOLDED_PROTEIN_RESPONSE、2026.1.Mm）	102	0.6761	0.6296	0.7032	1000
+without Cox10	炎症（MSigDB Hallmark INFLAMMATORY_RESPONSE、2026.1.Mm）	88	0.4034	0.3576	0.4617	1000
+without Cox10	線維化（MSigDB Hallmark EPITHELIAL_MESENCHYMAL_TRANSITION、2026.1.Mm）	139	0.2954	0.2471	0.4000	1000
+without Cox10	筋再生（MSigDB Hallmark MYOGENESIS、2026.1.Mm）	178	0.4766	0.4418	0.5184	1000
+without Twinkle	Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	36	0.7785	0.7412	0.8064	1000
+without Twinkle	Reactome R-HSA-380994 の 27（感度分析。ヒトの記号）	22	0.7335	0.6671	0.7626	1000
+without Twinkle	Lin 2024 腓腹筋 98	79	0.9070	0.8806	0.9137	1000
+without Twinkle	Lin 2024 前脛骨筋 92	75	0.9206	0.8975	0.9283	1000
+without Twinkle	Lin 2024 共通 69	54	0.9714	0.9371	0.9800	1000
+without Twinkle	OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	146	0.7343	0.6353	0.7891	1000
+without Twinkle	ミトコンドリア翻訳（MitoPathways「Mitochondrial ribosome」＋「Translation」）	147	0.7215	0.6462	0.7564	1000
+without Twinkle	一炭素代謝（MitoPathways「Folate and 1-C metabolism」）	18	0.6049	0.5474	0.6538	1000
+without Twinkle	アミノ酸代謝（Reactome R-HSA-71291、第 98 版。ヒトの記号）	226	0.6403	0.5873	0.6764	1000
+without Twinkle	タンパク質恒常性（MSigDB Hallmark UNFOLDED_PROTEIN_RESPONSE、2026.1.Mm）	102	0.6401	0.5981	0.6878	1000
+without Twinkle	炎症（MSigDB Hallmark INFLAMMATORY_RESPONSE、2026.1.Mm）	88	0.3841	0.3450	0.4363	1000
+without Twinkle	線維化（MSigDB Hallmark EPITHELIAL_MESENCHYMAL_TRANSITION、2026.1.Mm）	139	0.3252	0.2926	0.4126	1000
+without Twinkle	筋再生（MSigDB Hallmark MYOGENESIS、2026.1.Mm）	178	0.4979	0.4379	0.5678	1000
+without Polg	Quirós 2017 の 59（ミトコンドリアストレス共通応答。ヒトの記号）	36	0.7873	0.7482	0.8143	1000
+without Polg	Reactome R-HSA-380994 の 27（感度分析。ヒトの記号）	22	0.7109	0.6530	0.7402	1000
+without Polg	Lin 2024 腓腹筋 98	79	0.9054	0.8892	0.9143	1000
+without Polg	Lin 2024 前脛骨筋 92	75	0.9163	0.8998	0.9272	1000
+without Polg	Lin 2024 共通 69	54	0.9677	0.9475	0.9785	1000
+without Polg	OXPHOS（MitoCarta3.0 MitoPathways「OXPHOS」）	146	0.7776	0.6722	0.8183	1000
+without Polg	ミトコンドリア翻訳（MitoPathways「Mitochondrial ribosome」＋「Translation」）	147	0.7472	0.6647	0.7764	1000
+without Polg	一炭素代謝（MitoPathways「Folate and 1-C metabolism」）	18	0.5881	0.5270	0.6327	1000
+without Polg	アミノ酸代謝（Reactome R-HSA-71291、第 98 版。ヒトの記号）	226	0.6382	0.5772	0.6775	1000
+without Polg	タンパク質恒常性（MSigDB Hallmark UNFOLDED_PROTEIN_RESPONSE、2026.1.Mm）	102	0.6327	0.5955	0.6778	1000
+without Polg	炎症（MSigDB Hallmark INFLAMMATORY_RESPONSE、2026.1.Mm）	88	0.3804	0.3463	0.4389	1000
+without Polg	線維化（MSigDB Hallmark EPITHELIAL_MESENCHYMAL_TRANSITION、2026.1.Mm）	139	0.3555	0.2989	0.4553	1000
+without Polg	筋再生（MSigDB Hallmark MYOGENESIS、2026.1.Mm）	178	0.5161	0.4583	0.5850	1000

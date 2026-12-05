@@ -1,28 +1,28 @@
-Role	Species	Disease or model (contrast)	Tissue	n (case vs control)	Platform	Accession	Note
-Estimation: common component (group Chchd10)	Mus musculus	Chchd10 G58R knock-in (Dele1 wild type or heterozygous) vs control	skeletal muscle (gastrocnemius)	6 vs 6	GPL13112 HiSeq 2000 (RNA-seq)	GSE273310	
-Estimation: common component (group Cox10)	Mus musculus	Muscle-specific Cox10 knockout vs control	skeletal muscle (calf (gastrocnemius and soleus))	6 vs 6	GPL19057 NextSeq 500 (RNA-seq)	GSE224780	3' tag library; 4 controls with low depth
-Estimation: common component (group Twinkle)	Mus musculus	Muscle Twinkle K320E vs control	skeletal muscle (tibialis anterior)	4 vs 4	GPL13112 HiSeq 2000 (RNA-seq)	GSE199201	
-Estimation: common component (group Twinkle)	Mus musculus	Deletor (Twinkle duplication) vs control	skeletal muscle (quadriceps femoris)	3 vs 4	GPL1261 Affymetrix Mouse430_2	GSE18119	array
-Estimation: common component (group Polg)	Mus musculus	Polg D257A mutator vs wild type	skeletal muscle	6 vs 6	Illumina NovaSeq 6000 (RNA-seq)	CRA022003	
-Estimation: common component (group Polg)	Mus musculus	Polg D257A mutator vs wild type, 13 months	skeletal muscle (gastrocnemius)	5 vs 5	GPL1261 Affymetrix Mouse430_2	GSE21189	array; systemic model, old animals
-Estimation: non-specific injury component	Mus musculus	mdx vs wild type, genotype assigned from reads at Dmd exon 23	skeletal muscle (tibialis anterior)	7 vs 8	Illumina (RNA-seq)	GSE156267	registered genotypes do not match the reads; 1 sample without reads excluded
-Estimation: non-specific injury component	Mus musculus	Denervation vs sham	skeletal muscle (tibialis anterior)	4 vs 4	Illumina (RNA-seq)	GSE217928	
-Estimation: non-specific injury component	Mus musculus	C26 tumour cachexia vs control	skeletal muscle (tibialis anterior)	8 vs 8	Illumina (RNA-seq)	GSE330085	
-Sensitivity analysis 17 (Twinkle group)	Mus musculus	Twinkle transgenic vs control, quadriceps; genotype from transgene reads	skeletal muscle	6 vs 6	NextSeq 500 (RNA-seq)	PRJEB73353	3' tag library
-Sensitivity analysis 4 (fifth group)	Mus musculus	mtDNA-mutant strains and Ant1 knockout vs shared control	skeletal muscle (soleus)	24 vs 6	Illumina (RNA-seq)	GSE198229	control and mutant strains sequenced in different batches
-Held-out: prediction 2 (human mitochondrial myopathy)	Homo sapiens	TK2 deficiency (4) and large mtDNA deletion (4) vs control	skeletal muscle	8 vs 4	GPL13607 Agilent 8x60K	GSE43698	registered sex disagrees with expression in 5 of 29 samples
-Held-out: prediction 3 (internal contrast)	Homo sapiens	Mitochondrial myopathy (8) vs muscular dystrophy (UCMD 8, CMD 3, DMD 3)	skeletal muscle	8 vs 14	GPL13607 Agilent 8x60K	GSE43698	same arrays as above
-Held-out: prediction 2 (human mitochondrial myopathy)	Homo sapiens	Mitochondrial myopathy (TWNK or single mtDNA deletion), before treatment, vs control	skeletal muscle (vastus lateralis)	4 vs 8	GPL23227 BGISEQ-500 (RNA-seq)	GSE129811	authors' count table
-Held-out: prediction 2 (human mitochondrial myopathy)	Homo sapiens	POLG disease vs control	skeletal muscle	6 vs 12	GPL570 Affymetrix HG-U133 Plus 2.0	GSE18715	unpublished series; always reported with and without
-Held-out: prediction 5 (positive control for the injury component)	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle (quadriceps)	23 vs 14	GPL96 Affymetrix HG-U133A	GSE6011	
-Held-out: prediction 5 (positive control for the injury component)	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle	16 vs 6	GPL570 Affymetrix HG-U133 Plus 2.0	GSE38417	
-Held-out: prediction 5 (positive control for the injury component)	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle (vastus lateralis)	17 vs 6	GPL570 Affymetrix HG-U133 Plus 2.0	GSE109178	
-Held-out: prediction 6 (cell-intrinsic positive control)	Mus musculus	C2C12 myotubes: piericidin, antimycin, oligomycin (3 each) vs shared DMSO	C2C12 myotubes	9 vs 3	GPL19057 NextSeq 500 (RNA-seq)	GSE132234	
-Held-out: prediction 7 (negative control)	Mus musculus	Endurance exercise training (4 weeks) vs untrained	skeletal muscle (quadriceps)	5 vs 5	NextSeq 2000 (RNA-seq)	GSE221210	
-Held-out: sensitivity analysis 6	Homo sapiens	mtDNA mutations (A3243G, common deletion) vs control	skeletal muscle	12 vs 3	GPL96 Affymetrix HG-U133A	GSE1462	
-Held-out: sensitivity analysis 6	Homo sapiens	Mixed mitochondrial disease vs control group (per individual)	skeletal muscle	12 vs 8	GPL16240 Affymetrix HuEx-1.0-ST	GSE42986	
-Held-out: descriptive (non-primary)	Homo sapiens	Facioscapulohumeral dystrophy vs control	skeletal muscle	34 vs 9	GPL16791 HiSeq 2500 (RNA-seq)	GSE115650	
-Held-out: descriptive (non-primary)	Homo sapiens	Myotonic dystrophy type 1 (before training) vs control	skeletal muscle (vastus lateralis)	11 vs 10	GPL24676 NovaSeq 6000 (RNA-seq)	GSE184951	
-Held-out: descriptive (non-primary)	Homo sapiens	Congenital myotonic dystrophy vs paediatric control	skeletal muscle	36 vs 21	GPL21697 NextSeq 550 (total RNA-seq)	GSE201255	
-Held-out: descriptive (non-primary)	Homo sapiens	Myotonic dystrophy type 1 vs adult control	skeletal muscle	22 vs 7	GPL21697 NextSeq 550 (total RNA-seq)	GSE201255	
-Held-out: descriptive (non-primary)	Homo sapiens	LGMD-R12 (ANO5) vs control, counts summed per individual	skeletal muscle	15 vs 15	GPL24676 NovaSeq 6000 (RNA-seq)	GSE202745	
+Role	Species	Disease or model (contrast)	Tissue	Age	n (case vs control)	Platform	Accession	Footnotes
+Estimation: common component (group Chchd10)	Mus musculus	Chchd10 G58R knock-in (Dele1 wild type or heterozygous) vs control	skeletal muscle (gastrocnemius)	P28	6 vs 6	GPL13112 HiSeq 2000 (RNA-seq)	GSE273310	a
+Estimation: common component (group Cox10)	Mus musculus	Muscle-specific Cox10 knockout (Cox10 fl/fl; Myl1-Cre) vs control	skeletal muscle (calf: gastrocnemius and soleus)	200 days	6 vs 6	GPL19057 NextSeq 500 (RNA-seq)	GSE224780	b, c
+Estimation: common component (group Twinkle)	Mus musculus	Muscle Twinkle K320E (R26-K320E-Twinkle; MLC1f-Cre) vs control	skeletal muscle (tibialis anterior)	24 months	4 vs 4	GPL13112 HiSeq 2000 (RNA-seq)	GSE199201	d
+Estimation: common component (group Twinkle)	Mus musculus	Deletor (Twinkle duplication) vs control	skeletal muscle (quadriceps femoris)	21-26 months	3 vs 4	GPL1261 Affymetrix Mouse430_2	GSE18119	e, f
+Estimation: common component (group Polg)	Mus musculus	Muscle-specific, tamoxifen-induced deletion of Polg exons 4-5 (exonuclease domain): Polg fl/fl; ACTA1-creERT2 + tamoxifen vs Polg fl/fl + tamoxifen; male	skeletal muscle (tibialis anterior)	4-5 months after tamoxifen given at 6-8 weeks	6 vs 6	Illumina NovaSeq 6000 (RNA-seq)	CRA022003	g, h
+Estimation: common component (group Polg)	Mus musculus	Polg D257A/D257A mutator (whole body) vs wild type	skeletal muscle (gastrocnemius)	13 months	5 vs 5	GPL1261 Affymetrix Mouse430_2	GSE21189	i, j
+Estimation: non-specific injury component	Mus musculus	mdx vs wild type, genotype assigned from reads at Dmd exon 23	skeletal muscle (tibialis anterior)	P30	7 vs 8	Illumina (RNA-seq)	GSE156267	k, l
+Estimation: non-specific injury component	Mus musculus	Denervation (sciatic nerve transection) vs sham	skeletal muscle (tibialis anterior)	2-6 months	4 vs 4	Illumina (RNA-seq)	GSE217928	m
+Estimation: non-specific injury component	Mus musculus	C26 tumour cachexia vs control	skeletal muscle (tibialis anterior)	not stated	8 vs 8	Illumina (RNA-seq)	GSE330085	n
+Sensitivity analysis 17 (Twinkle group)	Mus musculus	Twinkle transgenic vs control, quadriceps; genotype from transgene reads	skeletal muscle	22-24 months	6 vs 6	NextSeq 500 (RNA-seq)	PRJEB73353	o, p
+Sensitivity analysis 4 (fifth group)	Mus musculus	mtDNA-mutant strains and Ant1 knockout vs shared control	skeletal muscle (soleus)	6 months	24 vs 6	Illumina (RNA-seq)	GSE198229	q, r
+Held-out: prediction 2 (human mitochondrial myopathy)	Homo sapiens	TK2 deficiency (4) and large mtDNA deletion (4) vs control	skeletal muscle	per individual	8 vs 4	GPL13607 Agilent 8x60K	GSE43698	s, t
+Held-out: prediction 3 (internal contrast)	Homo sapiens	Mitochondrial myopathy (8) vs muscular dystrophy (UCMD 8, CMD 3, DMD 3)	skeletal muscle	per individual	8 vs 14	GPL13607 Agilent 8x60K	GSE43698	s, u
+Held-out: prediction 2 (human mitochondrial myopathy)	Homo sapiens	Mitochondrial myopathy (TWNK or single mtDNA deletion), before treatment, vs control	skeletal muscle (vastus lateralis)	per individual	4 vs 8	GPL23227 BGISEQ-500 (RNA-seq)	GSE129811	s, v
+Held-out: prediction 2 (human mitochondrial myopathy)	Homo sapiens	POLG disease vs control	skeletal muscle	per individual	6 vs 12	GPL570 Affymetrix HG-U133 Plus 2.0	GSE18715	s, w
+Held-out: prediction 5 (positive control for the injury component)	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle (quadriceps)	per individual	23 vs 14	GPL96 Affymetrix HG-U133A	GSE6011	s
+Held-out: prediction 5 (positive control for the injury component)	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle	per individual	16 vs 6	GPL570 Affymetrix HG-U133 Plus 2.0	GSE38417	s
+Held-out: prediction 5 (positive control for the injury component)	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle (vastus lateralis)	per individual	17 vs 6	GPL570 Affymetrix HG-U133 Plus 2.0	GSE109178	s
+Held-out: prediction 6 (cell-intrinsic positive control)	Mus musculus	C2C12 myotubes: piericidin, antimycin, oligomycin (3 each) vs shared DMSO	C2C12 myotubes	not applicable (cell culture)	9 vs 3	GPL19057 NextSeq 500 (RNA-seq)	GSE132234	
+Held-out: prediction 7 (negative control)	Mus musculus	Endurance exercise training (4 weeks) vs untrained	skeletal muscle (quadriceps)	18-24 weeks	5 vs 5	NextSeq 2000 (RNA-seq)	GSE221210	x
+Held-out: sensitivity analysis 6	Homo sapiens	mtDNA mutations (A3243G, common deletion) vs control	skeletal muscle	per individual	12 vs 3	GPL96 Affymetrix HG-U133A	GSE1462	s
+Held-out: sensitivity analysis 6	Homo sapiens	Mixed mitochondrial disease vs control group (per individual)	skeletal muscle	per individual	12 vs 8	GPL16240 Affymetrix HuEx-1.0-ST	GSE42986	s
+Held-out: descriptive (non-primary)	Homo sapiens	Facioscapulohumeral dystrophy vs control	skeletal muscle	per individual	34 vs 9	GPL16791 HiSeq 2500 (RNA-seq)	GSE115650	s
+Held-out: descriptive (non-primary)	Homo sapiens	Myotonic dystrophy type 1 (before training) vs control	skeletal muscle (vastus lateralis)	per individual	11 vs 10	GPL24676 NovaSeq 6000 (RNA-seq)	GSE184951	s
+Held-out: descriptive (non-primary)	Homo sapiens	Congenital myotonic dystrophy vs paediatric control	skeletal muscle	per individual	36 vs 21	GPL21697 NextSeq 550 (total RNA-seq)	GSE201255	s
+Held-out: descriptive (non-primary)	Homo sapiens	Myotonic dystrophy type 1 vs adult control	skeletal muscle	per individual	22 vs 7	GPL21697 NextSeq 550 (total RNA-seq)	GSE201255	s
+Held-out: descriptive (non-primary)	Homo sapiens	LGMD-R12 (ANO5) vs control, counts summed per individual	skeletal muscle	per individual	15 vs 15	GPL24676 NovaSeq 6000 (RNA-seq)	GSE202745	s

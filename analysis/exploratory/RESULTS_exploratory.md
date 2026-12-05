@@ -104,6 +104,18 @@ Median log2 difference of the OXPHOS set [bootstrap 2.5–97.5%]; mitochondrial 
 - In the mouse mitochondrial models OXPHOS transcripts are unchanged or mildly **up**; in the mouse non-primary models and in most human muscle diseases they are **down**. OXPHOS and mitochondrial-translation genes therefore carry positive loadings in c̃ (89–93% positive, AUC 0.73–0.75), partly because n̂ (where they are negative) is subtracted.
 - Exercise training raises the same genes. This is the main source of the positive coefficient in the negative control (prediction 7).
 
+## E7. Gene-set concentration in components built without one group (`e7_loo_auc.py`, `E7_loo_gene_set_auc.tsv`)
+
+Added 2026-12-05. The DELE1-dependent gene sets of Lin et al. 2024 were defined in the Chchd10 model (GSE273310), which is also one of the four groups of the component. The frozen results give the concentration of these sets in the loading of all four groups, and, for the component without the Chchd10 group, only under the earlier (v1.1) assignment of GSE156267 (`analysis/results/`: 0.836, 0.852, 0.897). E7 computes the same area under the curve for the loading c̃ built without each group in turn under the v1.2 assignment, with the 2.5 and 97.5 percentiles over 1,000 bootstrap resamples of the component. The run with all four groups reproduces the frozen values.
+
+| Gene set (Lin 2024) | Genes in universe | All four groups | Without the Chchd10 group |
+|---|---|---|---|
+| Gastrocnemius, 98 | 79 | 0.909 [0.888, 0.916] | 0.866 [0.810, 0.877] |
+| Tibialis anterior, 92 | 75 | 0.923 [0.905, 0.931] | 0.890 [0.845, 0.895] |
+| Common, 69 | 54 | 0.974 [0.945, 0.982] | 0.932 [0.872, 0.943] |
+
+The concentration falls by 0.03 to 0.04 when the model in which the sets were defined is left out, and stays high: the DELE1-dependent genes are concentrated in a component estimated only from the Cox10, Twinkle and Polg groups. The file also holds the other gene sets and the components without Cox10, without Twinkle and without Polg.
+
 ## Findings that bear on interpretation
 
 1. **The two-component coefficient is not separately identified in practice.** π_c and π_n are near mirror images across datasets (r ≈ −0.9) and across bootstrap draws within a dataset. A positive π_c can arise from a negative n̂-like pattern (less "injury" than the comparison group, more OXPHOS), not only from the common component. This applies to prediction 3 (dystrophy as the comparison group), prediction 6 and prediction 7.

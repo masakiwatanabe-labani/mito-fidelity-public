@@ -15,6 +15,8 @@
 | pandas | 2.3.3 | venv（Dataset EV の読み込み、要約） |
 | xlrd | 2.0.2 | venv（GSE217928 の xls） |
 | matplotlib | 3.9.4 | venv（シミュレーションの図） |
+| python-docx（lxml 6.2.1 が一緒に入る） | 1.2.0 | venv（表1・表2 の Word 版。2026-12-05 に追加） |
+| pillow | 11.3.0 | venv（matplotlib と一緒に入っていたもの。色覚のシミュレーション `figures/cvd_sim.py` で使う） |
 | micromamba | 2.10.0 | `env/micromamba_bin/`（パッケージの置き場は `env/mamba_root/`） |
 | salmon | 2.12.0 | `env/salmon/`（micromamba の環境。全パッケージは `env/salmon.packages.txt`） |
 | fastp | 1.4.0 | `env/fastp/`（micromamba の環境、conda-forge・bioconda。全パッケージは `env/fastp.packages.txt`、導入の記録は `env/fastp.install.log`）。アダプターとポリ A の除去に使う（2026-12-03 に追加） |

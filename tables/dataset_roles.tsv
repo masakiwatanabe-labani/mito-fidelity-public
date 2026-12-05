@@ -1,28 +1,28 @@
-accession	contrast_dir	contrast_tag	role	disease_or_model	note
-GSE273310	analysis/effects	GSE273310	Estimation: common component (group Chchd10)	Chchd10 G58R knock-in (Dele1 wild type or heterozygous) vs control	
-GSE224780	analysis/effects	GSE224780	Estimation: common component (group Cox10)	Muscle-specific Cox10 knockout vs control	3' tag library; 4 controls with low depth
-GSE199201	analysis/effects	GSE199201	Estimation: common component (group Twinkle)	Muscle Twinkle K320E vs control	
-GSE18119	analysis/effects	GSE18119	Estimation: common component (group Twinkle)	Deletor (Twinkle duplication) vs control	array
-CRA022003	analysis/effects	CRA022003	Estimation: common component (group Polg)	Polg D257A mutator vs wild type	
-GSE21189	analysis/effects	GSE21189	Estimation: common component (group Polg)	Polg D257A mutator vs wild type, 13 months	array; systemic model, old animals
-GSE156267	analysis/effects	GSE156267_regrouped	Estimation: non-specific injury component	mdx vs wild type, genotype assigned from reads at Dmd exon 23	registered genotypes do not match the reads; 1 sample without reads excluded
-GSE217928	analysis/effects	GSE217928	Estimation: non-specific injury component	Denervation vs sham	
-GSE330085	analysis/effects	GSE330085	Estimation: non-specific injury component	C26 tumour cachexia vs control	
-PRJEB73353	analysis/effects	PRJEB73353	Sensitivity analysis 17 (Twinkle group)	Twinkle transgenic vs control, quadriceps; genotype from transgene reads	3' tag library
-GSE198229	analysis/effects	GSE198229	Sensitivity analysis 4 (fifth group)	mtDNA-mutant strains and Ant1 knockout vs shared control	control and mutant strains sequenced in different batches
-GSE43698	analysis/p4/real/effects	GSE43698_mito	Held-out: prediction 2 (human mitochondrial myopathy)	TK2 deficiency (4) and large mtDNA deletion (4) vs control	registered sex disagrees with expression in 5 of 29 samples
-GSE43698	analysis/p4/real/effects	GSE43698_internal	Held-out: prediction 3 (internal contrast)	Mitochondrial myopathy (8) vs muscular dystrophy (UCMD 8, CMD 3, DMD 3)	same arrays as above
-GSE129811	analysis/p4/real/effects	GSE129811_0m	Held-out: prediction 2 (human mitochondrial myopathy)	Mitochondrial myopathy (TWNK or single mtDNA deletion), before treatment, vs control	authors' count table
-GSE18715	analysis/p4/real/effects	GSE18715	Held-out: prediction 2 (human mitochondrial myopathy)	POLG disease vs control	unpublished series; always reported with and without
-GSE6011	analysis/p4/real/effects	GSE6011_DMD	Held-out: prediction 5 (positive control for the injury component)	Duchenne muscular dystrophy vs control	
-GSE38417	analysis/p4/real/effects	GSE38417_DMD	Held-out: prediction 5 (positive control for the injury component)	Duchenne muscular dystrophy vs control	
-GSE109178	analysis/p4/real/effects	GSE109178_DMD	Held-out: prediction 5 (positive control for the injury component)	Duchenne muscular dystrophy vs control	
-GSE132234	analysis/p4/real/effects	GSE132234_3inhibitors	Held-out: prediction 6 (cell-intrinsic positive control)	C2C12 myotubes: piericidin, antimycin, oligomycin (3 each) vs shared DMSO	
-GSE221210	analysis/p4/real/effects	GSE221210_steady	Held-out: prediction 7 (negative control)	Endurance exercise training (4 weeks) vs untrained	
-GSE1462	analysis/p4/real/effects	GSE1462	Held-out: sensitivity analysis 6	mtDNA mutations (A3243G, common deletion) vs control	
-GSE42986	analysis/p4/real/effects	GSE42986_muscle	Held-out: sensitivity analysis 6	Mixed mitochondrial disease vs control group (per individual)	
-GSE115650	analysis/p4/real/effects	GSE115650_FSHD	Held-out: descriptive (non-primary)	Facioscapulohumeral dystrophy vs control	
-GSE184951	analysis/p4/real/effects	GSE184951_DM1	Held-out: descriptive (non-primary)	Myotonic dystrophy type 1 (before training) vs control	
-GSE201255	analysis/p4/real/effects	GSE201255_CDM	Held-out: descriptive (non-primary)	Congenital myotonic dystrophy vs paediatric control	
-GSE201255	analysis/p4/real/effects	GSE201255_DM1	Held-out: descriptive (non-primary)	Myotonic dystrophy type 1 vs adult control	
-GSE202745	analysis/p4/real/effects	GSE202745_LGMD	Held-out: descriptive (non-primary)	LGMD-R12 (ANO5) vs control, counts summed per individual	
+accession	contrast_dir	contrast_tag	role	disease_or_model	note	tissue	age	age_source
+GSE273310	analysis/effects	GSE273310	Estimation: common component (group Chchd10)	Chchd10 G58R knock-in (Dele1 wild type or heterozygous) vs control			P28	GEO series design; Lin et al. 2024, Fig. 6D legend
+GSE224780	analysis/effects	GSE224780	Estimation: common component (group Cox10)	Muscle-specific Cox10 knockout (Cox10 fl/fl; Myl1-Cre) vs control	3' tag library; 4 controls with low depth		200 days	GEO sample characteristics; original paper (PMID 37222423)
+GSE199201	analysis/effects	GSE199201	Estimation: common component (group Twinkle)	Muscle Twinkle K320E (R26-K320E-Twinkle; MLC1f-Cre) vs control			24 months	GEO sample characteristics; original paper (PMID 35765148)
+GSE18119	analysis/effects	GSE18119	Estimation: common component (group Twinkle)	Deletor (Twinkle duplication) vs control	array		21-26 months	GEO sample characteristics (original paper not open access; not checked against it)
+CRA022003	analysis/effects	CRA022003	Estimation: common component (group Polg)	Muscle-specific, tamoxifen-induced deletion of Polg exons 4-5 (exonuclease domain): Polg fl/fl; ACTA1-creERT2 + tamoxifen vs Polg fl/fl + tamoxifen; male	inducible, muscle-specific model (not the D257A mutator)	skeletal muscle (tibialis anterior)	4-5 months after tamoxifen given at 6-8 weeks	Bond et al. 2025 (PMID 40057508): short-term cohort, given as 4 months in Results and 5 months in Methods; tissue from the GSA experiment titles; GSA has no age field
+GSE21189	analysis/effects	GSE21189	Estimation: common component (group Polg)	Polg D257A/D257A mutator (whole body) vs wild type	array; systemic model, old animals		13 months	GEO sample characteristics
+GSE156267	analysis/effects	GSE156267_regrouped	Estimation: non-specific injury component	mdx vs wild type, genotype assigned from reads at Dmd exon 23	registered genotypes do not match the reads; 1 sample without reads excluded		P30	GEO sample characteristics (no publication registered in GEO)
+GSE217928	analysis/effects	GSE217928	Estimation: non-specific injury component	Denervation (sciatic nerve transection) vs sham			2-6 months	original paper (PMID 38424446), Methods; GEO has no age field; days after denervation of the whole-muscle samples not stated in the text (21 days is the time point used for the main analyses of the paper)
+GSE330085	analysis/effects	GSE330085	Estimation: non-specific injury component	C26 tumour cachexia vs control			not stated	GEO has no age field; full text of the original paper (PMID 42463245) not accessible
+PRJEB73353	analysis/effects	PRJEB73353	Sensitivity analysis 17 (Twinkle group)	Twinkle transgenic vs control, quadriceps; genotype from transgene reads	3' tag library		22-24 months	original paper (doi 10.1002/ctm2.70404), Methods
+GSE198229	analysis/effects	GSE198229	Sensitivity analysis 4 (fifth group)	mtDNA-mutant strains and Ant1 knockout vs shared control	control and mutant strains sequenced in different batches		6 months	original paper (PMID 35482926), Fig. 2 legend; GEO has no age field
+GSE43698	analysis/p4/real/effects	GSE43698_mito	Held-out: prediction 2 (human mitochondrial myopathy)	TK2 deficiency (4) and large mtDNA deletion (4) vs control	registered sex disagrees with expression in 5 of 29 samples			
+GSE43698	analysis/p4/real/effects	GSE43698_internal	Held-out: prediction 3 (internal contrast)	Mitochondrial myopathy (8) vs muscular dystrophy (UCMD 8, CMD 3, DMD 3)	same arrays as above			
+GSE129811	analysis/p4/real/effects	GSE129811_0m	Held-out: prediction 2 (human mitochondrial myopathy)	Mitochondrial myopathy (TWNK or single mtDNA deletion), before treatment, vs control	authors' count table			
+GSE18715	analysis/p4/real/effects	GSE18715	Held-out: prediction 2 (human mitochondrial myopathy)	POLG disease vs control	unpublished series; always reported with and without			
+GSE6011	analysis/p4/real/effects	GSE6011_DMD	Held-out: prediction 5 (positive control for the injury component)	Duchenne muscular dystrophy vs control				
+GSE38417	analysis/p4/real/effects	GSE38417_DMD	Held-out: prediction 5 (positive control for the injury component)	Duchenne muscular dystrophy vs control				
+GSE109178	analysis/p4/real/effects	GSE109178_DMD	Held-out: prediction 5 (positive control for the injury component)	Duchenne muscular dystrophy vs control				
+GSE132234	analysis/p4/real/effects	GSE132234_3inhibitors	Held-out: prediction 6 (cell-intrinsic positive control)	C2C12 myotubes: piericidin, antimycin, oligomycin (3 each) vs shared DMSO			not applicable (cell culture)	
+GSE221210	analysis/p4/real/effects	GSE221210_steady	Held-out: prediction 7 (negative control)	Endurance exercise training (4 weeks) vs untrained			18-24 weeks	original paper (PMID 37697056), Methods; GEO has no age field
+GSE1462	analysis/p4/real/effects	GSE1462	Held-out: sensitivity analysis 6	mtDNA mutations (A3243G, common deletion) vs control				
+GSE42986	analysis/p4/real/effects	GSE42986_muscle	Held-out: sensitivity analysis 6	Mixed mitochondrial disease vs control group (per individual)				
+GSE115650	analysis/p4/real/effects	GSE115650_FSHD	Held-out: descriptive (non-primary)	Facioscapulohumeral dystrophy vs control				
+GSE184951	analysis/p4/real/effects	GSE184951_DM1	Held-out: descriptive (non-primary)	Myotonic dystrophy type 1 (before training) vs control				
+GSE201255	analysis/p4/real/effects	GSE201255_CDM	Held-out: descriptive (non-primary)	Congenital myotonic dystrophy vs paediatric control				
+GSE201255	analysis/p4/real/effects	GSE201255_DM1	Held-out: descriptive (non-primary)	Myotonic dystrophy type 1 vs adult control				
+GSE202745	analysis/p4/real/effects	GSE202745_LGMD	Held-out: descriptive (non-primary)	LGMD-R12 (ANO5) vs control, counts summed per individual				

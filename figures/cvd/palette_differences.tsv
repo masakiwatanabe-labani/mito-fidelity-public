@@ -1,0 +1,16 @@
+pair	normal	protanopia	deuteranopia
+BLUE (supported / met) vs ORANGE (not met)	114	98	124
+BLUE (supported / met) vs PURPLE (no effect of meaningful size)	40	32	31
+BLUE (supported / met) vs YELLOW (inconclusive)	132	131	144
+BLUE (supported / met) vs AQUA	94	83	79
+BLUE (supported / met) vs NA_GREY (not applicable)	71	72	79
+ORANGE (not met) vs PURPLE (no effect of meaningful size)	101	96	111
+ORANGE (not met) vs YELLOW (inconclusive)	53	41	25
+ORANGE (not met) vs AQUA	103	22	46
+ORANGE (not met) vs NA_GREY (not applicable)	77	55	65
+PURPLE (no effect of meaningful size) vs YELLOW (inconclusive)	132	135	134
+PURPLE (no effect of meaningful size) vs AQUA	111	88	70
+PURPLE (no effect of meaningful size) vs NA_GREY (not applicable)	89	88	82
+YELLOW (inconclusive) vs AQUA	79	49	66
+YELLOW (inconclusive) vs NA_GREY (not applicable)	72	71	76
+AQUA vs NA_GREY (not applicable)	58	33	33
