@@ -223,38 +223,38 @@ Main analysis	two-component (registered main)	5, single cohort	1.2042	1.0210	1.3
 5  Dele1 zygosity as covariate	two-component (registered main)	5, single cohort	0.2583	0.2040	0.3126	0.0000		GSE6011_DMD	10230	7314
 5  Dele1 zygosity as covariate	two-component (registered main)	5, single cohort	0.3581	-0.3017	1.0179	0.0560		GSE38417_DMD	10230	9354
 5  Dele1 zygosity as covariate	two-component (registered main)	5, single cohort	1.1979	1.0158	1.3800	0.0000		GSE109178_DMD	10230	9354
-7a  Without G_Control_Rep2	two-component (registered main)	2	-0.2530	-0.4397	-0.0523	0.0000	no effect of meaningful size	GSE43698_mito, GSE129811_0m, GSE18715	10231	9405/9195/9354
-7a  Without G_Control_Rep2	two-component (registered main)	2 without GSE18715	-0.1543	-0.3642	0.0725	0.0000	no effect of meaningful size	GSE43698_mito, GSE129811_0m	10231	9405/9195
-7a  Without G_Control_Rep2	two-component (registered main)	2, single cohort	-0.0283	-0.2739	0.2502	0.0000		GSE43698_mito	10231	9405
-7a  Without G_Control_Rep2	two-component (registered main)	2, single cohort	-0.2803	-0.6316	0.0930	0.0000		GSE129811_0m	10231	9195
-7a  Without G_Control_Rep2	two-component (registered main)	2, single cohort	-0.4505	-0.8073	-0.0857	0.0000		GSE18715	10231	9354
-7a  Without G_Control_Rep2	two-component (registered main)	2 plus GSE1462 and GSE42986 (sensitivity 6)	-0.1071	-0.2486	0.0418	0.0000		GSE43698_mito, GSE129811_0m, GSE18715, GSE1462, GSE42986_muscle	10231	9405/9195/9354/7313/9381
-7a  Without G_Control_Rep2	two-component (registered main)	2, additional single cohort	0.0130	-0.3761	0.4426	0.0000		GSE1462	10231	7313
-7a  Without G_Control_Rep2	two-component (registered main)	2, additional single cohort	0.2106	0.0107	0.4997	0.0000		GSE42986_muscle	10231	9381
-7a  Without G_Control_Rep2	two-component (registered main)	3	0.3491	0.1165	0.5952	0.0000	supported	GSE43698_internal	10231	9405
-7a  Without G_Control_Rep2	two-component (registered main)	6	0.5766	0.3565	0.8386	0.0000	met	GSE132234_3inhibitors	10231	9626
-7a  Without G_Control_Rep2	two-component (registered main)	6, single inhibitor	0.2273	0.1096	0.3742	0.0000		GSE132234_piericidin	10231	9626
-7a  Without G_Control_Rep2	two-component (registered main)	6, single inhibitor	0.4179	0.2384	0.6387	0.0000		GSE132234_antimycin	10231	9626
-7a  Without G_Control_Rep2	two-component (registered main)	6, single inhibitor	1.1134	0.7242	1.5568	0.0000		GSE132234_oligomycin	10231	9626
-7a  Without G_Control_Rep2	two-component (registered main)	7	0.4815	0.2085	0.7459	0.0000	not met	GSE221210_steady	10231	10228
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	2	-0.0418	-0.1526	0.0541	0.0000	no effect of meaningful size	GSE43698_mito, GSE129811_0m, GSE18715	10231	9405/9195/9354
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	2 without GSE18715	-0.0121	-0.1196	0.0924	0.0000	no effect of meaningful size	GSE43698_mito, GSE129811_0m	10231	9405/9195
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	2, single cohort	-0.0054	-0.1121	0.1114	0.0000		GSE43698_mito	10231	9405
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	2, single cohort	-0.0189	-0.2016	0.1381	0.0000		GSE129811_0m	10231	9195
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	2, single cohort	-0.1011	-0.3025	0.0942	0.0000		GSE18715	10231	9354
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	2 plus GSE1462 and GSE42986 (sensitivity 6)	0.0181	-0.0698	0.0883	0.0000		GSE43698_mito, GSE129811_0m, GSE18715, GSE1462, GSE42986_muscle	10231	9405/9195/9354/7313/9381
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	2, additional single cohort	0.1060	-0.1046	0.3382	0.0000		GSE1462	10231	7313
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	2, additional single cohort	0.1098	0.0037	0.2566	0.0000		GSE42986_muscle	10231	9381
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	3	0.2299	0.1072	0.3482	0.0000	supported	GSE43698_internal	10231	9405
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	6	0.2741	0.2080	0.3402	0.0000	met	GSE132234_3inhibitors	10231	9626
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	6, single inhibitor	0.0523	0.0133	0.0923	0.0000		GSE132234_piericidin	10231	9626
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	6, single inhibitor	0.1406	0.0881	0.1922	0.0000		GSE132234_antimycin	10231	9626
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	6, single inhibitor	0.6570	0.5198	0.7831	0.0000		GSE132234_oligomycin	10231	9626
-7a  Without G_Control_Rep2	one-component (sensitivity 20)	7	0.1384	0.0213	0.2469	0.0000	met	GSE221210_steady	10231	10228
-7a  Without G_Control_Rep2	two-component (registered main)	5	0.6049	0.3588	0.8511	0.0580	met	GSE6011_DMD, GSE38417_DMD, GSE109178_DMD	10231	7314/9354/9354
-7a  Without G_Control_Rep2	two-component (registered main)	5, single cohort	0.2616	0.2069	0.3162	0.0000		GSE6011_DMD	10231	7314
-7a  Without G_Control_Rep2	two-component (registered main)	5, single cohort	0.3652	-0.3493	1.0797	0.0580		GSE38417_DMD	10231	9354
-7a  Without G_Control_Rep2	two-component (registered main)	5, single cohort	1.1881	1.0094	1.3667	0.0000		GSE109178_DMD	10231	9354
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	2	-0.2530	-0.4397	-0.0523	0.0000	no effect of meaningful size	GSE43698_mito, GSE129811_0m, GSE18715	10231	9405/9195/9354
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	2 without GSE18715	-0.1543	-0.3642	0.0725	0.0000	no effect of meaningful size	GSE43698_mito, GSE129811_0m	10231	9405/9195
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	2, single cohort	-0.0283	-0.2739	0.2502	0.0000		GSE43698_mito	10231	9405
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	2, single cohort	-0.2803	-0.6316	0.0930	0.0000		GSE129811_0m	10231	9195
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	2, single cohort	-0.4505	-0.8073	-0.0857	0.0000		GSE18715	10231	9354
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	2 plus GSE1462 and GSE42986 (sensitivity 6)	-0.1071	-0.2486	0.0418	0.0000		GSE43698_mito, GSE129811_0m, GSE18715, GSE1462, GSE42986_muscle	10231	9405/9195/9354/7313/9381
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	2, additional single cohort	0.0130	-0.3761	0.4426	0.0000		GSE1462	10231	7313
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	2, additional single cohort	0.2106	0.0107	0.4997	0.0000		GSE42986_muscle	10231	9381
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	3	0.3491	0.1165	0.5952	0.0000	supported	GSE43698_internal	10231	9405
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	6	0.5766	0.3565	0.8386	0.0000	met	GSE132234_3inhibitors	10231	9626
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	6, single inhibitor	0.2273	0.1096	0.3742	0.0000		GSE132234_piericidin	10231	9626
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	6, single inhibitor	0.4179	0.2384	0.6387	0.0000		GSE132234_antimycin	10231	9626
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	6, single inhibitor	1.1134	0.7242	1.5568	0.0000		GSE132234_oligomycin	10231	9626
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	7	0.4815	0.2085	0.7459	0.0000	not met	GSE221210_steady	10231	10228
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	2	-0.0418	-0.1526	0.0541	0.0000	no effect of meaningful size	GSE43698_mito, GSE129811_0m, GSE18715	10231	9405/9195/9354
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	2 without GSE18715	-0.0121	-0.1196	0.0924	0.0000	no effect of meaningful size	GSE43698_mito, GSE129811_0m	10231	9405/9195
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	2, single cohort	-0.0054	-0.1121	0.1114	0.0000		GSE43698_mito	10231	9405
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	2, single cohort	-0.0189	-0.2016	0.1381	0.0000		GSE129811_0m	10231	9195
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	2, single cohort	-0.1011	-0.3025	0.0942	0.0000		GSE18715	10231	9354
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	2 plus GSE1462 and GSE42986 (sensitivity 6)	0.0181	-0.0698	0.0883	0.0000		GSE43698_mito, GSE129811_0m, GSE18715, GSE1462, GSE42986_muscle	10231	9405/9195/9354/7313/9381
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	2, additional single cohort	0.1060	-0.1046	0.3382	0.0000		GSE1462	10231	7313
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	2, additional single cohort	0.1098	0.0037	0.2566	0.0000		GSE42986_muscle	10231	9381
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	3	0.2299	0.1072	0.3482	0.0000	supported	GSE43698_internal	10231	9405
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	6	0.2741	0.2080	0.3402	0.0000	met	GSE132234_3inhibitors	10231	9626
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	6, single inhibitor	0.0523	0.0133	0.0923	0.0000		GSE132234_piericidin	10231	9626
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	6, single inhibitor	0.1406	0.0881	0.1922	0.0000		GSE132234_antimycin	10231	9626
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	6, single inhibitor	0.6570	0.5198	0.7831	0.0000		GSE132234_oligomycin	10231	9626
+7a  Without G_Control_Rep2 (GSM8425968)	one-component (sensitivity 20)	7	0.1384	0.0213	0.2469	0.0000	met	GSE221210_steady	10231	10228
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	5	0.6049	0.3588	0.8511	0.0580	met	GSE6011_DMD, GSE38417_DMD, GSE109178_DMD	10231	7314/9354/9354
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	5, single cohort	0.2616	0.2069	0.3162	0.0000		GSE6011_DMD	10231	7314
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	5, single cohort	0.3652	-0.3493	1.0797	0.0580		GSE38417_DMD	10231	9354
+7a  Without G_Control_Rep2 (GSM8425968)	two-component (registered main)	5, single cohort	1.1881	1.0094	1.3667	0.0000		GSE109178_DMD	10231	9354
 7b  Without GSM5966620	two-component (registered main)	2	-0.2429	-0.4245	-0.0357	0.0000	no effect of meaningful size	GSE43698_mito, GSE129811_0m, GSE18715	10232	9406/9196/9355
 7b  Without GSM5966620	two-component (registered main)	2 without GSE18715	-0.1445	-0.3432	0.0980	0.0000	no effect of meaningful size	GSE43698_mito, GSE129811_0m	10232	9406/9196
 7b  Without GSM5966620	two-component (registered main)	2, single cohort	-0.0232	-0.2464	0.2418	0.0000		GSE43698_mito	10232	9406

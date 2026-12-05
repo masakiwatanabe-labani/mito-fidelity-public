@@ -104,7 +104,7 @@ def figS4():
     grid_legend(ax, loc='upper left', bbox_to_anchor=(0.012, 0.82), bbox_transform=fig.transFigure, ncol=1)
     fig.text(0.012, 0.955, 'All registered sensitivity analyses', fontsize=8, fontweight='bold')
     fig.text(0.012, 0.982, 'PRE-SPECIFIED (SENSITIVITY)', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=INK2, ec='none'))
-    fig.text(0.012, 0.935, 'Numbers as in the preregistration; a, b, c: variants of one\nregistered analysis. Analyses 6 and 12 are reported with\nthe main results and the gene-set analysis; 11 does not\napply to the real data.', fontsize=5.4, color=INK2, va='top')
+    fig.text(0.012, 0.935, 'Numbers as in the preregistration; a, b, c: variants of one\nregistered analysis. Analyses 6 and 12 are reported with\nthe main results and the gene-set analysis; 11 does not\napply to the real data. 7: GSM8425985, named in the\nregistration, is not in the contrast behind the component;\nits exclusion is in the Dele1 interaction analysis.', fontsize=5.4, color=INK2, va='top')
     save(fig, 'FigureS4_sensitivity_all', main=False)
 
 

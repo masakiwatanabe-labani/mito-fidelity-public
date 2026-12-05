@@ -155,3 +155,11 @@
 - Phase 4 の結果（`analysis/RESULTS_phase4.md`、コミット `914b19e`）をタグ `phase4-results-v1.2` で凍結した。以後、書き換えない。
 - 判定のあとに追加した探索的解析は `analysis/exploratory/` に分けた（`RESULTS_exploratory.md`）。事前登録にない解析で、検証型の結論は変えない。
 - 以後の文書は英語で書く。事前登録とこの変更履歴の英訳を足した（`PREREGISTRATION.en.md`、`CHANGELOG.en.md`）。日本語の原本が優先する。
+
+
+## 2026-12-05　感度分析 7 の試料の確認（逸脱なし。表示の明確化）
+
+- **確認したこと**：感度分析 7 の本文は「GSM8425985 を除く。GSE199201 から GSM5966620 を除く」。決定 R は「腓腹筋の G_Control_Rep2 を除いた場合を感度分析 7 に足す」。凍結した結果の表の行は「7 G_Control_Rep2 を除く」「7 GSM5966620 を除く」で、GSM8425985 の名前がない。
+- **試料の対応**（GEO の SOFT と Dataset EV7 の列名）：GSM8425985 = G_Dele1neg_MutMTstress_Rep1（題名と EV7 では Chchd10 G58R/+; Dele1-/-。GEO の genotype の欄だけ Dele1+ で、これが「登録と食い違いのあった試料」）。G_Control_Rep2 = GSM8425968（Chchd10+/+; Dele1+ の対照。混入のある試料）。**別の試料**。
+- **実行の記録**：3 つの除外はどれも登録どおりに実行されていた。GSM8425985 は成分を決める対比（G58R/+; Dele1+ の 6 本 対 +/+; Dele1+ の 6 本）に入っていないので、除いても成分と 5 つの予測の係数は変わらない。この除外は副次解析の 2×2 の交互作用（24 本 → 23 本）で実行され、`analysis/p4/real/results/dele1_interaction.tsv` の `GSE273310_interaction_noGSM8425985` にある（`analysis/04_effects.R` 59 行、`analysis/p4/02_phase4.py`）。G_Control_Rep2 と GSM5966620 の除外は成分を作り直す感度分析として実行され、感度分析の表にある。
+- **扱い**：事前登録からの逸脱ではない。凍結した結果は変えない。追加の解析はしない。補足の表2と図S4 の注記に、7a が GSM8425968 であることと、GSM8425985 の除外の置き場所を書いた。

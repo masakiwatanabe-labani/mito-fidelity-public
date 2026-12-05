@@ -22,7 +22,7 @@ Conventions for all figures. Predictions are named; the number under which each 
 
 **Supplementary Figure 3. Sex genes in GSE43698.** *XIST* against the mean of five Y-linked genes (*RPS4Y1*, *DDX3Y*, *KDM5D*, *UTY*, *EIF1AY*); colour, registered sex; open diamonds numbered 1–5, the samples whose registered sex disagrees with expression, listed at the right. Dashed line, the cut-off used for the sex covariate (*XIST* minus the Y-linked mean > 0.94).
 
-**Supplementary Figure 4. All registered sensitivity analyses.** As Fig. 4b, for every registered analysis that was run as a separate analysis. Analyses 6 and 12 are reported with the main results and the gene-set analysis; analysis 11 does not apply to the real data. Analysis 15 uses different data for the myotube control (authors' count table) and the exercise control (a second exercise cohort of the same series).
+**Supplementary Figure 4. All registered sensitivity analyses.** As Fig. 4b, for every registered analysis that was run as a separate analysis. Analyses 6 and 12 are reported with the main results and the gene-set analysis; analysis 11 does not apply to the real data. Analysis 7 names three samples: 7a and 7b are the two exclusions that change the component (GSM8425968, also called G_Control_Rep2, of GSE273310; GSM5966620 of GSE199201); the third, GSM8425985 of GSE273310, is a Dele1-knockout sample outside the contrast that defines the component, and its exclusion is reported with the Chchd10 × Dele1 interaction analysis. Analysis 15 uses different data for the myotube control (authors' count table) and the exercise control (a second exercise cohort of the same series).
 
 **Supplementary Figure 5. Fit within gene sets, all contrasts.** As Fig. 5b, for all 29 contrasts.
 

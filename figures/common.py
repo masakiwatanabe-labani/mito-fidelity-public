@@ -231,7 +231,7 @@ SENS_EN = {
     '4 GSE198229 を 5 つめのグループに': '4a  GSE198229 as a 5th group',
     '4 同、ANT1 欠損を除く': '4b  Same, without Ant1 knockout',
     '5 Dele1 の接合型を共変量に': '5  Dele1 zygosity as covariate',
-    '7 G_Control_Rep2 を除く': '7a  Without G_Control_Rep2',
+    '7 G_Control_Rep2 を除く': '7a  Without G_Control_Rep2 (GSM8425968)',
     '7 GSM5966620 を除く': '7b  Without GSM5966620',
     '8 性染色体の遺伝子を除く': '8  Without sex-chromosome genes',
     '9 n̂ を除神経だけで': '9a  n̂ from denervation only',
