@@ -76,3 +76,44 @@ History of prediction number 4; sign and interval of the Chchd10 × Dele1 intera
 ## 8. Report
 
 `analysis/posthoc/RESULTS_posthoc.md` (Japanese) gives, item by item, the main points of the method, the main numbers, departures from this plan, two or three sentences in English for the manuscript, and the names of tables and figures. Candidate supplementary tables and figures (from Table S8 and Figure S8) are added to `tables/TABLES.md` and `manuscript/FIGURE_LEGENDS_draft.md`. Results are committed; pushing the results waits for the PI's confirmation.
+
+## Addition (version 1.1, 2026-12-08). Item 8: genotype of miR-133b in GSE156267
+
+By the addition to instruction document version 14. The text of version 1 (sections 0 to 8 above) is unchanged, and the principles of section 0 apply. This section is committed, tagged `posthoc-plan-v1.1` and pushed before anything is run. Section "8. Report" above is the report section; this is "item 8" of the instruction document.
+
+**Aim**: the mdx contrast of the main analysis (7 mdx vs 8 wild type by reads) should contain animals lacking miR-133b. We show the composition and ask whether n̂ and the five predictions change when miR-133b is taken into account. Registered decisions, frozen results and the handling of labels are not changed.
+
+### 8-1. Assignment of the genotype
+
+- From the assumption of item 6 (the sequence files were deposited in the order of the library numbers GRL16017 to 16032), each of the 16 files is assigned the miR-133b genotype indicated by the symbol (C, D, M, DM) of the library at its position.
+- The correspondence between the symbols and the four registered groups is checked against the GEO sample titles (which contain the library names) and the original paper, with the basis stated. What cannot be confirmed in the paper is reported as such.
+- Table: Dmd genotype from reads (mdx / wild type) by assigned miR-133b genotype (knockout / wild type). The 16th file, without reads at the site, is a separate row.
+
+### 8-2. Independent check of the miR-133b genotype
+
+- **Deleted region**: looked up in the original paper of GSE156267, the paper it cites as the source of the miR-133b knockout mouse, and GEO. A region is placed only if the source gives coordinates or a description that can be placed uniquely on the reference genome (the deleted sequence, or a statement such as deletion of the precursor hairpin that corresponds to an annotated feature). In the latter case the annotated coordinates of the precursor (GENCODE M39 / miRBase) are used and it is stated that the region is derived from the description and that its exact ends are unknown. If neither is available, we report "unknown" and count no reads.
+- **Counting of reads** (as in item 6 and `pipeline/09_mdx_reads.sh`, `09b_mdx_count.py`): the .sra files of the 16 runs are fetched again (md5 checked against `pipeline/checksums/sra_md5.tsv`); reads containing a 22-base anchor (every 10 bases, both strands) made from the region ± 60 bases of the reference (GRCm39, the genome in `pipeline/ref/gencode_M39`) are extracted and placed on the reference without gaps (overlap of 30 bases or more, 3 mismatches or fewer). **Counted are reads overlapping the deleted region by 20 bases or more** (if the region is shorter than 20 bases, reads containing the whole region). If the region is longer than 5,000 bases, reads are not counted in this way; work stops and this is reported.
+- **Host transcripts**: TPM (existing quantification, `pipeline/gene_level/GSE156267_gene_tpm.tsv`) of the genes annotated in the miR-206 / miR-133b region (GENCODE M39; from the start of the miR-206 precursor to the end of the miR-133b precursor, ± 10 kb) in the 16 files. Descriptive; not used for the rule.
+- **Rule** (fixed by the instruction document; raw numbers of reads, not normalised): the "group assigned wild type" is the 8 files assigned wild-type miR-133b in 8-1 (the 16th file is on the knockout side). A file is "consistent with knockout" if its reads in the deleted region are fewer than 1/10 of the minimum of those 8; otherwise "consistent with wild type" if it has 3 or more reads; otherwise "undetermined". If the minimum of the 8 is below 3 reads, the whole check is reported as "cannot be confirmed by this method".
+- **Report**: numbers of files consistent, inconsistent and undetermined with respect to the assigned genotype. Reads per million are given for reference (not used for the rule). Labels are not corrected even if a file is inconsistent.
+
+### 8-3. Sensitivity analyses (three)
+
+The same 15 files as the main analysis are used (the 16th stays excluded). If 8-2 cannot confirm the genotype, 8-3 is run as "assignment by assumption" and described as such.
+
+- **(a)** The mdx effect is estimated in a linear model with the assigned miR-133b genotype as a covariate (`~ Dmd + miR-133b`).
+- **(b)** Only animals assigned wild-type miR-133b (mdx vs wild type).
+- **(c)** Only animals assigned miR-133b knockout.
+- **Effects**: `rnaseq()` of `analysis/04_effects.R` (`filterByExpr` defaults with the Dmd genotype as group, TMM, voom, lmFit, eBayes), imported without editing the file (as in `05a_effects_mincount.R` of item 5). (a) uses `covs = list(mir = ...)` (strata of the resampling: Dmd by miR-133b); (b) and (c) only restrict the samples. Output in `analysis/posthoc/08_effects/`.
+- **Reproduction of the main analysis**: the same path with the 15 files and no covariate must reproduce the frozen `analysis/effects/GSE156267_regrouped/fit.tsv` (same genes, difference of effects < 1e-8). On the Python side, the effects of the main analysis must reproduce the frozen `predictions.tsv` and `prediction1_posthoc.tsv` to three decimals. Otherwise work stops.
+- **Components and coefficients**: for each of the three, the mdx effect of the main analysis is replaced and the components are rebuilt (`lib_components.Model`, `P4.predictions`; the other eight datasets and the target effects are the frozen ones). The gene set is defined as in the main analysis (genes present in all nine datasets). 1,000 resamples; seed `[20261240, crc32(tag)]` from the function of the main analysis.
+- **Reported**:
+  1. Correlation between the mdx effect and that of the main analysis (Pearson over the genes present in both; number of genes). Correlation between the effects of (b) and (c).
+  2. Number of genes, reliability of n̂, correlation between ĉ and n̂, γ̂, and the four leave-one-group-out coefficients in mouse with intervals.
+  3. Coefficients, intervals and readings of the five predictions (2, 3, 5, 6, 7; also prediction 2 without GSE18715), two-component and one-component. Intervals as in the main analysis.
+  4. Any prediction whose reading differs from the main analysis is stated at the top of the report.
+- **Stopping conditions**: the main analysis is not reproduced; more than 5% of resamples give no coefficient in any of the three; either group has fewer than 3 animals in (b) or (c).
+
+### Output
+
+`analysis/posthoc/08_miR133b_genotype.tsv` (per sample), `08_miR133b_sensitivity.tsv` (three analyses by prediction), "item 8" added to `RESULTS_posthoc.md` (main points of the method, main numbers, departures from the plan, two or three English sentences). Added to `tables/TABLES.md` as a candidate Table S13. No figure. Results are committed; pushing the results waits for the PI's confirmation.

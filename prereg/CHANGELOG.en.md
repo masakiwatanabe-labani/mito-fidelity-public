@@ -168,3 +168,7 @@ The way the conditions are chosen (Latin hypercube, seed 20261221, 500 condition
 ## 2026-12-08 Plan of the post hoc analyses (instruction document, version 14)
 
 - The plan of six post hoc analyses and four checks before submission was written in `prereg/POSTHOC_PLAN.md` (translation, `.en.md`) and tagged `posthoc-plan-v1` before execution. It is not a preregistration (it was written after the held-out data were opened and the decisions made). The registered decisions and the frozen results are unchanged. Code and output are in `analysis/posthoc/`.
+
+## 2026-12-08 Plan of the post hoc analyses, version 1.1 (addition to instruction document version 14)
+
+- "Item 8: genotype of miR-133b in GSE156267" was added to `prereg/POSTHOC_PLAN.md` (translation, `.en.md`) and tagged `posthoc-plan-v1.1` before execution. The text of version 1 is unchanged. Assignment; check by reads in the deleted region (rule fixed); three sensitivity analyses (covariate, miR-133b wild type only, knockout only). Registered decisions, frozen results and the handling of labels are unchanged.
