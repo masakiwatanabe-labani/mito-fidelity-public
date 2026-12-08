@@ -1,0 +1,7 @@
+item	run	details
+2-3	direct_similarity	{"resamples": 1000, "resample_seed": "stored boot.npy of the main analysis (seed [20261240, crc32(tag)])", "n_universe": 10230, "rows": 2592, "wall_sec": 264, "date": "2026-12-08 10:37"}
+4	core_vs_rest	{"seed": 20261208, "permutations": 10000, "resamples": 1000, "agrees_with_E1": true, "n_rest": 9599, "wall_sec": 23, "date": "2026-12-08 10:38"}
+5	filter_sensitivity	{"resamples": 1000, "resample_seed": "[20261240, crc32(tag)] (lib_components.DS.boot)", "check_max_abs_diff": 2.220446049250313e-16, "check_readings_identical": true, "max_boot_fail": 0.061000000000000054, "wall_sec": 69, "date": "2026-12-08 10:41"}
+1	rerun_v10	{"item": "1", "run": "rerun_v10", "config": "sim/config_loo_v10.yaml", "seed": 20261264, "reps": 300, "n_boot": 100, "conditions": 40, "workers": 14, "wall_sec": 1082, "cells_compared": 28360, "cells_different": 0, "date": "2026-12-08 10:50"}
+1	rerun_v7	{"item": "1", "run": "rerun_v7", "config": "sim/config_loo_final_v7.yaml", "seed": 20261222, "reps": 300, "n_boot": 100, "conditions": 500, "workers": 14, "wall_sec": 13675, "cells_compared": 352000, "cells_different": 0, "date": "2026-12-08 14:37"}
+1	rerun_one	{"item": "1", "run": "rerun_one", "config": "sim/config_one_v9.yaml", "seed": 20261252, "reps": 300, "n_boot": 100, "conditions": 500, "workers": 14, "wall_sec": 8828, "cells_compared": 147500, "cells_different": 0, "date": "2026-12-08 17:05"}

@@ -34,22 +34,22 @@ for sim, (slab, condfile) in SIMS.items():
         for r in b.itertuples(): long.append(dict(simulation=sim, quantity=q, level='pooled, by bin of the true value', bin=r.bin, n_replicates=r.n, frac_supported=r.supported, frac_no_effect=r.no_effect, frac_inconclusive=r.inconclusive, frac_supported_but_small=r.supported_but_small, frac_upper_lt_0=r.upper_lt_0))
 pd.DataFrame(long).to_csv(f'{OUT}/01_false_nonconservation.tsv', sep='\t', index=False, float_format='%.4f'); S = pd.DataFrame(summ); S.to_csv(f'{OUT}/01_summary.tsv', sep='\t', index=False, float_format='%.4f')
 # ---- figure: fractions of the three readings by bin of the true value
-sims = [s for s in SIMS if (s, 'hm_A') in binned]; fig, axs = plt.subplots(len(sims), 3, figsize=(F.W, 1.9 * len(sims) + 0.9), squeeze=False); fig.subplots_adjust(left=0.08, right=0.99, bottom=0.6 / (1.9 * len(sims) + 0.9), top=1 - 0.75 / (1.9 * len(sims) + 0.9), wspace=0.12, hspace=0.42)
-COL = {'supported': F.BLUE, 'inconclusive': F.YELLOW, 'no_effect': F.PURPLE}; LAB = {'supported': 'supported', 'inconclusive': 'inconclusive', 'no_effect': 'no effect of meaningful size'}
+sims = [s for s in SIMS if (s, 'hm_A') in binned]; fig, axs = plt.subplots(len(sims), 3, figsize=(F.W, 2.3 * len(sims) + 1.0), squeeze=False); fig.subplots_adjust(left=0.08, right=0.99, bottom=1.0 / (2.3 * len(sims) + 1.0), top=1 - 0.75 / (2.3 * len(sims) + 1.0), wspace=0.12, hspace=0.75)
+COL = {'supported': F.BLUE, 'inconclusive': F.YELLOW, 'no_effect': F.PURPLE}; LAB = {'supported': 'supported', 'inconclusive': 'inconclusive', 'no_effect': 'no effect of meaningful size (fraction printed above the bar when >= 0.005)'}
 for i, sim in enumerate(sims):
     for j, q in enumerate(Q):
         ax = axs[i, j]; b = binned[(sim, q)]; bot = np.zeros(len(b))
         for k in ('supported', 'inconclusive', 'no_effect'): ax.bar(range(len(b)), b[k].fillna(0), bottom=bot, color=COL[k], width=0.82, edgecolor='white', linewidth=0.6, label=LAB[k]); bot += b[k].fillna(0).values
         for xk, (n, ne) in enumerate(zip(b.n, b.no_effect)):
             ax.text(xk, 1.02, f'n={n:,}' if n else 'n=0', ha='center', va='bottom', fontsize=4.2, color=F.INK2)
-            if n and ne >= 0.005: ax.text(xk, 1 - ne / 2, f'{ne:.2f}', ha='center', va='center', fontsize=4.6, color='white')
-        ax.axvline(3.5, color=F.INK2, lw=0.6, ls='--'); ax.set_ylim(0, 1.12); ax.set_xticks(range(len(b))); ax.set_xticklabels(b.bin, fontsize=4.8); ax.set_yticks([0, 0.5, 1])
+            if n and ne >= 0.005: ax.text(xk, 1.085, f'{ne:.2f}', ha='center', va='bottom', fontsize=4.6, color=F.PURPLE)
+        ax.axvline(3.5, color=F.INK2, lw=0.6, ls='--'); ax.set_ylim(0, 1.17); ax.set_xticks(range(len(b))); ax.set_xticklabels([x.replace('–', '–\n') for x in b.bin], fontsize=4.8); ax.set_yticks([0, 0.5, 1])
         if j: ax.set_yticklabels([])
         else: ax.set_ylabel('Fraction of replicates')
-        if i == 0: ax.set_title(Q[q].replace(' (3 cohorts combined)', '\n(3 cohorts combined)').replace(', without', ',\nwithout').replace('myopathy vs', 'myopathy\nvs'), fontsize=6.5)
+        ax.set_title(Q[q], fontsize=5.8)
         if i == len(sims) - 1: ax.set_xlabel('True coefficient (as defined by regression)')
-        if j == 0: ax.text(-0.02, 1.2 if i else 1.2, SIMS[sim][0], transform=ax.transAxes, fontsize=6.2, fontweight='bold', va='bottom')
-axs[-1, 1].legend(loc='upper center', bbox_to_anchor=(0.5, -0.42), ncol=3, fontsize=5.6)
+        if j == 0: ax.text(-0.02, 1.22, SIMS[sim][0], transform=ax.transAxes, fontsize=6.2, fontweight='bold', va='bottom')
+axs[-1, 1].legend(loc='upper center', bbox_to_anchor=(0.5, -0.5), ncol=3, fontsize=5.6)
 fig.text(0.012, 0.992, 'POST HOC (SIMULATION)', fontsize=5.5, color='white', va='top', bbox=dict(boxstyle='round,pad=0.25', fc=F.INK2, ec='none'))
 F.save(fig, 'FigureS8_readings_by_truth', main=False)
 pd.set_option('display.width', 260, 'display.max_columns', 40); print(S.drop(columns=['simulation_label', 'quantity_label']).round(3).to_string(index=False))
