@@ -30,6 +30,16 @@ Conventions for all figures. Predictions are named; the number under which each 
 
 **Supplementary Figure 7. OXPHOS and mitochondrial-translation genes, all contrasts.** As Fig. 6c, for all contrasts.
 
+# Candidate supplementary figures from the post hoc analyses (instruction v14)
+
+Added after the held-out data were opened and the registered decisions were made (plan: `prereg/POSTHOC_PLAN.en.md`, tag `posthoc-plan-v1`). Tag on the panels: POST HOC.
+
+**Supplementary Figure 8 (candidate). Readings of the registered rule as a function of the true coefficient in simulation.** Fractions of replicates read as supported (blue), inconclusive (yellow) or no effect of meaningful size (purple) in bins of the true coefficient (as defined by regression in the simulation code), for conservation in patients (three cohorts combined), the same without GSE18715, and mitochondrial myopathy vs dystrophy. Rows: the 40 conditions near the measured mouse values, the 500 conditions over a wide range, and the 500 conditions of the one-component design (300 replicates each; replicates of all conditions pooled). Dashed line, 0.3; n, replicates in the bin; numbers in the bars, fraction read as no effect. The simulations were re-run with the original code, configuration and seeds to obtain replicate-level intervals, and reproduced the existing summaries.
+
+**Supplementary Figure 9 (candidate). Direct similarity between mouse models and human cohorts.** Pearson correlation between the effect (log2 difference) of each mouse dataset or component (rows) and each held-out contrast (columns), without regression; left, all analysis genes measured in the cohort (7,313 to 10,228); right, the stress-response core (Quirós 2017; 31 to 36 genes). "Mean of the four groups": correlations averaged within and then across the four mitochondrial groups. Asterisk, the 2.5–97.5 percentile interval over 1,000 resamples of individuals excludes 0. All statistics, gene scopes and reference values are in candidate Table S9.
+
+**Supplementary Figure 10 (candidate). GSE156267 under the two labellings.** First two principal components of log2(TPM + 1) of the 16 samples (12,643 genes with mean TPM of 1 or more), coloured by the genotype read at the mdx site (left) and by the registered genotype (middle); marker shape, registered group. Right, *Dmd* against *Myh3* (TPM). The sample without a read at the site is shown in grey.
+
 # Table titles
 
 **Table 1. Datasets, roles and sample numbers.** Role, species, disease or model, tissue, age, n (case vs control), platform and accession; notes and the sources of the ages are footnotes. n is the number of samples in the fitted contrast. `tables/Table1_datasets.tsv`, `.docx`.

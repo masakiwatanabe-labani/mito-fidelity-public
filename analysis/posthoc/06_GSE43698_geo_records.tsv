@@ -1,0 +1,30 @@
+gsm	title	characteristics	description	last_update	sex_registered	sex_expr	sex_score
+GSM1068568	Control-1	tissue: skeletal muscle; gender: male; age: 6 years; sample type: normal muscle	patient reference in corresponding publication: C1	Jan 20 2015	male	male	-3.4124
+GSM1068569	Control-2	tissue: skeletal muscle; gender: male; age: 13 years; sample type: normal muscle	patient reference in corresponding publication: C2	Jan 20 2015	male	male	-3.3736
+GSM1068570	Control-3	tissue: skeletal muscle; gender: male; age: 13 years; sample type: normal muscle	patient reference in corresponding publication: C3	Jan 20 2015	male	male	-3.215
+GSM1068571	99B-4075	tissue: skeletal muscle; gender: female; age: 1  year; sample type: Congenital Muscular Dystrophy	patient reference in corresponding publication: CMD1	Jan 20 2015	female	female	7.2126
+GSM1068572	02B-1353	tissue: skeletal muscle; gender: male; age: 1 year; sample type: Congenital Muscular Dystrophy	patient reference in corresponding publication: CMD2	Jan 20 2015	male	male	-2.7232
+GSM1068573	99B-928	tissue: skeletal muscle; gender: female; age: 14 years; sample type: Congenital Muscular Dystrophy	patient reference in corresponding publication: CMD3	Jan 20 2015	female	male	-3.0404
+GSM1068574	91B-2585	tissue: skeletal muscle; gender: male; age: 6 years; sample type: Duchenne Muscular Dystrophy	patient reference in corresponding publication: DMD3	Jan 20 2015	male	male	-2.8082
+GSM1068575	92B-1025	tissue: skeletal muscle; gender: male; age: 4 years; sample type: Duchenne Muscular Dystrophy	patient reference in corresponding publication: DMD1	Jan 20 2015	male	female	4.7474
+GSM1068576	92B-627	tissue: skeletal muscle; gender: male; age: 2 years; sample type: Duchenne Muscular Dystrophy	patient reference in corresponding publication: DMD2	Jan 20 2015	male	male	-2.7234
+GSM1068577	B07-2710	tissue: skeletal muscle; gender: female; age: 1 year; sample type: Ullrich Congenital Muscular Dystrophy	patient reference in corresponding publication: *	Jan 20 2015	female	female	7.51
+GSM1068578	01B-4341	tissue: skeletal muscle; gender: female; age: 20 years; sample type: Ullrich Congenital Muscular Dystrophy	patient reference in corresponding publication: *	Jan 20 2015	female	female	5.0702
+GSM1068579	98B-821	tissue: skeletal muscle; gender: male; age: 5  years; sample type: Ullrich Congenital Muscular Dystrophy	patient reference in corresponding publication: P4	Jan 20 2015	male	male	-3.27
+GSM1068580	00B-2100	tissue: skeletal muscle; gender: male; age: 7 years; sample type: Ullrich Congenital Muscular Dystrophy	patient reference in corresponding publication: P4	Jan 20 2015	male	male	-3.1772
+GSM1068581	B09-4528	tissue: skeletal muscle; gender: female; age: 3 years; sample type: Ullrich Congenital Muscular Dystrophy	patient reference in corresponding publication: P2	Jan 20 2015	female	female	6.0132
+GSM1068582	B07-2927	tissue: skeletal muscle; gender: male; age: 4 years; sample type: Ullrich Congenital Muscular Dystrophy	patient reference in corresponding publication: P3	Jan 20 2015	male	male	-2.8556
+GSM1068583	00B-2526	tissue: skeletal muscle; gender: female; age: 9 years; sample type: Ullrich Congenital Muscular Dystrophy	patient reference in corresponding publication: P5	Jan 20 2015	female	female	6.744
+GSM1068584	06B-4168	tissue: skeletal muscle; gender: male; age: 3 years; sample type: Ullrich Congenital Muscular Dystrophy	patient reference in corresponding publication: P1	Jan 20 2015	male	male	-3.3184
+GSM1068585	N10-54	tissue: skeletal muscle; gender: female; age: 1 year; sample type: normal muscle	patient reference in corresponding publication: C4	Jan 20 2015	female	female	4.6048
+GSM1068586	B09-958	tissue: skeletal muscle; gender: female; age: 3 years; sample type: mitochondrial myopathy	patient reference in corresponding publication: *	Jan 20 2015	female	female	6.6018
+GSM1068587	B08-2833	tissue: skeletal muscle; gender: female; age: 7 months; sample type: mtDNA depletion	patient reference in corresponding publication: P10	Jan 20 2015	female	female	6.841
+GSM1068588	Tk2-01	tissue: skeletal muscle; gender: male; age: 2 years; sample type: mtDNA depletion	patient reference in corresponding publication: P1	Jan 20 2015	male	female	7.339
+GSM1068589	Tk2-02	tissue: skeletal muscle; gender: male; age: 3 years; sample type: mtDNA depletion	patient reference in corresponding publication: P2	Jan 20 2015	male	male	-3.1858
+GSM1068590	C774	tissue: skeletal muscle; gender: male; age: 2 years; sample type: mtDNA depletion	patient reference in corresponding publication: P3	Jan 20 2015	male	female	6.7104
+GSM1068591	C791	tissue: skeletal muscle; gender: male; age: 2 years; sample type: mtDNA depletion	patient reference in corresponding publication: P4	Jan 20 2015	male	male	-3.2726
+GSM1068592	B08-4721	tissue: skeletal muscle; gender: male; age: 5 years; sample type: mitochondrial myopathy	patient reference in corresponding publication: *	Jan 20 2015	male	male	-2.8916
+GSM1068593	B05-9935	tissue: skeletal muscle; gender: male; age: 15 years; sample type: mtDNA deletion	patient reference in corresponding publication: P8	Jan 20 2015	male	female	6.6998
+GSM1068594	96B-756	tissue: skeletal muscle; gender: male; age: 5 years; sample type: mtDNA deletion	patient reference in corresponding publication: P5	Jan 20 2015	male	male	-3.2312
+GSM1068595	04B-1864	tissue: skeletal muscle; gender: male; age: 7 years; sample type: mtDNA deletion	patient reference in corresponding publication: P6	Jan 20 2015	male	male	-3.6218
+GSM1068596	00B-1337	tissue: skeletal muscle; gender: female; age: 30 years; sample type: mtDNA deletion	patient reference in corresponding publication: P7	Jan 20 2015	female	female	6.1816

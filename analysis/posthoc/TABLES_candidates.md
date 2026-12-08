@@ -1,0 +1,11 @@
+## Candidate supplementary tables from the post hoc analyses (instruction v14; not yet numbered in the manuscript)
+
+All of these were added after the held-out data were opened and the registered decisions were made (plan: `prereg/POSTHOC_PLAN.en.md`, tag `posthoc-plan-v1`; results: `analysis/posthoc/RESULTS_posthoc.md`).
+
+| Candidate | Content | File |
+|---|---|---|
+| Table S8 | Simulations: fraction of replicates read as "no effect of meaningful size" (upper limit < 0.3) or with upper limit < 0 when the true coefficient is 0.3 or more; readings by bin of the true value | `analysis/posthoc/01_summary.tsv`, `analysis/posthoc/01_false_nonconservation.tsv` |
+| Table S9 | Direct similarity of effects without regression (13 mouse rows x 11 cohorts; Pearson, Spearman, cosine, precision-weighted Pearson, partial correlation given the injury component; four gene scopes; reference values) | `analysis/posthoc/02_direct_similarity.tsv` |
+| Table S10 | Slope within the stress-response core, ATF4 targets and DELE1-dependent genes minus the slope in the remaining genes, with resampling intervals and matched gene permutation | `analysis/posthoc/04_core_vs_rest.tsv` |
+| Table S11 | Sensitivity of the five predictions to the inclusion of genes (three variants; registered sensitivity analysis 16 alongside); inclusion status of the 11 indicator genes | `analysis/posthoc/05_filter_sensitivity.tsv`, `analysis/posthoc/05_indicator_gene_status.tsv` |
+| Table S12 | Re-check of labels: marker genes and samples of GSE156267; probes of the sex call in GSE43698 | `analysis/posthoc/06_GSE156267_marker_genes.tsv`, `06_GSE156267_samples.tsv`, `06_GSE43698_sex_probes.tsv` |

@@ -1,0 +1,17 @@
+biosample	biosample_title	gsm	attributes	geo_title	run	titles_agree
+SAMN15822554	miR-133b-/- [GRL16025-M1]	GSM4728013	source_name=miR-133b-/-_tibialis anterior; genotype/variation=miR-133b-/-; age=P30; tissue=Whole skeletal muscle	miR-133b-/- [GRL16025-M1]	SRR12454339	True
+SAMN15822555	Control [GRL16017-C1]	GSM4728012	source_name=Control_tibialis anterior; genotype/variation=Wild Type; age=P30; tissue=Whole skeletal muscle	Control [GRL16017-C1]	SRR12454338	True
+SAMN15822568	mdx/miR-133b-/- [GRL16032-DM4]	GSM4728027	source_name=mdx/miR-133b-/-_tibialis anterior; genotype/variation=mdx-/-;miR-133b-/-; age=P30; tissue=Whole skeletal muscle	mdx/miR-133b-/- [GRL16032-DM4]	SRR12454353	True
+SAMN15822569	mdx [GRL16024-D4]	GSM4728026	source_name=mdx_tibialis anterior; genotype/variation=mdx-/-; age=P30; tissue=Whole skeletal muscle	mdx [GRL16024-D4]	SRR12454352	True
+SAMN15822570	miR-133b-/- [GRL16028-M4]	GSM4728025	source_name=miR-133b-/-_tibialis anterior; genotype/variation=miR-133b-/-; age=P30; tissue=Whole skeletal muscle	miR-133b-/- [GRL16028-M4]	SRR12454351	True
+SAMN15822571	Control [GRL16020-C4]	GSM4728024	source_name=Control_tibialis anterior; genotype/variation=Wild Type; age=P30; tissue=Whole skeletal muscle	Control [GRL16020-C4]	SRR12454350	True
+SAMN15822572	mdx/miR-133b-/- [GRL16031-DM3]	GSM4728023	source_name=mdx/miR-133b-/-_tibialis anterior; genotype/variation=mdx-/-;miR-133b-/-; age=P30; tissue=Whole skeletal muscle	mdx/miR-133b-/- [GRL16031-DM3]	SRR12454349	True
+SAMN15822573	mdx [GRL16023-D3]	GSM4728022	source_name=mdx_tibialis anterior; genotype/variation=mdx-/-; age=P30; tissue=Whole skeletal muscle	mdx [GRL16023-D3]	SRR12454348	True
+SAMN15822574	miR-133b-/- [GRL16027-M3]	GSM4728021	source_name=miR-133b-/-_tibialis anterior; genotype/variation=miR-133b-/-; age=P30; tissue=Whole skeletal muscle	miR-133b-/- [GRL16027-M3]	SRR12454347	True
+SAMN15822575	Control [GRL16019-C3]	GSM4728020	source_name=Control_tibialis anterior; genotype/variation=Wild Type; age=P30; tissue=Whole skeletal muscle	Control [GRL16019-C3]	SRR12454346	True
+SAMN15822576	mdx/miR-133b-/- [GRL16030-DM2]	GSM4728019	source_name=mdx/miR-133b-/-_tibialis anterior; genotype/variation=mdx-/-;miR-133b-/-; age=P30; tissue=Whole skeletal muscle	mdx/miR-133b-/- [GRL16030-DM2]	SRR12454345	True
+SAMN15822577	mdx [GRL16022-D2]	GSM4728018	source_name=mdx_tibialis anterior; genotype/variation=mdx-/-; age=P30; tissue=Whole skeletal muscle	mdx [GRL16022-D2]	SRR12454344	True
+SAMN15822578	miR-133b-/- [GRL16026-M2]	GSM4728017	source_name=miR-133b-/-_tibialis anterior; genotype/variation=miR-133b-/-; age=P30; tissue=Whole skeletal muscle	miR-133b-/- [GRL16026-M2]	SRR12454343	True
+SAMN15822579	Control [GRL16018-C2]	GSM4728016	source_name=Control_tibialis anterior; genotype/variation=Wild Type; age=P30; tissue=Whole skeletal muscle	Control [GRL16018-C2]	SRR12454342	True
+SAMN15822580	mdx/miR-133b-/- [GRL16029-DM1]	GSM4728015	source_name=mdx/miR-133b-/-_tibialis anterior; genotype/variation=mdx-/-;miR-133b-/-; age=P30; tissue=Whole skeletal muscle	mdx/miR-133b-/- [GRL16029-DM1]	SRR12454341	True
+SAMN15822581	mdx [GRL16021-D1]	GSM4728014	source_name=mdx_tibialis anterior; genotype/variation=mdx-/-; age=P30; tissue=Whole skeletal muscle	mdx [GRL16021-D1]	SRR12454340	True

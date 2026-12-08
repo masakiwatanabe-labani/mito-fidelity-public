@@ -1,0 +1,11 @@
+{
+ "retrieved": "2026-12-08 10:42 JST",
+ "GSE156267_soft_series_and_sample_sections_identical": true,
+ "GSE156267_soft_lines_compared": 720,
+ "GSE156267_runinfo_identical_in_key_columns": true,
+ "GSE156267_runs": 16,
+ "GSE156267_run_to_GSM_as_in_manifest": true,
+ "GSE156267_biosamples": 16,
+ "GSE156267_biosample_titles_agree_with_GEO": true,
+ "GSE43698_soft_identical": true
+}

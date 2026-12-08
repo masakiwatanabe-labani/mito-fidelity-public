@@ -1,0 +1,15 @@
+gene	labels	n_mdx	n_wt	mean_log2_tpm_mdx	mean_log2_tpm_wt	difference	welch_t	welch_p
+Dmd	corrected (from reads; 7 mdx vs 8 wild type)	7	8	3.145	4.548	-1.402	-9.382	3.808e-07
+Dmd	registered (8 mdx or double mutant vs 8 control or miR-133b knockout)	8	8	3.889	3.848	0.04033	0.103	0.9194
+Myh3	corrected (from reads; 7 mdx vs 8 wild type)	7	8	4.339	0.3812	3.958	7.748	0.0002246
+Myh3	registered (8 mdx or double mutant vs 8 control or miR-133b knockout)	8	8	2.229	2.418	-0.1884	-0.1667	0.87
+Myh8	corrected (from reads; 7 mdx vs 8 wild type)	7	8	5.054	0.6447	4.409	8.08	0.0001254
+Myh8	registered (8 mdx or double mutant vs 8 control or miR-133b knockout)	8	8	2.232	3.157	-0.9254	-0.7655	0.4576
+Spp1	corrected (from reads; 7 mdx vs 8 wild type)	7	8	4.429	1.403	3.026	5.181	0.0001896
+Spp1	registered (8 mdx or double mutant vs 8 control or miR-133b knockout)	8	8	3.025	2.734	0.2911	0.3039	0.7662
+Postn	corrected (from reads; 7 mdx vs 8 wild type)	7	8	6.921	3.683	3.238	10.2	3.583e-07
+Postn	registered (8 mdx or double mutant vs 8 control or miR-133b knockout)	8	8	5.067	5.363	-0.2963	-0.3337	0.7435
+Lgals3	corrected (from reads; 7 mdx vs 8 wild type)	7	8	4.267	1.379	2.888	4.602	0.0008534
+Lgals3	registered (8 mdx or double mutant vs 8 control or miR-133b knockout)	8	8	3.068	2.5	0.5682	0.6086	0.5527
+Cd68	corrected (from reads; 7 mdx vs 8 wild type)	7	8	2.21	0.7282	1.482	6.677	5.056e-05
+Cd68	registered (8 mdx or double mutant vs 8 control or miR-133b knockout)	8	8	1.484	1.34	0.1435	0.3332	0.7442

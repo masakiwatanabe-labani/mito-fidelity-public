@@ -1,0 +1,341 @@
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: divide by zero encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: overflow encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:19: RuntimeWarning: invalid value encountered in matmul
+  z = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: divide by zero encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: overflow encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:20: RuntimeWarning: invalid value encountered in matmul
+  u = rng.multivariate_normal([0, 0], [[1, rho], [rho, 1]], size=G)
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: divide by zero encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: overflow encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/simulate_v2.py:29: RuntimeWarning: invalid value encountered in matmul
+  E = np.sqrt(1 - f) * E + np.sqrt(f / K) * (rng.standard_normal((len(sd), K), dtype=np.float32) @ rng.standard_normal((K, N), dtype=np.float32))
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: divide by zero encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: overflow encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+/Users/lab-ani/mito_fidelity/sim/loo_sim.py:40: RuntimeWarning: invalid value encountered in matmul
+  self.diff = E[:, i1] @ C1 - E[:, i0] @ C0; self.effect = {}
+v10: 10/40 conditions, 380 s
+v10: 20/40 conditions, 755 s
+v10: 30/40 conditions, 1081 s
+v10: 40/40 conditions, 1082 s
+v10: compared 28360 cells of 40 conditions, different: 0; wall 1082 s

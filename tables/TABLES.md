@@ -171,3 +171,15 @@ Columns as in Table 2, plus the coefficient of the injury component, the model-s
 | Mouse non-primary: mdx (regrouped) GSE156267 | 10230 | -1.51 [-3.15, -0.91] | 1.99 [1.81, 2.18] | 0.34 [-0.12, 0.59] | 1.65 | 0.09 [-0.01, 0.17] | -0.23 [-0.39, -0.10] | 4 up, 0 down of 9 tested | TRIB3 +1.2 |
 | Mouse non-primary: denervation GSE217928 | 10230 | -1.73 [-3.68, -0.66] | 3.66 [3.43, 3.88] | 1.52 [1.01, 1.74] | 1.11 | 0.23 [0.19, 0.28] | -0.22 [-0.29, -0.15] | 6 up, 2 down of 11 tested | GDF15 +5.0, FGF21 +4.9, TRIB3 +1.8 |
 | Mouse non-primary: C26 cachexia GSE330085 | 10230 | 0.00 [-0.51, 0.28] | 0.68 [0.62, 0.75] | 0.61 [0.39, 0.82] | 0.86 | 0.11 [0.06, 0.17] | -0.15 [-0.28, -0.02] | 2 up, 4 down of 9 tested | TRIB3 +0.6 |
+
+## Candidate supplementary tables from the post hoc analyses (instruction v14; not yet numbered in the manuscript)
+
+All of these were added after the held-out data were opened and the registered decisions were made (plan: `prereg/POSTHOC_PLAN.en.md`, tag `posthoc-plan-v1`; results: `analysis/posthoc/RESULTS_posthoc.md`).
+
+| Candidate | Content | File |
+|---|---|---|
+| Table S8 | Simulations: fraction of replicates read as "no effect of meaningful size" (upper limit < 0.3) or with upper limit < 0 when the true coefficient is 0.3 or more; readings by bin of the true value | `analysis/posthoc/01_summary.tsv`, `analysis/posthoc/01_false_nonconservation.tsv` |
+| Table S9 | Direct similarity of effects without regression (13 mouse rows x 11 cohorts; Pearson, Spearman, cosine, precision-weighted Pearson, partial correlation given the injury component; four gene scopes; reference values) | `analysis/posthoc/02_direct_similarity.tsv` |
+| Table S10 | Slope within the stress-response core, ATF4 targets and DELE1-dependent genes minus the slope in the remaining genes, with resampling intervals and matched gene permutation | `analysis/posthoc/04_core_vs_rest.tsv` |
+| Table S11 | Sensitivity of the five predictions to the inclusion of genes (three variants; registered sensitivity analysis 16 alongside); inclusion status of the 11 indicator genes | `analysis/posthoc/05_filter_sensitivity.tsv`, `analysis/posthoc/05_indicator_gene_status.tsv` |
+| Table S12 | Re-check of labels: marker genes and samples of GSE156267; probes of the sex call in GSE43698 | `analysis/posthoc/06_GSE156267_marker_genes.tsv`, `06_GSE156267_samples.tsv`, `06_GSE43698_sex_probes.tsv` |

@@ -47,3 +47,7 @@ meta/platforms/
 analysis/exploratory/effects/*/boot.npy
 analysis/exploratory/effects/*/E.tsv.gz
 analysis/exploratory/effects/*/W.tsv.gz
+analysis/posthoc/05_effects_mc5/*/boot.npy
+analysis/posthoc/05_effects_mc5/*/E.tsv.gz
+analysis/posthoc/05_effects_mc5/*/W.tsv.gz
+analysis/posthoc/06_refetch/*.soft.txt

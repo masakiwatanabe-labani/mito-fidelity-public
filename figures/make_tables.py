@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Tables 1-2 and supplementary tables. Numbers are read from result files; tables/dataset_roles.tsv holds only the hand-written role and model descriptions.
 Usage: env/venv/bin/python figures/make_tables.py"""
+import os
 import sys, re, subprocess, numpy as np, pandas as pd
 sys.path.insert(0, 'figures'); from common import *
 R4 = 'analysis/p4/real/results'; EX = 'analysis/exploratory/results'; T = 'tables'
@@ -117,4 +118,5 @@ def table1_docx():
 def table2_docx():
     doc, t = to_docx(T2, None, 'Table 2. Model-selection table', T2NOTE, italic_cols=('GDF15', 'FGF21', 'TRIB3'), widths=[2.6, 4.6, 3.6, 3.6, 3.6, 3.6, 1.3, 1.3, 1.3]); doc.save(f'{T}/Table2_model_selection.docx')
 table1_docx(); table2_docx()
+if os.path.exists('analysis/posthoc/TABLES_candidates.md'): OUTMD += [open('analysis/posthoc/TABLES_candidates.md').read()]   # candidates from the post hoc analyses (instruction v14)
 open(f'{T}/TABLES.md', 'w').write('\n'.join(OUTMD)); write_sources('tables'); print(T1[['Accession', 'Tissue', 'n (case vs control)', 'Platform']].to_string()); print(T2.to_string())
