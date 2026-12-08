@@ -1,0 +1,17 @@
+run	gsm	registered_title	geo_description	position_in_GEO_and_SRA	library_assumed	symbol	Dmd_assumed	Dmd_from_reads	in_main_analysis	miR133b_assigned	spots	reads_placed_region_pm60	reads_deleted_region	reads_flank_only	reads_deleted_region_same_strand_as_reference	reads_deleted_region_per_million	Lincmd1_tpm	Mir206_tpm	Mir133b_tpm	call	agrees_with_assignment
+SRR12454338	GSM4728012	Control [GRL16017-C1]	GRL16017-C1_S1	1	GRL16017-C1	C	wt	wt	True	wt	24895751	0	0	0	0	0.0000	0.3110	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454339	GSM4728013	miR-133b-/- [GRL16025-M1]	GRL16018-C2_S2	2	GRL16018-C2	C	wt	wt	True	wt	24896381	6	4	2	4	0.1607	1.2920	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454340	GSM4728014	mdx [GRL16021-D1]	GRL16019-C3_S3	3	GRL16019-C3	C	wt	wt	True	wt	20971139	8	7	1	7	0.3338	1.8520	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454341	GSM4728015	mdx/miR-133b-/- [GRL16029-DM1]	GRL16020-C4_S4	4	GRL16020-C4	C	wt	wt	True	wt	22044314	11	0	11	0	0.0000	0.5760	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454342	GSM4728016	Control [GRL16018-C2]	GRL16021-D1_S5	5	GRL16021-D1	D	mdx	mdx	True	wt	23264497	32	17	15	17	0.7307	6.0470	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454343	GSM4728017	miR-133b-/- [GRL16026-M2]	GRL16022-D2_S6	6	GRL16022-D2	D	mdx	mdx	True	wt	20757342	25	16	9	16	0.7708	9.6800	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454344	GSM4728018	mdx [GRL16022-D2]	GRL16023-D3_S7	7	GRL16023-D3	D	mdx	mdx	True	wt	24076657	25	10	15	10	0.4153	9.3370	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454345	GSM4728019	mdx/miR-133b-/- [GRL16030-DM2]	GRL16024-D4_S8	8	GRL16024-D4	D	mdx	mdx	True	wt	22944776	29	19	10	19	0.8281	4.7070	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454346	GSM4728020	Control [GRL16019-C3]	GRL16025-M1_S9	9	GRL16025-M1	M	wt	wt	True	ko	20749400	0	0	0	0	0.0000	0.2850	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454347	GSM4728021	miR-133b-/- [GRL16027-M3]	GRL16026-M2_S10	10	GRL16026-M2	M	wt	wt	True	ko	21886353	0	0	0	0	0.0000	0.6100	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454348	GSM4728022	mdx [GRL16023-D3]	GRL16027-M3_S11	11	GRL16027-M3	M	wt	wt	True	ko	24056120	0	0	0	0	0.0000	0.1610	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454349	GSM4728023	mdx/miR-133b-/- [GRL16031-DM3]	GRL16028-M4_S12	12	GRL16028-M4	M	wt	wt	True	ko	35536203	1	0	1	0	0.0000	0.1680	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454350	GSM4728024	Control [GRL16020-C4]	GRL16029-DM1_S13	13	GRL16029-DM1	DM	mdx	mdx	True	ko	27345135	24	0	24	0	0.0000	6.7790	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454351	GSM4728025	miR-133b-/- [GRL16028-M4]	GRL16030-DM2_S14	14	GRL16030-DM2	DM	mdx	mdx	True	ko	21072858	1	0	1	0	0.0000	3.4180	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454352	GSM4728026	mdx [GRL16024-D4]	GRL16031-DM3_S15	15	GRL16031-DM3	DM	mdx	mdx	True	ko	22381265	7	0	7	0	0.0000	5.7890	0.0000	0.0000	cannot be confirmed by this method	
+SRR12454353	GSM4728027	mdx/miR-133b-/- [GRL16032-DM4]	GRL16032-DM4_S16	16	GRL16032-DM4	DM	mdx	no reads at the site	False	ko	21829733	0	0	0	0	0.0000	8.3690	0.0000	0.0000	cannot be confirmed by this method	

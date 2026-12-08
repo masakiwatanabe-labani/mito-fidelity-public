@@ -1,0 +1,45 @@
+variant	design	prediction	estimate	lower	upper	boot_fail	reading	n_genes_model	n_genes	datasets	reading_main	reading_changed
+main analysis (reproduced)	two-component (main)	2	-0.2510	-0.4437	-0.0421	0.0000	no effect of meaningful size	10230	9405/9195/9354	GSE43698_mito, GSE129811_0m, GSE18715	no effect of meaningful size	False
+main analysis (reproduced)	two-component (main)	2 without GSE18715	-0.1516	-0.3734	0.0954	0.0000	no effect of meaningful size	10230	9405/9195	GSE43698_mito, GSE129811_0m	no effect of meaningful size	False
+main analysis (reproduced)	two-component (main)	3	0.3453	0.1194	0.5808	0.0000	supported	10230	9405	GSE43698_internal	supported	False
+main analysis (reproduced)	two-component (main)	6	0.5812	0.3541	0.8408	0.0000	met	10230	9625	GSE132234_3inhibitors	met	False
+main analysis (reproduced)	two-component (main)	7	0.4931	0.2184	0.7626	0.0000	not met	10230	10228	GSE221210_steady	not met	False
+main analysis (reproduced)	one-component	2	-0.0385	-0.1524	0.0606	0.0000	no effect of meaningful size	10230	9405/9195/9354	GSE43698_mito, GSE129811_0m, GSE18715	no effect of meaningful size	False
+main analysis (reproduced)	one-component	2 without GSE18715	-0.0093	-0.1156	0.1002	0.0000	no effect of meaningful size	10230	9405/9195	GSE43698_mito, GSE129811_0m	no effect of meaningful size	False
+main analysis (reproduced)	one-component	3	0.2273	0.1058	0.3360	0.0000	supported	10230	9405	GSE43698_internal	supported	False
+main analysis (reproduced)	one-component	6	0.2742	0.2080	0.3392	0.0000	met	10230	9625	GSE132234_3inhibitors	met	False
+main analysis (reproduced)	one-component	7	0.1403	0.0226	0.2478	0.0000	met	10230	10228	GSE221210_steady	met	False
+main analysis (reproduced)	two-component (main)	5	0.6101	0.3652	0.8549	0.0610	met	10230	7314/9354/9354	GSE6011_DMD, GSE38417_DMD, GSE109178_DMD	met	False
+(a) miR-133b as covariate	two-component (main)	2	-0.2514	-0.4534	-0.0436	0.0000	no effect of meaningful size	10230	9405/9195/9354	GSE43698_mito, GSE129811_0m, GSE18715	no effect of meaningful size	False
+(a) miR-133b as covariate	two-component (main)	2 without GSE18715	-0.1513	-0.3649	0.0827	0.0000	no effect of meaningful size	10230	9405/9195	GSE43698_mito, GSE129811_0m	no effect of meaningful size	False
+(a) miR-133b as covariate	two-component (main)	3	0.3404	0.1205	0.5716	0.0000	supported	10230	9405	GSE43698_internal	supported	False
+(a) miR-133b as covariate	two-component (main)	6	0.5768	0.3562	0.8332	0.0000	met	10230	9625	GSE132234_3inhibitors	met	False
+(a) miR-133b as covariate	two-component (main)	7	0.4914	0.2176	0.7475	0.0000	not met	10230	10228	GSE221210_steady	not met	False
+(a) miR-133b as covariate	one-component	2	-0.0385	-0.1524	0.0606	0.0000	no effect of meaningful size	10230	9405/9195/9354	GSE43698_mito, GSE129811_0m, GSE18715	no effect of meaningful size	False
+(a) miR-133b as covariate	one-component	2 without GSE18715	-0.0093	-0.1156	0.1002	0.0000	no effect of meaningful size	10230	9405/9195	GSE43698_mito, GSE129811_0m	no effect of meaningful size	False
+(a) miR-133b as covariate	one-component	3	0.2273	0.1058	0.3360	0.0000	supported	10230	9405	GSE43698_internal	supported	False
+(a) miR-133b as covariate	one-component	6	0.2742	0.2080	0.3392	0.0000	met	10230	9625	GSE132234_3inhibitors	met	False
+(a) miR-133b as covariate	one-component	7	0.1403	0.0226	0.2478	0.0000	met	10230	10228	GSE221210_steady	met	False
+(a) miR-133b as covariate	two-component (main)	5	0.5888	0.3896	0.7881	0.0040	met	10230	7314/9354/9354	GSE6011_DMD, GSE38417_DMD, GSE109178_DMD	met	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	two-component (main)	2	-0.2561	-0.4448	-0.0624	0.0000	no effect of meaningful size	10233	9408/9199/9356	GSE43698_mito, GSE129811_0m, GSE18715	no effect of meaningful size	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	two-component (main)	2 without GSE18715	-0.1558	-0.3811	0.0712	0.0000	no effect of meaningful size	10233	9408/9199	GSE43698_mito, GSE129811_0m	no effect of meaningful size	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	two-component (main)	3	0.3277	0.1119	0.5498	0.0000	supported	10233	9408	GSE43698_internal	supported	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	two-component (main)	6	0.5988	0.3609	0.8794	0.0000	met	10233	9629	GSE132234_3inhibitors	met	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	two-component (main)	7	0.4934	0.2108	0.7793	0.0000	not met	10233	10230	GSE221210_steady	not met	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	one-component	2	-0.0390	-0.1529	0.0601	0.0000	no effect of meaningful size	10233	9408/9199/9356	GSE43698_mito, GSE129811_0m, GSE18715	no effect of meaningful size	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	one-component	2 without GSE18715	-0.0094	-0.1157	0.0999	0.0000	no effect of meaningful size	10233	9408/9199	GSE43698_mito, GSE129811_0m	no effect of meaningful size	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	one-component	3	0.2279	0.1065	0.3379	0.0000	supported	10233	9408	GSE43698_internal	supported	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	one-component	6	0.2724	0.2060	0.3375	0.0000	met	10233	9629	GSE132234_3inhibitors	met	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	one-component	7	0.1401	0.0227	0.2475	0.0000	met	10233	10230	GSE221210_steady	met	False
+(b) assigned miR-133b wild type only (4 mdx vs 4 wild type)	two-component (main)	5	1.1508	-4.2574	6.5589	0.3510	not met	10233	7313/9356/9356	GSE6011_DMD, GSE38417_DMD, GSE109178_DMD	met	True
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	two-component (main)	2	-0.2802	-0.5387	-0.0367	0.0000	no effect of meaningful size	10226	9403/9193/9352	GSE43698_mito, GSE129811_0m, GSE18715	no effect of meaningful size	False
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	two-component (main)	2 without GSE18715	-0.1736	-0.4303	0.1127	0.0000	no effect of meaningful size	10226	9403/9193	GSE43698_mito, GSE129811_0m	no effect of meaningful size	False
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	two-component (main)	3	0.3708	0.1125	0.6998	0.0000	supported	10226	9403	GSE43698_internal	supported	False
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	two-component (main)	6	0.5635	0.3439	0.8825	0.0000	met	10226	9624	GSE132234_3inhibitors	met	False
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	two-component (main)	7	0.5173	0.2254	0.8476	0.0000	not met	10226	10224	GSE221210_steady	not met	False
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	one-component	2	-0.0423	-0.1563	0.0573	0.0000	no effect of meaningful size	10226	9403/9193/9352	GSE43698_mito, GSE129811_0m, GSE18715	no effect of meaningful size	False
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	one-component	2 without GSE18715	-0.0125	-0.1192	0.0978	0.0000	no effect of meaningful size	10226	9403/9193	GSE43698_mito, GSE129811_0m	no effect of meaningful size	False
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	one-component	3	0.2259	0.1049	0.3341	0.0000	supported	10226	9403	GSE43698_internal	supported	False
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	one-component	6	0.2689	0.2030	0.3337	0.0000	met	10226	9624	GSE132234_3inhibitors	met	False
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	one-component	7	0.1409	0.0221	0.2488	0.0000	met	10226	10224	GSE221210_steady	met	False
+(c) assigned miR-133b knockout only (3 mdx vs 4 wild type)	two-component (main)	5	0.6684	0.4189	0.9179	0.0430	met	10226	7311/9352/9352	GSE6011_DMD, GSE38417_DMD, GSE109178_DMD	met	False

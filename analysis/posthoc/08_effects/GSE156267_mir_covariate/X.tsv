@@ -1,0 +1,17 @@
+# contrast: 0,1,0
+sample	strata	(Intercept)	condcase	mirwt
+SRR12454338	ctrl wt	1	0	1
+SRR12454339	ctrl wt	1	0	1
+SRR12454340	ctrl wt	1	0	1
+SRR12454341	ctrl wt	1	0	1
+SRR12454342	case wt	1	1	1
+SRR12454343	case wt	1	1	1
+SRR12454344	case wt	1	1	1
+SRR12454345	case wt	1	1	1
+SRR12454346	ctrl ko	1	0	0
+SRR12454347	ctrl ko	1	0	0
+SRR12454348	ctrl ko	1	0	0
+SRR12454349	ctrl ko	1	0	0
+SRR12454350	case ko	1	1	0
+SRR12454351	case ko	1	1	0
+SRR12454352	case ko	1	1	0

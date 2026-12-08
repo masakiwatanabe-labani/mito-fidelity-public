@@ -51,3 +51,6 @@ analysis/posthoc/05_effects_mc5/*/boot.npy
 analysis/posthoc/05_effects_mc5/*/E.tsv.gz
 analysis/posthoc/05_effects_mc5/*/W.tsv.gz
 analysis/posthoc/06_refetch/*.soft.txt
+analysis/posthoc/08_effects/*/boot.npy
+analysis/posthoc/08_effects/*/E.tsv.gz
+analysis/posthoc/08_effects/*/W.tsv.gz
