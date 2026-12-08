@@ -1,0 +1,78 @@
+# Plan of the post hoc analyses (version 1)
+
+Written 2026-12-08 (instruction document, version 14). English translation of `POSTHOC_PLAN.md`; the Japanese original prevails. This document plans analyses added **after the held-out data were opened and the registered decisions were made**. It is not a preregistration. It is committed and tagged `posthoc-plan-v1` before anything is run.
+
+## 0. Principles
+
+- The registered decisions, the result files in `analysis/p4/real/` and `analysis/results/`, and the existing tags are not changed.
+- New code and output go to `analysis/posthoc/`. Existing code (`sim/`, `analysis/`) is imported and used, not edited.
+- Methods are not changed after execution. If a change is needed, work stops and the reason is reported.
+- No item adds a decision criterion. Values are reported as they are.
+- Seeds, numbers of replicates and run times are recorded in `analysis/posthoc/RUNLOG.tsv`.
+- Stopping conditions: (i) the existing summaries of item 1 cannot be reproduced; (ii) more than 5% of resamples give no coefficient; (iii) an item cannot be computed as planned.
+
+## 1. How often "no effect of meaningful size" is read when the coefficient in patients is 0.3 or more
+
+- **Simulations**: `sim/results/loo_final_v7.tsv` (500 conditions), `loo_v10.tsv` (40 conditions near the measured values), `one_v9.tsv` (one-component design, 500 conditions).
+- **A re-run is needed**: only per-condition summaries were kept, not the interval of each replicate. `analysis/posthoc/01_rerun_sim.py` imports `sim/loo_sim.py` and `sim/one_sim.py` unchanged and generates the replicates with the same configuration files (`sim/config_loo_final_v7.yaml`, `config_loo_v10.yaml`, `config_one_v9.yaml`), the same seeds (`seed` of the configuration; 300 replicates per condition from `SeedSequence([seed, cond])`) and the same `one_rep`. Only output is added: for each replicate, the point estimate, the true value, the lower and upper limit of the adopted interval (resampling interval combined with the analytic interval) and the fraction of failed resamples. No condition and no method is added.
+- **Check of reproduction**: the replicate rows are passed through the original `aggregate`, and every column of the existing TSV must agree to four decimals. If any does not, work stops.
+- **Quantities of interest** (scenario A, the target carries the common component): conservation in patients (three cohorts combined, `hm_A`), the same without GSE18715 (`hm_no18715_A`), mitochondrial myopathy vs dystrophy (`ic_A`).
+- **Readings** (as in section 9 of the preregistration and `read_rule` in `analysis/p4/lib_p4.py`): lower limit > 0, "supported" (for the three cohorts combined, the point estimate without GSE18715 must also be positive; otherwise "inconclusive"). Not supported and upper limit < 0.3, "no effect of meaningful size". Otherwise "inconclusive". "Supported, but the effect is small" (lower limit > 0 and upper limit < 0.3) is counted as supported, and its number is given separately.
+- **What is counted**:
+  1. Among replicates whose true value (as defined by regression in the code) is 0.3 or more, the fraction with upper limit < 0.3.
+  2. Among the same replicates, the fraction with upper limit < 0.
+  3. For bins of the true value (0.10–0.15, 0.15–0.20, 0.20–0.25, 0.25–0.30, 0.30–0.40, 0.40–0.60; lower edge included, upper edge excluded), the fractions of the three readings.
+- **Summaries**: all per-condition values are given. For 1 and 2: (i) the fraction over the replicates of all conditions pooled; (ii) the maximum and the median over conditions with at least 30 replicates of true value ≥ 0.3; (iii) a_sd, specific, rho, conserved (and pi_h) of the condition with the maximum. For 3, replicates of all conditions are pooled within each simulation.
+- **Reporting rule**: if quantity 1 exceeds 0.10 in the 40 conditions near the measured values (pooled, or the maximum over conditions), this is written at the top of the report.
+- **Output**: `analysis/posthoc/01_false_nonconservation.tsv` (long format), replicate-level values `01_replicates_*.tsv.gz`, figure `01_readings_by_truth` (x, bins of the true value; y, fractions of the three readings).
+
+## 2 and 3. Direct comparison without regression, and the table of model × cohort
+
+- **Rows (13)**: the six mouse mitochondrial datasets (GSE273310, GSE224780, GSE199201, GSE18119, CRA022003, GSE21189); "mean of the four groups" (each statistic averaged over the datasets of a group, then over the four groups); ĉ (the statistic of the component itself); the three injury models (regrouped GSE156267, GSE217928, GSE330085); n̂.
+- **Columns (11)**: GSE43698 (mitochondrial vs control), GSE129811, GSE18715, GSE1462, GSE42986, GSE43698 dystrophies vs control, GSE6011, GSE38417, GSE109178, myotubes (three inhibitors pooled), exercise (GSE221210). All are read from the frozen effect files.
+- **Genes**: those of the 10,230 analysis genes that are measured in the dataset of the column. Four scopes: all genes; the 500 and the 100 genes with the largest |c̃|; the stress-response core (Quirós 2017; 36 in the analysis set). The top genes are chosen from the c̃ of the main analysis (point estimate) and are not re-chosen in resamples.
+- **Statistics**: Pearson correlation, Spearman correlation, cosine similarity (all on the effects, unweighted); precision-weighted Pearson correlation (weights, inverse variance of the effect of the column dataset); partial correlation given n̂ (Pearson, unweighted; only for the rows of mitochondrial datasets, the mean of four groups, and ĉ).
+- **Intervals**: 2.5 and 97.5 percentiles over 1,000 resamples of individuals. The resamples stored by the main analysis (`boot.npy`; strata and seeds of the main analysis) are used for both row and column.
+- **Reference values**: (i) mouse with mouse: the effect of each group (mean within the group) against ĉ built without that group; top genes are chosen from the c̃ without that group. (ii) human with human: the three pairs of the three patient cohorts. (iii) positive control: n̂ against the three DMD cohorts (the n̂ row of the table).
+- **No decision is made.**
+- **Output**: `02_direct_similarity.tsv` (long format), figure `02_similarity_matrix` (Pearson; all genes and core), a description in English.
+
+## 4. Difference between stress-response genes and the rest
+
+- **Slope**: the formula of exploratory analysis E1 (`analysis/exploratory/explore.py`): within a set, weighted regression through the origin of the effect of the target on c̃, weights being the inverse variance of the target; no errors-in-variables correction. Importing `explore.py` re-runs all of it, so the one line of the formula is copied and its output is checked against the E1 values.
+- **Sets**: core (Quirós, 36), ATF4 targets (Reactome R-HSA-380994; 22 in the analysis set), DELE1-dependent genes of Lin 2024 common to both muscles (54). No further set is added.
+- **"Rest"**: the genes "in none of the sets" of E1 (in none of its six sets; 9,599). For the ATF4 targets and the Lin common set, the genes of the tested set are removed from the rest.
+- **Difference** = slope in the set − slope in the rest. Interval: 2.5 and 97.5 percentiles over 1,000 resamples of individuals (as in E1, the resample columns of both the target and the component).
+- **Targets**: each of the three patient cohorts and their mean (mean of the three differences). As controls: mouse leave-one-group-out (four groups; c̃ built without the group; datasets within a group averaged), myotubes (three inhibitors pooled), DMD (each of three cohorts and their mean).
+- **Gene permutation**: for each gene of the set, one gene of the rest is drawn without replacement from the same cell (decile of c̃ × decile of mean expression in the target; deciles over the analysis genes measured in that dataset). 10,000 draws. Where a cell has too few genes, matching is on the c̃ decile only, and the number of such genes is reported. The position of the actual slope in the distribution of the slopes of the drawn sets is given (fraction of draws at or above the actual value). For the mean of three cohorts, genes measured in all three are used and the expression decile is formed from the mean of the ranks in the three cohorts. Seed 20261208.
+- **Output**: `04_core_vs_rest.tsv`, a description in English.
+
+## 5. Sensitivity to the inclusion of genes
+
+- **Present state**: for the 11 indicator genes, whether each passed the inclusion criterion in each dataset (`filterByExpr` for RNA-seq; measured or not for arrays; `passed` of `indicator_genes.tsv` for targets) and whether it is among the 10,230.
+- **Three variants** (fixed here):
+  - (a) In the seven mouse RNA-seq datasets used for estimation, the effects are re-made with `min.count` of `filterByExpr` changed from 10 to 5 (procedure of `analysis/04_effects.R` and `analysis/v2/01_mdx_regroup.R`; other arguments, TMM, voom, lmFit, eBayes unchanged). The two array datasets and the effects of the targets (frozen files) are not changed. The analysis set is defined as in the main analysis (genes present in all nine datasets).
+  - (b) Effects of the main analysis. A gene is included if it is present in at least three of the four mitochondrial groups and in at least two of the three injury models. Present in a group means present in at least one dataset of the group (the group effect is the mean of the datasets that have it). ĉ and n̂ are, gene by gene, the mean of the groups or models that have the gene. The error variance extends that of the main analysis to missing values: the slope that fits each group to the mean is computed over the genes present in that group; per gene, the sum of squared residuals ÷ (number of groups present − 1) ÷ number of groups present.
+  - (c) Both (a) and (b).
+- **Coefficients and intervals**: the five predictions, two-component (main) and one-component (predictions 2, 3, 6, 7). Formulas and intervals are the functions of the main analysis (`lib_components.coef`, `interval`, `lib_p4.pooled`, `lib_one.coef1`). 1,000 resamples. Resamples of the re-made effects are produced by the function of the main analysis (seed `[20261240, crc32(tag)]`; because the tags differ, the columns are not those of the main analysis).
+- **Check**: the code of this item, run on the effects and the gene set of the main analysis, must first agree with the frozen `predictions.tsv` to three decimals.
+- **Report**: for each variant, the number of genes, the number of indicator genes included, and coefficients, intervals and readings. The registered sensitivity analysis 16 (GSE224780 genes by the earlier criterion) is shown alongside.
+- **Output**: `05_filter_sensitivity.tsv`, `05_indicator_gene_status.tsv`.
+
+## 6. Re-check of the labels of public data
+
+- **GSE156267**:
+  - With the corrected labels (from reads: 7 mdx, 8 wild type) and the registered labels (mdx and double mutant, 8, vs control and miR-133b knockout, 8): difference between groups in log2(TPM + 1) of *Dmd* and of six genes known to rise in mdx (*Myh3*, *Myh8*, *Spp1*, *Postn*, *Lgals3*, *Cd68*; fixed here), as difference of means with Welch's t (descriptive).
+  - Principal components: log2(TPM + 1) of the 16 samples (genes with mean TPM ≥ 1, centred by gene); first two components, coloured by corrected and by registered labels.
+  - Pattern of the disagreement between the four registered groups and the genotype from reads (table ordered by sample number and library name).
+  - GEO SOFT and SRA BioSample records are retrieved again and compared with the stored copies. The date of retrieval is recorded.
+- **GSE43698**: list of the probes used for the sex call and the values of the five samples. The GEO record is retrieved again and checked for changes. Items that can be matched against the patient table of the original paper (Kalko 2014) are matched.
+- **Output**: `06_label_checks.md` and figures. The handling of the labels is not changed.
+
+## 7. Checks (not analyses)
+
+History of prediction number 4; sign and interval of the Chchd10 × Dele1 interaction; whether the hierarchical Bayesian leave-one-group-out in mouse precedes or follows the label correction; meaning of 1,419 in the protein comparison. Existing files are read and reported; nothing is recomputed.
+
+## 8. Report
+
+`analysis/posthoc/RESULTS_posthoc.md` (Japanese) gives, item by item, the main points of the method, the main numbers, departures from this plan, two or three sentences in English for the manuscript, and the names of tables and figures. Candidate supplementary tables and figures (from Table S8 and Figure S8) are added to `tables/TABLES.md` and `manuscript/FIGURE_LEGENDS_draft.md`. Results are committed; pushing the results waits for the PI's confirmation.
