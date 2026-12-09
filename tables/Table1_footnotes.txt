@@ -2,23 +2,23 @@ a. Age: GEO series design; Lin et al. 2024, Fig. 6D legend.
 b. Age: GEO sample characteristics; original paper (PMID 37222423).
 c. 3' tag library; 4 controls with low depth.
 d. Age: GEO sample characteristics; original paper (PMID 35765148).
-e. Age: GEO sample characteristics (original paper not open access; not checked against it).
+e. Age: GEO sample characteristics (not checked against the paper).
 f. Array.
-g. Age: Bond et al. 2025 (PMID 40057508): short-term cohort, given as 4 months in Results and 5 months in Methods; tissue from the GSA experiment titles; GSA has no age field.
+g. Age: Bond et al. 2025 (PMID 40057508); tissue from the GSA experiment titles.
 h. Inducible, muscle-specific model (not the D257A mutator).
 i. Age: GEO sample characteristics.
 j. Array; systemic model, old animals.
-k. Age: GEO sample characteristics (no publication registered in GEO).
-l. Registered genotypes do not match the reads; 1 sample without reads excluded.
-m. Age: original paper (PMID 38424446), Methods; GEO has no age field; days after denervation of the whole-muscle samples not stated in the text (21 days is the time point used for the main analyses of the paper).
-n. Age: GEO has no age field; full text of the original paper (PMID 42463245) not accessible.
+k. Age: GEO sample characteristics; Taetzsch et al. 2021 (PMID 32991751), abstract.
+l. Registered genotypes did not agree with the reads at the mdx site; 1 sample without reads excluded.
+m. Age: original paper (PMID 38424446), Methods.
+n. Age: not given in GEO; full text of the paper (PMID 42463245) not accessible.
 o. Age: original paper (doi 10.1002/ctm2.70404), Methods.
 p. 3' tag library.
-q. Age: original paper (PMID 35482926), Fig. 2 legend; GEO has no age field.
+q. Age: original paper (PMID 35482926), Fig. 2 legend.
 r. Control and mutant strains sequenced in different batches.
-s. Patient and control ages are per individual (ledger/samples.tsv). In GSE43698 the ages registered for the mitochondrial patients are ages at onset.
+s. Ages are per individual; in GSE43698 the ages registered for the mitochondrial patients are ages at onset.
 t. Registered sex disagrees with expression in 5 of 29 samples.
 u. Same arrays as above.
 v. Authors' count table.
 w. Unpublished series; always reported with and without.
-x. Age: original paper (PMID 37697056), Methods; GEO has no age field.
+x. Age: original paper (PMID 37697056), Methods.

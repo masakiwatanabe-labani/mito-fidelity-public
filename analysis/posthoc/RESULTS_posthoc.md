@@ -312,3 +312,21 @@
 | Figure S8 | 真値の区切りごとの読みの割合 | `figures/out/FigureS8_readings_by_truth` |
 | Figure S9 | 直接比較の行列（全遺伝子と中核） | `figures/out/FigureS9_direct_similarity` |
 | Figure S10 | GSE156267 の主成分と指標の遺伝子 | `figures/out/FigureS10_GSE156267_labels` |
+
+### 番号の確定（指示書 第 15 版、2026-12-09 に追記）
+
+上の表の番号は候補のときのもの。投稿用の番号は、本文で最初に引用される順に次のとおりに決まった（結果と結果のファイル名は変えていない）。
+
+| 候補の番号 | 確定した番号 | 図のファイル |
+|---|---|---|
+| Table S8（S8b） | Table S7（S7b） | |
+| Table S9 | Table S10 | |
+| Table S10 | Table S11 | |
+| Table S11（S11b） | Table S9（S9b） | |
+| Table S12（b、c） | Table S12（b、c） | |
+| Table S13（b〜d） | Table S13（b〜d） | |
+| Figure S8 | Supplementary Figure S3 | `figures/out/FigureS3_readings_by_truth` |
+| Figure S9 | Figure 4（本文） | `figures/out/Figure4_direct_similarity` |
+| Figure S10 | Supplementary Figure S9 | `figures/out/FigureS9_GSE156267_labels` |
+
+図は `figures/make_figures.py`（Figure 4）と `figures/make_supp.py`（S3、S9）が、この節の結果のファイルから描く。`01_summarize.py`、`02_figure.py`、`06_label_checks.py` は書き換えていないので、再実行すると旧い名前（FigureS8〜S10）の図を書き出す。

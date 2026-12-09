@@ -1,4 +1,4 @@
-# Figures 5 and 6 (executed by make_figures.py; shares its namespace)
+# Figures 4, 5 and 6 (executed by make_figures.py; shares its namespace)
 R16 = ROWS16
 HUMAN_IND = ['FGF21', 'GDF15', 'ATF4', 'ATF5', 'DDIT3', 'ASNS', 'PSAT1', 'PHGDH', 'MTHFD2', 'SHMT2', 'TRIB3']
 
@@ -10,6 +10,47 @@ def group_names_right(ax, groups, x=1.03, fs=5.2):
         i = np.where(g == k)[0]
         ax.text(x, i.mean(), GROUPS5[k].replace(' ', '\n'), transform=ax.get_yaxis_transform(), fontsize=fs, va='center', ha='left',
                 color=INK2, linespacing=1.1)
+
+
+# ====================================================================================================== Figure 4
+F4ROW = {'mdx (GSE156267, regrouped)': 'mdx (GSE156267)', 'Common component c-hat': 'Common component ĉ', 'Injury component n-hat': 'Injury component n̂'}
+F4COL = lambda c: (c.replace(' (TK2, mtDNA deletion)', '').replace(' (TWNK, mtDNA deletion)', '').replace(' (POLG)', '').replace(' (extra)', '')
+                   .replace('GSE43698 dystrophies', 'GSE43698 dys.').replace(' (DMD)', ' DMD').replace('Myotubes, 3 inhibitors', 'Myotubes').replace('Exercise training', 'Exercise'))
+
+
+def fig4():
+    """Direct similarity (Pearson correlation of effects, no regression); post hoc analysis, values read from
+    analysis/posthoc/02_direct_similarity.tsv (Supplementary Figure 9 until revision 2; same data, same colour scale)."""
+    start('Figure 4')
+    R = tsv('analysis/posthoc/02_direct_similarity.tsv')
+    T = R[(R.block == 'table') & (R.statistic == 'pearson')]
+    rows, cols = list(dict.fromkeys(T.row)), list(dict.fromkeys(T.column))
+    fig = plt.figure(figsize=(W, 4.6))
+    pos = [(0.215, 'a', 'All analysis genes measured in the cohort', 'all genes'), (0.595, 'b', 'Stress-response core (36 genes)', 'stress-response core (Quiros, 36)')]
+    for x0, letter, ttl, sc in pos:
+        ax = fig.add_axes([x0, 0.13, 0.36, 0.61])
+        d = T[T.scope == sc]
+        pv = lambda v: d.pivot(index='row', columns='column', values=v).reindex(index=rows, columns=cols)
+        M, lo, hi = pv('value'), pv('lower'), pv('upper')
+        heat(ax, M, 0.8, star=(lo > 0) | (hi < 0), fs=4.4)
+        ax.set_xticklabels([F4COL(c) for c in cols], rotation=45, ha='left', fontsize=5.2)
+        ax.xaxis.tick_top()
+        ax.set_yticklabels([F4ROW.get(r, r) for r in rows] if letter == 'a' else [], fontsize=5.6)
+        for y in (5.5, 7.5, 10.5):
+            ax.axhline(y, color=INK2, lw=0.7)
+        for x in (2.5, 4.5, 8.5):
+            ax.axvline(x, color=INK2, lw=0.7)
+        for x1, x2, lab in ((0, 2, 'patients'), (3, 4, 'extra'), (5, 8, 'dystrophy'), (9, 10, 'controls')):
+            ax.text((x1 + x2) / 2, len(rows) - 0.2, lab, ha='center', va='top', fontsize=5.2, color=INK2)
+        tx = 0.012 if letter == 'a' else x0
+        fig.text(tx, 0.945, f'{letter}  {ttl}', fontsize=8, fontweight='bold')
+        fig.text(tx, 0.979, 'POST HOC', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=GREY, ec='none'))
+    cax = fig.add_axes([0.215, 0.05, 0.25, 0.014])
+    cb = fig.colorbar(plt.cm.ScalarMappable(norm=plt.Normalize(-0.8, 0.8), cmap=DIV), cax=cax, orientation='horizontal')
+    cb.ax.tick_params(labelsize=5.2, length=2)
+    cb.outline.set_visible(False)
+    fig.text(0.49, 0.057, 'Pearson correlation of effects (no regression).  * 95% resampling interval excludes 0', fontsize=5.4, va='center')
+    save(fig, 'Figure4_direct_similarity')
 
 
 def fig5():
@@ -141,7 +182,7 @@ def fig6():
             transform=ax.transAxes, ha='right', va='top', fontsize=5.6)
     hs = [Line2D([], [], marker='o', ls='', color=GREY, ms=4, label='mouse'), Line2D([], [], marker='s', ls='', color=GREY, ms=4, label='human'),
           Line2D([], [], marker='^', ls='', color=AQUA, ms=4, label='myotubes / exercise'), Patch(fc=BLUE, label='mitochondrial disease or model'),
-          Patch(fc=ORANGE, label='non-primary disease or model'),
+          Patch(fc=ORANGE, label='injury model or non-mitochondrial\nmuscle disease'),
           Line2D([], [], marker='X', ls='', mfc='white', mec=ORANGE, ms=4.5, label=f'no interval for π$_c$ ({", ".join(d.split(": ")[1] for d in E.dataset[noint])})')]
     ax.legend(handles=hs, loc='lower left', fontsize=5.2, handlelength=1, borderaxespad=0.2)
     panel(ax, 'a', 'The two coefficients mirror each other', 'exploratory')
@@ -195,4 +236,5 @@ def fig6():
     save(fig, 'Figure6_two_coefficients_oxphos')
 
 
-FIGS.update({'5': fig5, '6': fig6})
+FIGS.update({'4': fig4, '5': fig5, '6': fig6})
+FIGS = {k: FIGS[k] for k in ('1', '2', '3', '4', '5', '6', 'M1')}

@@ -1,0 +1,4 @@
+target	n_genes	a	sd	lower	upper	converged
+conservation in patients (three cohorts combined)	9054	-0.2016	0.0218	-0.2443	-0.1589	True
+conservation in patients, without GSE18715	9136	-0.0619	0.0209	-0.1029	-0.0209	True
+mitochondrial myopathy vs dystrophy	9405	0.3717	0.0210	0.3306	0.4128	True

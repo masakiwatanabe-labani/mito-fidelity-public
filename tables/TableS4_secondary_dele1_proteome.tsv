@@ -1,0 +1,8 @@
+part	target	component	n_genes	pi_c	lower	upper	pi_n	pearson_c_tilde	spearman_c_tilde	set	n	frac_protein_up	median_log2	spearman_with_c_tilde
+a: Chchd10 x Dele1 interaction	Chchd10 G58R x Dele1 interaction (GSE273310)	component from all four groups	10230	-0.8265	-1.3882	-0.1495	0.3376	-0.1625	-0.0788					
+a: Chchd10 x Dele1 interaction	Chchd10 G58R x Dele1 interaction (GSE273310)	component without the Chchd10 group	10230	-0.2064	-0.7493	0.4481	0.0286	-0.0155	0.0286					
+a: Chchd10 x Dele1 interaction	same, without GSM8425985 (sensitivity analysis 7)	component from all four groups	10230	-0.8327	-1.4073	-0.1766	0.3146	-0.1689	-0.0829					
+a: Chchd10 x Dele1 interaction	same, without GSM8425985 (sensitivity analysis 7)	component without the Chchd10 group	10230	-0.2367	-0.7953	0.3884	0.0190	-0.0248	0.0210					
+b: proteome (PXD020181)										top 5% of the loading c̃	87	0.7356	0.4928	
+b: proteome (PXD020181)										bottom 5% of the loading c̃	50	0.6400	0.1376	
+b: proteome (PXD020181)										all measured proteins	1419	0.5899	0.1879	0.0745

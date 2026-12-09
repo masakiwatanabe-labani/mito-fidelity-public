@@ -1,0 +1,14 @@
+Gene set	Source	Mouse genes	Among the analysis genes	AUC in loading c̃	Fraction with positive loading
+Mito. stress response (Quirós 2017)	Quirós et al. 2017 (J Cell Biol), supplementary tables; human symbols mapped to mouse one-to-one orthologues	49	36	0.78	0.81
+ATF4 targets (Reactome R-HSA-380994)	Reactome R-HSA-380994 (ATF4 activates genes in response to endoplasmic reticulum stress); sensitivity analysis 12	26	22	0.74	0.86
+DELE1-dependent, gastrocnemius (Lin 2024)	Lin et al. 2024 (EMBO J), DELE1-dependent genes, gastrocnemius	98	79	0.91	0.91
+DELE1-dependent, tibialis ant. (Lin 2024)	Lin et al. 2024, DELE1-dependent genes, tibialis anterior	92	75	0.92	0.93
+DELE1-dependent, both muscles (Lin 2024)	Lin et al. 2024, DELE1-dependent genes shared by both muscles	69	54	0.97	0.98
+OXPHOS (MitoCarta3.0)	"Mouse MitoCarta3.0, MitoPathways ""OXPHOS"""	168	146	0.75	0.89
+Mitochondrial translation (MitoCarta3.0)	"Mouse MitoCarta3.0, MitoPathways ""Mitochondrial ribosome"" and ""Translation"""	155	147	0.73	0.93
+One-carbon metabolism (MitoCarta3.0)	"Mouse MitoCarta3.0, MitoPathways ""Folate and 1-C metabolism"""	22	18	0.60	0.56
+Amino-acid metabolism (Reactome)	Reactome R-HSA-71291 (Metabolism of amino acids and derivatives), release 98; human symbols	322	226	0.64	0.73
+Unfolded protein response (Hallmark)	MSigDB Hallmark UNFOLDED_PROTEIN_RESPONSE, 2026.1.Mm	111	102	0.64	0.71
+Inflammatory response (Hallmark)	MSigDB Hallmark INFLAMMATORY_RESPONSE, 2026.1.Mm	197	88	0.40	0.39
+Epithelial-mesenchymal transition (Hallmark)	MSigDB Hallmark EPITHELIAL_MESENCHYMAL_TRANSITION, 2026.1.Mm	194	139	0.33	0.31
+Myogenesis (Hallmark)	MSigDB Hallmark MYOGENESIS, 2026.1.Mm	199	178	0.50	0.57

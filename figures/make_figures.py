@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Main figures 1-6 (revision 2, instruction v13).
+"""Main figures 1-6 and Figure M1 of Supplementary Methods S1 (revision 3, instruction v15).
+Numbering: Figure 2 mouse component, 3 predictions and sensitivity, 4 direct similarity (post hoc), 5 indicators and gene sets,
+6 two coefficients and OXPHOS; the simulation figure (Figure 2 until revision 2) is Figure M1.
 Usage (from the repository root): env/venv/bin/python figures/make_figures.py [figure numbers...]
 All numbers come from result files (recorded in figures/SOURCES_figures.md). Every panel carries a status tag:
 PRE-SPECIFIED, SECONDARY, POST HOC, EXPLORATORY or SIMULATION. Width 17 cm; height at most 23 cm."""
@@ -33,7 +35,8 @@ def arrow(ax, x0, y0, x1, y1):
 
 # ====================================================================================================== Figure 1
 def timeline_data():
-    """Tags (commit times from git) and pushes (local reflog of origin/main; kept in figures/data when available)."""
+    """Tags (commit times from git), pushes (local reflog of origin/main; kept in figures/data when available) and the
+    commits of results that carry no tag."""
     fmt = '%(refname:short)\t%(*objectname:short)%(objectname:short)\t%(*committerdate:iso-strict)%(committerdate:iso-strict)'
     out = subprocess.run(['git', 'for-each-ref', 'refs/tags', '--format=' + fmt], capture_output=True, text=True).stdout
     rows = []
@@ -57,12 +60,24 @@ def timeline_data():
     pu = tsv('figures/data/timeline_pushes.tsv')
     pu['time'] = pd.to_datetime(pu.push_time.str[:19])
     src('figures/data/timeline_tags.tsv')
-    return tl, pu
+    # commits without a tag that are shown: exploratory analyses and the results of the post hoc analyses
+    rows = []
+    for h in RESULT_COMMITS:
+        d, subj = subprocess.run(['git', 'log', '-1', '--format=%cI\t%s', h], capture_output=True, text=True).stdout.strip().split('\t')
+        rows.append(dict(commit=h, commit_time=d, subject=subj))
+    cm = pd.DataFrame(rows)
+    cm.to_csv('figures/data/timeline_commits.tsv', sep='\t', index=False)
+    src('figures/data/timeline_commits.tsv')
+    cm['time'] = pd.to_datetime(cm.commit_time.str[:19])
+    return tl, pu, cm
+
+
+RESULT_COMMITS = ['11fb8c0', 'a839eff', '1e8b7ab', '124e002']
 
 
 def fig1():
     start('Figure 1')
-    fig = plt.figure(figsize=(W, 6.9))
+    fig = plt.figure(figsize=(W, 7.1))
     ax = fig.add_axes([0.012, 0.42, 0.976, 0.57])
     ax.set_xlim(0, 1)
     ax.set_ylim(0.36, 1)
@@ -90,7 +105,7 @@ def fig1():
         box(ax, 0.08, y - 0.035, 0.275, 0.03, f'{t.split("_")[0]}  {lab}  ({nn(ME, t)})', fs=5.3)
         y -= 0.04
     yn = (y0n + y) / 2
-    box(ax, 0.0, y + 0.01, 0.072, y0n - y - 0.015, 'Non-\nprimary\nmodels', fc=PALE_ORANGE, ec=ORANGE, bold=True, fs=5.6)
+    box(ax, 0.0, y + 0.01, 0.072, y0n - y - 0.015, 'Injury\nmodels', fc=PALE_ORANGE, ec=ORANGE, bold=True, fs=5.6)
     box(ax, 0.385, yn - 0.04, 0.115, 0.08, 'Non-specific\ninjury\ncomponent n̂', fc=PALE_ORANGE, ec=ORANGE, bold=True, fs=5.8)
     arrow(ax, 0.357, yn, 0.383, yn)
     ymid = (yc + yn) / 2
@@ -100,7 +115,7 @@ def fig1():
     arrow(ax, 0.502, yn, 0.523, ymid - 0.03)
     # held-out block: predictions by name; the registered number is given in small type
     x0 = 0.682
-    ax.text(x0, 0.925, 'Held-out data: opened once (Phase 4)', fontsize=6.6, fontweight='bold')
+    ax.text(x0, 0.925, 'Held-out data: opened once', fontsize=6.6, fontweight='bold')
     rows = [('2', [('GSE43698_mito', 'human mito'), ('GSE129811_0m', 'human mito'), ('GSE18715', 'human mito')], '> 0'),
             ('3', [('GSE43698_internal', 'mito vs dystrophy')], '> 0'),
             ('5', [('GSE6011_DMD', 'human DMD'), ('GSE38417_DMD', 'human DMD'), ('GSE109178_DMD', 'human DMD')], '> 0'),
@@ -124,26 +139,39 @@ def fig1():
     ax.text(0.0, y - 0.02, 'n: model/patient vs control samples, read from the design files of the fitted contrasts.',
             fontsize=5.1, color=INK2, va='top')
 
-    # ---- b: timeline on two axes (the second one expanded), tags and pushes
-    tl, pu = timeline_data()
+    # ---- b: timeline on three axes (4 December; the same day expanded from 16:30; 8 December), tags, commits and pushes.
+    #      Colour = kind of analysis (registered / exploratory / post hoc); shape = plan or results.
+    tl, pu, cm = timeline_data()
     first = subprocess.run(['git', 'log', '--reverse', '--format=%cI'], capture_output=True, text=True).stdout.split('\n')[0]
-    desc = {'prereg-v1.0': 'Preregistration v1.0', 'prereg-v1.1': 'v1.1: corrections\nbefore estimation',
-            'phase3-prereg-v1.1': 'Phase 3 (mouse) results frozen:\nleave-one-group-out undecidable',
-            'prereg-v1.2': 'v1.2: mdx labels\ncorrected from reads;\nleave-one-group-out\nbecomes post hoc',
-            'prereg-v1.2-clarified': 'Clarification 1:\n8 points, before opening',
-            'prereg-v1.2-clarified-2': 'Clarification 2: sex in\nGSE43698, after QC,\nbefore decisions',
-            'phase4-results-v1.2': 'Phase 4 results\nfrozen'}
-    day = tl.time.min().normalize()
-    T = lambda h, m=0: day + pd.Timedelta(hours=h, minutes=m)
+    # tag or commit: (kind, plan or results, level of the label, side of the label, description)
+    ITEM = {'prereg-v1.0': ('registered', 'plan', 1.95, 'left', 'Preregistration v1.0'),
+            'prereg-v1.1': ('registered', 'plan', -1.2, 'left', 'v1.1: corrections\nbefore estimation'),
+            'phase3-prereg-v1.1': ('registered', 'results', 0.85, 'left', 'Mouse results frozen:\nleave-one-group-out\nundecidable'),
+            'prereg-v1.2': ('registered', 'plan', -1.2, 'left', 'v1.2: mdx genotype\nassigned from reads;\nleave-one-group-out\nbecomes post hoc'),
+            'prereg-v1.2-clarified': ('registered', 'plan', 1.25, 'left', 'Clarification 1:\n8 points, before opening'),
+            'prereg-v1.2-clarified-2': ('registered', 'plan', -1.2, 'right', 'Clarification 2: sex in\nGSE43698, after QC,\nbefore decisions'),
+            'phase4-results-v1.2': ('registered', 'results', 1.25, 'left', 'Results of the registered\nanalyses frozen'),
+            '11fb8c0': ('exploratory', 'results', -1.2, 'left', 'Exploratory analyses\n(after the decisions)'),
+            'posthoc-plan-v1': ('post hoc', 'plan', 1.9, 'left', 'Plan of the post hoc\nanalyses'),
+            'a839eff': ('post hoc', 'results', -1.2, 'left', 'Results'),
+            '1e8b7ab': ('post hoc', 'results', 0.8, 'right', 'Results'),
+            'posthoc-plan-v1.1': ('post hoc', 'plan', -1.2, 'right', 'Plan v1.1:\none analysis added'),
+            '124e002': ('post hoc', 'results', 1.9, 'right', 'Results')}
+    KCOL = {'registered': BLUE, 'exploratory': AQUA, 'post hoc': PURPLE}
+    ev = pd.concat([tl.assign(name=tl.tag, is_tag=True), cm.assign(name=cm.commit, is_tag=False)], ignore_index=True)
+    assert set(ev.name) == set(ITEM), set(ev.name) ^ set(ITEM)
+    d4, d8 = pd.Timestamp('2026-12-04'), pd.Timestamp('2026-12-08')
+    T = lambda day, h, m=0: day + pd.Timedelta(hours=h, minutes=m)
     tt = tl.set_index('tag').time
     a_open, b_res = tt['prereg-v1.2-clarified'], tt['phase4-results-v1.2']
-    spans = [((0.035, 0.085, 0.40, 0.245), T(8), T(16, 30), 2), ((0.455, 0.085, 0.52, 0.245), T(16, 30), T(18, 30), None)]
-    lev = {'prereg-v1.0': (1.95, 'left'), 'prereg-v1.1': (-1.2, 'left'), 'phase3-prereg-v1.1': (0.85, 'left'),
-           'prereg-v1.2': (-1.2, 'right'), 'prereg-v1.2-clarified': (1.25, 'left'), 'prereg-v1.2-clarified-2': (-1.2, 'right'),
-           'phase4-results-v1.2': (1.25, 'left')}
-    fig.text(0.012, 0.385, 'b  Record of the analysis plan (git tags; commit time, 4 December 2026, JST)', fontsize=8, fontweight='bold')
+    yb, hb = 0.125, 0.215
+    spans = [((0.035, yb, 0.25, hb), T(d4, 8), T(d4, 16, 30), 2, 8, '4 December 2026'),
+             ((0.31, yb, 0.33, hb), T(d4, 16, 30), T(d4, 18, 30), None, 2, '4 December, time axis expanded from 16:30'),
+             ((0.715, yb, 0.275, hb), T(d8, 10), T(d8, 19), 2, 8, '8 December 2026')]
+    fig.text(0.012, 0.385, 'b  Record of the analysis plan (git tags and commits; commit time, JST)', fontsize=8, fontweight='bold')
     axes = []
-    for k, (pos, t0, t1, hr) in enumerate(spans):
+    npu = 0
+    for k, (pos, t0, t1, hr, dxm, xl) in enumerate(spans):
         a2 = fig.add_axes(pos)
         axes.append(a2)
         a2.set_xlim(t0, t1)
@@ -153,41 +181,43 @@ def fig1():
             a2.spines[s].set_visible(False)
         a2.set_yticks([])
         a2.xaxis.set_major_formatter(mdates.DateFormatter('%H:%M'))
-        a2.xaxis.set_major_locator(mdates.HourLocator(interval=hr) if hr else mdates.MinuteLocator(byminute=[0, 30]))
-        a2.axvspan(t0, min(a_open, t1), color=PALE_BLUE, alpha=0.45, lw=0, zorder=0)
-        if t1 > a_open:
-            a2.axvspan(a_open, b_res, color=PALE_ORANGE, alpha=0.6, lw=0, zorder=0)
-        for r in tl.itertuples():
+        a2.xaxis.set_major_locator(mdates.HourLocator(byhour=range(0, 24, hr)) if hr else mdates.MinuteLocator(byminute=[0, 30]))
+        a2.set_xlabel(xl, fontsize=5.4, color=INK2, labelpad=2)
+        if k < 2:
+            a2.axvspan(t0, min(a_open, t1), color=PALE_BLUE, alpha=0.45, lw=0, zorder=0)
+            if t1 > a_open:
+                a2.axvspan(a_open, b_res, color=PALE_ORANGE, alpha=0.6, lw=0, zorder=0)
+        for r in ev.itertuples():
             if not (t0 <= r.time < t1):
                 continue
-            lv, ha = lev[r.tag]
-            res = r.tag.startswith('phase')
+            kind, what, lv, ha, desc = ITEM[r.name]
             a2.plot([r.time, r.time], [0, lv - 0.45 * np.sign(lv)], color=GREY, lw=0.6, zorder=1)
-            a2.scatter([r.time], [0], s=26, color=AQUA if res else BLUE, zorder=3, edgecolor='white', linewidth=0.8,
-                       marker='s' if res else 'o')
-            dx = pd.Timedelta(minutes=(8 if k == 0 else 2) * (1 if ha == 'left' else -1))
-            a2.text(r.time + dx, lv, f'{r.tag}\n{r.commit}  {r.time:%H:%M}\n{desc[r.tag]}', fontsize=5.0, ha=ha, va='center',
-                    linespacing=1.15)
+            a2.scatter([r.time], [0], s=26, color=KCOL[kind], zorder=3, edgecolor='white', linewidth=0.8, marker='o' if what == 'plan' else 's')
+            dx = pd.Timedelta(minutes=dxm * (1 if ha == 'left' else -1))
+            head = f'{r.name}\n{r.commit}  {r.time:%H:%M}' if r.is_tag else f'{r.commit}  {r.time:%H:%M}'
+            a2.text(r.time + dx, lv, f'{head}\n{desc}', fontsize=5.0, ha=ha, va='center', linespacing=1.15)
         for r in pu.itertuples():
             if t0 <= r.time < t1:
                 a2.scatter([r.time], [-0.34], s=16, marker='^', color=INK, zorder=4, linewidth=0)
-    axes[0].text(0.0, 1.02, f'held-out data closed (first commit of the repository: {first[:10]})', transform=axes[0].transAxes, fontsize=5.3, color=INK2)
+                npu += 1
+    axes[0].text(0.0, 1.02, f'held-out data closed (first commit: {first[:10]})', transform=axes[0].transAxes, fontsize=5.3, color=INK2)
     axes[1].text(a_open + (b_res - a_open) / 2, 1.02, 'held-out data open', transform=axes[1].get_xaxis_transform(), fontsize=5.3, ha='center', color=INK2)
     axes[1].text(0.0, 1.02, 'closed', transform=axes[1].transAxes, fontsize=5.3, color=INK2)
-    axes[1].text(1.0, -0.24, 'time axis expanded from 16:30', transform=axes[1].transAxes, fontsize=4.8, color=INK2, style='italic', ha='right')
+    axes[2].text(0.0, 1.02, 'post hoc analyses (plan recorded before each run)', transform=axes[2].transAxes, fontsize=5.3, color=INK2)
     axes[1].plot([-0.012, 0.012], [-0.03, 0.03], transform=axes[1].transAxes, color=INK2, lw=0.7, clip_on=False)
     axes[0].plot([0.988, 1.012], [-0.03, 0.03], transform=axes[0].transAxes, color=INK2, lw=0.7, clip_on=False)
-    npu = int(((pu.time >= T(8)) & (pu.time < T(18, 30))).sum())
-    fig.legend(handles=[Line2D([], [], marker='o', ls='', color=BLUE, ms=4.5, label='plan (preregistration tag)'),
-                        Line2D([], [], marker='s', ls='', color=AQUA, ms=4.5, label='frozen results (tag)'),
+    mk = lambda m, c, lab: Line2D([], [], marker=m, ls='', color=c, ms=4.5, label=lab)
+    fig.legend(handles=[mk('o', BLUE, 'registered analyses: plan (tag)'), mk('s', BLUE, 'registered analyses: frozen results (tag)'),
+                        mk('s', AQUA, 'exploratory analyses (commit)'), mk('o', PURPLE, 'post hoc analyses: plan (tag)'),
+                        mk('s', PURPLE, 'post hoc analyses: results (commit)'),
                         Line2D([], [], marker='^', ls='', color=INK, ms=4, label=f'push to the remote repository ({npu} shown; local git record)')],
                loc='lower left', bbox_to_anchor=(0.03, 0.0), fontsize=5.4, handletextpad=0.2, ncol=3, columnspacing=1.5)
     save(fig, 'Figure1_design_timeline')
 
 
-# ====================================================================================================== Figure 2
-def fig2():
-    start('Figure 2')
+# ====================================================================================================== Figure M1 (Supplementary Methods S1)
+def figM1():
+    start('Figure M1')
     fig, axs = plt.subplots(2, 2, figsize=(W, 5.7))
     fig.subplots_adjust(hspace=0.5, wspace=0.3, left=0.075, right=0.985, top=0.93, bottom=0.075)
     M = {'single': ('Naive projection (one component)', GREY, 'o'), 'joint': ('Joint regression, no correction', ORANGE, 's'),
@@ -274,14 +304,14 @@ def fig2():
                        Line2D([], [], marker='o', ls='', color=BLUE, ms=4, label=f'{len(v10)} conditions near the measured mouse values'),
                        Line2D([], [], color=INK, lw=1.1, label='median')], loc='lower left')
     panel(ax, 'd', 'Coverage of the adopted interval', 'simulation')
-    save(fig, 'Figure2_simulations')
+    save(fig, 'FigureM1_simulations')
 
 
-# ====================================================================================================== Figure 3
-def fig3():
-    start('Figure 3')
+# ====================================================================================================== Figure 2
+def fig2():
+    start('Figure 2')
     fig = plt.figure(figsize=(W, 6.6))
-    # a: leave-one-group-out, registered vs corrected group assignment
+    # a: leave-one-group-out, groups as registered vs genotype assigned from reads
     ax = fig.add_axes([0.10, 0.635, 0.34, 0.30])
     reg = tsv('analysis/results/prediction1.tsv').set_index('group')
     cor = tsv(f'{R4}/prediction1_posthoc.tsv').set_index('group')
@@ -300,8 +330,8 @@ def fig3():
     ax.set_ylim(-0.6, len(G) - 0.4)
     ax.set_xlim(-0.35, 2.6)
     ax.set_xlabel('Coefficient of the component built without the group')
-    ax.legend(handles=[Line2D([], [], marker='o', color=BLUE, ms=4.5, lw=1.4, label='mdx labels corrected from reads (v1.2)'),
-                       Line2D([], [], marker='o', ls='', mfc='white', mec=GREY, ms=4.5, label='group labels as registered (v1.1)')],
+    ax.legend(handles=[Line2D([], [], marker='o', color=BLUE, ms=4.5, lw=1.4, label='mdx genotype assigned from reads (v1.2)'),
+                       Line2D([], [], marker='o', ls='', mfc='white', mec=GREY, ms=4.5, label='groups as registered in GEO (v1.1)')],
               loc='upper left', bbox_to_anchor=(-0.02, -0.16), fontsize=5.8)
     panel(ax, 'a', 'Mouse leave-one-group-out', 'post hoc')
     # b: largest and smallest loadings (mouse gene symbols, italic)
@@ -349,24 +379,24 @@ def fig3():
     ax.set_xlabel('Coefficient π$_c$ of the common component')
     ax.set_xlim(-3.9, 2.4)
     ax.legend(handles=[Line2D([], [], marker='o', color=BLUE, ms=4, lw=1.3, label='mitochondrial model (component without its group)'),
-                       Line2D([], [], marker='o', color=ORANGE, ms=4, lw=1.3, label='non-primary model (part of n̂; see Fig. 6a)')],
+                       Line2D([], [], marker='o', color=ORANGE, ms=4, lw=1.3, label='injury model (part of n̂)')],
               loc='upper right', bbox_to_anchor=(1.02, -0.15), fontsize=5.6)
     panel(ax, 'd', 'Coefficient by dataset', 'exploratory')
-    save(fig, 'Figure3_mouse_component')
+    save(fig, 'Figure2_mouse_component')
 
 
-# ====================================================================================================== Figure 4
+# ====================================================================================================== Figure 3
 def forest(ax, y, r, col, filled=True, lw=1.4, s=24, marker='o'):
     ax.plot([r['lower'], r['upper']], [y, y], color=col, lw=lw, solid_capstyle='butt')
     ax.scatter([r['estimate']], [y], s=s, marker=marker, facecolor=col if filled else 'white', edgecolor='white' if filled else col,
                linewidth=0.7 if filled else 1.0, zorder=3)
 
 
-FIG4B = ['Main analysis', ONE_COMP, '9a', '9b', '9c', '19', '22', '21', '23', '24']
+FIG3B = ['Main analysis', ONE_COMP, '9a', '9b', '9c', '19', '22', '21', '23', '24']
 
 
-def fig4():
-    start('Figure 4')
+def fig3():
+    start('Figure 3')
     fig = plt.figure(figsize=(W, 7.6))
     P = tsv(f'{R4}/predictions.tsv')
     P = P[P.design == '2 成分（主）']
@@ -410,20 +440,20 @@ def fig4():
               loc='lower left', bbox_to_anchor=(0.012, 0.425), bbox_transform=fig.transFigure, fontsize=5.6)
     fig.text(0.012, 0.955, 'a  Registered predictions', fontsize=8, fontweight='bold')
     fig.text(0.012, 0.981, 'PRE-SPECIFIED', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=INK2, ec='none'))
-    # b: sensitivity grid, shortened (full grid: Supplementary Fig. 4)
+    # b: sensitivity grid, shortened (full grid: Supplementary Figure S2)
     rows = sensitivity_grid()
-    keep = [r for k in FIG4B for r in rows if r[0] == k or r[0].split('  ')[0] == k]
-    assert len(keep) == len(FIG4B)
+    keep = [r for k in FIG3B for r in rows if r[0] == k or r[0].split('  ')[0] == k]
+    assert len(keep) == len(FIG3B)
     ax = fig.add_axes([0.51, 0.025, 0.48, 0.27])
     draw_grid(ax, keep, fs=5.6)
     grid_legend(ax, loc='lower left', bbox_to_anchor=(0.012, 0.0), bbox_transform=fig.transFigure, ncol=1)
     fig.text(0.012, 0.368, 'b  Registered sensitivity analyses', fontsize=8, fontweight='bold')
     fig.text(0.012, 0.394, 'PRE-SPECIFIED (SENSITIVITY)', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=INK2, ec='none'))
-    fig.text(0.012, 0.348, f'Main analysis and {len(keep) - 1} of the registered analyses;\nall of them in Supplementary Fig. 4', fontsize=5.4, color=INK2, va='top')
-    save(fig, 'Figure4_predictions_sensitivity')
+    fig.text(0.012, 0.348, f'Main analysis and {len(keep) - 1} of the registered analyses;\nall of them are in the Supplementary Materials', fontsize=5.4, color=INK2, va='top')
+    save(fig, 'Figure3_predictions_sensitivity')
 
 
-FIGS = {'1': fig1, '2': fig2, '3': fig3, '4': fig4}
+FIGS = {'1': fig1, '2': fig2, '3': fig3, 'M1': figM1}
 if __name__ == '__main__':
     exec(open('figures/make_figures_b.py').read())
     for k in (sys.argv[1:] or list(FIGS)):

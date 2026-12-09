@@ -14,56 +14,56 @@ n is the number of samples in the fitted contrast (read from the design file of 
 | Estimation: common component (group Twinkle) | Mus musculus | Deletor (Twinkle duplication) vs control | skeletal muscle (quadriceps femoris) | 21-26 months | 3 vs 4 | GPL1261 Affymetrix Mouse430_2 | GSE18119 | e, f |
 | Estimation: common component (group Polg) | Mus musculus | Muscle-specific, tamoxifen-induced deletion of Polg exons 4-5 (exonuclease domain): Polg fl/fl; ACTA1-creERT2 + tamoxifen vs Polg fl/fl + tamoxifen; male | skeletal muscle (tibialis anterior) | 4-5 months after tamoxifen given at 6-8 weeks | 6 vs 6 | Illumina NovaSeq 6000 (RNA-seq) | CRA022003 | g, h |
 | Estimation: common component (group Polg) | Mus musculus | Polg D257A/D257A mutator (whole body) vs wild type | skeletal muscle (gastrocnemius) | 13 months | 5 vs 5 | GPL1261 Affymetrix Mouse430_2 | GSE21189 | i, j |
-| Estimation: non-specific injury component | Mus musculus | mdx vs wild type, genotype assigned from reads at Dmd exon 23 | skeletal muscle (tibialis anterior) | P30 | 7 vs 8 | Illumina (RNA-seq) | GSE156267 | k, l |
-| Estimation: non-specific injury component | Mus musculus | Denervation (sciatic nerve transection) vs sham | skeletal muscle (tibialis anterior) | 2-6 months | 4 vs 4 | Illumina (RNA-seq) | GSE217928 | m |
-| Estimation: non-specific injury component | Mus musculus | C26 tumour cachexia vs control | skeletal muscle (tibialis anterior) | not stated | 8 vs 8 | Illumina (RNA-seq) | GSE330085 | n |
+| Estimation: injury component (injury model) | Mus musculus | mdx vs wild type, genotype assigned from reads at Dmd exon 23 | skeletal muscle (tibialis anterior) | P30 | 7 vs 8 | Illumina (RNA-seq) | GSE156267 | k, l |
+| Estimation: injury component (injury model) | Mus musculus | Denervation (sciatic nerve transection) vs sham | skeletal muscle (tibialis anterior) | 2-6 months | 4 vs 4 | Illumina (RNA-seq) | GSE217928 | m |
+| Estimation: injury component (injury model) | Mus musculus | C26 tumour cachexia vs control | skeletal muscle (tibialis anterior) | not stated | 8 vs 8 | Illumina (RNA-seq) | GSE330085 | n |
 | Sensitivity analysis 17 (Twinkle group) | Mus musculus | Twinkle transgenic vs control, quadriceps; genotype from transgene reads | skeletal muscle | 22-24 months | 6 vs 6 | NextSeq 500 (RNA-seq) | PRJEB73353 | o, p |
 | Sensitivity analysis 4 (fifth group) | Mus musculus | mtDNA-mutant strains and Ant1 knockout vs shared control | skeletal muscle (soleus) | 6 months | 24 vs 6 | Illumina (RNA-seq) | GSE198229 | q, r |
-| Held-out: prediction 2 (human mitochondrial myopathy) | Homo sapiens | TK2 deficiency (4) and large mtDNA deletion (4) vs control | skeletal muscle | per individual | 8 vs 4 | GPL13607 Agilent 8x60K | GSE43698 | s, t |
-| Held-out: prediction 3 (internal contrast) | Homo sapiens | Mitochondrial myopathy (8) vs muscular dystrophy (UCMD 8, CMD 3, DMD 3) | skeletal muscle | per individual | 8 vs 14 | GPL13607 Agilent 8x60K | GSE43698 | s, u |
-| Held-out: prediction 2 (human mitochondrial myopathy) | Homo sapiens | Mitochondrial myopathy (TWNK or single mtDNA deletion), before treatment, vs control | skeletal muscle (vastus lateralis) | per individual | 4 vs 8 | GPL23227 BGISEQ-500 (RNA-seq) | GSE129811 | s, v |
-| Held-out: prediction 2 (human mitochondrial myopathy) | Homo sapiens | POLG disease vs control | skeletal muscle | per individual | 6 vs 12 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE18715 | s, w |
-| Held-out: prediction 5 (positive control for the injury component) | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle (quadriceps) | per individual | 23 vs 14 | GPL96 Affymetrix HG-U133A | GSE6011 | s |
-| Held-out: prediction 5 (positive control for the injury component) | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle | per individual | 16 vs 6 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE38417 | s |
-| Held-out: prediction 5 (positive control for the injury component) | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle (vastus lateralis) | per individual | 17 vs 6 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE109178 | s |
-| Held-out: prediction 6 (cell-intrinsic positive control) | Mus musculus | C2C12 myotubes: piericidin, antimycin, oligomycin (3 each) vs shared DMSO | C2C12 myotubes | not applicable (cell culture) | 9 vs 3 | GPL19057 NextSeq 500 (RNA-seq) | GSE132234 |  |
-| Held-out: prediction 7 (negative control) | Mus musculus | Endurance exercise training (4 weeks) vs untrained | skeletal muscle (quadriceps) | 18-24 weeks | 5 vs 5 | NextSeq 2000 (RNA-seq) | GSE221210 | x |
+| Held-out: conservation in patients | Homo sapiens | TK2 deficiency (4) and large mtDNA deletion (4) vs control | skeletal muscle | per individual | 8 vs 4 | GPL13607 Agilent 8x60K | GSE43698 | s, t |
+| Held-out: mitochondrial myopathy vs dystrophy | Homo sapiens | Mitochondrial myopathy (8) vs muscular dystrophy (UCMD 8, CMD 3, DMD 3) | skeletal muscle | per individual | 8 vs 14 | GPL13607 Agilent 8x60K | GSE43698 | s, u |
+| Held-out: conservation in patients | Homo sapiens | Mitochondrial myopathy (TWNK or single mtDNA deletion), before treatment, vs control | skeletal muscle (vastus lateralis) | per individual | 4 vs 8 | GPL23227 BGISEQ-500 (RNA-seq) | GSE129811 | s, v |
+| Held-out: conservation in patients | Homo sapiens | POLG disease vs control | skeletal muscle | per individual | 6 vs 12 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE18715 | s, w |
+| Held-out: positive control, DMD | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle (quadriceps) | per individual | 23 vs 14 | GPL96 Affymetrix HG-U133A | GSE6011 | s |
+| Held-out: positive control, DMD | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle | per individual | 16 vs 6 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE38417 | s |
+| Held-out: positive control, DMD | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle (vastus lateralis) | per individual | 17 vs 6 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE109178 | s |
+| Held-out: positive control, myotubes | Mus musculus | C2C12 myotubes: piericidin, antimycin, oligomycin (3 each) vs shared DMSO | C2C12 myotubes | not applicable (cell culture) | 9 vs 3 | GPL19057 NextSeq 500 (RNA-seq) | GSE132234 |  |
+| Held-out: negative control, exercise | Mus musculus | Endurance exercise training (4 weeks) vs untrained | skeletal muscle (quadriceps) | 18-24 weeks | 5 vs 5 | NextSeq 2000 (RNA-seq) | GSE221210 | x |
 | Held-out: sensitivity analysis 6 | Homo sapiens | mtDNA mutations (A3243G, common deletion) vs control | skeletal muscle | per individual | 12 vs 3 | GPL96 Affymetrix HG-U133A | GSE1462 | s |
 | Held-out: sensitivity analysis 6 | Homo sapiens | Mixed mitochondrial disease vs control group (per individual) | skeletal muscle | per individual | 12 vs 8 | GPL16240 Affymetrix HuEx-1.0-ST | GSE42986 | s |
-| Held-out: descriptive (non-primary) | Homo sapiens | Facioscapulohumeral dystrophy vs control | skeletal muscle | per individual | 34 vs 9 | GPL16791 HiSeq 2500 (RNA-seq) | GSE115650 | s |
-| Held-out: descriptive (non-primary) | Homo sapiens | Myotonic dystrophy type 1 (before training) vs control | skeletal muscle (vastus lateralis) | per individual | 11 vs 10 | GPL24676 NovaSeq 6000 (RNA-seq) | GSE184951 | s |
-| Held-out: descriptive (non-primary) | Homo sapiens | Congenital myotonic dystrophy vs paediatric control | skeletal muscle | per individual | 36 vs 21 | GPL21697 NextSeq 550 (total RNA-seq) | GSE201255 | s |
-| Held-out: descriptive (non-primary) | Homo sapiens | Myotonic dystrophy type 1 vs adult control | skeletal muscle | per individual | 22 vs 7 | GPL21697 NextSeq 550 (total RNA-seq) | GSE201255 | s |
-| Held-out: descriptive (non-primary) | Homo sapiens | LGMD-R12 (ANO5) vs control, counts summed per individual | skeletal muscle | per individual | 15 vs 15 | GPL24676 NovaSeq 6000 (RNA-seq) | GSE202745 | s |
+| Held-out: descriptive (non-mitochondrial muscle disease) | Homo sapiens | Facioscapulohumeral dystrophy vs control | skeletal muscle | per individual | 34 vs 9 | GPL16791 HiSeq 2500 (RNA-seq) | GSE115650 | s |
+| Held-out: descriptive (non-mitochondrial muscle disease) | Homo sapiens | Myotonic dystrophy type 1 (before training) vs control | skeletal muscle (vastus lateralis) | per individual | 11 vs 10 | GPL24676 NovaSeq 6000 (RNA-seq) | GSE184951 | s |
+| Held-out: descriptive (non-mitochondrial muscle disease) | Homo sapiens | Congenital myotonic dystrophy vs paediatric control | skeletal muscle | per individual | 36 vs 21 | GPL21697 NextSeq 550 (total RNA-seq) | GSE201255 | s |
+| Held-out: descriptive (non-mitochondrial muscle disease) | Homo sapiens | Myotonic dystrophy type 1 vs adult control | skeletal muscle | per individual | 22 vs 7 | GPL21697 NextSeq 550 (total RNA-seq) | GSE201255 | s |
+| Held-out: descriptive (non-mitochondrial muscle disease) | Homo sapiens | LGMD-R12 (ANO5) vs control, counts summed per individual | skeletal muscle | per individual | 15 vs 15 | GPL24676 NovaSeq 6000 (RNA-seq) | GSE202745 | s |
 
 - a. Age: GEO series design; Lin et al. 2024, Fig. 6D legend.
 - b. Age: GEO sample characteristics; original paper (PMID 37222423).
 - c. 3' tag library; 4 controls with low depth.
 - d. Age: GEO sample characteristics; original paper (PMID 35765148).
-- e. Age: GEO sample characteristics (original paper not open access; not checked against it).
+- e. Age: GEO sample characteristics (not checked against the paper).
 - f. Array.
-- g. Age: Bond et al. 2025 (PMID 40057508): short-term cohort, given as 4 months in Results and 5 months in Methods; tissue from the GSA experiment titles; GSA has no age field.
+- g. Age: Bond et al. 2025 (PMID 40057508); tissue from the GSA experiment titles.
 - h. Inducible, muscle-specific model (not the D257A mutator).
 - i. Age: GEO sample characteristics.
 - j. Array; systemic model, old animals.
-- k. Age: GEO sample characteristics (no publication registered in GEO).
-- l. Registered genotypes do not match the reads; 1 sample without reads excluded.
-- m. Age: original paper (PMID 38424446), Methods; GEO has no age field; days after denervation of the whole-muscle samples not stated in the text (21 days is the time point used for the main analyses of the paper).
-- n. Age: GEO has no age field; full text of the original paper (PMID 42463245) not accessible.
+- k. Age: GEO sample characteristics; Taetzsch et al. 2021 (PMID 32991751), abstract.
+- l. Registered genotypes did not agree with the reads at the mdx site; 1 sample without reads excluded.
+- m. Age: original paper (PMID 38424446), Methods.
+- n. Age: not given in GEO; full text of the paper (PMID 42463245) not accessible.
 - o. Age: original paper (doi 10.1002/ctm2.70404), Methods.
 - p. 3' tag library.
-- q. Age: original paper (PMID 35482926), Fig. 2 legend; GEO has no age field.
+- q. Age: original paper (PMID 35482926), Fig. 2 legend.
 - r. Control and mutant strains sequenced in different batches.
-- s. Patient and control ages are per individual (ledger/samples.tsv). In GSE43698 the ages registered for the mitochondrial patients are ages at onset.
+- s. Ages are per individual; in GSE43698 the ages registered for the mitochondrial patients are ages at onset.
 - t. Registered sex disagrees with expression in 5 of 29 samples.
 - u. Same arrays as above.
 - v. Authors' count table.
 - w. Unpublished series; always reported with and without.
-- x. Age: original paper (PMID 37697056), Methods; GEO has no age field.
+- x. Age: original paper (PMID 37697056), Methods.
 
 ## Table 2. Model-selection table
 
-The 16 contrasts of Figs 5 and 6; all contrasts and all columns are in Supplementary Table 5. Common-component coefficient: registered two-component fit (mouse mitochondrial datasets: component built without their own group). The one-component coefficient, the slope within the stress-response core (Quirós 2017 set; no errors-in-variables correction) and the OXPHOS median are exploratory, added after the decisions. GDF15, FGF21, TRIB3: log2 difference, disease or model vs control (registered indicator genes; human gene symbols are used for both species); not tested = filtered out or not measured in that dataset.
+The 16 contrasts of Figs 5 and 6; all contrasts and all columns are in Supplementary Table S5. Common-component coefficient: registered two-component fit (mouse mitochondrial datasets: component built without their own group). The one-component coefficient, the slope within the stress-response core (Quirós 2017 set; no errors-in-variables correction) and the OXPHOS median are exploratory, added after the decisions. GDF15, FGF21, TRIB3: log2 difference, disease or model vs control (registered indicator genes; human gene symbols are used for both species); not tested = filtered out or not measured in that dataset.
 
 | Group | Dataset | Common-component coefficient [interval] | One-component coefficient [interval] | Slope in the stress-response core [interval] | OXPHOS, median log2 difference [interval] | GDF15 | FGF21 | TRIB3 |
 |---|---|---|---|---|---|---|---|---|
@@ -72,11 +72,11 @@ The 16 contrasts of Figs 5 and 6; all contrasts and all columns are in Supplemen
 | mouse mitochondrial | Twinkle K320E (GSE199201) | 0.60 [0.01, 1.15] | 0.58 [0.38, 0.72] | 0.50 [0.38, 0.62] | 0.12 [-0.08, 0.33] | +5.3 | +4.2 | +3.4 |
 | mouse mitochondrial | Twinkle Deletor (GSE18119) | 0.08 [-0.04, 0.22] | 0.03 [-0.06, 0.10] | 0.09 [0.02, 0.19] | 0.02 [-0.10, 0.16] | +1.1 | +1.5 | +0.5 |
 | mouse mitochondrial | Polg, muscle-specific (CRA022003) | 0.46 [0.24, 0.70] | 0.37 [0.26, 0.48] | 0.51 [0.43, 0.57] | 0.02 [-0.08, 0.11] | +4.9 | +7.1 | +3.4 |
-| mouse mitochondrial | Polg D257A mutator (GSE21189) | -0.09 [-0.25, 0.09] | 0.09 [-0.07, 0.24] | 0.05 [0.02, 0.08] | -0.17 [-0.26, -0.07] | +0.2 | -0.0 | +0.3 |
-| mouse non-primary | mdx (GSE156267) | -1.51 [-3.15, -0.91] | 0.34 [-0.12, 0.59] | 0.09 [-0.01, 0.17] | -0.23 [-0.39, -0.10] | not tested | not tested | +1.2 |
-| mouse non-primary | Denervation (GSE217928) | -1.73 [-3.68, -0.66] | 1.52 [1.01, 1.74] | 0.23 [0.19, 0.28] | -0.22 [-0.29, -0.15] | +5.0 | +4.9 | +1.8 |
-| mouse non-primary | C26 cachexia (GSE330085) | 0.00 [-0.51, 0.28] | 0.61 [0.39, 0.82] | 0.11 [0.06, 0.17] | -0.15 [-0.28, -0.02] | not tested | not tested | +0.6 |
-| human mitochondrial | TK2, mtDNA deletion (GSE43698) | -0.03 [-0.26, 0.25] | -0.00 [-0.11, 0.11] | 0.30 [0.16, 0.45] | 0.09 [-0.13, 0.34] | +4.9 | +2.0 | +3.8 |
+| mouse mitochondrial | Polg D257A mutator (GSE21189) | -0.09 [-0.25, 0.09] | 0.09 [-0.07, 0.24] | 0.05 [0.02, 0.08] | -0.17 [-0.26, -0.07] | +0.2 | 0.0 | +0.3 |
+| mouse injury models | mdx (GSE156267) | -1.51 [-3.15, -0.91] | 0.34 [-0.12, 0.59] | 0.09 [-0.01, 0.17] | -0.23 [-0.39, -0.10] | not tested | not tested | +1.2 |
+| mouse injury models | Denervation (GSE217928) | -1.73 [-3.68, -0.66] | 1.52 [1.01, 1.74] | 0.23 [0.19, 0.28] | -0.22 [-0.29, -0.15] | +5.0 | +4.9 | +1.8 |
+| mouse injury models | C26 cachexia (GSE330085) | 0.00 [-0.51, 0.28] | 0.61 [0.39, 0.82] | 0.11 [0.06, 0.17] | -0.15 [-0.28, -0.02] | not tested | not tested | +0.6 |
+| human mitochondrial | TK2, mtDNA deletion (GSE43698) | -0.03 [-0.26, 0.25] | 0.00 [-0.11, 0.11] | 0.30 [0.16, 0.45] | 0.09 [-0.13, 0.34] | +4.9 | +2.0 | +3.8 |
 | human mitochondrial | TWNK, mtDNA deletion (GSE129811) | -0.28 [-0.64, 0.11] | -0.01 [-0.20, 0.15] | 0.50 [0.26, 0.75] | -0.13 [-0.32, 0.05] | +5.7 | +6.9 | +3.9 |
 | human mitochondrial | POLG (GSE18715) | -0.45 [-0.81, -0.09] | -0.10 [-0.29, 0.09] | 0.16 [0.03, 0.31] | 0.07 [-0.14, 0.28] | +1.5 | +0.5 | +1.1 |
 | human dystrophy | Dystrophies (GSE43698) | -0.36 [-0.64, -0.09] | -0.17 [-0.28, -0.06] | -0.04 [-0.09, 0.01] | -0.06 [-0.27, 0.14] | +0.2 | -0.1 | +0.2 |
@@ -84,25 +84,23 @@ The 16 contrasts of Figs 5 and 6; all contrasts and all columns are in Supplemen
 | controls | Myotubes, 3 inhibitors (GSE132234) | 0.58 [0.35, 0.84] | 0.27 [0.21, 0.34] | 0.46 [0.42, 0.53] | -0.01 [-0.06, 0.01] | +2.7 | +1.3 | +2.5 |
 | controls | Exercise training (GSE221210) | 0.49 [0.22, 0.76] | 0.14 [0.02, 0.25] | 0.12 [0.05, 0.18] | 0.18 [0.10, 0.26] | not tested | not tested | +0.3 |
 
-## Supplementary Table 1. Preregistration versions and tags
+## Supplementary Table S1. Versions of the plan and tags
 
 | tag | commit | commit_time | held_out_data | content |
 |---|---|---|---|---|
 | prereg-v1.0 | 05d94b3 | 2026-12-04T08:36:56+09:00 | closed | Preregistration v1.0. Committed before any effect was estimated. |
 | prereg-v1.1 | e052cbb | 2026-12-04T08:55:47+09:00 | closed | v1.1. Corrections before estimation: Twinkle group reduced to two datasets, gene sets fixed, list of 11 indicator genes, stop conditions. |
 | phase3-prereg-v1.1 | ab7ce33 | 2026-12-04T10:08:58+09:00 | closed | Frozen Phase 3 (mouse) results under v1.1. Prediction 1 not met: no interval could be formed in any group. |
-| prereg-v1.2 | 9b96a5e | 2026-12-04T13:34:56+09:00 | closed | v1.2. GSE156267 groups reassigned from reads at the mdx site; prediction 1 becomes post hoc; one-component design added as secondary and sensitivity analysis. Made after the mouse results, before opening held-out data. |
+| prereg-v1.2 | 9b96a5e | 2026-12-04T13:34:56+09:00 | closed | v1.2. GSE156267 genotypes assigned from reads at the mdx site; prediction 1 becomes post hoc; one-component design added as secondary and sensitivity analysis. Made after the mouse results, before opening held-out data. |
 | prereg-v1.2-clarified | 8f1e95f | 2026-12-04T16:58:04+09:00 | closed | Eight points settled before opening held-out data (section 18), including an inconsistency in the text about the internal contrast (14 vs 11 dystrophy patients). |
 | prereg-v1.2-clarified-2 | f251d27 | 2026-12-04T17:50:21+09:00 | open | Sex covariate in GSE43698 settled after quality control and before the decisions were run (section 18.1); sensitivity analyses 22-24 added. |
 | phase4-results-v1.2 | 914b19e | 2026-12-04T17:59:25+09:00 | open | Frozen Phase 4 results (decisions, secondary and sensitivity analyses). |
+| posthoc-plan-v1 | 5ed4795 | 2026-12-08T10:31:19+09:00 | open | Plan of the post hoc analyses, version 1 (seven analyses), recorded before they were run. |
+| posthoc-plan-v1.1 | f4be6b7 | 2026-12-08T17:56:21+09:00 | open | Plan of the post hoc analyses, version 1.1: one analysis added (miR-133b genotype in GSE156267), recorded before it was run. |
 
-## Supplementary Table 2. All sensitivity results
+## Supplementary Table S2. Gene sets and their sources
 
-`tables/TableS2_sensitivity_all.tsv` (724 rows: every prediction, companion estimate and single-cohort estimate under the main analysis and each registered sensitivity analysis, for the two-component and the one-component design). Analysis numbers follow the preregistration; a, b, c mark the variants of one registered analysis (4a/4b, 7a/7b, 9a-9c), as in Fig. 4b and Supplementary Fig. 4. Sensitivity analyses 6 and 20 are rows of the main analysis, 12 is in Supplementary Table 3, and 11 is not applicable to real data. Analysis 7 has three registered exclusions. 7a (G_Control_Rep2 = GSM8425968, a Chchd10+/+; Dele1+ control with contaminating reads; added to analysis 7 by registered decision R) and 7b (GSM5966620 of GSE199201) change the component and are the rows of this table. The third, GSM8425985 (G_Dele1neg_MutMTstress_Rep1, Chchd10 G58R/+; Dele1-/-; the sample whose GEO genotype field disagrees with its title), is not among the 12 samples of the contrast that defines the component, so its exclusion cannot change any row of this table; it was run within the secondary Chchd10 x Dele1 interaction analysis (`analysis/p4/real/results/dele1_interaction.tsv`, target `GSE273310_interaction_noGSM8425985`).
-
-## Supplementary Table 3. Gene sets and their sources
-
-| Gene set | Source | Mouse genes | In the analysis universe | AUC in loading c̃ | Fraction with positive loading |
+| Gene set | Source | Mouse genes | Among the analysis genes | AUC in loading c̃ | Fraction with positive loading |
 |---|---|---|---|---|---|
 | Mito. stress response (Quirós 2017) | Quirós et al. 2017 (J Cell Biol), supplementary tables; human symbols mapped to mouse one-to-one orthologues | 49 | 36 | 0.78 | 0.81 |
 | ATF4 targets (Reactome R-HSA-380994) | Reactome R-HSA-380994 (ATF4 activates genes in response to endoplasmic reticulum stress); sensitivity analysis 12 | 26 | 22 | 0.74 | 0.86 |
@@ -118,9 +116,66 @@ The 16 contrasts of Figs 5 and 6; all contrasts and all columns are in Supplemen
 | Epithelial-mesenchymal transition (Hallmark) | MSigDB Hallmark EPITHELIAL_MESENCHYMAL_TRANSITION, 2026.1.Mm | 194 | 139 | 0.33 | 0.31 |
 | Myogenesis (Hallmark) | MSigDB Hallmark MYOGENESIS, 2026.1.Mm | 199 | 178 | 0.50 | 0.57 |
 
-## Supplementary Table 4. Simulation by condition
+## Supplementary Table S3. All sensitivity results
 
-`tables/TableS4_simulation_by_condition.tsv`: the 40 conditions close to the measured mouse values (300 replicates each) with coverage, false-positive rate and power per prediction. Summary over conditions:
+`tables/TableS3_sensitivity_all.tsv` (724 rows: every prediction, companion estimate and single-cohort estimate under the main analysis and each registered sensitivity analysis, for the two-component and the one-component design). Analysis numbers follow the preregistration; a, b, c mark the variants of one registered analysis (4a/4b, 7a/7b, 9a-9c), as in Fig. 3b and Supplementary Fig. S2. Sensitivity analyses 6 and 20 are rows of the main analysis, 12 is in Supplementary Table S2, and 11 is not applicable to real data. Analysis 7 has three registered exclusions. 7a (G_Control_Rep2 = GSM8425968, a Chchd10+/+; Dele1+ control with contaminating reads; added to analysis 7 by registered decision R) and 7b (GSM5966620 of GSE199201) change the component and are the rows of this table. The third, GSM8425985 (G_Dele1neg_MutMTstress_Rep1, Chchd10 G58R/+; Dele1-/-; the sample whose GEO genotype field disagrees with its title), is not among the 12 samples of the contrast that defines the component, so its exclusion cannot change any row of this table; it was run within the secondary Chchd10 x Dele1 interaction analysis (`analysis/p4/real/results/dele1_interaction.tsv`, target `GSE273310_interaction_noGSM8425985`).
+
+## Supplementary Table S4. Chchd10 x Dele1 interaction and proteome (registered secondary analyses)
+
+Values copied from `analysis/p4/real/results/dele1_interaction.tsv` and `protein_direction.tsv` (tag `phase4-results-v1.2`). `tables/TableS4_secondary_dele1_proteome.tsv` holds both parts.
+
+| target | component | n_genes | pi_c | lower | upper | pi_n | pearson_c_tilde | spearman_c_tilde |
+|---|---|---|---|---|---|---|---|---|
+| Chchd10 G58R x Dele1 interaction (GSE273310) | component from all four groups | 10230 | -0.8265 | -1.3882 | -0.1495 | 0.3376 | -0.1625 | -0.0788 |
+| Chchd10 G58R x Dele1 interaction (GSE273310) | component without the Chchd10 group | 10230 | -0.2064 | -0.7493 | 0.4481 | 0.0286 | -0.0155 | 0.0286 |
+| same, without GSM8425985 (sensitivity analysis 7) | component from all four groups | 10230 | -0.8327 | -1.4073 | -0.1766 | 0.3146 | -0.1689 | -0.0829 |
+| same, without GSM8425985 (sensitivity analysis 7) | component without the Chchd10 group | 10230 | -0.2367 | -0.7953 | 0.3884 | 0.0190 | -0.0248 | 0.0210 |
+
+| set | n | frac_protein_up | median_log2 | spearman_with_c_tilde |
+|---|---|---|---|---|
+| top 5% of the loading c̃ | 87 | 0.7356 | 0.4928 |  |
+| bottom 5% of the loading c̃ | 50 | 0.6400 | 0.1376 |  |
+| all measured proteins | 1419 | 0.5899 | 0.1879 | 0.0745 |
+
+## Supplementary Table S5. Model-selection table, all contrasts and all columns
+
+Columns as in Table 2, plus the coefficient of the injury component, the model-specific fraction and the count of indicator genes. `tables/TableS5_model_selection_all.tsv`.
+
+| Dataset | Genes | Common component, π_c [interval] | Injury component, π_n [interval] | One-component coefficient [interval] | Model-specific fraction | Slope in stress-response core [interval] | OXPHOS median log2 difference [interval] | Indicator genes (95% interval excludes 0) | GDF15, FGF21, TRIB3 (log2 difference) |
+|---|---|---|---|---|---|---|---|---|---|
+| Human mito: GSE43698 (TK2 + mtDNA deletion vs control) | 9405 | -0.03 [-0.26, 0.25] | 0.02 [-0.02, 0.06] | 0.00 [-0.11, 0.11] | 1.00 | 0.30 [0.16, 0.45] | 0.09 [-0.13, 0.34] | 6 up, 1 down of 11 tested | GDF15 +4.9, FGF21 +2.0, TRIB3 +3.8 |
+| Human mito: GSE129811 (0 months) | 9195 | -0.28 [-0.64, 0.11] | 0.29 [0.24, 0.35] | -0.01 [-0.20, 0.15] | 1.50 | 0.50 [0.26, 0.75] | -0.13 [-0.32, 0.05] | 7 up, 0 down of 9 tested | GDF15 +5.7, FGF21 +6.9, TRIB3 +3.9 |
+| Human mito: GSE18715 (POLG) | 9354 | -0.45 [-0.81, -0.09] | 0.39 [0.31, 0.46] | -0.10 [-0.29, 0.09] | 1.08 | 0.16 [0.03, 0.31] | 0.07 [-0.14, 0.28] | 3 up, 0 down of 11 tested | GDF15 +1.5, FGF21 +0.5, TRIB3 +1.1 |
+| Human mito (extra): GSE1462 | 7313 | 0.02 [-0.37, 0.42] | 0.10 [0.04, 0.16] | 0.11 [-0.10, 0.33] | 1.00 | 0.14 [-0.06, 0.35] | -0.15 [-0.47, 0.17] | 2 up, 0 down of 11 tested | GDF15 +2.0, FGF21 +0.6, TRIB3 +1.8 |
+| Human mito (extra): GSE42986 muscle | 9381 | 0.20 [0.00, 0.49] | -0.10 [-0.14, -0.07] | 0.10 [0.00, 0.25] | 1.02 | 0.02 [-0.07, 0.12] | 0.14 [0.01, 0.27] | 0 up, 0 down of 11 tested | GDF15 +0.2, FGF21 +0.3, TRIB3 +0.1 |
+| Human internal contrast: GSE43698 mito vs dystrophy | 9405 | 0.35 [0.12, 0.58] | -0.13 [-0.18, -0.08] | 0.23 [0.11, 0.34] | 1.00 | 0.39 [0.19, 0.59] | 0.13 [-0.04, 0.29] | 9 up, 0 down of 11 tested | GDF15 +5.0, FGF21 +2.2, TRIB3 +3.9 |
+| Human dystrophy: GSE43698 dystrophies vs control | 9405 | -0.36 [-0.64, -0.09] | 0.22 [0.15, 0.28] | -0.17 [-0.28, -0.06] | 1.05 | -0.04 [-0.09, 0.01] | -0.06 [-0.27, 0.14] | 2 up, 3 down of 11 tested | GDF15 +0.2, FGF21 -0.1, TRIB3 +0.2 |
+| Human dystrophy: GSE6011 DMD | 7314 | -0.19 [-0.32, -0.06] | 0.26 [0.21, 0.31] | 0.03 [-0.04, 0.09] | 1.09 | -0.01 [-0.04, 0.02] | -0.16 [-0.39, 0.04] | 1 up, 0 down of 11 tested | GDF15 -0.1, FGF21 0.0, TRIB3 -0.1 |
+| Human dystrophy: GSE38417 DMD | 9354 | -0.34 [no interval] | 0.37 [-0.34, 1.07] | -0.03 [-0.13, 0.04] | 1.08 | -0.01 [-0.01, 0.00] | -0.27 [-0.35, -0.19] | 6 up, 3 down of 11 tested | GDF15 0.0, FGF21 -0.1, TRIB3 0.0 |
+| Human dystrophy: GSE109178 DMD | 9354 | -1.07 [-1.65, -0.53] | 1.20 [1.02, 1.39] | -0.04 [-0.57, 0.24] | 1.10 | 0.10 [0.05, 0.15] | -0.22 [-0.30, -0.16] | 7 up, 1 down of 11 tested | GDF15 +0.2, FGF21 -0.7, TRIB3 +0.3 |
+| Human non-mitochondrial muscle disease: GSE115650 FSHD | 9412 | -0.46 [-0.97, -0.07] | 0.63 [0.53, 0.72] | 0.04 [-0.20, 0.21] | 1.11 | 0.16 [0.08, 0.22] | -0.52 [-0.78, -0.31] | 5 up, 1 down of 10 tested | GDF15 +2.8, TRIB3 +1.2 |
+| Human non-mitochondrial muscle disease: GSE184951 DM1 | 9257 | -0.60 [-1.11, -0.06] | 0.30 [0.19, 0.41] | -0.33 [-0.51, -0.14] | 1.01 | -0.18 [-0.23, -0.13] | -0.30 [-0.51, -0.07] | 3 up, 2 down of 8 tested | TRIB3 +0.5 |
+| Human non-mitochondrial muscle disease: GSE201255 congenital DM | 9385 | -0.14 [-0.33, 0.08] | -0.01 [-0.05, 0.02] | -0.15 [-0.25, -0.04] | 0.97 | -0.04 [-0.08, 0.01] | 0.11 [-0.03, 0.25] | 1 up, 2 down of 9 tested | TRIB3 -0.2 |
+| Human non-mitochondrial muscle disease: GSE201255 DM1 | 9378 | -0.64 [-1.06, -0.29] | 0.58 [0.49, 0.66] | -0.15 [-0.30, -0.04] | 1.14 | -0.02 [-0.06, 0.02] | -0.24 [-0.36, -0.13] | 5 up, 1 down of 10 tested | GDF15 +1.7, TRIB3 +0.1 |
+| Human non-mitochondrial muscle disease: GSE202745 LGMD-R12 | 9381 | -0.57 [-1.00, -0.24] | 0.52 [0.44, 0.59] | -0.13 [-0.31, -0.01] | 1.19 | 0.06 [-0.01, 0.12] | -0.45 [-0.72, -0.18] | 4 up, 2 down of 9 tested | TRIB3 +0.5 |
+| Myotubes: 3 inhibitors pooled | 9625 | 0.58 [0.35, 0.84] | -0.28 [-0.39, -0.18] | 0.27 [0.21, 0.34] | 1.03 | 0.46 [0.42, 0.53] | -0.01 [-0.06, 0.01] | 11 up, 0 down of 11 tested | GDF15 +2.7, FGF21 +1.3, TRIB3 +2.5 |
+| Myotubes: piericidin | 9625 | 0.23 [0.11, 0.37] | -0.16 [-0.22, -0.10] | 0.05 [0.01, 0.09] | 1.04 | 0.12 [0.10, 0.15] | 0.04 [0.01, 0.08] | 7 up, 1 down of 11 tested | GDF15 +1.4, FGF21 +0.4, TRIB3 +1.0 |
+| Myotubes: antimycin | 9625 | 0.42 [0.24, 0.63] | -0.26 [-0.35, -0.17] | 0.14 [0.09, 0.19] | 1.06 | 0.36 [0.33, 0.42] | 0.01 [-0.03, 0.05] | 10 up, 0 down of 11 tested | GDF15 +2.2, FGF21 +1.0, TRIB3 +2.0 |
+| Myotubes: oligomycin | 9625 | 1.12 [0.73, 1.58] | -0.44 [-0.62, -0.26] | 0.66 [0.52, 0.79] | 0.94 | 0.91 [0.82, 1.06] | -0.09 [-0.16, -0.05] | 11 up, 0 down of 11 tested | GDF15 +4.5, FGF21 +2.6, TRIB3 +4.7 |
+| Exercise training: GSE221210 | 10228 | 0.49 [0.22, 0.76] | -0.38 [-0.43, -0.33] | 0.14 [0.02, 0.25] | 1.28 | 0.12 [0.05, 0.18] | 0.18 [0.10, 0.26] | 3 up, 0 down of 9 tested | TRIB3 +0.3 |
+| Mouse mito (leave-one-out): Chchd10 GSE273310 | 10230 | 1.41 [0.59, 2.07] | -0.23 [-0.31, -0.15] | 1.19 [0.70, 1.39] | 0.76 | 2.62 [2.26, 2.84] | 0.10 [-0.03, 0.20] | 11 up, 0 down of 11 tested | GDF15 +8.3, FGF21 +10.3, TRIB3 +7.3 |
+| Mouse mito (leave-one-out): Cox10 GSE224780 | 10230 | 1.25 [0.80, 1.99] | 0.65 [0.59, 0.72] | 1.85 [1.52, 2.30] | 0.57 | 1.40 [1.06, 1.52] | 0.31 [0.15, 0.47] | 10 up, 0 down of 10 tested | GDF15 +5.9, TRIB3 +5.1 |
+| Mouse mito (leave-one-out): Twinkle GSE199201 | 10230 | 0.60 [0.01, 1.15] | -0.02 [-0.07, 0.03] | 0.58 [0.38, 0.72] | 0.56 | 0.50 [0.38, 0.62] | 0.12 [-0.08, 0.33] | 9 up, 0 down of 11 tested | GDF15 +5.3, FGF21 +4.2, TRIB3 +3.4 |
+| Mouse mito (leave-one-out): Twinkle GSE18119 | 10230 | 0.08 [-0.04, 0.22] | -0.07 [-0.10, -0.04] | 0.03 [-0.06, 0.10] | 0.96 | 0.09 [0.02, 0.19] | 0.02 [-0.10, 0.16] | 3 up, 0 down of 11 tested | GDF15 +1.1, FGF21 +1.5, TRIB3 +0.5 |
+| Mouse mito (leave-one-out): Polg CRA022003 | 10230 | 0.46 [0.24, 0.70] | -0.11 [-0.14, -0.08] | 0.37 [0.26, 0.48] | 0.73 | 0.51 [0.43, 0.57] | 0.02 [-0.08, 0.11] | 10 up, 0 down of 11 tested | GDF15 +4.9, FGF21 +7.1, TRIB3 +3.4 |
+| Mouse mito (leave-one-out): Polg GSE21189 | 10230 | -0.09 [-0.25, 0.09] | 0.26 [0.21, 0.31] | 0.09 [-0.07, 0.24] | 1.02 | 0.05 [0.02, 0.08] | -0.17 [-0.26, -0.07] | 2 up, 2 down of 11 tested | GDF15 +0.2, FGF21 0.0, TRIB3 +0.3 |
+| Mouse injury model: mdx (regrouped) GSE156267 | 10230 | -1.51 [-3.15, -0.91] | 1.99 [1.81, 2.18] | 0.34 [-0.12, 0.59] | 1.65 | 0.09 [-0.01, 0.17] | -0.23 [-0.39, -0.10] | 4 up, 0 down of 9 tested | TRIB3 +1.2 |
+| Mouse injury model: denervation GSE217928 | 10230 | -1.73 [-3.68, -0.66] | 3.66 [3.43, 3.88] | 1.52 [1.01, 1.74] | 1.11 | 0.23 [0.19, 0.28] | -0.22 [-0.29, -0.15] | 6 up, 2 down of 11 tested | GDF15 +5.0, FGF21 +4.9, TRIB3 +1.8 |
+| Mouse injury model: C26 cachexia GSE330085 | 10230 | 0.00 [-0.51, 0.28] | 0.68 [0.62, 0.75] | 0.61 [0.39, 0.82] | 0.86 | 0.11 [0.06, 0.17] | -0.15 [-0.28, -0.02] | 2 up, 4 down of 9 tested | TRIB3 +0.6 |
+
+## Supplementary Table S6. Simulation by condition
+
+`tables/TableS6_simulation_by_condition.tsv`: the 40 conditions close to the measured mouse values (300 replicates each) with coverage, false-positive rate and power per prediction. Summary over conditions:
 
 | quantity | min | median | max |
 |---|---|---|---|
@@ -136,51 +191,25 @@ The 16 contrasts of Figs 5 and 6; all contrasts and all columns are in Supplemen
 | P1_power_rule_3_of_4 | 0.980 | 0.997 | 1.000 |
 | P1_false_positive_rule_3_of_4 | 0.000 | 0.000 | 0.003 |
 
-## Supplementary Table 5. Model-selection table, all contrasts and all columns
+## Supplementary Table S8. Hierarchical Bayesian estimates (supplementary analysis)
 
-Columns as in Table 2, plus the coefficient of the injury component, the model-specific fraction and the count of indicator genes. `tables/TableS5_model_selection_all.tsv`.
+Values copied from `analysis/p4/real/results/bayes.tsv` (tag `phase4-results-v1.2`). `tables/TableS8_bayes.tsv`.
 
-| Dataset | Genes | Common component, π_c [interval] | Injury component, π_n [interval] | One-component coefficient [interval] | Model-specific fraction | Slope in stress-response core [interval] | OXPHOS median log2 difference [interval] | Indicator genes (95% interval excludes 0) | GDF15, FGF21, TRIB3 (log2 difference) |
-|---|---|---|---|---|---|---|---|---|---|
-| Human mito: GSE43698 (TK2 + mtDNA deletion vs control) | 9405 | -0.03 [-0.26, 0.25] | 0.02 [-0.02, 0.06] | -0.00 [-0.11, 0.11] | 1.00 | 0.30 [0.16, 0.45] | 0.09 [-0.13, 0.34] | 6 up, 1 down of 11 tested | GDF15 +4.9, FGF21 +2.0, TRIB3 +3.8 |
-| Human mito: GSE129811 (0 months) | 9195 | -0.28 [-0.64, 0.11] | 0.29 [0.24, 0.35] | -0.01 [-0.20, 0.15] | 1.50 | 0.50 [0.26, 0.75] | -0.13 [-0.32, 0.05] | 7 up, 0 down of 9 tested | GDF15 +5.7, FGF21 +6.9, TRIB3 +3.9 |
-| Human mito: GSE18715 (POLG) | 9354 | -0.45 [-0.81, -0.09] | 0.39 [0.31, 0.46] | -0.10 [-0.29, 0.09] | 1.08 | 0.16 [0.03, 0.31] | 0.07 [-0.14, 0.28] | 3 up, 0 down of 11 tested | GDF15 +1.5, FGF21 +0.5, TRIB3 +1.1 |
-| Human mito (extra): GSE1462 | 7313 | 0.02 [-0.37, 0.42] | 0.10 [0.04, 0.16] | 0.11 [-0.10, 0.33] | 1.00 | 0.14 [-0.06, 0.35] | -0.15 [-0.47, 0.17] | 2 up, 0 down of 11 tested | GDF15 +2.0, FGF21 +0.6, TRIB3 +1.8 |
-| Human mito (extra): GSE42986 muscle | 9381 | 0.20 [-0.00, 0.49] | -0.10 [-0.14, -0.07] | 0.10 [-0.00, 0.25] | 1.02 | 0.02 [-0.07, 0.12] | 0.14 [0.01, 0.27] | 0 up, 0 down of 11 tested | GDF15 +0.2, FGF21 +0.3, TRIB3 +0.1 |
-| Human internal contrast: GSE43698 mito vs dystrophy | 9405 | 0.35 [0.12, 0.58] | -0.13 [-0.18, -0.08] | 0.23 [0.11, 0.34] | 1.00 | 0.39 [0.19, 0.59] | 0.13 [-0.04, 0.29] | 9 up, 0 down of 11 tested | GDF15 +5.0, FGF21 +2.2, TRIB3 +3.9 |
-| Human dystrophy: GSE43698 dystrophies vs control | 9405 | -0.36 [-0.64, -0.09] | 0.22 [0.15, 0.28] | -0.17 [-0.28, -0.06] | 1.05 | -0.04 [-0.09, 0.01] | -0.06 [-0.27, 0.14] | 2 up, 3 down of 11 tested | GDF15 +0.2, FGF21 -0.1, TRIB3 +0.2 |
-| Human dystrophy: GSE6011 DMD | 7314 | -0.19 [-0.32, -0.06] | 0.26 [0.21, 0.31] | 0.03 [-0.04, 0.09] | 1.09 | -0.01 [-0.04, 0.02] | -0.16 [-0.39, 0.04] | 1 up, 0 down of 11 tested | GDF15 -0.1, FGF21 -0.0, TRIB3 -0.1 |
-| Human dystrophy: GSE38417 DMD | 9354 | -0.34 [no interval] | 0.37 [-0.34, 1.07] | -0.03 [-0.13, 0.04] | 1.08 | -0.01 [-0.01, 0.00] | -0.27 [-0.35, -0.19] | 6 up, 3 down of 11 tested | GDF15 +0.0, FGF21 -0.1, TRIB3 -0.0 |
-| Human dystrophy: GSE109178 DMD | 9354 | -1.07 [-1.65, -0.53] | 1.20 [1.02, 1.39] | -0.04 [-0.57, 0.24] | 1.10 | 0.10 [0.05, 0.15] | -0.22 [-0.30, -0.16] | 7 up, 1 down of 11 tested | GDF15 +0.2, FGF21 -0.7, TRIB3 +0.3 |
-| Human non-primary: GSE115650 FSHD | 9412 | -0.46 [-0.97, -0.07] | 0.63 [0.53, 0.72] | 0.04 [-0.20, 0.21] | 1.11 | 0.16 [0.08, 0.22] | -0.52 [-0.78, -0.31] | 5 up, 1 down of 10 tested | GDF15 +2.8, TRIB3 +1.2 |
-| Human non-primary: GSE184951 DM1 | 9257 | -0.60 [-1.11, -0.06] | 0.30 [0.19, 0.41] | -0.33 [-0.51, -0.14] | 1.01 | -0.18 [-0.23, -0.13] | -0.30 [-0.51, -0.07] | 3 up, 2 down of 8 tested | TRIB3 +0.5 |
-| Human non-primary: GSE201255 congenital DM | 9385 | -0.14 [-0.33, 0.08] | -0.01 [-0.05, 0.02] | -0.15 [-0.25, -0.04] | 0.97 | -0.04 [-0.08, 0.01] | 0.11 [-0.03, 0.25] | 1 up, 2 down of 9 tested | TRIB3 -0.2 |
-| Human non-primary: GSE201255 DM1 | 9378 | -0.64 [-1.06, -0.29] | 0.58 [0.49, 0.66] | -0.15 [-0.30, -0.04] | 1.14 | -0.02 [-0.06, 0.02] | -0.24 [-0.36, -0.13] | 5 up, 1 down of 10 tested | GDF15 +1.7, TRIB3 +0.1 |
-| Human non-primary: GSE202745 LGMD-R12 | 9381 | -0.57 [-1.00, -0.24] | 0.52 [0.44, 0.59] | -0.13 [-0.31, -0.01] | 1.19 | 0.06 [-0.01, 0.12] | -0.45 [-0.72, -0.18] | 4 up, 2 down of 9 tested | TRIB3 +0.5 |
-| Myotubes: 3 inhibitors pooled | 9625 | 0.58 [0.35, 0.84] | -0.28 [-0.39, -0.18] | 0.27 [0.21, 0.34] | 1.03 | 0.46 [0.42, 0.53] | -0.01 [-0.06, 0.01] | 11 up, 0 down of 11 tested | GDF15 +2.7, FGF21 +1.3, TRIB3 +2.5 |
-| Myotubes: piericidin | 9625 | 0.23 [0.11, 0.37] | -0.16 [-0.22, -0.10] | 0.05 [0.01, 0.09] | 1.04 | 0.12 [0.10, 0.15] | 0.04 [0.01, 0.08] | 7 up, 1 down of 11 tested | GDF15 +1.4, FGF21 +0.4, TRIB3 +1.0 |
-| Myotubes: antimycin | 9625 | 0.42 [0.24, 0.63] | -0.26 [-0.35, -0.17] | 0.14 [0.09, 0.19] | 1.06 | 0.36 [0.33, 0.42] | 0.01 [-0.03, 0.05] | 10 up, 0 down of 11 tested | GDF15 +2.2, FGF21 +1.0, TRIB3 +2.0 |
-| Myotubes: oligomycin | 9625 | 1.12 [0.73, 1.58] | -0.44 [-0.62, -0.26] | 0.66 [0.52, 0.79] | 0.94 | 0.91 [0.82, 1.06] | -0.09 [-0.16, -0.05] | 11 up, 0 down of 11 tested | GDF15 +4.5, FGF21 +2.6, TRIB3 +4.7 |
-| Exercise training: GSE221210 | 10228 | 0.49 [0.22, 0.76] | -0.38 [-0.43, -0.33] | 0.14 [0.02, 0.25] | 1.28 | 0.12 [0.05, 0.18] | 0.18 [0.10, 0.26] | 3 up, 0 down of 9 tested | TRIB3 +0.3 |
-| Mouse mito (leave-one-out): Chchd10 GSE273310 | 10230 | 1.41 [0.59, 2.07] | -0.23 [-0.31, -0.15] | 1.19 [0.70, 1.39] | 0.76 | 2.62 [2.26, 2.84] | 0.10 [-0.03, 0.20] | 11 up, 0 down of 11 tested | GDF15 +8.3, FGF21 +10.3, TRIB3 +7.3 |
-| Mouse mito (leave-one-out): Cox10 GSE224780 | 10230 | 1.25 [0.80, 1.99] | 0.65 [0.59, 0.72] | 1.85 [1.52, 2.30] | 0.57 | 1.40 [1.06, 1.52] | 0.31 [0.15, 0.47] | 10 up, 0 down of 10 tested | GDF15 +5.9, TRIB3 +5.1 |
-| Mouse mito (leave-one-out): Twinkle GSE199201 | 10230 | 0.60 [0.01, 1.15] | -0.02 [-0.07, 0.03] | 0.58 [0.38, 0.72] | 0.56 | 0.50 [0.38, 0.62] | 0.12 [-0.08, 0.33] | 9 up, 0 down of 11 tested | GDF15 +5.3, FGF21 +4.2, TRIB3 +3.4 |
-| Mouse mito (leave-one-out): Twinkle GSE18119 | 10230 | 0.08 [-0.04, 0.22] | -0.07 [-0.10, -0.04] | 0.03 [-0.06, 0.10] | 0.96 | 0.09 [0.02, 0.19] | 0.02 [-0.10, 0.16] | 3 up, 0 down of 11 tested | GDF15 +1.1, FGF21 +1.5, TRIB3 +0.5 |
-| Mouse mito (leave-one-out): Polg CRA022003 | 10230 | 0.46 [0.24, 0.70] | -0.11 [-0.14, -0.08] | 0.37 [0.26, 0.48] | 0.73 | 0.51 [0.43, 0.57] | 0.02 [-0.08, 0.11] | 10 up, 0 down of 11 tested | GDF15 +4.9, FGF21 +7.1, TRIB3 +3.4 |
-| Mouse mito (leave-one-out): Polg GSE21189 | 10230 | -0.09 [-0.25, 0.09] | 0.26 [0.21, 0.31] | 0.09 [-0.07, 0.24] | 1.02 | 0.05 [0.02, 0.08] | -0.17 [-0.26, -0.07] | 2 up, 2 down of 11 tested | GDF15 +0.2, FGF21 -0.0, TRIB3 +0.3 |
-| Mouse non-primary: mdx (regrouped) GSE156267 | 10230 | -1.51 [-3.15, -0.91] | 1.99 [1.81, 2.18] | 0.34 [-0.12, 0.59] | 1.65 | 0.09 [-0.01, 0.17] | -0.23 [-0.39, -0.10] | 4 up, 0 down of 9 tested | TRIB3 +1.2 |
-| Mouse non-primary: denervation GSE217928 | 10230 | -1.73 [-3.68, -0.66] | 3.66 [3.43, 3.88] | 1.52 [1.01, 1.74] | 1.11 | 0.23 [0.19, 0.28] | -0.22 [-0.29, -0.15] | 6 up, 2 down of 11 tested | GDF15 +5.0, FGF21 +4.9, TRIB3 +1.8 |
-| Mouse non-primary: C26 cachexia GSE330085 | 10230 | 0.00 [-0.51, 0.28] | 0.68 [0.62, 0.75] | 0.61 [0.39, 0.82] | 0.86 | 0.11 [0.06, 0.17] | -0.15 [-0.28, -0.02] | 2 up, 4 down of 9 tested | TRIB3 +0.6 |
+| target | n_genes | a | sd | lower | upper | converged |
+|---|---|---|---|---|---|---|
+| conservation in patients (three cohorts combined) | 9054 | -0.2016 | 0.0218 | -0.2443 | -0.1589 | True |
+| conservation in patients, without GSE18715 | 9136 | -0.0619 | 0.0209 | -0.1029 | -0.0209 | True |
+| mitochondrial myopathy vs dystrophy | 9405 | 0.3717 | 0.0210 | 0.3306 | 0.4128 | True |
 
-## Candidate supplementary tables from the post hoc analyses (instruction v14; not yet numbered in the manuscript)
+## Supplementary Tables S7 and S9-S13: post hoc analyses
 
-All of these were added after the held-out data were opened and the registered decisions were made (plan: `prereg/POSTHOC_PLAN.en.md`, tag `posthoc-plan-v1`; results: `analysis/posthoc/RESULTS_posthoc.md`).
+All of these were added after the held-out data were opened and the registered decisions were made (plan: `prereg/POSTHOC_PLAN.en.md`, tags `posthoc-plan-v1` and `posthoc-plan-v1.1`; results: `analysis/posthoc/RESULTS_posthoc.md`). Numbers follow the order of first citation in the text (instruction v15); the number each table had as a candidate is given in the last column. The files are the result files of the post hoc analyses and are not renamed.
 
-| Candidate | Content | File |
-|---|---|---|
-| Table S8 | Simulations: fraction of replicates read as "no effect of meaningful size" (upper limit < 0.3) or with upper limit < 0 when the true coefficient is 0.3 or more; readings by bin of the true value | `analysis/posthoc/01_summary.tsv`, `analysis/posthoc/01_false_nonconservation.tsv` |
-| Table S9 | Direct similarity of effects without regression (13 mouse rows x 11 cohorts; Pearson, Spearman, cosine, precision-weighted Pearson, partial correlation given the injury component; four gene scopes; reference values) | `analysis/posthoc/02_direct_similarity.tsv` |
-| Table S10 | Slope within the stress-response core, ATF4 targets and DELE1-dependent genes minus the slope in the remaining genes, with resampling intervals and matched gene permutation | `analysis/posthoc/04_core_vs_rest.tsv` |
-| Table S11 | Sensitivity of the five predictions to the inclusion of genes (three variants; registered sensitivity analysis 16 alongside); inclusion status of the 11 indicator genes | `analysis/posthoc/05_filter_sensitivity.tsv`, `analysis/posthoc/05_indicator_gene_status.tsv` |
-| Table S12 | Re-check of labels: marker genes and samples of GSE156267; probes of the sex call in GSE43698 | `analysis/posthoc/06_GSE156267_marker_genes.tsv`, `06_GSE156267_samples.tsv`, `06_GSE43698_sex_probes.tsv` |
-| Table S13 | GSE156267: assigned miR-133b genotype of the 16 files and reads in the deleted stem-loop region; mdx effect with miR-133b as covariate or within either assigned genotype (components, mouse leave-one-group-out, five predictions) | `analysis/posthoc/08_miR133b_genotype.tsv`, `08_miR133b_sensitivity.tsv`, `08_miR133b_components.tsv` |
+| Table | Content | File | Number as candidate |
+|---|---|---|---|
+| Table S7 (S7b) | Simulations: fraction of replicates read as "no effect of meaningful size" (upper limit < 0.3) or with upper limit < 0 when the true coefficient is 0.3 or more; readings by bin of the true value | `analysis/posthoc/01_summary.tsv`, `analysis/posthoc/01_false_nonconservation.tsv` | S8 (S8b) |
+| Table S10 | Direct similarity of effects without regression (13 mouse rows x 11 cohorts; Pearson, Spearman, cosine, precision-weighted Pearson, partial correlation given the injury component; four gene scopes; reference values) | `analysis/posthoc/02_direct_similarity.tsv` | S9 |
+| Table S11 | Slope within the stress-response core, ATF4 targets and DELE1-dependent genes minus the slope in the remaining genes, with resampling intervals and matched gene permutation | `analysis/posthoc/04_core_vs_rest.tsv` | S10 |
+| Table S9 (S9b) | Sensitivity of the five predictions to the inclusion of genes (three variants; registered sensitivity analysis 16 alongside); inclusion status of the 11 indicator genes | `analysis/posthoc/05_filter_sensitivity.tsv`, `analysis/posthoc/05_indicator_gene_status.tsv` | S11 (S11b) |
+| Table S12 (b, c) | Re-check of the registered annotations: marker genes and samples of GSE156267; probes of the sex call in GSE43698 | `analysis/posthoc/06_GSE156267_marker_genes.tsv`, `06_GSE156267_samples.tsv`, `06_GSE43698_sex_probes.tsv` | S12 (b, c) |
+| Table S13 (b-d) | GSE156267: assigned miR-133b genotype of the 16 files and reads in the deleted stem-loop region; mdx effect with miR-133b as covariate or within either assigned genotype (components, mouse leave-one-group-out, five predictions) | `analysis/posthoc/08_miR133b_genotype.tsv`, `08_miR133b_sensitivity.tsv`, `08_miR133b_components.tsv` | S13 (b-d) |
