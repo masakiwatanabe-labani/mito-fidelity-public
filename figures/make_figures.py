@@ -195,6 +195,9 @@ def fig1():
             a2.scatter([r.time], [0], s=26, color=KCOL[kind], zorder=3, edgecolor='white', linewidth=0.8, marker='o' if what == 'plan' else 's')
             dx = pd.Timedelta(minutes=dxm * (1 if ha == 'left' else -1))
             head = f'{r.name}\n{r.commit}  {r.time:%H:%M}' if r.is_tag else f'{r.commit}  {r.time:%H:%M}'
+            later = pu.time[pu.time >= r.time]                       # first push that contains this commit
+            if len(later) and not any(s[1] <= later.min() < s[2] for s in spans):
+                desc += f'\n(pushed {later.min():%-d %B, %H:%M})'  # a push outside the three axes is written out
             a2.text(r.time + dx, lv, f'{head}\n{desc}', fontsize=5.0, ha=ha, va='center', linespacing=1.15)
         for r in pu.itertuples():
             if t0 <= r.time < t1:
