@@ -23,7 +23,7 @@ def ncase(xfile):
 
 
 def box(ax, x, y, w, h, text, fc='white', ec=INK2, fs=6.0, bold=False, lw=0.7):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.004,rounding_size=0.012', fc=fc, ec=ec, lw=lw))
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.004,rounding_size=0.012', fc=fc, ec=ec, lw=lw, clip_on=False))   # not cut at the axes limits
     ax.text(x + w / 2, y + h / 2, text, ha='center', va='center', fontsize=fs, fontweight='bold' if bold else 'normal',
             linespacing=1.25)
 
@@ -50,7 +50,9 @@ def timeline_data():
     tl.to_csv('figures/data/timeline_tags.tsv', sep='\t', index=False)
     ref = subprocess.run(['git', 'reflog', 'show', 'origin/main', '--date=iso-strict', '--format=%h\t%gd\t%gs'],
                          capture_output=True, text=True).stdout.strip()
-    if ref:
+    # The stored record is kept as it is (pushes after 9 December 2026, 11:31, are not shown in the figure; instruction v16).
+    # It is rewritten from the local reflog only when UPDATE_PUSHES=1 is set.
+    if ref and os.environ.get('UPDATE_PUSHES') == '1':
         pr = []
         for l in ref.split('\n'):
             h, gd, gs = l.split('\t')
@@ -78,11 +80,11 @@ RESULT_COMMITS = ['11fb8c0', 'a839eff', '1e8b7ab', '124e002']
 def fig1():
     start('Figure 1')
     fig = plt.figure(figsize=(W, 7.1))
-    ax = fig.add_axes([0.012, 0.42, 0.976, 0.57])
+    ax = fig.add_axes([0.0150, 0.42, 0.976, 0.57])       # whole panel 6 px to the right: equal margins left and right of the boxes
     ax.set_xlim(0, 1)
     ax.set_ylim(0.36, 1)
     ax.axis('off')
-    ax.text(0, 0.99, 'a  Study design and data', fontsize=8, fontweight='bold', va='top')
+    ax.text(-0.0031, 0.99, 'a  Study design and data', fontsize=8, fontweight='bold', va='top')
     ME, TE = 'analysis/effects', 'analysis/p4/real/effects'
     nn = lambda d, t: '%d vs %d' % ncase(f'{d}/{t}/X.tsv')
     groups = [('Chchd10', [('GSE273310', 'G58R knock-in')]), ('Cox10', [('GSE224780', 'muscle knockout')]),
@@ -379,7 +381,7 @@ def fig2():
     zero(ax)
     ax.set_yticks(range(len(e)))
     ax.set_yticklabels([short(d) for d in e.dataset], fontsize=5.8)
-    ax.set_xlabel('Coefficient π$_c$ of the common component')
+    ax.set_xlabel('Coefficient π$_c$ of the common component', x=0.47)
     ax.set_xlim(-3.9, 2.4)
     ax.legend(handles=[Line2D([], [], marker='o', color=BLUE, ms=4, lw=1.3, label='mitochondrial model (component without its group)'),
                        Line2D([], [], marker='o', color=ORANGE, ms=4, lw=1.3, label='injury model (part of n̂)')],
@@ -442,7 +444,7 @@ def fig3():
                        Line2D([], [], marker='o', color=GREY, ms=3.5, lw=1.0, label='single cohort or inhibitor (reported, no decision)')],
               loc='lower left', bbox_to_anchor=(0.012, 0.425), bbox_transform=fig.transFigure, fontsize=5.6)
     fig.text(0.012, 0.955, 'a  Registered predictions', fontsize=8, fontweight='bold')
-    fig.text(0.012, 0.981, 'PRE-SPECIFIED', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=INK2, ec='none'))
+    fig.text(0.014, 0.981, 'PRE-SPECIFIED', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=INK2, ec='none'))
     # b: sensitivity grid, shortened (full grid: Supplementary Figure S2)
     rows = sensitivity_grid()
     keep = [r for k in FIG3B for r in rows if r[0] == k or r[0].split('  ')[0] == k]
@@ -451,7 +453,7 @@ def fig3():
     draw_grid(ax, keep, fs=5.6)
     grid_legend(ax, loc='lower left', bbox_to_anchor=(0.012, 0.0), bbox_transform=fig.transFigure, ncol=1)
     fig.text(0.012, 0.368, 'b  Registered sensitivity analyses', fontsize=8, fontweight='bold')
-    fig.text(0.012, 0.394, 'PRE-SPECIFIED (SENSITIVITY)', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=INK2, ec='none'))
+    fig.text(0.014, 0.394, 'PRE-SPECIFIED (SENSITIVITY)', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=INK2, ec='none'))
     fig.text(0.012, 0.348, f'Main analysis and {len(keep) - 1} of the registered analyses;\nall of them are in the Supplementary Materials', fontsize=5.4, color=INK2, va='top')
     save(fig, 'Figure3_predictions_sensitivity')
 

@@ -120,7 +120,7 @@ def figS6():
     M = E1.pivot(index='dataset', columns='gene_set', values='slope').reindex(index=order, columns=sets)
     nG = E1.groupby('gene_set').n_genes.max()
     fig = plt.figure(figsize=(4.9, 6.75))
-    ax = fig.add_axes([0.42, 0.096, 0.47, 0.789])
+    ax = fig.add_axes([0.42, 0.096, 0.47, 0.780])
     im = heat(ax, M, 1.5)
     ax.set_xticklabels([f'{SET_SHORT[s]} ({nG[s]:,})' for s in sets], rotation=40, ha='left', fontsize=5.6)
     ax.xaxis.tick_top()
@@ -197,7 +197,7 @@ def figS7():
     ax.set_xlabel('Median log2 difference of the gene set')
     fig.legend(handles=[Line2D([], [], marker='o', color=INK2, ms=4, lw=1.1, label='OXPHOS'), Line2D([], [], marker='D', color=INK2, mfc='white', ms=3.6, lw=1.1, label='Mitochondrial translation'),
                         Patch(fc=BLUE, label='mitochondrial disease or model'), Patch(fc=ORANGE, label='injury model or non-mitochondrial muscle disease'), Patch(fc=AQUA, label='myotubes / exercise')],
-               loc='upper left', bbox_to_anchor=(0.01, 1.0), fontsize=5.4, ncol=3, columnspacing=1.0)
+               loc='upper left', bbox_to_anchor=(0.01, 0.996), fontsize=5.4, ncol=3, columnspacing=1.0)
     save(fig, 'FigureS7_oxphos_all', main=False)
 
 
@@ -214,7 +214,7 @@ def figS3():
     LAB = {'frac_supported': 'supported', 'frac_inconclusive': 'inconclusive', 'frac_no_effect': 'no effect of meaningful size (fraction printed above the bar when >= 0.005)'}
     H = 2.3 * len(SIMS) + 0.75
     fig, axs = plt.subplots(len(SIMS), 3, figsize=(W, H), squeeze=False)
-    fig.subplots_adjust(left=0.08, right=0.99, bottom=1.0 / H, top=1 - 0.5 / H, wspace=0.12, hspace=0.75)
+    fig.subplots_adjust(left=0.08, right=0.987, bottom=1.0 / H, top=1 - 0.5 / H, wspace=0.12, hspace=0.75)
     for i, sim in enumerate(SIMS):
         for j, q in enumerate(Q):
             ax = axs[i, j]
@@ -267,7 +267,7 @@ def figS9():
     dmd, my = tpm.loc[(sym == 'Dmd').values, g.run].values[0], tpm.loc[(sym == 'Myh3').values, g.run].values[0]
     assert np.abs(dmd - per.Dmd_tpm.values).max() < 6e-4 and np.abs(my - per.Myh3_tpm.values).max() < 6e-4
     fig, axs = plt.subplots(1, 3, figsize=(W, 2.75))
-    fig.subplots_adjust(left=0.07, right=0.99, bottom=0.30, top=0.90, wspace=0.32)
+    fig.subplots_adjust(left=0.07, right=0.987, bottom=0.30, top=0.90, wspace=0.32)
     MK = {'Control': 'o', 'miR-133b-/-': 's', 'mdx': '^', 'mdx/miR-133b-/-': 'D'}
     for ax, (ttl, cls) in zip(axs[:2], (('Coloured by genotype from reads', g.genotype_from_reads.fillna('no read').values), ('Coloured by registered genotype', cls_reg))):
         for i in range(16):

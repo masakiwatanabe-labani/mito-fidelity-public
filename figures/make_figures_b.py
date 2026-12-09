@@ -43,8 +43,8 @@ def fig4():
         for x1, x2, lab in ((0, 2, 'patients'), (3, 4, 'extra'), (5, 8, 'dystrophy'), (9, 10, 'controls')):
             ax.text((x1 + x2) / 2, len(rows) - 0.2, lab, ha='center', va='top', fontsize=5.2, color=INK2)
         tx = 0.012 if letter == 'a' else x0
-        fig.text(tx, 0.945, f'{letter}  {ttl}', fontsize=8, fontweight='bold')
-        fig.text(tx, 0.979, 'POST HOC', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=GREY, ec='none'))
+        fig.text(tx, 0.936, f'{letter}  {ttl}', fontsize=8, fontweight='bold')
+        fig.text(tx + 0.002, 0.965, 'POST HOC', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=GREY, ec='none'))
     cax = fig.add_axes([0.215, 0.05, 0.25, 0.014])
     cb = fig.colorbar(plt.cm.ScalarMappable(norm=plt.Normalize(-0.8, 0.8), cmap=DIV), cax=cax, orientation='horizontal')
     cb.ax.tick_params(labelsize=5.2, length=2)
@@ -76,7 +76,7 @@ def fig5():
     cb.ax.tick_params(labelsize=5.2, length=2)
     cb.outline.set_visible(False)
     fig.text(0.012, 0.955, 'a  Eleven registered indicator genes', fontsize=8, fontweight='bold')
-    fig.text(0.012, 0.981, 'SECONDARY (DESCRIPTIVE)', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=GREY, ec='none'))
+    fig.text(0.014, 0.981, 'SECONDARY (DESCRIPTIVE)', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=GREY, ec='none'))
     # b: slope within gene sets, same 16 rows
     E1 = tsv(f'{EX}/E1_gene_set_fits.tsv')
     sets = [s for s in dict.fromkeys(E1.gene_set) if s != 'All genes']
@@ -129,7 +129,7 @@ def fig5():
         else:
             ax.set_yticklabels([])
     fig.text(0.012, 0.365, 'c  Mouse loading against the effect in patients', fontsize=8, fontweight='bold')
-    fig.text(0.012, 0.388, 'EXPLORATORY', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=GREY, ec='none'))
+    fig.text(0.014, 0.388, 'EXPLORATORY', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=GREY, ec='none'))
     fig.legend(handles=[Line2D([], [], marker='o', ls='', color=ORANGE, ms=4, label='Mito. stress response (Quirós 2017)'),
                         Line2D([], [], marker='o', ls='', color=BLUE, ms=3, label='OXPHOS (MitoCarta3.0)'),
                         Line2D([], [], marker='o', ls='', color='#c9c8c2', ms=2, label='other genes')],
@@ -208,7 +208,7 @@ def fig6():
     panel(ax, 'b', 'Two-component against one-component coefficient', 'exploratory')
     # c: OXPHOS and mitochondrial translation, 16 rows, group headings above
     E6 = tsv(f'{EX}/E6_oxphos_direction.tsv')
-    ax = fig.add_axes([0.065, 0.085, 0.925, 0.27])
+    ax = fig.add_axes([0.065, 0.085, 0.923, 0.27])
     x = np.arange(len(R16))
     for off, name, mk, fill in ((-0.17, 'OXPHOS (MitoCarta3.0)', 'o', True), (0.17, 'Mitochondrial translation (MitoCarta3.0)', 'D', False)):
         d = E6[E6.gene_set == name].set_index('dataset').reindex(R16.elabel)
@@ -226,13 +226,13 @@ def fig6():
     ax.set_xticks(x)
     ax.set_xticklabels(R16.label2, fontsize=4.6, linespacing=1.15)
     ax.tick_params(axis='x', length=0, pad=3)
-    ax.set_ylabel('Median log2 difference of the gene set')
+    ax.set_ylabel('Median log2 difference of the gene set', labelpad=0.5)
     ax.set_xlim(-0.6, len(R16) - 0.4)
     fig.legend(handles=[Line2D([], [], marker='o', color=INK2, ms=4, lw=1.1, label='OXPHOS'),
                         Line2D([], [], marker='D', color=INK2, mfc='white', ms=3.6, lw=1.1, label='Mitochondrial translation (median and interval)')],
                loc='lower right', bbox_to_anchor=(0.985, 0.405), fontsize=5.6, ncol=2, columnspacing=1.2)
     fig.text(0.012, 0.415, 'c  Direction of OXPHOS and mitochondrial-translation genes', fontsize=8, fontweight='bold')
-    fig.text(0.012, 0.442, 'EXPLORATORY', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=GREY, ec='none'))
+    fig.text(0.014, 0.442, 'EXPLORATORY', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=GREY, ec='none'))
     save(fig, 'Figure6_two_coefficients_oxphos')
 
 
