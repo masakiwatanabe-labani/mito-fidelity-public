@@ -84,7 +84,7 @@ def fig5():
     nG = E1.groupby('gene_set').n_genes.max()
     ax = fig.add_axes([0.655, 0.47, 0.235, 0.39])
     im = heat(ax, M, 1.5, fs=4.7)
-    ax.set_xticklabels([f'{SET_SHORT[s]} ({nG[s]:,})' for s in sets], rotation=40, ha='left', fontsize=5.4)
+    ax.set_xticklabels([f'{SET_SHORT[s]} ({count(nG[s])})' for s in sets], rotation=40, ha='left', fontsize=5.4)
     ax.xaxis.tick_top()
     ax.set_yticklabels([])
     group_lines(ax, R16.group)
@@ -122,7 +122,7 @@ def fig5():
         ax.set_xlim(-2.6, 3.7)
         ax.set_ylim(-4.2, 7.4)
         ax.set_xlabel('Mouse loading c̃')
-        ax.text(0.03, 0.97, f'{TARGET_EN[t]}\n{len(g):,} genes, r = {np.corrcoef(x, y)[0, 1]:.2f}\nstress response {a.sum()}, OXPHOS {o.sum()}',
+        ax.text(0.03, 0.97, f'{TARGET_EN[t]}\n{count(len(g))} genes, r = ' + num(f'{np.corrcoef(x, y)[0, 1]:.2f}') + f'\nstress response {a.sum()}, OXPHOS {o.sum()}',
                 transform=ax.transAxes, va='top', fontsize=5.5, bbox=dict(fc='white', ec='none', pad=1.5, alpha=0.9), zorder=5, linespacing=1.2)
         if i == 0:
             ax.set_ylabel('Human log2 difference (patients vs controls)')
@@ -177,8 +177,8 @@ def fig6():
     ax.set_xlabel('Coefficient of the non-specific injury component, π$_n$')
     ax.set_ylabel('Coefficient of the common component, π$_c$')
     k = 'held-out targets only (human, myotubes pooled, exercise)'
-    ax.text(0.985, 0.985, f'held-out contrasts (n = {int(cr.n[k])}): r = {cr.pearson_pc_pn[k]:.2f}\n'
-            f'all contrasts (n = {int(cr.n["all independent contrasts"])}): r = {cr.pearson_pc_pn["all independent contrasts"]:.2f}',
+    ax.text(0.985, 0.985, f'held-out contrasts (n = {int(cr.n[k])}): r = ' + num(f'{cr.pearson_pc_pn[k]:.2f}') + '\n' +
+            f'all contrasts (n = {int(cr.n["all independent contrasts"])}): r = ' + num(f'{cr.pearson_pc_pn["all independent contrasts"]:.2f}'),
             transform=ax.transAxes, ha='right', va='top', fontsize=5.6)
     hs = [Line2D([], [], marker='o', ls='', color=GREY, ms=4, label='mouse'), Line2D([], [], marker='s', ls='', color=GREY, ms=4, label='human'),
           Line2D([], [], marker='^', ls='', color=AQUA, ms=4, label='myotubes / exercise'), Patch(fc=BLUE, label='mitochondrial disease or model'),

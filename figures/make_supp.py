@@ -122,7 +122,7 @@ def figS6():
     fig = plt.figure(figsize=(4.9, 6.75))
     ax = fig.add_axes([0.42, 0.096, 0.47, 0.780])
     im = heat(ax, M, 1.5)
-    ax.set_xticklabels([f'{SET_SHORT[s]} ({nG[s]:,})' for s in sets], rotation=40, ha='left', fontsize=5.6)
+    ax.set_xticklabels([f'{SET_SHORT[s]} ({count(nG[s])})' for s in sets], rotation=40, ha='left', fontsize=5.6)
     ax.xaxis.tick_top()
     ax.set_yticklabels([short(d) for d in order], fontsize=5.4)
     group_lines(ax, cls)
@@ -225,9 +225,9 @@ def figS3():
                 ax.bar(range(len(b)), b[k].fillna(0), bottom=bot, color=COL[k], width=0.82, edgecolor='white', linewidth=0.6, label=LAB[k])
                 bot += b[k].fillna(0).values
             for xk, (n, ne) in enumerate(zip(b.n_replicates.astype(int), b.frac_no_effect)):
-                ax.text(xk, 1.02, f'n={n:,}' if n else 'n=0', ha='center', va='bottom', fontsize=4.2, color=INK2)
+                ax.text(xk, 1.02, f'n={count(n)}' if n else 'n=0', ha='center', va='bottom', fontsize=4.2, color=INK2)
                 if n and ne >= 0.005:
-                    ax.text(xk, 1.085, f'{ne:.2f}', ha='center', va='bottom', fontsize=4.6, color=PURPLE)
+                    ax.text(xk, 1.085, num(f'{ne:.2f}'), ha='center', va='bottom', fontsize=4.6, color=PURPLE)
             ax.axvline(3.5, color=INK2, lw=0.6, ls='--')
             ax.set_ylim(0, 1.17)
             ax.set_xticks(range(len(b)))
@@ -273,8 +273,8 @@ def figS9():
         for i in range(16):
             ax.scatter(pc[i, 0], pc[i, 1], s=22, color={'mdx': ORANGE, 'wt': BLUE, 'no read': GREY}[cls[i]], marker=MK[g.registered.iloc[i]], edgecolor='white', linewidth=0.5)
         ax.set_title(ttl, fontsize=7)
-        ax.set_xlabel(f'PC1 ({ve[0]:.0%} of variance)')
-        ax.set_ylabel(f'PC2 ({ve[1]:.0%})')
+        ax.set_xlabel('PC1 (' + num(f'{ve[0]:.0%}') + ' of variance)')
+        ax.set_ylabel('PC2 (' + num(f'{ve[1]:.0%}') + ')')
     axs[0].legend(handles=[Line2D([], [], marker='o', ls='', color=ORANGE, ms=4, label='mdx'), Line2D([], [], marker='o', ls='', color=BLUE, ms=4, label='wild type'),
                            Line2D([], [], marker='o', ls='', color=GREY, ms=4, label='no read at the site')], fontsize=5.5, loc='upper center', bbox_to_anchor=(0.5, -0.24), ncol=3, columnspacing=1.0, handletextpad=0.3)
     axs[1].legend(handles=[Line2D([], [], marker=m, ls='', color=INK2, ms=3.5, label=k) for k, m in MK.items()], fontsize=5.2, loc='upper center', bbox_to_anchor=(0.5, -0.24), ncol=4,

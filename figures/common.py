@@ -280,7 +280,7 @@ def draw_grid(ax, rows, preds=('2', '3', '5', '6', '7'), fs=5.6):
                 continue
             rd = reading_en(x.verdict.iloc[0])
             ax.add_patch(plt.Rectangle((j, i), 1, 1, fc=READ_COL[rd], ec='white', lw=1.2))
-            ax.text(j + 0.5, i + 0.5, f'{x.estimate.iloc[0]:.2f}', ha='center', va='center', fontsize=fs, color=READ_TXT[rd])
+            ax.text(j + 0.5, i + 0.5, num(f'{x.estimate.iloc[0]:.2f}'), ha='center', va='center', fontsize=fs, color=READ_TXT[rd])
     ax.set_xlim(0, len(preds))
     ax.set_ylim(len(rows), 0)
     ax.set_xticks([])
@@ -303,6 +303,18 @@ def grid_legend(ax, **kw):
                      title_fontsize=5.6, alignment='left', **kw)
 
 
+def num(s):
+    """A formatted number as it is drawn in a figure: the minus sign is U+2212, as on the axis ticks and in the text of the
+    paper. Only for strings that hold a number; names and accessions keep their hyphens."""
+    return str(s).replace('-', '\u2212')
+
+
+def count(n):
+    """A count as written in the paper: no comma for four digits (9599), comma from five digits (10,230)."""
+    n = int(n)
+    return f'{n:,}' if n >= 10000 else str(n)
+
+
 def unsigned_zero(s):
     """'-0.00', '+0.0' and the like are written without a sign (a value that rounds to zero has no direction)."""
     return s.lstrip('+-') if float(s) == 0 else s
@@ -316,7 +328,7 @@ def heat(ax, M, vmax, fmt='{:.2f}', star=None, fs=5.0):
             if np.isnan(v):
                 ax.text(j, i, '·', ha='center', va='center', fontsize=fs, color=GREY)
                 continue
-            s = unsigned_zero(fmt.format(v)) + ('*' if star is not None and star.values[i, j] else '')
+            s = num(unsigned_zero(fmt.format(v))) + ('*' if star is not None and star.values[i, j] else '')
             ax.text(j, i, s, ha='center', va='center', fontsize=fs, color='white' if abs(v) > 0.62 * vmax else INK)
     ax.set_xticks(range(M.shape[1]))
     ax.set_yticks(range(M.shape[0]))

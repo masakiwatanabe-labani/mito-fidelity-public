@@ -275,9 +275,9 @@ def figM1():
     bins = np.linspace(0.5, 1, 26)
     nlow = int((v7.corr_loo_pairs_B < 0.5).sum() + (v7.corr_loo_pairs < 0.5).sum())
     ax.hist(v7.corr_loo_pairs_B, bins=bins, color=ORANGE, alpha=0.85, edgecolor='white', linewidth=0.4,
-            label=f'No common component\n(median {v7.corr_loo_pairs_B.median():.2f})')
+            label='No common component\n(median ' + num(f'{v7.corr_loo_pairs_B.median():.2f}') + ')')
     ax.hist(v7.corr_loo_pairs, bins=bins, color=BLUE, alpha=0.75, edgecolor='white', linewidth=0.4,
-            label=f'Common component present\n(median {v7.corr_loo_pairs.median():.2f})')
+            label='Common component present\n(median ' + num(f'{v7.corr_loo_pairs.median():.2f}') + ')')
     ax.set_xlim(0.5, 1.0)
     ax.set_xlabel('Correlation between leave-one-group-out components')
     ax.set_ylabel(f'Simulation conditions (of {len(v7)})')
@@ -328,7 +328,7 @@ def fig2():
         ax.scatter([r.pi_c], [y + 0.17], s=22, color=BLUE, zorder=3, edgecolor='white', linewidth=0.6)
         r0 = reg.loc[g]
         ax.scatter([r0.pi_c], [y - 0.17], s=22, facecolor='white', edgecolor=GREY, linewidth=1.0, zorder=3)
-        ax.text(2.55, y - 0.17, f'no interval\n({r0.boot_fail:.0%} of resamples failed)', fontsize=5.0, color=INK2, va='center', ha='right', linespacing=1.1)
+        ax.text(2.55, y - 0.17, 'no interval\n(' + num(f'{r0.boot_fail:.0%}') + ' of resamples failed)', fontsize=5.0, color=INK2, va='center', ha='right', linespacing=1.1)
     zero(ax)
     ax.set_yticks(range(len(G)))
     ax.set_yticklabels(G[::-1])
@@ -349,7 +349,7 @@ def fig2():
     ax.set_yticks(y)
     ax.set_yticklabels(d.symbol, fontsize=5.6, fontstyle='italic')
     zero(ax)
-    ax.set_xlabel(f'Loading c̃ (log2 difference); {k} + {k} of {len(c):,} genes')
+    ax.set_xlabel(f'Loading c̃ (log2 difference); {k} + {k} of {count(len(c))} genes')
     ax.set_ylim(-0.7, len(d) - 0.3)
     panel(ax, 'b', 'Largest and smallest loadings', 'post hoc')
     # c: concentration of gene sets in the loading
