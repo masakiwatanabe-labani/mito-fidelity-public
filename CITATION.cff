@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. The article will be added as the preferred citation after submission."
+type: software
+title: "Mouse Models of Mitochondrial Myopathy Reproduce Core Stress Responses but Show Limited Transcriptome-Wide Concordance with Patient Muscle: analysis plan, code and results"
+authors:
+  - family-names: Watanabe
+    given-names: Masaki
+    affiliation: Kitasato University
+  - family-names: Sasaki
+    given-names: Nobuya
+    affiliation: Kitasato University
+# URL of the original (private) repository; to be replaced by the URL of the public copy when its location is decided.
+repository-code: "https://github.com/masakiwatanabe-labani/mito-fidelity"
+license: MIT
+# date-released: to be filled in at submission (YYYY-MM-DD).
+# The DOI of the article (preferred-citation) and the DOI of the archived repository are to be added after submission.
