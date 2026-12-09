@@ -195,6 +195,7 @@ The public repository is a copy of the original repository from which the full t
 
 - Because files were removed from the history, **the commit hashes of the public copy differ from those of the original**. `HASH_MAP.tsv` in the public copy gives, for every commit, the original hash, the hash in the public copy, the commit time, the tag and the first line of the message.
 - **The hashes in Supplementary Table S1 and Figure 1b of the paper, and in the tables of this README, are those of the original repository.** They are the ones whose commit and push times were recorded before the analyses were run.
+- **In the public copy, too, the hashes written inside commit messages and documents are those of the working (original) repository**: the change logs, the result documents, Supplementary Table S1 and Figure 1b were not rewritten. Each of them can be looked up in `HASH_MAP.tsv` to find the corresponding commit of the public copy.
 - The original repository is kept private, with its history, tags and record of pushes unchanged, and will be disclosed to editors and reviewers on request.
 
 ## Licence and citation
