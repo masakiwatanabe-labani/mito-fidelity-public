@@ -37,3 +37,7 @@ R 4.6.1（/usr/local/bin/R）。パッケージは `env/Rlib/` に入れた（`R
 ## Phase 4 の準備（2026-12-04）
 
 Bioconductor 3.24：hgu133plus2.db 3.13.0、hgu133a.db 3.13.0、org.Hs.eg.db 3.24.6、AnnotationDbi 1.76.1（ヒトのアレイのプローブ → 遺伝子記号。記録は `env/Rlib.install_p4.log`）。GPL13607（Agilent 8x60K）の注釈は GEO のプラットフォームの表（`meta/platforms/GPL13607.full.txt`、2026-12-04 取得。git には入れない）。
+
+## 公開用の写しを作る道具（2026-12-09、指示書 第 17 版）
+
+git-filter-repo 2.47.0（`env/filterrepo/`。システムの Python 3.9.6 から作った別の仮想環境に pip で入れた。追跡していない）。公開用の複製（`~/mito_fidelity_public/`）の中でだけ使い、このリポジトリの履歴には使っていない。
