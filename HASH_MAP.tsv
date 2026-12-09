@@ -1,0 +1,35 @@
+original_commit	public_commit	commit_time	tags	subject
+05d94b326f5727b313ce54423be39a5f0af51a69	17a11133cf30a15257b2993896b60718be26af3e	2026-12-04T08:36:56+09:00	prereg-v1.0	事前登録 第 1.0 版（PI 承認、2026-12-04）
+98d6fde68c865711888ad290d80ffcf68f761b21	7c93aeddc3b678f276016d7b0f2361aa58bcf236	2026-12-04T08:36:56+09:00		CHANGELOG: prereg-v1.0 のハッシュと日時を記録
+cc625dd6e80c820584ee1b93901982a09beed776	5c13b1419214d99cf500615e99e6a483769b534f	2026-12-04T08:46:37+09:00		Phase 3: 推定の前の確認（遺伝子の採否の基準を通った数）。停止の条件に当たったので推定には進んでいない
+e052cbb0b7fce56efa2dfe9864e33838aaaa01a2	3c79e9167ce495aeb970a199897d5a24c8e675cd	2026-12-04T08:55:47+09:00	prereg-v1.1	事前登録 第 1.1 版（PI 指示、2026-12-04）
+e4a559e31898b8e98673a379a2ea695a51c1d388	9017b38b9fca3a61d913f61926f932039d786a13	2026-12-04T08:55:47+09:00		CHANGELOG: prereg-v1.1 のハッシュと日時を記録
+8396ff3656b02ac358db53cb0a644342b4416c15	c2a1d32f4c262f30185a1dee7ea655c810f72bca	2026-12-04T08:57:05+09:00		Phase 3: 第 1.1 版の規則での推定前の確認（共通部分 10,237、Quirós 35/49）
+3b2e5d498f178d0e5dde4d4955185eaaafdf6121	9e1683bae650e0cf455a03c1f4f5371f8cf36a2b	2026-12-04T09:23:50+09:00		Phase 3: 対比の推定、2 成分の推定、予測 1、副次解析、感度分析、階層ベイズ。GSE156267 の登録と mdx 変異の不一致を記録
+ab7ce3301a4d783e2202372bc9c756962d1123ca	e9927c6695d38cfd9c29b8cf11d2ce7ccbc8846c	2026-12-04T10:08:58+09:00	phase3-prereg-v1.1	Phase 3（事前登録 第 1.1 版）の結果を凍結。予測 1 は規則では不成立（区間が得られず判定不能）
+3b953066b7a92eaf33c45c0ac06179745cdce20e	3cd57669658cbef6eb2e8a8a6b1abe4ba05ce835	2026-12-04T12:44:17+09:00		第9版：mdx の組み直し、1成分の設計の事後解析とシミュレーション
+a5992ed320a0b6d58dec90465b9f90d3901c4231	ffcabe0e57700e619b03f0d06ccd59c3a4f4258b	2026-12-04T13:29:27+09:00		第10版：マウスの実測値の表と、実測値に近い 40 条件でのシミュレーション（2成分）
+9b96a5e4c0ef963d4bc438de90e22f2a658c7c3b	6049404b2b0f537af9b69278321cb2776c064986	2026-12-04T13:34:56+09:00	prereg-v1.2	事前登録 第 1.2 版（PI 承認、2026-12-04）
+d5f47dd387541850409ee6adcece168f30cf2fe0	1023e13da73c9183a0ac9f9ccac6113500a5d9ff	2026-12-04T13:45:33+09:00		Phase 4 の準備：解析コードを代役のデータで通しで動かした（取り置きデータは読んでいない）
+8f1e95f309ea70e53421750cf94be3a48bbf284c	d9d751ad070a0ac9d4820c2fdc0f5d6fcd740375	2026-12-04T16:58:04+09:00	prereg-v1.2-clarified	事前登録 第 1.2 版：開く前の明確化（PI の決定 8 点。取り置きデータの発現値を見る前）
+a11a1ee31201c1309f586d78a92f340f20b530fc	9ea8b9f9f5c714b48514a274d879ad23221020fb	2026-12-04T17:22:27+09:00		Phase 4：取り置きデータの取得、入力の読み替え、品質確認まで（判定は未実行）
+f251d270593bcebd425686cf9ca6703681678470	aec1f2b924f438c184740b4da3048a8777021512	2026-12-04T17:50:21+09:00	prereg-v1.2-clarified-2	事前登録 第 1.2 版：判定の前の明確化（GSE43698 の性別。PI の決定、判定の結果を見る前）
+914b19e8d472468be12b1cce844a629518b307a9	73685dec2dbf718c64e55e500839b00776721e9e	2026-12-04T17:59:25+09:00	phase4-results-v1.2	Phase 4：予測 2、3、5、6、7 の判定、副次解析、感度分析（事前登録 第 1.2 版＋明確化）
+11fb8c06f356efa4c90b9fa7bd227b4ccb0bb59f	411092c1a6c2ff7e26a7724a39738fac25f4dc2d	2026-12-04T18:08:41+09:00		Exploratory analyses after the Phase 4 decisions; English README and translations
+19b893c041ce4b82bb7a835f62d4fe4781162c3e	47fc9256c9e24e9b82a64ccac9579e18c524c0ee	2026-12-04T18:20:30+09:00		Figures 1-6, supplementary figures, tables, and drafts of Methods and legends
+6ec296439f674a8439d899ad3676356e771205b8	5e16fab01e870c12f3dff9090f1ed54ec9cdd8f3	2026-12-04T21:07:12+09:00		Methods draft: Kalko 2014 Table 9 values for GSE43698; count of sensitivity analyses (24 registered, 23 run, 1 not applicable)
+3aa0f41db7077064ba6b9cc1eedda934834226b7	8825db11f8899a375f10f405cdba7d1db0bdbbea	2026-12-05T14:46:38+09:00		Figures and tables, revision 2 (instruction v13)
+ea8094239e3a0a2cff34f85f762ee9d17ff59e89	24b10e9b3ecd30ec1fc0370a8656aadad65e774d	2026-12-05T15:18:02+09:00		Sensitivity analysis 7: check of the excluded samples (no deviation)
+5ed47951fb4b543d910c935ee18a1c2dffd74c54	5ad0be2b32a8e2a372351cf8075982abecddcc83	2026-12-08T10:31:19+09:00	posthoc-plan-v1	Plan of the post hoc analyses, version 1 (instruction v14); written before execution
+a839eff0250003f6caa9bc22ddae458b9150b1ad	3eac97163498995c70aac867dd56f4ac473204fc	2026-12-08T10:53:46+09:00		Post hoc analyses (instruction v14): items 2-7 and the 40-condition part of item 1 (interim)
+1e8b7abd4f06d60a63456ccdfd5f92ef382556fa	3c11276385bc97685b38b31d2e2292ed7d81ee7f	2026-12-08T17:06:39+09:00		Post hoc item 1: replicate-level re-runs of the three simulations, false non-conservation rates, Figure S8 candidate
+f4be6b7423af4c4411476b2daec3ced45265056e	0a89c30b10414e6ff78acd03e398d4185cc8f784	2026-12-08T17:56:21+09:00	posthoc-plan-v1.1	Plan of the post hoc analyses, version 1.1: item 8 (miR-133b genotype in GSE156267); written before execution
+124e002b10045c6c3437992ace4ad79120d88f18	8662a924e6e2dbebdba1978d686817e7552d4aaf	2026-12-08T18:29:37+09:00		Post hoc item 8 (plan v1.1): miR-133b genotype in GSE156267 - assignment, reads in the deleted region, three sensitivity analyses
+a0df923de5fe33c82173b2a43aa1502cb31d5708	726812b503c8af90696c515265348e8fce64a77d	2026-12-09T11:25:24+09:00		Figures and tables for submission (instruction v15): numbering, file names, wording; no change of numbers
+3a91e120d3006170c13b1707baec4d200fad513f	9b61a691f2f7a376fbc5fd3a2e57d981f2503cf3	2026-12-09T11:31:47+09:00		Figure 1b: push record updated (push of 124e002 and a0df923 on 9 December); Figure 6a panel title
+b8284a2c8820f48b69675485da657573216ba3f4	0f4e48212e16da1e17298941d2b555ada0ead169	2026-12-09T11:58:36+09:00		Repository prepared for public release: third-party files removed from the tree, licences, citation file, release check; no change of results
+c54058fe7cef24bd9057267a1ae0c204e1b4f863	fd93bb9e52512790c104cdb2a972fa0c707913f1	2026-12-09T11:58:55+09:00		env: record git-filter-repo 2.47.0 (used only in the public copy)
+1ac909ba0141ce39b9bbdb85df4f44078365af8e	c5b2f274c351aa71ab81426a6c814e939d07733f	2026-12-09T13:58:22+09:00		Figure 1a: boxes no longer cut at the left edge; margins of 20 px or more in ten figures; no change of data
+5fdb7c439edb08ec90f18a5b7e4c30140d972911	1dc26e3212abb2b98dcd65230b7e8687af46e64e	2026-12-09T13:59:32+09:00		README: hashes inside commit messages and documents of the public copy are those of the working repository
+ade6374dc6ac987c64648c02c738edf59c77984f	b18171e74f5e572ed673bfcb1f6187ba46fe67d4	2026-12-09T14:05:28+09:00		Figures: minus sign U+2212 and thousands separator as in the text; no change of numbers
+9d50528d78600a25eb18bba0445946a18ba803b9	5308b412bb3016a64bbbab0cf01f4ad27d3cfdbf	2026-12-09T14:09:24+09:00		URL of the public repository in README and CITATION.cff; rule for keeping the public copy in step

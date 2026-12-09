@@ -1,0 +1,29 @@
+# Paths removed from the whole history of this public copy with git-filter-repo 2.47.0 (--invert-paths), 2026-12-09.
+# Sources, licences and md5 sums: meta/THIRD_PARTY_SOURCES.md, section 1. To fetch them again: bash meta/fetch_third_party.sh
+meta/agent_A2/raw/PMC9170171.xml
+meta/agent_A2/raw/PMC9170171.txt
+meta/agent_A2/raw/PMC13493467.xml
+meta/agent_A2/raw/PMC13493467.txt
+meta/agent_A2/raw/PMC9458463.xml
+meta/agent_A2/raw/PMC9458463.txt
+meta/agent_A2/raw/PMC13072105.xml
+meta/agent_A2/raw/PMC13072105.txt
+meta/agent_A2/raw/PMC5511143.xml
+meta/agent_A2/raw/PMC5511143.txt
+meta/agent_v6_proteome/epmc_PMC10331581_fulltext.xml
+meta/agent_v6_proteome/epmc_PMC10331581_fulltext.txt
+meta/kalko2014/PMC3937154.xml
+meta/gene_sets/quiros2017/JCB_201702058_sm.pdf
+meta/gene_sets/quiros2017/JCB_201702058_TablesS3-S8/JCB_201702058_TableS3.xlsx
+meta/gene_sets/quiros2017/JCB_201702058_TablesS3-S8/JCB_201702058_TableS4.xlsx
+meta/gene_sets/quiros2017/JCB_201702058_TablesS3-S8/JCB_201702058_TableS5.xlsx
+meta/gene_sets/quiros2017/JCB_201702058_TablesS3-S8/JCB_201702058_TableS6.xlsx
+meta/gene_sets/quiros2017/JCB_201702058_TablesS3-S8/JCB_201702058_TableS7.xlsx
+meta/gene_sets/quiros2017/JCB_201702058_TablesS3-S8/JCB_201702058_TableS8.xlsx
+meta/prjeb73353/PMC1308896.efetch.xml
+meta/agent_v6_proteome/epmc_southwell2023_core.json
+meta/files/github_Myopathy_spectrum_tree.json
+meta/agent_v6_proteome/pride_PXD020181_project.json
+meta/agent_v6_proteome/pride_PXD033029_project.json
+meta/agent_v6_proteome/pride_PXD039029_project.json
+meta/agent_v6_proteome/geo_GSE199201_brief.txt
