@@ -9,8 +9,8 @@ authors:
   - family-names: Sasaki
     given-names: Nobuya
     affiliation: Kitasato University
-# URL of the original (private) repository; to be replaced by the URL of the public copy when its location is decided.
-repository-code: "https://github.com/masakiwatanabe-labani/mito-fidelity"
+# URL of the public repository (private until submission).
+repository-code: "https://github.com/masakiwatanabe-labani/mito-fidelity-public"
 license: MIT
 # date-released: to be filled in at submission (YYYY-MM-DD).
 # The DOI of the article (preferred-citation) and the DOI of the archived repository are to be added after submission.

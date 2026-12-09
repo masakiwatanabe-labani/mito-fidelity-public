@@ -191,16 +191,17 @@ Other simulation runs have their times in `sim/results*/*.timing.json`. Times of
 
 ## About the public repository
 
-The public repository is a copy of the original repository from which the full texts and supplementary files of third-party articles, and a few database records with personal e-mail addresses, have been removed **from the whole history** (27 paths, listed in `meta/REMOVED_FROM_HISTORY.txt` of the public copy and in section 1 of `meta/THIRD_PARTY_SOURCES.md`). Nothing else differs: the order of the commits, their messages, authors and dates, the names of the tags and every other file are the same.
+The public repository is https://github.com/masakiwatanabe-labani/mito-fidelity-public (private until the manuscript is submitted). It is a copy of the original repository from which the full texts and supplementary files of third-party articles, and a few database records with personal e-mail addresses, have been removed **from the whole history** (27 paths, listed in `meta/REMOVED_FROM_HISTORY.txt` of the public copy and in section 1 of `meta/THIRD_PARTY_SOURCES.md`). Nothing else differs: the order of the commits, their messages, authors and dates, the names of the tags and every other file are the same.
 
 - Because files were removed from the history, **the commit hashes of the public copy differ from those of the original**. `HASH_MAP.tsv` in the public copy gives, for every commit, the original hash, the hash in the public copy, the commit time, the tag and the first line of the message.
 - **The hashes in Supplementary Table S1 and Figure 1b of the paper, and in the tables of this README, are those of the original repository.** They are the ones whose commit and push times were recorded before the analyses were run.
 - **In the public copy, too, the hashes written inside commit messages and documents are those of the working (original) repository**: the change logs, the result documents, Supplementary Table S1 and Figure 1b were not rewritten. Each of them can be looked up in `HASH_MAP.tsv` to find the corresponding commit of the public copy.
 - The original repository is kept private, with its history, tags and record of pushes unchanged, and will be disclosed to editors and reviewers on request.
+- **From its first push (9 December 2026) the public copy is not rebuilt**, so that its hashes stay fixed. Each later commit of the original repository is added to the public copy as one commit with the same changes, followed by a commit that adds its row to `HASH_MAP.tsv`; the history of the public copy is never rewritten and never force-pushed.
 
 ## Licence and citation
 
 - **Code** (`*.py`, `*.R`, `*.sh`, `*.stan`, `pipeline/`, `scripts/`): MIT License, copyright (c) 2026 Masaki Watanabe and Nobuya Sasaki (`LICENSE`).
 - **Documents, figures and tables** made in this project (`prereg/`, `manuscript/`, `figures/out/`, `tables/`, the `RESULTS_*.md` files and the other documents and result files): CC BY 4.0 (`LICENSE-docs.md`).
 - **Third-party material kept in the repository** (records from GEO, SRA, ENA, PRIDE, Europe PMC, BioStudies, Ensembl and Reactome; the MSigDB Hallmark gene sets): not covered by these licences; the terms of each source apply (`meta/THIRD_PARTY_SOURCES.md`).
-- **Citation**: `CITATION.cff`. The date of release and the DOI of the article will be added after submission.
+- **Citation**: `CITATION.cff` (repository: https://github.com/masakiwatanabe-labani/mito-fidelity-public). The date of release and the DOI of the article will be added after submission.
