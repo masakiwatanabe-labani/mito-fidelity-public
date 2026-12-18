@@ -50,7 +50,8 @@ def timeline_data():
     tl.to_csv('figures/data/timeline_tags.tsv', sep='\t', index=False)
     ref = subprocess.run(['git', 'reflog', 'show', 'origin/main', '--date=iso-strict', '--format=%h\t%gd\t%gs'],
                          capture_output=True, text=True).stdout.strip()
-    # The stored record is kept as it is (pushes after 9 December 2026, 11:31, are not shown in the figure; instruction v16).
+    # The stored record is kept as it is unless UPDATE_PUSHES=1 (last rewritten on 18 December 2026, instruction v21, section 7:
+    # all pushes of the local record up to the results of post hoc item 9; only pushes inside the four time axes are drawn).
     # It is rewritten from the local reflog only when UPDATE_PUSHES=1 is set.
     if ref and os.environ.get('UPDATE_PUSHES') == '1':
         pr = []
@@ -74,7 +75,7 @@ def timeline_data():
     return tl, pu, cm
 
 
-RESULT_COMMITS = ['11fb8c0', 'a839eff', '1e8b7ab', '124e002']
+RESULT_COMMITS = ['11fb8c0', 'a839eff', '1e8b7ab', '124e002', 'c500b24']
 
 
 def fig1():
@@ -154,22 +155,26 @@ def fig1():
             'prereg-v1.2-clarified-2': ('registered', 'plan', -1.2, 'right', 'Clarification 2: sex in\nGSE43698, after QC,\nbefore decisions'),
             'phase4-results-v1.2': ('registered', 'results', 1.25, 'left', 'Results of the registered\nanalyses frozen'),
             '11fb8c0': ('exploratory', 'results', -1.2, 'left', 'Exploratory analyses\n(after the decisions)'),
-            'posthoc-plan-v1': ('post hoc', 'plan', 1.9, 'left', 'Plan of the post hoc\nanalyses'),
+            'posthoc-plan-v1': ('post hoc', 'plan', 1.95, 'left', 'Plan of the\npost hoc\nanalyses'),
             'a839eff': ('post hoc', 'results', -1.2, 'left', 'Results'),
             '1e8b7ab': ('post hoc', 'results', 0.8, 'right', 'Results'),
             'posthoc-plan-v1.1': ('post hoc', 'plan', -1.2, 'right', 'Plan v1.1:\none analysis added'),
-            '124e002': ('post hoc', 'results', 1.9, 'right', 'Results')}
+            '124e002': ('post hoc', 'results', 1.9, 'right', 'Results'),
+            'posthoc-plan-v1.2': ('post hoc', 'plan', 0.85, 'left', 'Plan v1.2: one\nanalysis added'),
+            'c500b24': ('post hoc', 'results', -1.2, 'right', 'Results')}
+    PUSH2 = {'c500b24'}                                                  # push time written on two lines (narrow axis)
     KCOL = {'registered': BLUE, 'exploratory': AQUA, 'post hoc': PURPLE}
     ev = pd.concat([tl.assign(name=tl.tag, is_tag=True), cm.assign(name=cm.commit, is_tag=False)], ignore_index=True)
     assert set(ev.name) == set(ITEM), set(ev.name) ^ set(ITEM)
-    d4, d8 = pd.Timestamp('2026-12-04'), pd.Timestamp('2026-12-08')
+    d4, d8, d18 = pd.Timestamp('2026-12-04'), pd.Timestamp('2026-12-08'), pd.Timestamp('2026-12-18')
     T = lambda day, h, m=0: day + pd.Timedelta(hours=h, minutes=m)
     tt = tl.set_index('tag').time
     a_open, b_res = tt['prereg-v1.2-clarified'], tt['phase4-results-v1.2']
     yb, hb = 0.125, 0.215
-    spans = [((0.035, yb, 0.25, hb), T(d4, 8), T(d4, 16, 30), 2, 8, '4 December 2026'),
-             ((0.31, yb, 0.33, hb), T(d4, 16, 30), T(d4, 18, 30), None, 2, '4 December, time axis expanded from 16:30'),
-             ((0.715, yb, 0.275, hb), T(d8, 10), T(d8, 19), 2, 8, '8 December 2026')]
+    spans = [((0.035, yb, 0.215, hb), T(d4, 8), T(d4, 16, 30), 2, 8, '4 December 2026'),
+             ((0.282, yb, 0.243, hb), T(d4, 16, 30), T(d4, 18, 30), None, 2, '4 December, time axis expanded from 16:30'),
+             ((0.60, yb, 0.245, hb), T(d8, 10), T(d8, 19), 2, 8, '8 December 2026'),
+             ((0.875, yb, 0.115, hb), T(d18, 17, 28), T(d18, 17, 52), [30, 40, 50], 0.6, '18 December 2026')]   # new day in the post hoc block
     fig.text(0.012, 0.385, 'b  Record of the analysis plan (git tags and commits; commit time, JST)', fontsize=8, fontweight='bold')
     axes = []
     npu = 0
@@ -183,7 +188,7 @@ def fig1():
             a2.spines[s].set_visible(False)
         a2.set_yticks([])
         a2.xaxis.set_major_formatter(mdates.DateFormatter('%H:%M'))
-        a2.xaxis.set_major_locator(mdates.HourLocator(byhour=range(0, 24, hr)) if hr else mdates.MinuteLocator(byminute=[0, 30]))
+        a2.xaxis.set_major_locator(mdates.MinuteLocator(byminute=hr) if isinstance(hr, list) else mdates.HourLocator(byhour=range(0, 24, hr)) if hr else mdates.MinuteLocator(byminute=[0, 30]))
         a2.set_xlabel(xl, fontsize=5.4, color=INK2, labelpad=2)
         if k < 2:
             a2.axvspan(t0, min(a_open, t1), color=PALE_BLUE, alpha=0.45, lw=0, zorder=0)
@@ -199,7 +204,7 @@ def fig1():
             head = f'{r.name}\n{r.commit}  {r.time:%H:%M}' if r.is_tag else f'{r.commit}  {r.time:%H:%M}'
             later = pu.time[pu.time >= r.time]                       # first push that contains this commit
             if len(later) and not any(s[1] <= later.min() < s[2] for s in spans):
-                desc += f'\n(pushed {later.min():%-d %B, %H:%M})'  # a push outside the three axes is written out
+                desc += f'\n(pushed {later.min():%-d %B,\n%H:%M})' if r.name in PUSH2 else f'\n(pushed {later.min():%-d %B, %H:%M})'  # a push outside the three axes is written out
             a2.text(r.time + dx, lv, f'{head}\n{desc}', fontsize=5.0, ha=ha, va='center', linespacing=1.15)
         for r in pu.itertuples():
             if t0 <= r.time < t1:

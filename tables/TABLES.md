@@ -97,6 +97,7 @@ The 16 contrasts of Figs 5 and 6; all contrasts and all columns are in Supplemen
 | phase4-results-v1.2 | 914b19e | 2026-12-04T17:59:25+09:00 | open | Frozen Phase 4 results (decisions, secondary and sensitivity analyses). |
 | posthoc-plan-v1 | 5ed4795 | 2026-12-08T10:31:19+09:00 | open | Plan of the post hoc analyses, version 1 (seven analyses), recorded before they were run. |
 | posthoc-plan-v1.1 | f4be6b7 | 2026-12-08T17:56:21+09:00 | open | Plan of the post hoc analyses, version 1.1: one analysis added (miR-133b genotype in GSE156267), recorded before it was run. |
+| posthoc-plan-v1.2 | e550d2a | 2026-12-18T17:34:48+09:00 | open | Plan of the post hoc analyses, version 1.2: one analysis added (item 9, differences between correlations), recorded and pushed before it was run. |
 
 ## Supplementary Table S2. Gene sets and their sources
 
