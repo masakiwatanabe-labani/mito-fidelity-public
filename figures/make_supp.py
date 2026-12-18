@@ -320,7 +320,7 @@ def figS10():
         ax.tick_params(axis='y', length=0)
         ax.grid(axis='x', color=GRID, lw=0.4)
         ax.set_axisbelow(True)
-        panel(ax, letter, ttl, tag='post hoc' if letter == 'a' else None, pad=15)
+        panel(ax, letter, ttl, tag='post hoc', pad=15)
         ax.annotate('Reading', (1, 1), xycoords='axes fraction', xytext=(5, 3), textcoords='offset points', fontsize=6, color=INK2, va='bottom', annotation_clip=False)
     ax = axs[1]
     ax.set_xlabel('Difference of Pearson correlations')

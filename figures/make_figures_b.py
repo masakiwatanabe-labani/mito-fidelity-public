@@ -214,8 +214,9 @@ def fig6():
         if r.dataset in lab and not r.dataset.startswith(('Exercise', 'Myotubes')):
             ax.annotate(lab[r.dataset][0], (r.one_component, r.pi_c), xytext=(4, 4), textcoords='offset points', fontsize=5.3)
         if r.dataset.startswith('Exercise'):                                    # label and leader line as in panel a; both values read from the table
-            ax.annotate('Exercise (one-component ' + num(f'{r.one_component:.2f}') + ', two-component ' + num(f'{r.pi_c:.2f}') + ')', (r.one_component, r.pi_c), xytext=(0.04, 1.98),
-                        textcoords='data', fontsize=5.3, ha='left', va='center', arrowprops=dict(arrowstyle='-', color=GREY, lw=0.4, shrinkA=1, shrinkB=3))
+            ax.annotate('Exercise (one-component ' + num(f'{r.one_component:.2f}') + ',\ntwo-component ' + num(f'{r.pi_c:.2f}') + ')', (r.one_component, r.pi_c), xytext=(0.05, 1.90),
+                        textcoords='data', fontsize=5.3, ha='left', va='center', linespacing=1.15,   # two lines, clear of the dashed line; the leader line ends on the triangle
+                        arrowprops=dict(arrowstyle='-', color=GREY, lw=0.4, shrinkA=1, shrinkB=0, relpos=(0.12, 0)))
     zero(ax)
     zero(ax, vertical=False)
     ax.set_xlim(-0.6, 2.4)
