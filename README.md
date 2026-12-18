@@ -84,6 +84,7 @@ The analysis code was written and run by Claude Code (Anthropic), an AI coding a
 | `posthoc-plan-v1` | `5ed4795` | Plan of the post hoc analyses (items 1-7), recorded before they were run |
 | `posthoc-plan-v1.1` | `f4be6b7` | Plan of the post hoc analyses, version 1.1 (item 8 added), recorded before it was run |
 | `posthoc-plan-v1.2` | `e550d2a` | Plan of the post hoc analyses, version 1.2 (item 9, differences between correlations, added on 2026-12-18), recorded before it was run |
+| `posthoc-plan-v1.3` | commit of this row (`git rev-parse posthoc-plan-v1.3^{commit}`) | Plan of the post hoc analyses, version 1.3 (items 10 and 11, robustness of the correlation in the core and simulation of an injury-only target, added on 2026-12-19), recorded before they were run |
 
 Everything after `phase4-results-v1.2` is exploratory, post hoc or documentation.
 

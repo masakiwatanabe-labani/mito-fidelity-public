@@ -178,3 +178,9 @@ The way the conditions are chosen (Latin hypercube, seed 20261221, 500 condition
 - Following a comment of a co-author (the corresponding author), an analysis was added that shows as differences with intervals the correlations that Figure 4 shows side by side. "Item 9: differences between correlations" was added to `prereg/POSTHOC_PLAN.md` (translation, `.en.md`), tagged `posthoc-plan-v1.2` and pushed before execution. The text of versions 1 and 1.1 is unchanged.
 - It was added after the held-out data had been opened and the decisions made (it is not a preregistration). The sets are the stress-response core genes and all analysis genes; the resamples are the stored ones of the main analysis; the reading is fixed in the plan.
 - The registered decisions and the frozen results are unchanged. It adds no decision criterion to the registered predictions.
+
+## 2026-12-19 Plan of the post hoc analyses, version 1.3 (instruction document version 23)
+
+- Following external comments on the manuscript, two analyses were added. "Item 10: robustness of the correlation in the core" and "Item 11: simulation of a target that carries only the injury component" were added to `prereg/POSTHOC_PLAN.md` (translation, `.en.md`), tagged `posthoc-plan-v1.3` and pushed before execution. The text of versions 1 to 1.2 is unchanged.
+- They were added after the held-out data had been opened and the decisions made (it is not a preregistration). Item 10 uses the genes, effects and stored resamples of item 9. Item 11 adds only scenarios for the target to a copy of `sim/loo_sim.py` and is run after the existing results have been reproduced. The readings are fixed in the plan.
+- The registered decisions and the frozen results are unchanged. No decision criterion is added to the registered predictions.

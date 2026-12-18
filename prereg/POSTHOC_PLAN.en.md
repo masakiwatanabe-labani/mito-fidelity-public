@@ -181,3 +181,105 @@ Summary for each combination of set and difference (four): only when all three c
 - Supplementary figure `FigureS10_correlation_differences` (png, pdf, tiff; a function added to `figures/make_supp.py`): panel a, core; panel b, all genes. Six rows per panel (three cohorts by two differences). Point estimate (filled diamond), resample median (open circle), 2.5th to 97.5th percentile interval (horizontal line), vertical line at 0. Horizontal axis "Difference of Pearson correlations", with "common component closer" on the positive side and "mdx / injury component closer" on the negative side. The reading (closer / withheld) at the right of each row. "POST HOC" mark at the upper left.
 
 Results are committed; pushing the results waits for the PI's confirmation.
+
+## Addition (version 1.3, 2026-12-19): items 10 and 11 — robustness of the correlation in the core; simulation of a target that carries only the injury component
+
+By instruction document version 23 (response to external comments on the manuscript). The text of versions 1 to 1.2 (the sections above) is unchanged. The principles of section 0 apply as they are. New code and output go to `analysis/posthoc/`; existing code under `sim/` and `analysis/` is imported and not rewritten. This section is written and committed before execution, tagged `posthoc-plan-v1.3` and pushed. Until the push is done, nothing of items 10 and 11 is computed (no trial run, no partial computation, no look at results). Method and reading are not changed after execution; if a change is needed, work stops and is reported. Registered decisions, frozen results, existing tags and the numbers reported so far are unchanged.
+
+### Stopping conditions (common to items 10 and 11)
+
+1. Any existing value is not reproduced in the check of item 10 (10-2) or of item 11 (11-3).
+2. The coefficient or the correlation cannot be computed in more than 5% of resamples or replicates.
+3. The run of item 11 is likely to exceed 3 hours (estimated before the run from the time of about 20 replicates; this estimate does not look at results).
+4. Something cannot be computed as planned.
+
+## Item 10: robustness of the correlation in the core
+
+### 10-1. Aim
+
+The correlation between the common component and the patients in the core (Pearson 0.58, 0.73, 0.60) falls to 0.41, 0.35, 0.31 as a rank correlation. The analysis shows whether a few genes with large changes produce the Pearson values.
+
+### 10-2. Definitions
+
+- Cohorts, core genes, ĉ, patient effects, correlation (unweighted Pearson) and resamples (the stored `boot.npy`, 1000) are those of item 9. No new resampling.
+- **Reproduction check (done first)**: r over all core genes agrees to four decimals with `r_c` (point estimate and interval) of `09_correlation_differences.tsv`.
+- **(a) Leaving out one gene at a time**: the correlation without one core gene, for every gene (point estimates). The minimum and the maximum and the genes left out are given. For the gene whose removal gives the minimum (chosen by the point estimate and then fixed), the median and the 2.5th to 97.5th percentiles over the resamples are computed.
+- **(b) Leaving out the genes with the largest changes in the mouse**: the correlation without the k core genes with the largest |ĉ| (k = 1, 3, 5). Point estimate, median over the resamples, interval. The genes are chosen by the point estimate of ĉ; patient data are not used.
+- **(c) Leaving out the genes with the largest changes in the patients**: the correlation without the k genes with the largest absolute patient effect in that cohort (k = 1, 3). Point estimate, median, interval. The table states that the genes are chosen with the patient data.
+- **(d) Agreement of direction**: the fraction of core genes for which ĉ and the patient effect have the same sign. Point estimate, median, interval. For reference, the same fraction over all analysis genes measured in the cohort.
+
+### 10-3. Reading (fixed here)
+
+Per cohort:
+
+- all point estimates of (a) are positive, and the lower limits of the intervals of the minimum of (a) and of (b) with k = 3 are both above 0: "holds without the influential genes"
+- otherwise: "depends on a few genes"
+
+Only when the three cohorts have the same reading is that reading written as the summary; otherwise the reading is given per cohort. (c) and (d) are reported as values and are not used for the reading. How far the correlation falls is also reported as it is, without a criterion.
+
+### 10-4. Limitations known in advance
+
+- The interval expresses the uncertainty from the sampling of animals and patients with the genes fixed.
+- A correlation without genes chosen for their influence is biased downwards. It is read as an indication of a lower bound.
+- The core is an existing gene set defined in cultured cells; only those of its genes that are analysis genes and are measured in each cohort are used.
+
+### 10-5. Output
+
+- `analysis/posthoc/10_core_robustness.py`, `10_core_robustness.tsv` (long format: cohort, kind of analysis, genes left out, number of genes, point estimate, median, interval, reading)
+- `tables/TableS16_core_robustness.tsv` (for the supplementary table: summary by cohort and kind of analysis, and the values of (a) for every gene)
+- one line in `RUNLOG.tsv`, a section for item 10 in `RESULTS_posthoc.md` (English)
+
+## Item 11: simulation of a target that carries only the injury component
+
+### 11-1. Aim
+
+In the real data, the coefficient of the common component and the coefficient of the injury component were strongly and inversely aligned across the held-out contrasts (correlation −0.94, slope −1.07). For a target whose true coefficient of the common component is 0, the analysis checks within the generative model whether the estimated coefficient of the common component shifts systematically when the coefficient of the injury component is varied.
+
+### 11-2. Method
+
+- The configuration is `sim/config_loo_v10.yaml` (40 conditions close to the measured values, 300 replicates each, `n_boot` 100, seed as in the configuration, seed of a replicate `SeedSequence([seed, cond])`).
+- In `generate` of `sim/loo_sim.py`, `truth.b_mito` is also used to generate the mouse mitochondrial groups. Changing the configuration values alone cannot change the target only; therefore copies of `generate` and `one_rep` are placed in `analysis/posthoc/11_injury_only_target.py`, and the only change is the addition of scenarios for the human mitochondrial target (`hm`). The added scenarios have (coefficient of the common component, coefficient of the injury component) of the target equal to
+  - (0, b): b = −0.5, 0, 0.5, 1.0, 1.5 (b = 0.5 is the existing `A0`)
+  - (pi_h, b): the same five b (b = 0.5 is the existing `A`)
+- Adding scenarios does not change the random draws (within a replicate the same gene-specific variation and the same measurement error are used). The five b are therefore paired within a replicate.
+- The difference between the copy and the original code is kept in `analysis/posthoc/11_diff_from_loo_sim.txt`. The difference is to be only the added scenarios and the output of their summary.
+
+### 11-3. Reproduction check (done first)
+
+The existing quantities (`hm_A`, `hm_A0`, `hm_no18715_A`, `hm_no18715_A0` and the other columns written by the original `aggregate`) all agree to four decimals with the existing `sim/results/loo_v10.tsv`. If not, work stops.
+
+### 11-4. Values reported
+
+For the coefficient of the three cohorts combined (the quantity corresponding to `hm`) and for the quantity without GSE18715, for each b:
+
+- mean and median of estimate − true value (the true value defined by the regression in the code), pooled over the 40 conditions and per condition
+- fraction of replicates whose interval has its upper limit below 0, fraction with the lower limit above 0, fraction with the upper limit below 0.3 (the interval is that of the main analysis, the resampling interval combined with the analytical one)
+- mean estimate of the coefficient of the injury component (with its true value)
+- within a condition and a b, the correlation between the estimates of the coefficient of the common component and of the coefficient of the injury component (across replicates; median and range over the 40 conditions)
+- across the five b, the slope of the mean estimate of the coefficient of the common component (change per unit of b; pooled, and the maximum and minimum over conditions)
+
+### 11-5. Reading (fixed here)
+
+For the scenarios in which the true coefficient of the common component is 0 (three cohorts combined):
+
+- the absolute slope exceeds 0.10, or, for any b, the fraction of replicates whose interval does not contain 0 (upper limit < 0 plus lower limit > 0) exceeds 0.10: "also within the generative model, the estimate is pulled by the coefficient of the injury component"
+- neither holds: "within the generative model, no shift"
+
+0.10 is the PI's decision (the slope in the real data is −1.07; the nominal fraction of intervals not containing 0 is 0.05). The (pi_h, b) scenarios and the quantity without GSE18715 are reported as values and are not used for the reading.
+
+### 11-6. Limitations known in advance
+
+- The conclusion is limited to the generative model of this simulation and to the range of the 40 conditions. Discrepancies outside the model (a third component, non-linearity and so on) are not included.
+- A result of "no shift" does not show that the sign of the coefficients in the real data has a biological meaning. A result of "pulled" does not show that all negative coefficients in the real data come from the estimation.
+
+### 11-7. Output
+
+- `analysis/posthoc/11_injury_only_target.py`, `11_diff_from_loo_sim.txt`, `11_injury_only_target.tsv` (summary, long format), `11_replicates.tsv.gz` (values per replicate)
+- `tables/TableS17_injury_only_target.tsv` (for the supplementary table)
+- Supplementary figure `FigureS11_injury_only_target` (png, pdf, tiff; a function added to `figures/make_supp.py`):
+  - panel a: horizontal axis, true coefficient b of the injury component of the target; vertical axis, estimated coefficient of the common component (true coefficient 0). Mean (point) and 2.5th to 97.5th percentiles of the replicates (vertical line). Horizontal line at 0.
+  - panel b: the same horizontal axis. Fraction with the upper limit of the interval below 0 and fraction with the lower limit above 0. Horizontal line at the nominal 0.025.
+  - "POST HOC" tag at the upper left. Colours and typeface as in `figures/common.py`.
+- one line in `RUNLOG.tsv` (seed, replicates, conditions, run time), a section for item 11 in `RESULTS_posthoc.md` (English)
+
+Results are committed; pushing the results waits for the PI's confirmation.
