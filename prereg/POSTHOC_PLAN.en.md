@@ -117,3 +117,67 @@ The same 15 files as the main analysis are used (the 16th stays excluded). If 8-
 ### Output
 
 `analysis/posthoc/08_miR133b_genotype.tsv` (per sample), `08_miR133b_sensitivity.tsv` (three analyses by prediction), "item 8" added to `RESULTS_posthoc.md` (main points of the method, main numbers, departures from the plan, two or three English sentences). Added to `tables/TABLES.md` as a candidate Table S13. No figure. Results are committed; pushing the results waits for the PI's confirmation.
+
+## Addition (version 1.2, 2026-12-18): item 9, differences between correlations
+
+By instruction document version 21 (response to a comment of a co-author). The text of versions 1 and 1.1 (the sections above) is unchanged. The principles of section 0 apply as they are. This section is written and committed before execution, tagged `posthoc-plan-v1.2` and pushed. Until the push is done, the differences between correlations are not computed (no trial computation, no partial computation, no look at results). Neither the method nor the reading is changed after execution; if a change becomes necessary, work stops and it is reported.
+
+### 9-1. Aim
+
+Figure 4 (items 2 and 3) shows, side by side, the correlations of the expression changes in the patient cohorts with the mouse common component, with mdx and with the injury component, but no interval was given for the differences between those correlations. We show by the interval of the difference whether the common component can be said to be closer to the patients than mdx or the injury component, or the reverse. This adds no decision criterion to the registered predictions.
+
+### 9-2. Definitions
+
+- **Cohorts**: the three patient cohorts (`GSE43698_mito`, `GSE129811_0m`, `GSE18715`).
+- **Sets of genes** (defined as in items 2 and 3):
+  - Core: the stress-response genes of Quirós that are analysis genes and are measured in that cohort (36, 33, 36).
+  - All genes: the analysis genes measured in that cohort (9405, 9195, 9354).
+  - Within one cohort and one set, the three correlations use the same genes.
+- **Correlations** (Pearson correlation across genes, unweighted): of the patient effect with (1) the common component ĉ (mean of the effects of the four groups), (2) the mdx effect (the grouping by reads used in the main analysis), (3) the injury component n̂.
+- **Differences**: d1 = r(1) − r(2), d2 = r(1) − r(3).
+- **Resamples**: the stored `boot.npy` of the main analysis (1000 resamples; seed as recorded in `RUNLOG.tsv`) are used as they are. No new resampling. Within resample b, r(1), r(2) and r(3) are computed from ĉ, mdx, n̂ and the patient effect of that same resample, giving d1 and d2 of that resample. Because n̂ is built from the mdx of the same resample, (2) and (3) use the same resample of mdx. This is checked in the code and reported.
+- **Check of reproduction** (before any difference is computed): the 18 corresponding rows of `02_direct_similarity.tsv` (three rows by three cohorts by two sets, `statistic = pearson`) are reproduced from the same arrays to four decimals for `value`, `lower` and `upper`.
+
+### 9-3. Values reported
+
+For 2 sets by 3 cohorts by 2 differences = 12 quantities:
+
+- the point estimate (from the original effects, not resampled)
+- the median of the 1000 resamples
+- the 2.5th and 97.5th percentiles (computed as in the existing `pct`)
+- the fraction of resamples in which the difference is above 0
+
+The point estimates and resample medians of r(1), r(2) and r(3) are given in the same table. The same table with Spearman rank correlations is given alongside (not used for the reading). No correction for multiplicity. All 12 are reported.
+
+### 9-4. Reading (fixed here)
+
+For the difference of Pearson correlations, per cohort:
+
+- lower limit of the interval above 0 and point estimate positive: "the common component is closer"
+- upper limit of the interval below 0 and point estimate negative: "the comparator (mdx or n̂) is closer"
+- otherwise: "withheld" (nothing is said about which is closer to the patients)
+
+Summary for each combination of set and difference (four): only when all three cohorts have the same reading, other than withheld, is that reading the summary. Otherwise "withheld".
+
+### 9-5. Limitations known in advance
+
+- Resampled effects are noisier than the original effects, so correlations in the resamples are lower than the point estimates. This attenuation is expected to be larger for a single dataset (mdx, 7 vs 8) than for ĉ, which is a mean over four groups. The resample distribution of d1 can therefore be shifted in the direction that favours the common component. This is why the point estimate and the resample median are reported side by side. An interval that excludes 0 is treated as a necessary condition for reading "closer".
+- The interval expresses the uncertainty from the sampling of animals and patients with the genes fixed. It does not include the uncertainty from the choice of genes (the core has 33 to 36 genes).
+- ĉ is a mean over six datasets and mdx is one dataset. Because the mean is less noisy, d1 is not a comparison of "one mitochondrial model with mdx".
+
+### 9-6. Stopping conditions
+
+1. Any value of the existing table is not reproduced in the check of 9-2.
+2. The numbers of genes in the three cohorts are not 36, 33, 36 (core) and 9405, 9195, 9354 (all genes).
+3. The number of resamples differs between datasets, or the correlation cannot be computed in more than 5% of resamples.
+4. Something cannot be computed as planned.
+
+### 9-7. Output
+
+- `analysis/posthoc/09_correlation_differences.py` (existing code is imported and not rewritten)
+- `analysis/posthoc/09_correlation_differences.tsv` (long format; columns `scope`, `n_genes`, `cohort`, `quantity` (r_c, r_mdx, r_nhat, d_c_minus_mdx, d_c_minus_nhat), `statistic`, `value`, `boot_median`, `lower`, `upper`, `frac_boot_gt0`, `reading`)
+- one line in `analysis/posthoc/RUNLOG.tsv` (item 9, resamples used, number of resamples, run time)
+- a section for item 9 in `analysis/posthoc/RESULTS_posthoc.md` (English)
+- Supplementary figure `FigureS10_correlation_differences` (png, pdf, tiff; a function added to `figures/make_supp.py`): panel a, core; panel b, all genes. Six rows per panel (three cohorts by two differences). Point estimate (filled diamond), resample median (open circle), 2.5th to 97.5th percentile interval (horizontal line), vertical line at 0. Horizontal axis "Difference of Pearson correlations", with "common component closer" on the positive side and "mdx / injury component closer" on the negative side. The reading (closer / withheld) at the right of each row. "POST HOC" mark at the upper left.
+
+Results are committed; pushing the results waits for the PI's confirmation.

@@ -83,6 +83,7 @@ The analysis code was written and run by Claude Code (Anthropic), an AI coding a
 | `phase4-results-v1.2` | `914b19e` | Frozen results of the registered analyses of the held-out data: decisions, secondary and sensitivity analyses |
 | `posthoc-plan-v1` | `5ed4795` | Plan of the post hoc analyses (items 1-7), recorded before they were run |
 | `posthoc-plan-v1.1` | `f4be6b7` | Plan of the post hoc analyses, version 1.1 (item 8 added), recorded before it was run |
+| `posthoc-plan-v1.2` | see `git rev-parse posthoc-plan-v1.2^{commit}` | Plan of the post hoc analyses, version 1.2 (item 9, differences between correlations, added on 2026-12-18), recorded before it was run |
 
 Everything after `phase4-results-v1.2` is exploratory, post hoc or documentation.
 

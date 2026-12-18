@@ -172,3 +172,9 @@ The way the conditions are chosen (Latin hypercube, seed 20261221, 500 condition
 ## 2026-12-08 Plan of the post hoc analyses, version 1.1 (addition to instruction document version 14)
 
 - "Item 8: genotype of miR-133b in GSE156267" was added to `prereg/POSTHOC_PLAN.md` (translation, `.en.md`) and tagged `posthoc-plan-v1.1` before execution. The text of version 1 is unchanged. Assignment; check by reads in the deleted region (rule fixed); three sensitivity analyses (covariate, miR-133b wild type only, knockout only). Registered decisions, frozen results and the handling of labels are unchanged.
+
+## 2026-12-18 Plan of the post hoc analyses, version 1.2 (instruction document version 21)
+
+- Following a comment of a co-author (the corresponding author), an analysis was added that shows as differences with intervals the correlations that Figure 4 shows side by side. "Item 9: differences between correlations" was added to `prereg/POSTHOC_PLAN.md` (translation, `.en.md`), tagged `posthoc-plan-v1.2` and pushed before execution. The text of versions 1 and 1.1 is unchanged.
+- It was added after the held-out data had been opened and the decisions made (it is not a preregistration). The sets are the stress-response core genes and all analysis genes; the resamples are the stored ones of the main analysis; the reading is fixed in the plan.
+- The registered decisions and the frozen results are unchanged. It adds no decision criterion to the registered predictions.
