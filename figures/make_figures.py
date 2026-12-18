@@ -60,8 +60,8 @@ def timeline_data():
             if 'push' in gs:
                 pr.append(dict(commit=h, push_time=gd.split('{')[1].rstrip('}')))
         pd.DataFrame(pr).iloc[::-1].to_csv('figures/data/timeline_pushes.tsv', sep='\t', index=False)
-    pu = tsv('figures/data/timeline_pushes.tsv')
-    pu['time'] = pd.to_datetime(pu.push_time.str[:19])
+    # The record of pushes is kept in figures/data/timeline_pushes.tsv; it is no longer drawn in Figure 1b (instruction v22)
+    # and is read by figures/make_tables.py for Supplementary Table S1 (column first_push_time).
     src('figures/data/timeline_tags.tsv')
     # commits without a tag that are shown: exploratory analyses and the results of the post hoc analyses
     rows = []
@@ -72,7 +72,7 @@ def timeline_data():
     cm.to_csv('figures/data/timeline_commits.tsv', sep='\t', index=False)
     src('figures/data/timeline_commits.tsv')
     cm['time'] = pd.to_datetime(cm.commit_time.str[:19])
-    return tl, pu, cm
+    return tl, cm
 
 
 RESULT_COMMITS = ['11fb8c0', 'a839eff', '1e8b7ab', '124e002', 'c500b24']
@@ -142,85 +142,82 @@ def fig1():
     ax.text(0.0, y - 0.02, 'n: model/patient vs control samples, read from the design files of the fitted contrasts.',
             fontsize=5.1, color=INK2, va='top')
 
-    # ---- b: timeline on three axes (4 December; the same day expanded from 16:30; 8 December), tags, commits and pushes.
-    #      Colour = kind of analysis (registered / exploratory / post hoc); shape = plan or results.
-    tl, pu, cm = timeline_data()
-    first = subprocess.run(['git', 'log', '--reverse', '--format=%cI'], capture_output=True, text=True).stdout.split('\n')[0]
-    # tag or commit: (kind, plan or results, level of the label, side of the label, description)
-    ITEM = {'prereg-v1.0': ('registered', 'plan', 1.95, 'left', 'Preregistration v1.0'),
-            'prereg-v1.1': ('registered', 'plan', -1.2, 'left', 'v1.1: corrections\nbefore estimation'),
-            'phase3-prereg-v1.1': ('registered', 'results', 0.85, 'left', 'Mouse results frozen:\nleave-one-group-out\nundecidable'),
-            'prereg-v1.2': ('registered', 'plan', -1.2, 'left', 'v1.2: mdx genotype\nassigned from reads;\nleave-one-group-out\nbecomes post hoc'),
-            'prereg-v1.2-clarified': ('registered', 'plan', 1.25, 'left', 'Clarification 1:\n8 points, before opening'),
-            'prereg-v1.2-clarified-2': ('registered', 'plan', -1.2, 'right', 'Clarification 2: sex in\nGSE43698, after QC,\nbefore decisions'),
-            'phase4-results-v1.2': ('registered', 'results', 1.25, 'left', 'Results of the registered\nanalyses frozen'),
-            '11fb8c0': ('exploratory', 'results', -1.2, 'left', 'Exploratory analyses\n(after the decisions)'),
-            'posthoc-plan-v1': ('post hoc', 'plan', 1.95, 'left', 'Plan of the\npost hoc\nanalyses'),
-            'a839eff': ('post hoc', 'results', -1.2, 'left', 'Results'),
-            '1e8b7ab': ('post hoc', 'results', 0.8, 'right', 'Results'),
-            'posthoc-plan-v1.1': ('post hoc', 'plan', -1.2, 'right', 'Plan v1.1:\none analysis added'),
-            '124e002': ('post hoc', 'results', 1.9, 'right', 'Results'),
-            'posthoc-plan-v1.2': ('post hoc', 'plan', 0.85, 'left', 'Plan v1.2: one\nanalysis added'),
-            'c500b24': ('post hoc', 'results', -1.2, 'right', 'Results')}
-    PUSH2 = {'c500b24'}                                                  # push time written on two lines (narrow axis)
+    # ---- b: order of the plans, the results and the retrieval of the held-out data (instruction v22). Order only:
+    #      the items are placed at equal intervals in the order of their commit times; dates, times, hashes and pushes
+    #      are in Supplementary Table S1. Colour = kind of analysis; shape = plan or results.
+    tl, cm = timeline_data()
+    # tag or commit: (kind, plan or results, description)
+    ITEM = {'prereg-v1.0': ('registered', 'plan', 'Preregistration v1.0'),
+            'prereg-v1.1': ('registered', 'plan', 'v1.1: corrections\nbefore estimation'),
+            'phase3-prereg-v1.1': ('registered', 'results', 'Mouse results frozen:\nleave-one-group-out\nundecidable'),
+            'prereg-v1.2': ('registered', 'plan', 'v1.2: mdx genotype\nassigned from reads;\nleave-one-group-out\nbecomes post hoc'),
+            'prereg-v1.2-clarified': ('registered', 'plan', 'Clarification 1:\n8 points, before opening'),
+            'prereg-v1.2-clarified-2': ('registered', 'plan', 'Clarification 2: sex in\nGSE43698, after QC,\nbefore decisions'),
+            'phase4-results-v1.2': ('registered', 'results', 'Results of the registered\nanalyses frozen'),
+            '11fb8c0': ('exploratory', 'results', 'Exploratory analyses\n(after the decisions)'),
+            'posthoc-plan-v1': ('post hoc', 'plan', 'Plan of the post hoc\nanalyses'),
+            'a839eff': ('post hoc', 'results', 'Results'),
+            '1e8b7ab': ('post hoc', 'results', 'Results'),
+            'posthoc-plan-v1.1': ('post hoc', 'plan', 'Plan v1.1:\none analysis added'),
+            '124e002': ('post hoc', 'results', 'Results'),
+            'posthoc-plan-v1.2': ('post hoc', 'plan', 'Plan v1.2:\none analysis added'),
+            'c500b24': ('post hoc', 'results', 'Results')}
     KCOL = {'registered': BLUE, 'exploratory': AQUA, 'post hoc': PURPLE}
     ev = pd.concat([tl.assign(name=tl.tag, is_tag=True), cm.assign(name=cm.commit, is_tag=False)], ignore_index=True)
-    assert set(ev.name) == set(ITEM), set(ev.name) ^ set(ITEM)
-    d4, d8, d18 = pd.Timestamp('2026-12-04'), pd.Timestamp('2026-12-08'), pd.Timestamp('2026-12-18')
-    T = lambda day, h, m=0: day + pd.Timedelta(hours=h, minutes=m)
-    tt = tl.set_index('tag').time
-    a_open, b_res = tt['prereg-v1.2-clarified'], tt['phase4-results-v1.2']
-    yb, hb = 0.125, 0.215
-    spans = [((0.035, yb, 0.215, hb), T(d4, 8), T(d4, 16, 30), 2, 8, '4 December 2026'),
-             ((0.282, yb, 0.243, hb), T(d4, 16, 30), T(d4, 18, 30), None, 2, '4 December, time axis expanded from 16:30'),
-             ((0.60, yb, 0.245, hb), T(d8, 10), T(d8, 19), 2, 8, '8 December 2026'),
-             ((0.875, yb, 0.115, hb), T(d18, 17, 28), T(d18, 17, 52), [30, 40, 50], 0.6, '18 December 2026')]   # new day in the post hoc block
-    fig.text(0.012, 0.385, 'b  Record of the analysis plan (git tags and commits; commit time, JST)', fontsize=8, fontweight='bold')
-    axes = []
-    npu = 0
-    for k, (pos, t0, t1, hr, dxm, xl) in enumerate(spans):
-        a2 = fig.add_axes(pos)
-        axes.append(a2)
-        a2.set_xlim(t0, t1)
-        a2.set_ylim(-1.95, 2.5)
-        a2.axhline(0, color=INK2, lw=0.8)
-        for s in ('left', 'top', 'right'):
-            a2.spines[s].set_visible(False)
-        a2.set_yticks([])
-        a2.xaxis.set_major_formatter(mdates.DateFormatter('%H:%M'))
-        a2.xaxis.set_major_locator(mdates.MinuteLocator(byminute=hr) if isinstance(hr, list) else mdates.HourLocator(byhour=range(0, 24, hr)) if hr else mdates.MinuteLocator(byminute=[0, 30]))
-        a2.set_xlabel(xl, fontsize=5.4, color=INK2, labelpad=2)
-        if k < 2:
-            a2.axvspan(t0, min(a_open, t1), color=PALE_BLUE, alpha=0.45, lw=0, zorder=0)
-            if t1 > a_open:
-                a2.axvspan(a_open, b_res, color=PALE_ORANGE, alpha=0.6, lw=0, zorder=0)
-        for r in ev.itertuples():
-            if not (t0 <= r.time < t1):
-                continue
-            kind, what, lv, ha, desc = ITEM[r.name]
-            a2.plot([r.time, r.time], [0, lv - 0.45 * np.sign(lv)], color=GREY, lw=0.6, zorder=1)
-            a2.scatter([r.time], [0], s=26, color=KCOL[kind], zorder=3, edgecolor='white', linewidth=0.8, marker='o' if what == 'plan' else 's')
-            dx = pd.Timedelta(minutes=dxm * (1 if ha == 'left' else -1))
-            head = f'{r.name}\n{r.commit}  {r.time:%H:%M}' if r.is_tag else f'{r.commit}  {r.time:%H:%M}'
-            later = pu.time[pu.time >= r.time]                       # first push that contains this commit
-            if len(later) and not any(s[1] <= later.min() < s[2] for s in spans):
-                desc += f'\n(pushed {later.min():%-d %B,\n%H:%M})' if r.name in PUSH2 else f'\n(pushed {later.min():%-d %B, %H:%M})'  # a push outside the three axes is written out
-            a2.text(r.time + dx, lv, f'{head}\n{desc}', fontsize=5.0, ha=ha, va='center', linespacing=1.15)
-        for r in pu.itertuples():
-            if t0 <= r.time < t1:
-                a2.scatter([r.time], [-0.34], s=16, marker='^', color=INK, zorder=4, linewidth=0)
-                npu += 1
-    axes[0].text(0.0, 1.02, f'held-out data closed (first commit: {first[:10]})', transform=axes[0].transAxes, fontsize=5.3, color=INK2)
-    axes[1].text(a_open + (b_res - a_open) / 2, 1.02, 'held-out data open', transform=axes[1].get_xaxis_transform(), fontsize=5.3, ha='center', color=INK2)
-    axes[1].text(0.0, 1.02, 'closed', transform=axes[1].transAxes, fontsize=5.3, color=INK2)
-    axes[2].text(0.0, 1.02, 'post hoc analyses (plan recorded before each run)', transform=axes[2].transAxes, fontsize=5.3, color=INK2)
-    axes[1].plot([-0.012, 0.012], [-0.03, 0.03], transform=axes[1].transAxes, color=INK2, lw=0.7, clip_on=False)
-    axes[0].plot([0.988, 1.012], [-0.03, 0.03], transform=axes[0].transAxes, color=INK2, lw=0.7, clip_on=False)
+    assert set(ev.name) == set(ITEM) and len(ev) == 15, set(ev.name) ^ set(ITEM)
+    ev = ev.sort_values('time', kind='stable').reset_index(drop=True)
+    assert ev.time.is_monotonic_increasing and ev.time.is_unique          # the order drawn is the order of the commit times
+    names = list(ev.name)
+    i_open = names.index('prereg-v1.2-clarified-2')                      # first item after the held-out data were retrieved
+    i_post = names.index('posthoc-plan-v1')                              # the second row starts with the post hoc analyses
+    assert names[i_open - 1] == 'prereg-v1.2-clarified' and all(ITEM[n][0] == 'post hoc' for n in names[i_post:]) and \
+        all(ITEM[n][0] != 'post hoc' for n in names[:i_post])
+    fig.text(0.012, 0.385, 'b  Order of the analysis plans and the results (git tags and commits)', fontsize=8, fontweight='bold')
+    ab = fig.add_axes([0.03, 0.066, 0.955, 0.296])
+    ab.set_xlim(0, 1)
+    ab.set_ylim(0, 1)
+    ab.axis('off')
+    X0, DX = 0.062, 0.125                                                # equal intervals, the same in both rows
+    xs = [X0 + DX * (k if k < i_post else k - i_post) for k in range(15)]
+    xb = (xs[i_open - 1] + xs[i_open]) / 2                               # boundary between closed and open
+    rows = [dict(y=0.70, lo=0.455, hi=0.945, idx=range(0, i_post)), dict(y=0.135, lo=0.02, hi=0.375, idx=range(i_post, 15))]
+    x_end = [1.0, xs[14] + DX / 2]
+    # background: blue while the held-out data were closed, orange from the retrieval to the last item
+    ab.add_patch(plt.Rectangle((0, rows[0]['lo']), xb, rows[0]['hi'] - rows[0]['lo'], fc=PALE_BLUE, alpha=0.45, lw=0, zorder=0))
+    ab.add_patch(plt.Rectangle((xb, rows[0]['lo']), x_end[0] - xb, rows[0]['hi'] - rows[0]['lo'], fc=PALE_ORANGE, alpha=0.6, lw=0, zorder=0))
+    ab.add_patch(plt.Rectangle((0, rows[1]['lo']), x_end[1], rows[1]['hi'] - rows[1]['lo'], fc=PALE_ORANGE, alpha=0.6, lw=0, zorder=0))
+    ab.plot([xb, xb], [rows[0]['lo'], rows[0]['hi'] + 0.012], color=INK2, lw=0.6, zorder=1)
+    ab.text(0.004, rows[0]['hi'] + 0.018, 'held-out data closed', fontsize=5.3, color=INK2, va='bottom')
+    ab.text(xb, rows[0]['hi'] + 0.018, 'held-out data retrieved', fontsize=5.3, color=INK2, va='bottom', ha='center')
+    ab.text(x_end[0] - 0.004, rows[0]['hi'] + 0.018, 'held-out data open', fontsize=5.3, color=INK2, va='bottom', ha='right')
+    ab.text(x_end[1] + 0.008, (rows[1]['lo'] + rows[1]['hi']) / 2, 'held-out data open', fontsize=5.3, color=INK2, va='center', ha='left')
+
+    def bracket(k0, k1, y, label):                                       # section heading with a thin bracket over items k0..k1
+        xa, xz = xs[k0] - DX * 0.42, xs[k1] + DX * 0.42
+        ab.plot([xa, xa, xz, xz], [y - 0.016, y, y, y - 0.016], color=INK2, lw=0.5, zorder=1)
+        ab.text((xa + xz) / 2, y + 0.008, label, fontsize=5.3, color=INK2, ha='center', va='bottom')
+
+    i_expl = names.index('11fb8c0')
+    bracket(i_open, i_expl - 1, 0.885, 'registered analyses')
+    bracket(i_expl, i_expl, 0.885, 'exploratory analyses')
+    bracket(i_post, 14, 0.315, 'post hoc analyses (plan recorded before each run)')
+    for r, xe in zip(rows, x_end):
+        ks = list(r['idx'])
+        ab.annotate('', xy=(min(xs[ks[-1]] + DX * 0.5, xe - 0.004), r['y']), xytext=(max(xs[ks[0]] - DX * 0.5, 0.0), r['y']),
+                    arrowprops=dict(arrowstyle='-|>', color=INK2, lw=0.8, shrinkA=0, shrinkB=0, mutation_scale=6), zorder=1)
+        for k in ks:
+            n = names[k]
+            kind, what, desc = ITEM[n]
+            # first row: labels alternate above and below; second row: plans above, results below
+            up = (k % 2 == 0) if r is rows[0] else (what == 'plan')
+            ab.plot([xs[k], xs[k]], [r['y'], r['y'] + (0.045 if up else -0.045)], color=GREY, lw=0.6, zorder=1)
+            ab.scatter([xs[k]], [r['y']], s=26, color=KCOL[kind], zorder=3, edgecolor='white', linewidth=0.8, marker='o' if what == 'plan' else 's')
+            ab.text(xs[k], r['y'] + (0.055 if up else -0.055), f'{n}\n{desc}' if ev.is_tag[k] else desc, fontsize=5.0, ha='center',
+                    va='bottom' if up else 'top', linespacing=1.15)
     mk = lambda m, c, lab: Line2D([], [], marker=m, ls='', color=c, ms=4.5, label=lab)
     fig.legend(handles=[mk('o', BLUE, 'registered analyses: plan (tag)'), mk('s', BLUE, 'registered analyses: frozen results (tag)'),
                         mk('s', AQUA, 'exploratory analyses (commit)'), mk('o', PURPLE, 'post hoc analyses: plan (tag)'),
-                        mk('s', PURPLE, 'post hoc analyses: results (commit)'),
-                        Line2D([], [], marker='^', ls='', color=INK, ms=4, label=f'push to the remote repository ({npu} shown; local git record)')],
+                        mk('s', PURPLE, 'post hoc analyses: results (commit)')],
                loc='lower left', bbox_to_anchor=(0.03, 0.0), fontsize=5.4, handletextpad=0.2, ncol=3, columnspacing=1.5)
     save(fig, 'Figure1_design_timeline')
 

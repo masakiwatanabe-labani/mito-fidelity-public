@@ -47,7 +47,7 @@ Post hoc analyses were added before submission, after the held-out data had been
 
 ## How the analysis was conducted
 
-The analysis code was written and run by Claude Code (Anthropic), an AI coding agent, under the direction of the principal investigator (M.W.), who gave the instructions in a numbered series of instruction documents, made the decisions recorded in `prereg/CHANGELOG.md`, and reviewed each report before the next step. Every version of the plan (the preregistration, its clarifications, and the plan of the post hoc analyses) was committed before the analysis it governs was run; the tags and commit times are listed below and shown in Figure 1b. The instruction documents themselves are not in this repository.
+The analysis code was written and run by Claude Code (Anthropic), an AI coding agent, under the direction of the principal investigator (M.W.), who gave the instructions in a numbered series of instruction documents, made the decisions recorded in `prereg/CHANGELOG.md`, and reviewed each report before the next step. Every version of the plan (the preregistration, its clarifications, and the plan of the post hoc analyses) was committed before the analysis it governs was run; the tags and commit times are listed below and in Supplementary Table S1, and Figure 1b shows their order. The instruction documents themselves are not in this repository.
 
 ## Directory layout
 
@@ -93,7 +93,7 @@ Made mechanically by `figures/make_figure_table_map.py` (also written to `figure
 
 | Item | Output | Made by | Source data | Full list in |
 |---|---|---|---|---|
-| Figure 1 | `figures/out/Figure1_design_timeline` (.pdf, .png, .tiff) | `figures/make_figures.py` | 21 files: `analysis/effects/` (9), `analysis/p4/real/` (9), `figures/data/` (3) | SOURCES_figures.md |
+| Figure 1 | `figures/out/Figure1_design_timeline` (.pdf, .png, .tiff) | `figures/make_figures.py` | 20 files: `analysis/effects/` (9), `analysis/p4/real/` (9), `figures/data/` (2) | SOURCES_figures.md |
 | Figure 2 | `figures/out/Figure2_mouse_component` (.pdf, .png, .tiff) | `figures/make_figures.py` | 5 files: `analysis/results/` (1), `analysis/p4/real/` (3), `analysis/exploratory/` (1) | SOURCES_figures.md |
 | Figure 3 | `figures/out/Figure3_predictions_sensitivity` (.pdf, .png, .tiff) | `figures/make_figures.py` | 2 files: `analysis/p4/real/` (2) | SOURCES_figures.md |
 | Figure 4 | `figures/out/Figure4_direct_similarity` (.pdf, .png, .tiff) | `figures/make_figures.py` (with `make_figures_b.py`) | `analysis/posthoc/02_direct_similarity.tsv` | SOURCES_figures.md |
@@ -111,7 +111,7 @@ Made mechanically by `figures/make_figure_table_map.py` (also written to `figure
 | Figure S9 | `figures/out/FigureS9_GSE156267_labels` (.pdf, .png, .tiff) | `figures/make_supp.py` | 4 files: `analysis/v2/` (1), `pipeline/gene_level/` (1), `analysis/posthoc/` (2) | SOURCES_supplementary_figures.md |
 | Table 1 | `tables/Table1_datasets.tsv`, `.docx`, `Table1_footnotes.txt` | `figures/make_tables.py` | 30 files: `tables/dataset_roles.tsv`, `ledger/datasets.tsv`, `ledger/samples.tsv`, `analysis/effects/` (11), `analysis/p4/real/` (16) | SOURCES_tables.md |
 | Table 2 | `tables/Table2_model_selection.tsv`, `.docx` | `figures/make_tables.py` | 4 files: `analysis/exploratory/` (3), `analysis/p4/real/` (1) | SOURCES_tables.md |
-| Table S1 | `tables/TableS1_versions_tags.tsv` | `figures/make_tables.py` | `figures/data/timeline_tags.tsv` | SOURCES_tables.md |
+| Table S1 | `tables/TableS1_versions_tags.tsv` | `figures/make_tables.py` | 3 files: `figures/data/` (3) | SOURCES_tables.md |
 | Table S2 | `tables/TableS2_gene_sets.tsv` | `figures/make_tables.py` | 2 files: `analysis/genes/` (1), `analysis/p4/real/` (1) | SOURCES_tables.md |
 | Table S3 | `tables/TableS3_sensitivity_all.tsv` | `figures/make_tables.py` | `analysis/p4/real/results/sensitivity_predictions.tsv` | SOURCES_tables.md |
 | Table S4 | `tables/TableS4_secondary_dele1_proteome.tsv` | `figures/make_tables.py` | 2 files: `analysis/p4/real/` (2) | SOURCES_tables.md |
@@ -195,8 +195,8 @@ Other simulation runs have their times in `sim/results*/*.timing.json`. Times of
 The public repository is https://github.com/masakiwatanabe-labani/mito-fidelity-public (private until the manuscript is submitted). It is a copy of the original repository from which the full texts and supplementary files of third-party articles, and a few database records with personal e-mail addresses, have been removed **from the whole history** (27 paths, listed in `meta/REMOVED_FROM_HISTORY.txt` of the public copy and in section 1 of `meta/THIRD_PARTY_SOURCES.md`). Nothing else differs: the order of the commits, their messages, authors and dates, the names of the tags and every other file are the same.
 
 - Because files were removed from the history, **the commit hashes of the public copy differ from those of the original**. `HASH_MAP.tsv` in the public copy gives, for every commit, the original hash, the hash in the public copy, the commit time, the tag and the first line of the message.
-- **The hashes in Supplementary Table S1 and Figure 1b of the paper, and in the tables of this README, are those of the original repository.** They are the ones whose commit and push times were recorded before the analyses were run.
-- **In the public copy, too, the hashes written inside commit messages and documents are those of the working (original) repository**: the change logs, the result documents, Supplementary Table S1 and Figure 1b were not rewritten. Each of them can be looked up in `HASH_MAP.tsv` to find the corresponding commit of the public copy.
+- **The hashes in Supplementary Table S1 of the paper, and in the tables of this README, are those of the original repository.** They are the ones whose commit and push times were recorded before the analyses were run. Figure 1b shows only the order of the plans and the results, with the names of the tags; it carries no hash, date or time. The hashes, the commit times and the time of the first push that contains each commit are in Supplementary Table S1 (`tables/TableS1_versions_tags.tsv`).
+- **In the public copy, too, the hashes written inside commit messages and documents are those of the working (original) repository**: the change logs, the result documents and Supplementary Table S1 were not rewritten. Each of them can be looked up in `HASH_MAP.tsv` to find the corresponding commit of the public copy.
 - The original repository is kept private, with its history, tags and record of pushes unchanged, and will be disclosed to editors and reviewers on request.
 - **From its first push (9 December 2026) the public copy is not rebuilt**, so that its hashes stay fixed. Each later commit of the original repository is added to the public copy as one commit with the same changes, followed by a commit that adds its row to `HASH_MAP.tsv`; the history of the public copy is never rewritten and never force-pushed.
 

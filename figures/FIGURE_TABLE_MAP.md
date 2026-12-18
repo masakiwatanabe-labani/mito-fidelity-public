@@ -4,7 +4,7 @@ Made by `figures/make_figure_table_map.py` from `figures/SOURCES_figures.md`, `f
 
 | Item | Output | Made by | Source data | Full list in |
 |---|---|---|---|---|
-| Figure 1 | `figures/out/Figure1_design_timeline` (.pdf, .png, .tiff) | `figures/make_figures.py` | 21 files: `analysis/effects/` (9), `analysis/p4/real/` (9), `figures/data/` (3) | SOURCES_figures.md |
+| Figure 1 | `figures/out/Figure1_design_timeline` (.pdf, .png, .tiff) | `figures/make_figures.py` | 20 files: `analysis/effects/` (9), `analysis/p4/real/` (9), `figures/data/` (2) | SOURCES_figures.md |
 | Figure 2 | `figures/out/Figure2_mouse_component` (.pdf, .png, .tiff) | `figures/make_figures.py` | 5 files: `analysis/results/` (1), `analysis/p4/real/` (3), `analysis/exploratory/` (1) | SOURCES_figures.md |
 | Figure 3 | `figures/out/Figure3_predictions_sensitivity` (.pdf, .png, .tiff) | `figures/make_figures.py` | 2 files: `analysis/p4/real/` (2) | SOURCES_figures.md |
 | Figure 4 | `figures/out/Figure4_direct_similarity` (.pdf, .png, .tiff) | `figures/make_figures.py` (with `make_figures_b.py`) | `analysis/posthoc/02_direct_similarity.tsv` | SOURCES_figures.md |
@@ -23,7 +23,7 @@ Made by `figures/make_figure_table_map.py` from `figures/SOURCES_figures.md`, `f
 | Figure S10 | `figures/out/FigureS10_correlation_differences` (.pdf, .png, .tiff) | `figures/make_supp.py` | `analysis/posthoc/09_correlation_differences.tsv` | SOURCES_supplementary_figures.md |
 | Table 1 | `tables/Table1_datasets.tsv`, `.docx`, `Table1_footnotes.txt` | `figures/make_tables.py` | 30 files: `tables/dataset_roles.tsv`, `ledger/datasets.tsv`, `ledger/samples.tsv`, `analysis/effects/` (11), `analysis/p4/real/` (16) | SOURCES_tables.md |
 | Table 2 | `tables/Table2_model_selection.tsv`, `.docx` | `figures/make_tables.py` | 4 files: `analysis/exploratory/` (3), `analysis/p4/real/` (1) | SOURCES_tables.md |
-| Table S1 | `tables/TableS1_versions_tags.tsv` | `figures/make_tables.py` | `figures/data/timeline_tags.tsv` | SOURCES_tables.md |
+| Table S1 | `tables/TableS1_versions_tags.tsv` | `figures/make_tables.py` | 3 files: `figures/data/` (3) | SOURCES_tables.md |
 | Table S2 | `tables/TableS2_gene_sets.tsv` | `figures/make_tables.py` | 2 files: `analysis/genes/` (1), `analysis/p4/real/` (1) | SOURCES_tables.md |
 | Table S3 | `tables/TableS3_sensitivity_all.tsv` | `figures/make_tables.py` | `analysis/p4/real/results/sensitivity_predictions.tsv` | SOURCES_tables.md |
 | Table S4 | `tables/TableS4_secondary_dele1_proteome.tsv` | `figures/make_tables.py` | 2 files: `analysis/p4/real/` (2) | SOURCES_tables.md |

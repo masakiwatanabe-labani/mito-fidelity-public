@@ -1,11 +1,16 @@
-tag	commit	commit_time	held_out_data	content
-prereg-v1.0	05d94b3	2026-12-04T08:36:56+09:00	closed	Preregistration v1.0. Committed before any effect was estimated.
-prereg-v1.1	e052cbb	2026-12-04T08:55:47+09:00	closed	v1.1. Corrections before estimation: Twinkle group reduced to two datasets, gene sets fixed, list of 11 indicator genes, stop conditions.
-phase3-prereg-v1.1	ab7ce33	2026-12-04T10:08:58+09:00	closed	Frozen Phase 3 (mouse) results under v1.1. Prediction 1 not met: no interval could be formed in any group.
-prereg-v1.2	9b96a5e	2026-12-04T13:34:56+09:00	closed	v1.2. GSE156267 genotypes assigned from reads at the mdx site; prediction 1 becomes post hoc; one-component design added as secondary and sensitivity analysis. Made after the mouse results, before opening held-out data.
-prereg-v1.2-clarified	8f1e95f	2026-12-04T16:58:04+09:00	closed	Eight points settled before opening held-out data (section 18), including an inconsistency in the text about the internal contrast (14 vs 11 dystrophy patients).
-prereg-v1.2-clarified-2	f251d27	2026-12-04T17:50:21+09:00	open	Sex covariate in GSE43698 settled after quality control and before the decisions were run (section 18.1); sensitivity analyses 22-24 added.
-phase4-results-v1.2	914b19e	2026-12-04T17:59:25+09:00	open	Frozen Phase 4 results (decisions, secondary and sensitivity analyses).
-posthoc-plan-v1	5ed4795	2026-12-08T10:31:19+09:00	open	Plan of the post hoc analyses, version 1 (seven analyses), recorded before they were run.
-posthoc-plan-v1.1	f4be6b7	2026-12-08T17:56:21+09:00	open	Plan of the post hoc analyses, version 1.1: one analysis added (miR-133b genotype in GSE156267), recorded before it was run.
-posthoc-plan-v1.2	e550d2a	2026-12-18T17:34:48+09:00	open	Plan of the post hoc analyses, version 1.2: one analysis added (item 9, differences between correlations), recorded and pushed before it was run.
+tag	commit	commit_time	held_out_data	content	first_push_time
+prereg-v1.0	05d94b3	2026-12-04T08:36:56+09:00	closed	Preregistration v1.0. Committed before any effect was estimated.	2026-12-04T16:45:43+09:00
+prereg-v1.1	e052cbb	2026-12-04T08:55:47+09:00	closed	v1.1. Corrections before estimation: Twinkle group reduced to two datasets, gene sets fixed, list of 11 indicator genes, stop conditions.	2026-12-04T16:45:43+09:00
+phase3-prereg-v1.1	ab7ce33	2026-12-04T10:08:58+09:00	closed	Frozen Phase 3 (mouse) results under v1.1. Prediction 1 not met: no interval could be formed in any group.	2026-12-04T16:45:43+09:00
+prereg-v1.2	9b96a5e	2026-12-04T13:34:56+09:00	closed	v1.2. GSE156267 genotypes assigned from reads at the mdx site; prediction 1 becomes post hoc; one-component design added as secondary and sensitivity analysis. Made after the mouse results, before opening held-out data.	2026-12-04T16:45:43+09:00
+prereg-v1.2-clarified	8f1e95f	2026-12-04T16:58:04+09:00	closed	Eight points settled before opening held-out data (section 18), including an inconsistency in the text about the internal contrast (14 vs 11 dystrophy patients).	2026-12-04T16:58:09+09:00
+prereg-v1.2-clarified-2	f251d27	2026-12-04T17:50:21+09:00	open	Sex covariate in GSE43698 settled after quality control and before the decisions were run (section 18.1); sensitivity analyses 22-24 added.	2026-12-04T17:50:26+09:00
+phase4-results-v1.2	914b19e	2026-12-04T17:59:25+09:00	open	Frozen Phase 4 results (decisions, secondary and sensitivity analyses).	2026-12-04T18:03:13+09:00
+	11fb8c0	2026-12-04T18:08:41+09:00	open	Results of the exploratory analyses, run after the registered decisions.	2026-12-04T18:11:17+09:00
+posthoc-plan-v1	5ed4795	2026-12-08T10:31:19+09:00	open	Plan of the post hoc analyses, version 1 (seven analyses), recorded before they were run.	2026-12-08T10:31:22+09:00
+	a839eff	2026-12-08T10:53:46+09:00	open	Results of the post hoc analyses planned in version 1 (items 2 to 7 and part of item 1).	2026-12-08T17:52:28+09:00
+	1e8b7ab	2026-12-08T17:06:39+09:00	open	Results of the post hoc analyses planned in version 1 (item 1, re-runs of the simulations).	2026-12-08T17:52:28+09:00
+posthoc-plan-v1.1	f4be6b7	2026-12-08T17:56:21+09:00	open	Plan of the post hoc analyses, version 1.1: one analysis added (miR-133b genotype in GSE156267), recorded before it was run.	2026-12-08T17:56:22+09:00
+	124e002	2026-12-08T18:29:37+09:00	open	Results of the post hoc analysis added in version 1.1 (item 8).	2026-12-09T11:31:11+09:00
+posthoc-plan-v1.2	e550d2a	2026-12-18T17:34:48+09:00	open	Plan of the post hoc analyses, version 1.2: one analysis added (item 9, differences between correlations), recorded and pushed before it was run.	2026-12-18T17:34:50+09:00
+	c500b24	2026-12-18T17:40:04+09:00	open	Results of the post hoc analysis added in version 1.2 (item 9).	2026-12-18T22:56:39+09:00
