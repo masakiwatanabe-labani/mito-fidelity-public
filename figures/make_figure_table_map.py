@@ -36,7 +36,7 @@ order = lambda r: (0 if re.match(r'Figure \d', r[0]) else 1 if r[0].startswith('
 rows.sort(key=order)
 TOUT = {'Table 1': '`tables/Table1_datasets.tsv`, `.docx`, `Table1_footnotes.txt`', 'Table 2': '`tables/Table2_model_selection.tsv`, `.docx`', 'Supplementary Table S1': '`tables/TableS1_versions_tags.tsv`',
         'Supplementary Table S2': '`tables/TableS2_gene_sets.tsv`', 'Supplementary Table S3': '`tables/TableS3_sensitivity_all.tsv`', 'Supplementary Table S4': '`tables/TableS4_secondary_dele1_proteome.tsv`',
-        'Supplementary Table S5': '`tables/TableS5_model_selection_all.tsv`', 'Supplementary Table S6': '`tables/TableS6_simulation_by_condition.tsv`', 'Supplementary Table S8': '`tables/TableS8_bayes.tsv`'}
+        'Supplementary Table S5': '`tables/TableS5_model_selection_all.tsv`', 'Supplementary Table S6': '`tables/TableS6_simulation_by_condition.tsv`', 'Supplementary Table S8': '`tables/TableS8_bayes.tsv`', 'Supplementary Table S14': '`tables/TableS14_GSE18715_samples.tsv`'}
 T['Supplementary Table S5'] = T['Table 2']                      # written from the same source files as Table 2
 trow = {}
 for name, out in TOUT.items():
@@ -49,7 +49,7 @@ for l in open('tables/TABLES.md'):
     if m:
         files = m.group(3).strip(); k = re.search(r'(\d\d_)', files).group(1)
         trow[m.group(1)] = (l.split('|')[1].strip(), files, POST[k], 'the result files are the table (post hoc analysis; inputs are described in `analysis/posthoc/RESULTS_posthoc.md`)', 'tables/TABLES.md')
-tnames = ['Table 1', 'Table 2'] + [f'Table S{i}' for i in range(1, 14)]; assert set(tnames) == set(trow), set(tnames) ^ set(trow)
+tnames = ['Table 1', 'Table 2'] + [f'Table S{i}' for i in range(1, 15)]; assert set(tnames) == set(trow), set(tnames) ^ set(trow)
 L = ['# Figures and tables of the paper and the files of this repository', '',
      'Made by `figures/make_figure_table_map.py` from `figures/SOURCES_figures.md`, `figures/SOURCES_supplementary_figures.md`, `figures/SOURCES_tables.md` and `tables/TABLES.md`. '
      'The complete list of source files of each item, with md5 sums and commits, is in the file named in the last column. Tables M1-M3 of Supplementary Methods S1 are not made in this repository.', '',

@@ -61,7 +61,7 @@ n is the number of samples in the fitted contrast (read from the design file of 
 - w. Unpublished series; always reported with and without.
 - x. Age: original paper (PMID 37697056), Methods.
 
-## Table 2. Model-selection table
+## Table 2. Comparison of model and cohort signatures (registered as the model-selection table)
 
 The 16 contrasts of Figs 5 and 6; all contrasts and all columns are in Supplementary Table S5. Common-component coefficient: registered two-component fit (mouse mitochondrial datasets: component built without their own group). The one-component coefficient, the slope within the stress-response core (Quirós 2017 set; no errors-in-variables correction) and the OXPHOS median are exploratory, added after the decisions. GDF15, FGF21, TRIB3: log2 difference, disease or model vs control (registered indicator genes; human gene symbols are used for both species); not tested = filtered out or not measured in that dataset.
 
@@ -137,7 +137,7 @@ Values copied from `analysis/p4/real/results/dele1_interaction.tsv` and `protein
 | bottom 5% of the loading c̃ | 50 | 0.6400 | 0.1376 |  |
 | all measured proteins | 1419 | 0.5899 | 0.1879 | 0.0745 |
 
-## Supplementary Table S5. Model-selection table, all contrasts and all columns
+## Supplementary Table S5. Comparison of model and cohort signatures, all contrasts and all columns (registered as the model-selection table)
 
 Columns as in Table 2, plus the coefficient of the injury component, the model-specific fraction and the count of indicator genes. `tables/TableS5_model_selection_all.tsv`.
 
@@ -200,6 +200,31 @@ Values copied from `analysis/p4/real/results/bayes.tsv` (tag `phase4-results-v1.
 | conservation in patients (three cohorts combined) | 9054 | -0.2016 | 0.0218 | -0.2443 | -0.1589 | True |
 | conservation in patients, without GSE18715 | 9136 | -0.0619 | 0.0209 | -0.1029 | -0.0209 | True |
 | mitochondrial myopathy vs dystrophy | 9405 | 0.3717 | 0.0210 | 0.3306 | 0.4128 | True |
+
+## Supplementary Table S14. Samples of GSE18715
+
+The 18 samples of GSE18715 (6 POLG patients, 12 controls). GEO fields as registered (parsed GEO records, `meta/parsed/GSE18715.samples.tsv`); group from `ledger/samples.tsv`; "in the fitted contrast" and the sex term from the design file of the frozen fit (`analysis/p4/real/effects/GSE18715/X.tsv`; columns (Intercept), condcase, sexmale). The fitted model is `~ condition + sex` (registered gender); age and age group are not in the model. GEO `overall_design`, verbatim: "Patient and control subject from three age categories (<10; 11-49; >50) were selected. RNA was extracted from skeletal muscle biopsies and hybridized on Affymetrix microarrays." `tables/TableS14_GSE18715_samples.tsv`.
+
+| GSM | Group in the analysis | In the fitted contrast | GEO title | GEO source name | GEO disease state | GEO gender | GEO age | GEO age group | Basis of the grouping | Sex term of the fitted model (sexmale) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| GSM464614 | POLG patient | case | POLG1 patient P38 | skeletal muscle POLG1 patient | POLG1 | male | 36 | middle | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 1 |
+| GSM464615 | POLG patient | case | POLG1 patient P54 | skeletal muscle POLG1 patient | POLG2 | female | 23 | middle | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
+| GSM464616 | POLG patient | case | POLG1 patient P194 | skeletal muscle POLG1 patient | POLG3 | female | 0 | young | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
+| GSM464617 | POLG patient | case | POLG1 patient P423 | skeletal muscle POLG1 patient | POLG4 | female | 68 | old | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
+| GSM464618 | POLG patient | case | POLG1 patient P477 | skeletal muscle POLG1 patient | POLG5 | female | 50 | old | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
+| GSM464619 | POLG patient | case | POLG1 patient P509 | skeletal muscle POLG1 patient | POLG6 | female | 4 | young | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
+| GSM464620 | control | control | Control subject C3 | skeletal muscle control subject | control | female | 34 | middle | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
+| GSM464621 | control | control | Control subject C4 | skeletal muscle control subject | control | female | 64 | old | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
+| GSM464622 | control | control | Control subject C5 | skeletal muscle control subject | control | female | 17 | middle | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
+| GSM464623 | control | control | Control subject C7 | skeletal muscle control subject | control | female | 22 | middle | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
+| GSM464624 | control | control | Control subject C8 | skeletal muscle control subject | control | male | 53 | old | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 1 |
+| GSM464625 | control | control | Control subject C9 | skeletal muscle control subject | control | male | 25 | middle | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 1 |
+| GSM464626 | control | control | Control subject C11 | skeletal muscle control subject | control | male | 0 | young | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 1 |
+| GSM464627 | control | control | Control subject C12 | skeletal muscle control subject | control | male | 1 | young | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 1 |
+| GSM464628 | control | control | Control subject C13 | skeletal muscle control subject | control | male | 9 | young | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 1 |
+| GSM464629 | control | control | Control subject C14 | skeletal muscle control subject | control | male | 2 | young | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 1 |
+| GSM464630 | control | control | Control subject C15 | skeletal muscle control subject | control | female | 5 | young | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
+| GSM464631 | control | control | Control subject C16 | skeletal muscle control subject | control | male | 2 | young | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 1 |
 
 ## Supplementary Tables S7 and S9-S13: post hoc analyses
 

@@ -414,13 +414,13 @@ def fig3():
         r = P[P.prediction == pid].iloc[0]
         rd = reading_en(r.verdict)
         forest(ax, y, r, INK, s=34, lw=1.8, marker='D')
-        lab(y + 0.12, PRED[pid], fontsize=6.2, fontweight='bold')
+        lab(y + 0.12, PRED[pid] + (': three cohorts combined' if pid == '2' else ''), fontsize=6.2, fontweight='bold')
         lab(y - 0.42, f'(prediction {pid})', fontsize=4.9, color=INK2)
         ax.text(1.04, y, rd, transform=tr, fontsize=5.8, va='center', ha='left', fontweight='bold', color=READ_COL[rd], clip_on=False)
         y -= 1
         if extra is not None:
             forest(ax, y, P[P.prediction == extra].iloc[0], INK2, filled=False, marker='D')
-            lab(y, 'without GSE18715', fontsize=5.6)
+            lab(y, 'combined without GSE18715 (two cohorts)', fontsize=5.6)
             y -= 1
         if sub is not None:
             for r in P[P.prediction == sub].itertuples():

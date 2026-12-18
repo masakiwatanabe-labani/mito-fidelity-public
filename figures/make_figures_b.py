@@ -13,7 +13,9 @@ def group_names_right(ax, groups, x=1.03, fs=5.2):
 
 
 # ====================================================================================================== Figure 4
-F4ROW = {'mdx (GSE156267, regrouped)': 'mdx (GSE156267)', 'Common component c-hat': 'Common component ĉ', 'Injury component n-hat': 'Injury component n̂'}
+F4ROW = {'mdx (GSE156267, regrouped)': 'mdx (GSE156267)', 'Common component c-hat': 'Common component ĉ\n(mean effect of the four groups)', 'Injury component n-hat': 'Injury component n̂',
+         'Mean of the four groups': 'Mean correlation of the four groups'}
+F4FRAME = ('Common component c-hat', 'mdx (GSE156267, regrouped)', 'Injury component n-hat')   # rows compared with the three patient cohorts (post hoc item 9)
 F4COL = lambda c: (c.replace(' (TK2, mtDNA deletion)', '').replace(' (TWNK, mtDNA deletion)', '').replace(' (POLG)', '').replace(' (extra)', '')
                    .replace('GSE43698 dystrophies', 'GSE43698 dys.').replace(' (DMD)', ' DMD').replace('Myotubes, 3 inhibitors', 'Myotubes').replace('Exercise training', 'Exercise'))
 
@@ -26,7 +28,7 @@ def fig4():
     T = R[(R.block == 'table') & (R.statistic == 'pearson')]
     rows, cols = list(dict.fromkeys(T.row)), list(dict.fromkeys(T.column))
     fig = plt.figure(figsize=(W, 4.6))
-    pos = [(0.215, 'a', 'All analysis genes measured in the cohort', 'all genes'), (0.595, 'b', 'Stress-response core (36 genes)', 'stress-response core (Quiros, 36)')]
+    pos = [(0.215, 'a', 'All analysis genes measured in the cohort', 'all genes'), (0.595, 'b', 'Stress-response core', 'stress-response core (Quiros, 36)')]
     for x0, letter, ttl, sc in pos:
         ax = fig.add_axes([x0, 0.13, 0.36, 0.61])
         d = T[T.scope == sc]
@@ -40,8 +42,20 @@ def fig4():
             ax.axhline(y, color=INK2, lw=0.7)
         for x in (2.5, 4.5, 8.5):
             ax.axvline(x, color=INK2, lw=0.7)
+        ng = d.groupby('column').n_genes.agg(['min', 'max']).reindex(cols)      # genes compared in each column (same for every row)
+        assert (ng['min'] == ng['max']).all()
+        for j, n in enumerate(ng['max']):
+            ax.text(j, len(rows) - 0.38, str(int(n)), ha='center', va='top', fontsize=3.9, color=INK2)
+        if letter == 'a':                                                       # the row of numbers under each panel: genes compared in that column
+            ax.text(-0.62, len(rows) - 0.38, 'genes compared (both panels)', ha='right', va='top', fontsize=4.6, color=INK2)
         for x1, x2, lab in ((0, 2, 'patients'), (3, 4, 'extra'), (5, 8, 'dystrophy'), (9, 10, 'controls')):
-            ax.text((x1 + x2) / 2, len(rows) - 0.2, lab, ha='center', va='top', fontsize=5.2, color=INK2)
+            ax.text((x1 + x2) / 2, len(rows) + 0.25, lab, ha='center', va='top', fontsize=5.2, color=INK2)
+        fr = sorted(rows.index(r) for r in F4FRAME)                             # thin frames: patient columns x the three rows
+        runs = [[fr[0]]]
+        for i in fr[1:]:
+            runs[-1].append(i) if i == runs[-1][-1] + 1 else runs.append([i])
+        for run in runs:
+            ax.add_patch(plt.Rectangle((-0.5, run[0] - 0.5), 3, len(run), fill=False, ec=INK, lw=0.8, zorder=6, clip_on=False))
         tx = 0.012 if letter == 'a' else x0
         fig.text(tx, 0.936, f'{letter}  {ttl}', fontsize=8, fontweight='bold')
         fig.text(tx + 0.002, 0.965, 'POST HOC', fontsize=5.0, color='white', bbox=dict(boxstyle='round,pad=0.25', fc=GREY, ec='none'))
@@ -121,8 +135,9 @@ def fig5():
         zero(ax, vertical=False)
         ax.set_xlim(-2.6, 3.7)
         ax.set_ylim(-4.2, 7.4)
-        ax.set_xlabel('Mouse loading c̃')
-        ax.text(0.03, 0.97, f'{TARGET_EN[t]}\n{count(len(g))} genes, r = ' + num(f'{np.corrcoef(x, y)[0, 1]:.2f}') + f'\nstress response {a.sum()}, OXPHOS {o.sum()}',
+        if i == 1:                                                              # one label for the three panels (it does not fit under each)
+            ax.set_xlabel('Mouse loading c̃ (ĉ minus the part explained by n̂)')
+        ax.text(0.03, 0.97, f'{TARGET_EN[t]}\n{count(len(g))} genes, r with c̃ = ' + num(f'{np.corrcoef(x, y)[0, 1]:.2f}') + f'\nstress response {a.sum()}, OXPHOS {o.sum()}',
                 transform=ax.transAxes, va='top', fontsize=5.5, bbox=dict(fc='white', ec='none', pad=1.5, alpha=0.9), zorder=5, linespacing=1.2)
         if i == 0:
             ax.set_ylabel('Human log2 difference (patients vs controls)')
@@ -198,6 +213,9 @@ def fig6():
             ax.scatter([r.one_component], [r.pi_c], s=22, marker=m, color=c, edgecolor='white', linewidth=0.6, zorder=3)
         if r.dataset in lab and not r.dataset.startswith(('Exercise', 'Myotubes')):
             ax.annotate(lab[r.dataset][0], (r.one_component, r.pi_c), xytext=(4, 4), textcoords='offset points', fontsize=5.3)
+        if r.dataset.startswith('Exercise'):                                    # label and leader line as in panel a; both values read from the table
+            ax.annotate('Exercise (one-component ' + num(f'{r.one_component:.2f}') + ', two-component ' + num(f'{r.pi_c:.2f}') + ')', (r.one_component, r.pi_c), xytext=(0.04, 1.98),
+                        textcoords='data', fontsize=5.3, ha='left', va='center', arrowprops=dict(arrowstyle='-', color=GREY, lw=0.4, shrinkA=1, shrinkB=3))
     zero(ax)
     zero(ax, vertical=False)
     ax.set_xlim(-0.6, 2.4)

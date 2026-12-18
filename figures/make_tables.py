@@ -79,7 +79,8 @@ T2 = pd.DataFrame({'Group': [GROUPS5[g] for g in ROWS16.group], 'Dataset': ROWS1
 T2.to_csv(f'{T}/Table2_model_selection.tsv', sep='\t', index=False)
 T2NOTE = ('The 16 contrasts of Figs 5 and 6; all contrasts and all columns are in Supplementary Table S5. Common-component coefficient: registered two-component fit (mouse mitochondrial datasets: component built without their own group). The one-component coefficient, the slope within the stress-response core '
           '(Quirós 2017 set; no errors-in-variables correction) and the OXPHOS median are exploratory, added after the decisions. GDF15, FGF21, TRIB3: log2 difference, disease or model vs control (registered indicator genes; human gene symbols are used for both species); not tested = filtered out or not measured in that dataset.')
-OUTMD += ['## Table 2. Model-selection table', '', T2NOTE, '', md(T2), '']
+T2TITLE = 'Table 2. Comparison of model and cohort signatures (registered as the model-selection table)'
+OUTMD += [f'## {T2TITLE}', '', T2NOTE, '', md(T2), '']
 # ---------------- Supplementary Table S1: versions and tags
 start('Supplementary Table S1'); tl = tsv('figures/data/timeline_tags.tsv'); desc = {'prereg-v1.0': 'Preregistration v1.0. Committed before any effect was estimated.', 'prereg-v1.1': 'v1.1. Corrections before estimation: Twinkle group reduced to two datasets, gene sets fixed, list of 11 indicator genes, stop conditions.',
     'phase3-prereg-v1.1': 'Frozen Phase 3 (mouse) results under v1.1. Prediction 1 not met: no interval could be formed in any group.', 'prereg-v1.2': 'v1.2. GSE156267 genotypes assigned from reads at the mdx site; prediction 1 becomes post hoc; one-component design added as secondary and sensitivity analysis. Made after the mouse results, before opening held-out data.',
@@ -103,7 +104,25 @@ start('Supplementary Table S6'); v = tsv('sim/results/loo_v10.tsv'); par = ['con
 cols = {k: n for k, n in cols.items() if k in v.columns}; S4 = v[par + list(cols)].rename(columns=cols); S4.to_csv(f'{T}/TableS6_simulation_by_condition.tsv', sep='\t', index=False, float_format='%.4f')
 SIM_MD = ['## Supplementary Table S6. Simulation by condition', '', f'`tables/TableS6_simulation_by_condition.tsv`: the {len(S4)} conditions close to the measured mouse values (300 replicates each) with coverage, false-positive rate and power per prediction. Summary over conditions:', '', md(S4[list(cols.values())].agg(['min', 'median', 'max']).T.reset_index().rename(columns={'index': 'quantity'}), '{:.3f}'), '']
 # ---------------- Supplementary Table S5: model-selection table, all contrasts and all columns
-OUTMD += ['## Supplementary Table S5. Model-selection table, all contrasts and all columns', '', 'Columns as in Table 2, plus the coefficient of the injury component, the model-specific fraction and the count of indicator genes. `tables/TableS5_model_selection_all.tsv`.', '', md(S5.drop(columns=['Class'])), ''] + SIM_MD + S8MD()
+OUTMD += ['## Supplementary Table S5. Comparison of model and cohort signatures, all contrasts and all columns (registered as the model-selection table)', '', 'Columns as in Table 2, plus the coefficient of the injury component, the model-specific fraction and the count of indicator genes. `tables/TableS5_model_selection_all.tsv`.', '', md(S5.drop(columns=['Class'])), ''] + SIM_MD + S8MD()
+# ---------------- Supplementary Table S14: samples of GSE18715 (instruction v21). GEO fields from the parsed GEO records; the group and the
+#                  covariate are read from the ledger and from the design file of the fitted contrast. Nothing is typed in by hand
+def S14MD():
+    start('Supplementary Table S14'); led18 = sm[sm.gse == 'GSE18715'].set_index('gsm'); geo = tsv('meta/parsed/GSE18715.samples.tsv', quoting=3).set_index('gsm'); X = pd.read_csv(src('analysis/p4/real/effects/GSE18715/X.tsv'), sep='\t', comment='#').set_index('sample')
+    ser = open(src('meta/parsed/GSE18715.series.txt')).read(); od = re.search(r'overall_design\s*[=:\t]\s*(.+)', ser).group(1).strip()
+    field = lambda f, k: re.search(rf'{k}[=:] ?([^;|]*)', f).group(1).strip()
+    rows = []
+    for g in X.index:
+        f = geo.fields[g]; ds = field(f, 'disease state'); sn = field(f, 'source_name_ch1'); grp = led18.group[g]; case = int(X.condcase[g])
+        assert (grp == 'POLG patient') == (case == 1) == ds.startswith('POLG') == ('POLG1 patient' in sn) and (grp == 'control') == (ds == 'control') == ('control subject' in sn), g
+        assert led18.sex[g] == field(f, 'gender') and (led18.sex[g] == 'male') == (int(X.sexmale[g]) == 1), g
+        rows.append({'GSM': g, 'Group in the analysis': grp, 'In the fitted contrast': 'case' if case else 'control', 'GEO title': geo.title[g], 'GEO source name': sn, 'GEO disease state': ds, 'GEO gender': field(f, 'gender'), 'GEO age': field(f, 'age'), 'GEO age group': field(f, 'age group'),
+                     'Basis of the grouping': 'GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree', 'Sex term of the fitted model (sexmale)': int(X.sexmale[g])})
+    S = pd.DataFrame(rows); assert len(S) == 18 == len(led18) and set(S.GSM) == set(led18.index) and (S['In the fitted contrast'] == 'case').sum() == 6; S.to_csv(f'{T}/TableS14_GSE18715_samples.tsv', sep='\t', index=False)
+    note = (f'The 18 samples of GSE18715 ({(S["In the fitted contrast"] == "case").sum()} POLG patients, {(S["In the fitted contrast"] == "control").sum()} controls). GEO fields as registered (parsed GEO records, `meta/parsed/GSE18715.samples.tsv`); group from `ledger/samples.tsv`; "in the fitted contrast" and the sex term from the design file of the frozen fit '
+            f'(`analysis/p4/real/effects/GSE18715/X.tsv`; columns {", ".join(c for c in X.columns if c != "strata")}). The fitted model is `~ condition + sex` (registered gender); age and age group are not in the model. GEO `overall_design`, verbatim: "{od}" `tables/TableS14_GSE18715_samples.tsv`.')
+    return ['## Supplementary Table S14. Samples of GSE18715', '', note, '', md(S), '']
+OUTMD += S14MD()
 # ---------------- Word versions of Tables 1 and 2
 def to_docx(df, path, title, note, foot=(), italic_cols=(), widths=None):
     from docx import Document
@@ -136,7 +155,7 @@ def table1_docx():
             r = row.cells[k].paragraphs[0].add_run(marks); r.font.superscript = True; r.font.size = Pt(7.5)
     doc.save(f'{T}/Table1_datasets.docx')
 def table2_docx():
-    doc, t = to_docx(T2, None, 'Table 2. Model-selection table', T2NOTE, italic_cols=('GDF15', 'FGF21', 'TRIB3'), widths=[2.6, 4.6, 3.6, 3.6, 3.6, 3.6, 1.3, 1.3, 1.3]); doc.save(f'{T}/Table2_model_selection.docx')
+    doc, t = to_docx(T2, None, T2TITLE, T2NOTE, italic_cols=('GDF15', 'FGF21', 'TRIB3'), widths=[2.6, 4.6, 3.6, 3.6, 3.6, 3.6, 1.3, 1.3, 1.3]); doc.save(f'{T}/Table2_model_selection.docx')
 table1_docx(); table2_docx()
 OUTMD += [open('analysis/posthoc/TABLES_candidates.md').read()]   # Supplementary Tables S7 and S9-S13: files of the post hoc analyses
 open(f'{T}/TABLES.md', 'w').write('\n'.join(OUTMD)); write_sources('tables'); print(T1[['Accession', 'Tissue', 'n (case vs control)', 'Platform']].to_string()); print(T2.to_string())
