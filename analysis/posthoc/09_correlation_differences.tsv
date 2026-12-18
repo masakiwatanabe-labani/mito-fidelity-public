@@ -1,0 +1,61 @@
+scope	n_genes	cohort	quantity	statistic	value	boot_median	lower	upper	frac_boot_gt0	reading
+stress-response core	36	GSE43698 (TK2, mtDNA deletion)	r_c	pearson	0.5847	0.5655	0.3782	0.6620	1.0000	
+stress-response core	36	GSE43698 (TK2, mtDNA deletion)	r_mdx	pearson	0.5187	0.4570	0.1604	0.6275	0.9950	
+stress-response core	36	GSE43698 (TK2, mtDNA deletion)	r_nhat	pearson	0.3397	0.3138	0.0874	0.4912	0.9950	
+stress-response core	36	GSE43698 (TK2, mtDNA deletion)	d_c_minus_mdx	pearson	0.0660	0.0987	-0.1169	0.3805	0.8050	withheld
+stress-response core	36	GSE43698 (TK2, mtDNA deletion)	d_c_minus_nhat	pearson	0.2451	0.2370	0.0629	0.4212	0.9970	common component closer
+stress-response core	36	GSE43698 (TK2, mtDNA deletion)	r_c	spearman	0.4051	0.3653	0.1742	0.4780	1.0000	
+stress-response core	36	GSE43698 (TK2, mtDNA deletion)	r_mdx	spearman	0.3750	0.3279	0.1327	0.4667	0.9970	
+stress-response core	36	GSE43698 (TK2, mtDNA deletion)	r_nhat	spearman	0.1784	0.1782	0.0213	0.3285	0.9890	
+stress-response core	36	GSE43698 (TK2, mtDNA deletion)	d_c_minus_mdx	spearman	0.0301	0.0408	-0.2124	0.2613	0.6330	not used for the reading
+stress-response core	36	GSE43698 (TK2, mtDNA deletion)	d_c_minus_nhat	spearman	0.2268	0.1846	0.0080	0.3164	0.9780	not used for the reading
+stress-response core	33	GSE129811 (TWNK, mtDNA deletion)	r_c	pearson	0.7348	0.6754	0.5489	0.7696	1.0000	
+stress-response core	33	GSE129811 (TWNK, mtDNA deletion)	r_mdx	pearson	0.5126	0.4301	0.1926	0.6054	1.0000	
+stress-response core	33	GSE129811 (TWNK, mtDNA deletion)	r_nhat	pearson	0.3896	0.3492	0.1603	0.4896	1.0000	
+stress-response core	33	GSE129811 (TWNK, mtDNA deletion)	d_c_minus_mdx	pearson	0.2222	0.2407	0.0088	0.5123	0.9800	common component closer
+stress-response core	33	GSE129811 (TWNK, mtDNA deletion)	d_c_minus_nhat	pearson	0.3452	0.3228	0.1851	0.4965	1.0000	common component closer
+stress-response core	33	GSE129811 (TWNK, mtDNA deletion)	r_c	spearman	0.3459	0.3454	0.1751	0.5194	0.9990	
+stress-response core	33	GSE129811 (TWNK, mtDNA deletion)	r_mdx	spearman	0.3526	0.3172	0.1150	0.5070	0.9980	
+stress-response core	33	GSE129811 (TWNK, mtDNA deletion)	r_nhat	spearman	0.1544	0.1402	-0.0559	0.3586	0.9010	
+stress-response core	33	GSE129811 (TWNK, mtDNA deletion)	d_c_minus_mdx	spearman	-0.0067	0.0234	-0.2153	0.3009	0.5840	not used for the reading
+stress-response core	33	GSE129811 (TWNK, mtDNA deletion)	d_c_minus_nhat	spearman	0.1915	0.2015	0.0117	0.3884	0.9790	not used for the reading
+stress-response core	36	GSE18715 (POLG)	r_c	pearson	0.5981	0.5181	0.3262	0.6442	1.0000	
+stress-response core	36	GSE18715 (POLG)	r_mdx	pearson	0.3536	0.2796	0.0341	0.4664	0.9890	
+stress-response core	36	GSE18715 (POLG)	r_nhat	pearson	0.3658	0.3105	0.0901	0.4508	0.9940	
+stress-response core	36	GSE18715 (POLG)	d_c_minus_mdx	pearson	0.2445	0.2391	0.0519	0.4186	0.9910	common component closer
+stress-response core	36	GSE18715 (POLG)	d_c_minus_nhat	pearson	0.2322	0.2087	0.0443	0.3554	0.9930	common component closer
+stress-response core	36	GSE18715 (POLG)	r_c	spearman	0.3066	0.2875	0.1197	0.4003	1.0000	
+stress-response core	36	GSE18715 (POLG)	r_mdx	spearman	0.3838	0.3172	0.0909	0.5225	0.9980	
+stress-response core	36	GSE18715 (POLG)	r_nhat	spearman	0.1140	0.1180	-0.0680	0.3418	0.8940	
+stress-response core	36	GSE18715 (POLG)	d_c_minus_mdx	spearman	-0.0772	-0.0363	-0.2560	0.1977	0.3840	not used for the reading
+stress-response core	36	GSE18715 (POLG)	d_c_minus_nhat	spearman	0.1925	0.1624	-0.0351	0.3442	0.9470	not used for the reading
+all genes	9405	GSE43698 (TK2, mtDNA deletion)	r_c	pearson	0.0596	0.0443	-0.0552	0.1423	0.8240	
+all genes	9405	GSE43698 (TK2, mtDNA deletion)	r_mdx	pearson	0.0949	0.0808	-0.1494	0.2537	0.7450	
+all genes	9405	GSE43698 (TK2, mtDNA deletion)	r_nhat	pearson	0.0319	0.0276	-0.1430	0.1571	0.6180	
+all genes	9405	GSE43698 (TK2, mtDNA deletion)	d_c_minus_mdx	pearson	-0.0353	-0.0302	-0.2458	0.1963	0.4030	withheld
+all genes	9405	GSE43698 (TK2, mtDNA deletion)	d_c_minus_nhat	pearson	0.0277	0.0202	-0.1334	0.1756	0.6000	withheld
+all genes	9405	GSE43698 (TK2, mtDNA deletion)	r_c	spearman	0.0082	0.0005	-0.0970	0.0962	0.5060	
+all genes	9405	GSE43698 (TK2, mtDNA deletion)	r_mdx	spearman	0.0701	0.0567	-0.1467	0.2240	0.6970	
+all genes	9405	GSE43698 (TK2, mtDNA deletion)	r_nhat	spearman	0.0221	0.0175	-0.1241	0.1259	0.5940	
+all genes	9405	GSE43698 (TK2, mtDNA deletion)	d_c_minus_mdx	spearman	-0.0619	-0.0547	-0.2831	0.1814	0.3540	not used for the reading
+all genes	9405	GSE43698 (TK2, mtDNA deletion)	d_c_minus_nhat	spearman	-0.0139	-0.0145	-0.1724	0.1566	0.4440	not used for the reading
+all genes	9195	GSE129811 (TWNK, mtDNA deletion)	r_c	pearson	0.0368	0.0207	-0.0801	0.1163	0.6530	
+all genes	9195	GSE129811 (TWNK, mtDNA deletion)	r_mdx	pearson	0.2984	0.2266	0.0096	0.3578	0.9770	
+all genes	9195	GSE129811 (TWNK, mtDNA deletion)	r_nhat	pearson	0.1647	0.1277	0.0060	0.2128	0.9830	
+all genes	9195	GSE129811 (TWNK, mtDNA deletion)	d_c_minus_mdx	pearson	-0.2616	-0.2043	-0.3452	0.0033	0.0270	withheld
+all genes	9195	GSE129811 (TWNK, mtDNA deletion)	d_c_minus_nhat	pearson	-0.1279	-0.1078	-0.2318	0.0338	0.0580	withheld
+all genes	9195	GSE129811 (TWNK, mtDNA deletion)	r_c	spearman	-0.0473	-0.0398	-0.1428	0.0936	0.2860	
+all genes	9195	GSE129811 (TWNK, mtDNA deletion)	r_mdx	spearman	0.2069	0.1598	-0.0586	0.3212	0.9310	
+all genes	9195	GSE129811 (TWNK, mtDNA deletion)	r_nhat	spearman	0.1273	0.0915	-0.0248	0.1894	0.9410	
+all genes	9195	GSE129811 (TWNK, mtDNA deletion)	d_c_minus_mdx	spearman	-0.2541	-0.1975	-0.3524	0.0377	0.0490	not used for the reading
+all genes	9195	GSE129811 (TWNK, mtDNA deletion)	d_c_minus_nhat	spearman	-0.1745	-0.1338	-0.2636	0.0450	0.0660	not used for the reading
+all genes	9354	GSE18715 (POLG)	r_c	pearson	-0.0431	-0.0410	-0.1275	0.0413	0.1650	
+all genes	9354	GSE18715 (POLG)	r_mdx	pearson	0.1691	0.1360	0.0442	0.2309	0.9970	
+all genes	9354	GSE18715 (POLG)	r_nhat	pearson	0.0987	0.0859	0.0333	0.1327	1.0000	
+all genes	9354	GSE18715 (POLG)	d_c_minus_mdx	pearson	-0.2122	-0.1755	-0.3270	-0.0345	0.0130	mdx closer
+all genes	9354	GSE18715 (POLG)	d_c_minus_nhat	pearson	-0.1419	-0.1255	-0.2234	-0.0354	0.0120	injury component closer
+all genes	9354	GSE18715 (POLG)	r_c	spearman	-0.0866	-0.0771	-0.1722	0.0376	0.0920	
+all genes	9354	GSE18715 (POLG)	r_mdx	spearman	0.1564	0.1277	0.0112	0.2425	0.9860	
+all genes	9354	GSE18715 (POLG)	r_nhat	spearman	0.0956	0.0836	0.0151	0.1388	0.9900	
+all genes	9354	GSE18715 (POLG)	d_c_minus_mdx	spearman	-0.2430	-0.2012	-0.3756	-0.0249	0.0200	not used for the reading
+all genes	9354	GSE18715 (POLG)	d_c_minus_nhat	spearman	-0.1822	-0.1585	-0.2659	-0.0377	0.0120	not used for the reading

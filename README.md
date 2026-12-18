@@ -35,7 +35,7 @@ Exploratory analyses added after the decisions are kept apart in `analysis/explo
 
 ## Post hoc analyses
 
-Post hoc analyses were added before submission, after the held-out data had been opened and the registered decisions made (eight items in the plan; item 7 is a set of checks, not an analysis). The plan was written, committed, tagged and pushed **before each analysis was run**: `prereg/POSTHOC_PLAN.en.md` (Japanese original `POSTHOC_PLAN.md`), tag `posthoc-plan-v1` (commit `5ed4795`, 2026-12-08 10:31 JST; items 1-7) and tag `posthoc-plan-v1.1` (`f4be6b7`, 2026-12-08 17:56 JST; item 8). Results: `analysis/posthoc/RESULTS_posthoc.md`. They do not change any registered decision, frozen result or assignment of samples. Main results, as given in that file:
+Post hoc analyses were added before submission, after the held-out data had been opened and the registered decisions made (eight items in the plan; item 7 is a set of checks, not an analysis). The plan was written, committed, tagged and pushed **before each analysis was run**: `prereg/POSTHOC_PLAN.en.md` (Japanese original `POSTHOC_PLAN.md`), tag `posthoc-plan-v1` (commit `5ed4795`, 2026-12-08 10:31 JST; items 1-7) and tag `posthoc-plan-v1.1` (`f4be6b7`, 2026-12-08 17:56 JST; item 8) and tag `posthoc-plan-v1.2` (`e550d2a`, 2026-12-18 17:34 JST; item 9, differences between the correlations of Figure 4, added in response to a co-author's comment; results in the same file and in Supplementary Figure S10). Results: `analysis/posthoc/RESULTS_posthoc.md`. They do not change any registered decision, frozen result or assignment of samples. Main results, as given in that file:
 
 - **Simulations.** When the true coefficient was 0.3 or larger, the upper limit of the adopted interval fell below 0.3 in 0–0.09% of replicates in the 40 conditions near the measured values (at most 2.2% in any condition) and in 0.01–0.04% in the two sets of 500 conditions (at most 3.3% in any condition). In no replicate with a true coefficient of 0.10 or larger was the upper limit below 0.
 - **Direct similarity without regression, all analysis genes.** Pearson correlation between the common component and the effect in each patient cohort: −0.04 to 0.06 (all three resampling intervals included zero); between patient cohorts: 0.14 to 0.26; between each mouse group and the component built without it: 0.36 to 0.51.
@@ -83,7 +83,7 @@ The analysis code was written and run by Claude Code (Anthropic), an AI coding a
 | `phase4-results-v1.2` | `914b19e` | Frozen results of the registered analyses of the held-out data: decisions, secondary and sensitivity analyses |
 | `posthoc-plan-v1` | `5ed4795` | Plan of the post hoc analyses (items 1-7), recorded before they were run |
 | `posthoc-plan-v1.1` | `f4be6b7` | Plan of the post hoc analyses, version 1.1 (item 8 added), recorded before it was run |
-| `posthoc-plan-v1.2` | see `git rev-parse posthoc-plan-v1.2^{commit}` | Plan of the post hoc analyses, version 1.2 (item 9, differences between correlations, added on 2026-12-18), recorded before it was run |
+| `posthoc-plan-v1.2` | `e550d2a` | Plan of the post hoc analyses, version 1.2 (item 9, differences between correlations, added on 2026-12-18), recorded before it was run |
 
 Everything after `phase4-results-v1.2` is exploratory, post hoc or documentation.
 

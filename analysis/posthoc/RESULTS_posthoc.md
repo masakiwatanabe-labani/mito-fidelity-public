@@ -330,3 +330,78 @@
 | Figure S10 | Supplementary Figure S9 | `figures/out/FigureS9_GSE156267_labels` |
 
 図は `figures/make_figures.py`（Figure 4）と `figures/make_supp.py`（S3、S9）が、この節の結果のファイルから描く。`01_summarize.py`、`02_figure.py`、`06_label_checks.py` は書き換えていないので、再実行すると旧い名前（FigureS8〜S10）の図を書き出す。
+
+## Item 9: differences between correlations (instruction document version 21; plan version 1.2)
+
+Post hoc, added on 2026-12-18 in response to a comment of a co-author. The plan (`prereg/POSTHOC_PLAN.md`, addition of version 1.2; tag `posthoc-plan-v1.2`, commit `e550d2a`) was pushed at 2026-12-18 17:34 JST; the differences were computed from 2026-12-18 17:35:46 JST. It adds no decision criterion to the registered predictions and changes no registered decision or frozen result.
+
+**Method.** For each of the three patient cohorts and each of two sets of genes (stress-response core of Quirós among the analysis genes measured in the cohort; all analysis genes measured in the cohort), the Pearson correlation across genes of the patient effect with (1) the common component ĉ, (2) the mdx effect (grouping by reads, as in the main analysis) and (3) the injury component n̂, and the differences d1 = r(1) − r(2) and d2 = r(1) − r(3). The stored resamples of the main analysis (`boot.npy`, 1000 resamples; no new resampling) are used: within resample b all three correlations come from the effects of that resample. Script `09_correlation_differences.py`; table `09_correlation_differences.tsv`; check `09_reproduction_check.tsv`.
+
+**Checks before the differences were computed.** The 18 rows of `02_direct_similarity.tsv` (three rows by three cohorts by two sets, Pearson) were reproduced to four decimals for value, lower and upper (18/18 identical; the 18 Spearman rows also, 18/18). Numbers of genes: 36, 33, 36 (core) and 9405, 9195, 9354 (all genes). All datasets have 1000 resamples; the correlation could be computed in every resample (fraction not computable 0.0). The mdx array that enters n̂ (n̂ = column-wise mean of mdx, denervation and C26) is the same array as the one used for r(2) (`numpy.array_equal` true; maximal absolute difference between n̂ and the column-wise mean 0.0), so (2) and (3) use the same resample of mdx. No stopping condition was met.
+
+**Differences of Pearson correlations (reading by the rule fixed in the plan, 9-4).**
+
+| Set | Cohort | Genes | Difference | Point estimate | Median of resamples | 2.5th to 97.5th percentile | Fraction of resamples > 0 | Reading |
+|---|---|---|---|---|---|---|---|---|
+| stress-response core | GSE43698 (TK2, mtDNA deletion) | 36 | ĉ − mdx | 0.07 | 0.10 | −0.12 to 0.38 | 0.805 | withheld |
+| stress-response core | GSE43698 (TK2, mtDNA deletion) | 36 | ĉ − n̂ | 0.25 | 0.24 | 0.06 to 0.42 | 0.997 | common component closer |
+| stress-response core | GSE129811 (TWNK, mtDNA deletion) | 33 | ĉ − mdx | 0.22 | 0.24 | 0.01 to 0.51 | 0.980 | common component closer |
+| stress-response core | GSE129811 (TWNK, mtDNA deletion) | 33 | ĉ − n̂ | 0.35 | 0.32 | 0.19 to 0.50 | 1.000 | common component closer |
+| stress-response core | GSE18715 (POLG) | 36 | ĉ − mdx | 0.24 | 0.24 | 0.05 to 0.42 | 0.991 | common component closer |
+| stress-response core | GSE18715 (POLG) | 36 | ĉ − n̂ | 0.23 | 0.21 | 0.04 to 0.36 | 0.993 | common component closer |
+| all genes | GSE43698 (TK2, mtDNA deletion) | 9405 | ĉ − mdx | −0.04 | −0.03 | −0.25 to 0.20 | 0.403 | withheld |
+| all genes | GSE43698 (TK2, mtDNA deletion) | 9405 | ĉ − n̂ | 0.03 | 0.02 | −0.13 to 0.18 | 0.600 | withheld |
+| all genes | GSE129811 (TWNK, mtDNA deletion) | 9195 | ĉ − mdx | −0.26 | −0.20 | −0.35 to 0.00 | 0.027 | withheld |
+| all genes | GSE129811 (TWNK, mtDNA deletion) | 9195 | ĉ − n̂ | −0.13 | −0.11 | −0.23 to 0.03 | 0.058 | withheld |
+| all genes | GSE18715 (POLG) | 9354 | ĉ − mdx | −0.21 | −0.18 | −0.33 to −0.03 | 0.013 | mdx closer |
+| all genes | GSE18715 (POLG) | 9354 | ĉ − n̂ | −0.14 | −0.13 | −0.22 to −0.04 | 0.012 | injury component closer |
+
+**Summary** (a reading only when all three cohorts have the same reading other than withheld):
+
+- core, ĉ − mdx: withheld (GSE43698 withheld; GSE129811 and GSE18715 common component closer)
+- core, ĉ − n̂: common component closer (all three cohorts)
+- all genes, ĉ − mdx: withheld (GSE43698 and GSE129811 withheld; GSE18715 mdx closer)
+- all genes, ĉ − n̂: withheld (GSE43698 and GSE129811 withheld; GSE18715 injury component closer)
+
+**The three correlations (Pearson): point estimate, median of the resamples.**
+
+| Set | Cohort | r with ĉ: point, median | r with mdx: point, median | r with n̂: point, median |
+|---|---|---|---|---|
+| stress-response core | GSE43698 (TK2, mtDNA deletion) | 0.58, 0.57 | 0.52, 0.46 | 0.34, 0.31 |
+| stress-response core | GSE129811 (TWNK, mtDNA deletion) | 0.73, 0.68 | 0.51, 0.43 | 0.39, 0.35 |
+| stress-response core | GSE18715 (POLG) | 0.60, 0.52 | 0.35, 0.28 | 0.37, 0.31 |
+| all genes | GSE43698 (TK2, mtDNA deletion) | 0.06, 0.04 | 0.09, 0.08 | 0.03, 0.03 |
+| all genes | GSE129811 (TWNK, mtDNA deletion) | 0.04, 0.02 | 0.30, 0.23 | 0.16, 0.13 |
+| all genes | GSE18715 (POLG) | −0.04, −0.04 | 0.17, 0.14 | 0.10, 0.09 |
+
+**Spearman rank correlations (given alongside; not used for the reading).**
+
+| Set | Cohort | Genes | Difference | Point estimate | Median of resamples | 2.5th to 97.5th percentile | Fraction of resamples > 0 | Reading |
+|---|---|---|---|---|---|---|---|---|
+| stress-response core | GSE43698 (TK2, mtDNA deletion) | 36 | ĉ − mdx | 0.03 | 0.04 | −0.21 to 0.26 | 0.633 | |
+| stress-response core | GSE43698 (TK2, mtDNA deletion) | 36 | ĉ − n̂ | 0.23 | 0.18 | 0.01 to 0.32 | 0.978 | |
+| stress-response core | GSE129811 (TWNK, mtDNA deletion) | 33 | ĉ − mdx | −0.01 | 0.02 | −0.22 to 0.30 | 0.584 | |
+| stress-response core | GSE129811 (TWNK, mtDNA deletion) | 33 | ĉ − n̂ | 0.19 | 0.20 | 0.01 to 0.39 | 0.979 | |
+| stress-response core | GSE18715 (POLG) | 36 | ĉ − mdx | −0.08 | −0.04 | −0.26 to 0.20 | 0.384 | |
+| stress-response core | GSE18715 (POLG) | 36 | ĉ − n̂ | 0.19 | 0.16 | −0.04 to 0.34 | 0.947 | |
+| all genes | GSE43698 (TK2, mtDNA deletion) | 9405 | ĉ − mdx | −0.06 | −0.05 | −0.28 to 0.18 | 0.354 | |
+| all genes | GSE43698 (TK2, mtDNA deletion) | 9405 | ĉ − n̂ | −0.01 | −0.01 | −0.17 to 0.16 | 0.444 | |
+| all genes | GSE129811 (TWNK, mtDNA deletion) | 9195 | ĉ − mdx | −0.25 | −0.20 | −0.35 to 0.04 | 0.049 | |
+| all genes | GSE129811 (TWNK, mtDNA deletion) | 9195 | ĉ − n̂ | −0.17 | −0.13 | −0.26 to 0.04 | 0.066 | |
+| all genes | GSE18715 (POLG) | 9354 | ĉ − mdx | −0.24 | −0.20 | −0.38 to −0.02 | 0.020 | |
+| all genes | GSE18715 (POLG) | 9354 | ĉ − n̂ | −0.18 | −0.16 | −0.27 to −0.04 | 0.012 | |
+
+| Set | Cohort | r with ĉ: point, median | r with mdx: point, median | r with n̂: point, median |
+|---|---|---|---|---|
+| stress-response core | GSE43698 (TK2, mtDNA deletion) | 0.41, 0.37 | 0.38, 0.33 | 0.18, 0.18 |
+| stress-response core | GSE129811 (TWNK, mtDNA deletion) | 0.35, 0.35 | 0.35, 0.32 | 0.15, 0.14 |
+| stress-response core | GSE18715 (POLG) | 0.31, 0.29 | 0.38, 0.32 | 0.11, 0.12 |
+| all genes | GSE43698 (TK2, mtDNA deletion) | 0.01, 0.00 | 0.07, 0.06 | 0.02, 0.02 |
+| all genes | GSE129811 (TWNK, mtDNA deletion) | −0.05, −0.04 | 0.21, 0.16 | 0.13, 0.09 |
+| all genes | GSE18715 (POLG) | −0.09, −0.08 | 0.16, 0.13 | 0.10, 0.08 |
+
+**Notes for reading.** (i) As stated in the plan (9-5), the correlations in the resamples are lower than the point estimates (medians below the point estimates in most cells), and this attenuation is larger for mdx (one dataset) than for ĉ; the resample distribution of ĉ − mdx is therefore shifted towards the common component. In the core set the resample medians of ĉ − mdx are above the point estimates in two of three cohorts (GSE43698, GSE129811), and in all genes they are closer to 0 than the point estimates in the two cohorts with a clearly negative difference. (ii) The interval expresses the sampling of animals and patients with the genes fixed, not the choice of the 33 to 36 core genes. (iii) ĉ is a mean over six datasets and mdx is one dataset, so ĉ − mdx is not a comparison of one mitochondrial model with mdx. (iv) With Spearman correlations the core differences ĉ − mdx are near 0 (point estimates 0.03, −0.01, −0.08); the reading fixed in the plan uses Pearson only, and for ĉ − mdx in the core the two statistics do not agree. (v) No correction for multiplicity; all 12 differences are reported.
+
+**Figure.** Supplementary Figure S10 (`figures/out/FigureS10_correlation_differences`, drawn by `figures/make_supp.py` from `09_correlation_differences.tsv`).
+
+**Departures from the plan.** None in the method or the reading. One file not named in the plan was written: `09_reproduction_check.tsv` (the record of the check of reproduction).

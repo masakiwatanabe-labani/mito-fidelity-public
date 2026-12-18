@@ -289,7 +289,52 @@ def figS9():
     save(fig, 'FigureS9_GSE156267_labels', main=False)
 
 
+def figS10():
+    """Differences between correlations (post hoc item 9). Drawn from analysis/posthoc/09_correlation_differences.tsv
+    (statistic = pearson; values stored with four decimals). Nothing is recomputed here."""
+    start('Supplementary Figure S10')
+    D = tsv('analysis/posthoc/09_correlation_differences.tsv', keep_default_na=False)
+    D = D[(D.statistic == 'pearson') & D.quantity.str.startswith('d_')]
+    QL = {'d_c_minus_mdx': ('ĉ − mdx', ORANGE), 'd_c_minus_nhat': ('ĉ − n̂', PURPLE)}
+    SC = [('stress-response core', 'Stress-response core genes'), ('all genes', 'All analysis genes')]
+    fig, axs = plt.subplots(2, 1, figsize=(W, 4.9), sharex=True)
+    fig.subplots_adjust(left=0.35, right=0.81, bottom=0.165, top=0.90, hspace=0.42)
+    for ax, letter, (sc, ttl) in zip(axs, 'ab', SC):
+        d = D[D.scope == sc].reset_index(drop=True)
+        assert len(d) == 6 and list(d.quantity) == list(QL) * 3
+        labs = []
+        for i, r in d.iterrows():
+            y = i + (i // 2) * 0.5
+            lab, col = QL[r.quantity]
+            ax.plot([r.lower, r.upper], [y, y], color=col, lw=1.3, solid_capstyle='butt', zorder=2)
+            ax.plot(r.boot_median, y, 'o', ms=4.2, mfc='white', mec=col, mew=0.9, zorder=3)
+            ax.plot(r.value, y, 'D', ms=4.2, color=col, mec='white', mew=0.4, zorder=4)
+            rd = r.reading
+            ax.annotate(rd, (1, y), xycoords=('axes fraction', 'data'), xytext=(5, 0), textcoords='offset points', va='center', ha='left',
+                        fontsize=6, color=INK if rd != 'withheld' else GREY, fontweight='bold' if rd != 'withheld' else 'normal', annotation_clip=False)
+            labs.append((y, f'{r.cohort}, n = {count(r.n_genes)}:  {lab}' if i % 2 == 0 else lab))
+        zero(ax, color=INK2, lw=0.7)
+        ax.set_ylim(max(y for y, _ in labs) + 0.6, -0.6)
+        ax.set_yticks([y for y, _ in labs])
+        ax.set_yticklabels([l for _, l in labs], fontsize=6)
+        ax.tick_params(axis='y', length=0)
+        ax.grid(axis='x', color=GRID, lw=0.4)
+        ax.set_axisbelow(True)
+        panel(ax, letter, ttl, tag='post hoc' if letter == 'a' else None, pad=15)
+        ax.annotate('Reading', (1, 1), xycoords='axes fraction', xytext=(5, 3), textcoords='offset points', fontsize=6, color=INK2, va='bottom', annotation_clip=False)
+    ax = axs[1]
+    ax.set_xlabel('Difference of Pearson correlations')
+    lo, hi = float(D.lower.min()), float(D.upper.max())
+    ax.set_xlim(np.floor(lo * 10 - 0.5) / 10, np.ceil(hi * 10 + 0.5) / 10)
+    ax.annotate('common component closer', (0, 0), xycoords=('data', 'axes fraction'), xytext=(6, -30), textcoords='offset points', ha='left', va='top', fontsize=6, color=INK2, annotation_clip=False)
+    ax.annotate('mdx / injury component closer', (0, 0), xycoords=('data', 'axes fraction'), xytext=(-6, -30), textcoords='offset points', ha='right', va='top', fontsize=6, color=INK2, annotation_clip=False)
+    h = [Line2D([], [], marker='D', ls='', color=INK2, ms=4, label='point estimate (original effects)'), Line2D([], [], marker='o', ls='', mfc='white', mec=INK2, ms=4, label='median of 1000 resamples'),
+         Line2D([], [], color=INK2, lw=1.3, label='2.5th to 97.5th percentile of the resamples'), Line2D([], [], color=ORANGE, lw=1.3, label='ĉ − mdx'), Line2D([], [], color=PURPLE, lw=1.3, label='ĉ − n̂')]
+    fig.legend(handles=h, loc='lower center', ncol=5, fontsize=5.6, columnspacing=1.0, handletextpad=0.4, bbox_to_anchor=(0.5, 0.005))
+    save(fig, 'FigureS10_correlation_differences', main=False)
+
+
 if __name__ == '__main__':
-    for f in (figS1, figS2, figS3, figS4, figS5, figS6, figS7, figS8, figS9):
+    for f in (figS1, figS2, figS3, figS4, figS5, figS6, figS7, figS8, figS9, figS10):
         f()
     write_sources('supplementary figures')

@@ -1,0 +1,37 @@
+scope	cohort	quantity	statistic	n_genes_old	n_genes_new	old	new	identical
+stress-response core	GSE43698 (TK2, mtDNA deletion)	r_c	pearson	36	36	0.5847 0.3782 0.6620	0.5847 0.3782 0.6620	True
+stress-response core	GSE43698 (TK2, mtDNA deletion)	r_c	spearman	36	36	0.4051 0.1742 0.4780	0.4051 0.1742 0.4780	True
+stress-response core	GSE43698 (TK2, mtDNA deletion)	r_mdx	pearson	36	36	0.5187 0.1604 0.6275	0.5187 0.1604 0.6275	True
+stress-response core	GSE43698 (TK2, mtDNA deletion)	r_mdx	spearman	36	36	0.3750 0.1327 0.4667	0.3750 0.1327 0.4667	True
+stress-response core	GSE43698 (TK2, mtDNA deletion)	r_nhat	pearson	36	36	0.3397 0.0874 0.4912	0.3397 0.0874 0.4912	True
+stress-response core	GSE43698 (TK2, mtDNA deletion)	r_nhat	spearman	36	36	0.1784 0.0213 0.3285	0.1784 0.0213 0.3285	True
+all genes	GSE43698 (TK2, mtDNA deletion)	r_c	pearson	9405	9405	0.0596 -0.0552 0.1423	0.0596 -0.0552 0.1423	True
+all genes	GSE43698 (TK2, mtDNA deletion)	r_c	spearman	9405	9405	0.0082 -0.0970 0.0962	0.0082 -0.0970 0.0962	True
+all genes	GSE43698 (TK2, mtDNA deletion)	r_mdx	pearson	9405	9405	0.0949 -0.1494 0.2537	0.0949 -0.1494 0.2537	True
+all genes	GSE43698 (TK2, mtDNA deletion)	r_mdx	spearman	9405	9405	0.0701 -0.1467 0.2240	0.0701 -0.1467 0.2240	True
+all genes	GSE43698 (TK2, mtDNA deletion)	r_nhat	pearson	9405	9405	0.0319 -0.1430 0.1571	0.0319 -0.1430 0.1571	True
+all genes	GSE43698 (TK2, mtDNA deletion)	r_nhat	spearman	9405	9405	0.0221 -0.1241 0.1259	0.0221 -0.1241 0.1259	True
+stress-response core	GSE129811 (TWNK, mtDNA deletion)	r_c	pearson	33	33	0.7348 0.5489 0.7696	0.7348 0.5489 0.7696	True
+stress-response core	GSE129811 (TWNK, mtDNA deletion)	r_c	spearman	33	33	0.3459 0.1751 0.5194	0.3459 0.1751 0.5194	True
+stress-response core	GSE129811 (TWNK, mtDNA deletion)	r_mdx	pearson	33	33	0.5126 0.1926 0.6054	0.5126 0.1926 0.6054	True
+stress-response core	GSE129811 (TWNK, mtDNA deletion)	r_mdx	spearman	33	33	0.3526 0.1150 0.5070	0.3526 0.1150 0.5070	True
+stress-response core	GSE129811 (TWNK, mtDNA deletion)	r_nhat	pearson	33	33	0.3896 0.1603 0.4896	0.3896 0.1603 0.4896	True
+stress-response core	GSE129811 (TWNK, mtDNA deletion)	r_nhat	spearman	33	33	0.1544 -0.0559 0.3586	0.1544 -0.0559 0.3586	True
+all genes	GSE129811 (TWNK, mtDNA deletion)	r_c	pearson	9195	9195	0.0368 -0.0801 0.1163	0.0368 -0.0801 0.1163	True
+all genes	GSE129811 (TWNK, mtDNA deletion)	r_c	spearman	9195	9195	-0.0473 -0.1428 0.0936	-0.0473 -0.1428 0.0936	True
+all genes	GSE129811 (TWNK, mtDNA deletion)	r_mdx	pearson	9195	9195	0.2984 0.0096 0.3578	0.2984 0.0096 0.3578	True
+all genes	GSE129811 (TWNK, mtDNA deletion)	r_mdx	spearman	9195	9195	0.2069 -0.0586 0.3212	0.2069 -0.0586 0.3212	True
+all genes	GSE129811 (TWNK, mtDNA deletion)	r_nhat	pearson	9195	9195	0.1647 0.0060 0.2128	0.1647 0.0060 0.2128	True
+all genes	GSE129811 (TWNK, mtDNA deletion)	r_nhat	spearman	9195	9195	0.1273 -0.0248 0.1894	0.1273 -0.0248 0.1894	True
+stress-response core	GSE18715 (POLG)	r_c	pearson	36	36	0.5981 0.3262 0.6442	0.5981 0.3262 0.6442	True
+stress-response core	GSE18715 (POLG)	r_c	spearman	36	36	0.3066 0.1197 0.4003	0.3066 0.1197 0.4003	True
+stress-response core	GSE18715 (POLG)	r_mdx	pearson	36	36	0.3536 0.0341 0.4664	0.3536 0.0341 0.4664	True
+stress-response core	GSE18715 (POLG)	r_mdx	spearman	36	36	0.3838 0.0909 0.5225	0.3838 0.0909 0.5225	True
+stress-response core	GSE18715 (POLG)	r_nhat	pearson	36	36	0.3658 0.0901 0.4508	0.3658 0.0901 0.4508	True
+stress-response core	GSE18715 (POLG)	r_nhat	spearman	36	36	0.1140 -0.0680 0.3418	0.1140 -0.0680 0.3418	True
+all genes	GSE18715 (POLG)	r_c	pearson	9354	9354	-0.0431 -0.1275 0.0413	-0.0431 -0.1275 0.0413	True
+all genes	GSE18715 (POLG)	r_c	spearman	9354	9354	-0.0866 -0.1722 0.0376	-0.0866 -0.1722 0.0376	True
+all genes	GSE18715 (POLG)	r_mdx	pearson	9354	9354	0.1691 0.0442 0.2309	0.1691 0.0442 0.2309	True
+all genes	GSE18715 (POLG)	r_mdx	spearman	9354	9354	0.1564 0.0112 0.2425	0.1564 0.0112 0.2425	True
+all genes	GSE18715 (POLG)	r_nhat	pearson	9354	9354	0.0987 0.0333 0.1327	0.0987 0.0333 0.1327	True
+all genes	GSE18715 (POLG)	r_nhat	spearman	9354	9354	0.0956 0.0151 0.1388	0.0956 0.0151 0.1388	True
