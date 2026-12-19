@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite it as below. The article will be added as the preferred citation after submission."
 type: software
-title: "Mouse Models of Mitochondrial Myopathy Reproduce Core Stress Responses but Show Limited Transcriptome-Wide Concordance with Patient Muscle: analysis plan, code and results"
+title: "Mouse Models of Mitochondrial Myopathy Reproduce the Induction of Key Stress-Response Genes but Show Limited Transcriptome-Wide Concordance with Patient Muscle: analysis plan, code and results"
 authors:
   - family-names: Watanabe
     given-names: Masaki

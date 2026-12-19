@@ -1,6 +1,6 @@
 # mito-fidelity
 
-**Mouse Models of Mitochondrial Myopathy Reproduce Core Stress Responses but Show Limited Transcriptome-Wide Concordance with Patient Muscle**
+**Mouse Models of Mitochondrial Myopathy Reproduce the Induction of Key Stress-Response Genes but Show Limited Transcriptome-Wide Concordance with Patient Muscle**
 
 Masaki Watanabe, Nobuya Sasaki (Kitasato University)
 

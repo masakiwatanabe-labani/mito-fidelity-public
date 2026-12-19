@@ -14,7 +14,7 @@ Copyright (c) 2026 Masaki Watanabe and Nobuya Sasaki.
 
 You are free to share and adapt the material covered by CC BY 4.0 for any purpose, provided that you give appropriate credit, provide a link to the licence, and indicate if changes were made. The full legal text is at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-Suggested credit: Watanabe M, Sasaki N. Mouse Models of Mitochondrial Myopathy Reproduce Core Stress Responses but Show Limited Transcriptome-Wide Concordance with Patient Muscle (analysis repository), 2026. See `CITATION.cff`.
+Suggested credit: Watanabe M, Sasaki N. Mouse Models of Mitochondrial Myopathy Reproduce the Induction of Key Stress-Response Genes but Show Limited Transcriptome-Wide Concordance with Patient Muscle (analysis repository), 2026. See `CITATION.cff`.
 
 ## Notes
 
