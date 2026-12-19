@@ -1,0 +1,19 @@
+Difference between the three functions copied into analysis/posthoc/11_injury_only_target.py and their originals in sim/loo_sim.py
+(unified diff without context; every other function is imported from sim/loo_sim.py unchanged).
+
+### mean_var: identical
+
+### generate: 1 lines added or changed, 1 lines removed or changed
+--- sim/loo_sim.py:generate
++++ analysis/posthoc/11_injury_only_target.py:generate
+@@ -28 +28 @@
+-    for d in V['human_mito']: target('hm', d, {'A': (pih, bm), 'A0': (0.0, bm)})
++    for d in V['human_mito']: target('hm', d, dict({'A': (pih, bm), 'A0': (0.0, bm)}, **{f'Z{i}': (0.0, b) for i, b in enumerate(B_TARGET)}, **{f'P{i}': (pih, b) for i, b in enumerate(B_TARGET)}))   # ADDED (item 11): scenarios of the target only; no random number is drawn for them
+
+### one_rep: 3 lines added or changed, 0 lines removed or changed
+--- sim/loo_sim.py:one_rep
++++ analysis/posthoc/11_injury_only_target.py:one_rep
+@@ -66,0 +67,3 @@
++    for s in NEW_SCEN:   # ADDED (item 11): summaries of the added scenarios (coefficient of the common component, and of the injury component 'hmn')
++        tags = [t for t in est if t[:3] == ('A', 'hm', s)]; summarize(f'hm_{s}', *pooled(tags)); summarize(f'hm_no18715_{s}', *pooled(tags[:2]))
++        summarize(f'hmn_{s}', *pooled(tags, 'pn')); summarize(f'hmn_no18715_{s}', *pooled(tags[:2], 'pn'))

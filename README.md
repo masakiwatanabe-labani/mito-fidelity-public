@@ -35,7 +35,7 @@ Exploratory analyses added after the decisions are kept apart in `analysis/explo
 
 ## Post hoc analyses
 
-Post hoc analyses were added before submission, after the held-out data had been opened and the registered decisions made (eight items in the plan; item 7 is a set of checks, not an analysis). The plan was written, committed, tagged and pushed **before each analysis was run**: `prereg/POSTHOC_PLAN.en.md` (Japanese original `POSTHOC_PLAN.md`), tag `posthoc-plan-v1` (commit `5ed4795`, 2026-12-08 10:31 JST; items 1-7) and tag `posthoc-plan-v1.1` (`f4be6b7`, 2026-12-08 17:56 JST; item 8) and tag `posthoc-plan-v1.2` (`e550d2a`, 2026-12-18 17:34 JST; item 9, differences between the correlations of Figure 4, added in response to a co-author's comment; results in the same file and in Supplementary Figure S10). Results: `analysis/posthoc/RESULTS_posthoc.md`. They do not change any registered decision, frozen result or assignment of samples. Main results, as given in that file:
+Post hoc analyses were added before submission, after the held-out data had been opened and the registered decisions made (eleven items in the plan; item 7 is a set of checks, not an analysis). The plan was written, committed, tagged and pushed **before each analysis was run**: `prereg/POSTHOC_PLAN.en.md` (Japanese original `POSTHOC_PLAN.md`), tag `posthoc-plan-v1` (commit `5ed4795`, 2026-12-08 10:31 JST; items 1-7) and tag `posthoc-plan-v1.1` (`f4be6b7`, 2026-12-08 17:56 JST; item 8) and tag `posthoc-plan-v1.2` (`e550d2a`, 2026-12-18 17:34 JST; item 9, differences between the correlations of Figure 4, added in response to a co-author's comment; results in the same file and in Supplementary Figure S10) and tag `posthoc-plan-v1.3` (`6570455`, 2026-12-19 08:41 JST; items 10 and 11, robustness of the correlation in the stress-response core and simulation of a target that carries only the injury component, added in response to external comments on the manuscript; Supplementary Tables S16 and S17, Supplementary Figure S11). Results: `analysis/posthoc/RESULTS_posthoc.md`. They do not change any registered decision, frozen result or assignment of samples. Main results, as given in that file:
 
 - **Simulations.** When the true coefficient was 0.3 or larger, the upper limit of the adopted interval fell below 0.3 in 0–0.09% of replicates in the 40 conditions near the measured values (at most 2.2% in any condition) and in 0.01–0.04% in the two sets of 500 conditions (at most 3.3% in any condition). In no replicate with a true coefficient of 0.10 or larger was the upper limit below 0.
 - **Direct similarity without regression, all analysis genes.** Pearson correlation between the common component and the effect in each patient cohort: −0.04 to 0.06 (all three resampling intervals included zero); between patient cohorts: 0.14 to 0.26; between each mouse group and the component built without it: 0.36 to 0.51.
@@ -84,7 +84,7 @@ The analysis code was written and run by Claude Code (Anthropic), an AI coding a
 | `posthoc-plan-v1` | `5ed4795` | Plan of the post hoc analyses (items 1-7), recorded before they were run |
 | `posthoc-plan-v1.1` | `f4be6b7` | Plan of the post hoc analyses, version 1.1 (item 8 added), recorded before it was run |
 | `posthoc-plan-v1.2` | `e550d2a` | Plan of the post hoc analyses, version 1.2 (item 9, differences between correlations, added on 2026-12-18), recorded before it was run |
-| `posthoc-plan-v1.3` | commit of this row (`git rev-parse posthoc-plan-v1.3^{commit}`) | Plan of the post hoc analyses, version 1.3 (items 10 and 11, robustness of the correlation in the core and simulation of an injury-only target, added on 2026-12-19), recorded before they were run |
+| `posthoc-plan-v1.3` | `6570455` | Plan of the post hoc analyses, version 1.3 (items 10 and 11, robustness of the correlation in the core and simulation of an injury-only target, added on 2026-12-19), recorded before they were run |
 
 Everything after `phase4-results-v1.2` is exploratory, post hoc or documentation.
 
@@ -110,6 +110,8 @@ Made mechanically by `figures/make_figure_table_map.py` (also written to `figure
 | Figure S7 | `figures/out/FigureS7_oxphos_all` (.pdf, .png, .tiff) | `figures/make_supp.py` | 2 files: `analysis/exploratory/` (2) | SOURCES_supplementary_figures.md |
 | Figure S8 | `figures/out/FigureS8_GSE43698_sex` (.pdf, .png, .tiff) | `figures/make_supp.py` | 2 files: `analysis/p4/real/` (2) | SOURCES_supplementary_figures.md |
 | Figure S9 | `figures/out/FigureS9_GSE156267_labels` (.pdf, .png, .tiff) | `figures/make_supp.py` | 4 files: `analysis/v2/` (1), `pipeline/gene_level/` (1), `analysis/posthoc/` (2) | SOURCES_supplementary_figures.md |
+| Figure S10 | `figures/out/FigureS10_correlation_differences` (.pdf, .png, .tiff) | `figures/make_supp.py` | `analysis/posthoc/09_correlation_differences.tsv` | SOURCES_supplementary_figures.md |
+| Figure S11 | `figures/out/FigureS11_injury_only_target` (.pdf, .png, .tiff) | `figures/make_supp.py` | `analysis/posthoc/11_injury_only_target.tsv` | SOURCES_supplementary_figures.md |
 | Table 1 | `tables/Table1_datasets.tsv`, `.docx`, `Table1_footnotes.txt` | `figures/make_tables.py` | 30 files: `tables/dataset_roles.tsv`, `ledger/datasets.tsv`, `ledger/samples.tsv`, `analysis/effects/` (11), `analysis/p4/real/` (16) | SOURCES_tables.md |
 | Table 2 | `tables/Table2_model_selection.tsv`, `.docx` | `figures/make_tables.py` | 4 files: `analysis/exploratory/` (3), `analysis/p4/real/` (1) | SOURCES_tables.md |
 | Table S1 | `tables/TableS1_versions_tags.tsv` | `figures/make_tables.py` | 3 files: `figures/data/` (3) | SOURCES_tables.md |
@@ -125,6 +127,9 @@ Made mechanically by `figures/make_figure_table_map.py` (also written to `figure
 | Table S11 | `analysis/posthoc/04_core_vs_rest.tsv` | `analysis/posthoc/04_core_vs_rest.py` | the result files are the table (post hoc analysis; inputs are described in `analysis/posthoc/RESULTS_posthoc.md`) | tables/TABLES.md |
 | Table S12 (b, c) | `analysis/posthoc/06_GSE156267_marker_genes.tsv`, `06_GSE156267_samples.tsv`, `06_GSE43698_sex_probes.tsv` | `analysis/posthoc/06_label_checks.py` | the result files are the table (post hoc analysis; inputs are described in `analysis/posthoc/RESULTS_posthoc.md`) | tables/TABLES.md |
 | Table S13 (b-d) | `analysis/posthoc/08_miR133b_genotype.tsv`, `08_miR133b_sensitivity.tsv`, `08_miR133b_components.tsv` | `analysis/posthoc/08a_effects_miR133b.R`, `08_miR133b_sensitivity.py`, `08b_mir133b_reads.sh`, `08c_mir133b_count.py` | the result files are the table (post hoc analysis; inputs are described in `analysis/posthoc/RESULTS_posthoc.md`) | tables/TABLES.md |
+| Table S14 | `tables/TableS14_GSE18715_samples.tsv` | `figures/make_tables.py` | 3 files: `meta/parsed/` (2), `analysis/p4/real/` (1) | SOURCES_tables.md |
+| Table S16 | `tables/TableS16_core_robustness.tsv` | `figures/make_tables.py` | `analysis/posthoc/10_core_robustness.tsv` | SOURCES_tables.md |
+| Table S17 | `tables/TableS17_injury_only_target.tsv` | `figures/make_tables.py` | `analysis/posthoc/11_injury_only_target.tsv` | SOURCES_tables.md |
 
 ## Reproducing
 

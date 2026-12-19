@@ -1,0 +1,136 @@
+cohort	analysis	k_removed	genes_removed	n_genes	statistic	value	boot_median	lower	upper	frac_boot_gt0	selection	used_for_reading	reading
+GSE43698 (TK2, mtDNA deletion)	all core genes	0		36	pearson r	0.5847	0.5655	0.3782	0.6620	1.0000	none removed		depends on a few genes
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Slc1a5	35	pearson r	0.5795					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Dnase2a	35	pearson r	0.5794					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	G0s2	35	pearson r	0.6571					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Etv5	35	pearson r	0.5861					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Unc5b	35	pearson r	0.6242					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Aldh1l2	35	pearson r	0.5872					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Wars1	35	pearson r	0.5844					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Tnfrsf21	35	pearson r	0.5799					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Vegfa	35	pearson r	0.5807					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Psat1	35	pearson r	0.5727					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Vldlr	35	pearson r	0.5817					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Niban1	35	pearson r	0.5930					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Atf3	35	pearson r	0.5969					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Ddr2	35	pearson r	0.5832					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Chac1	35	pearson r	0.5880					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Cth	35	pearson r	0.6331					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Hint2	35	pearson r	0.5930					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Slc6a9	35	pearson r	0.5916					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Sesn2	35	pearson r	0.5950					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Psph	35	pearson r	0.5874					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Asns	35	pearson r	0.5575					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Gars1	35	pearson r	0.5900					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Nupr1	35	pearson r	0.5829					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Bgn	35	pearson r	0.5759					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Eif4ebp1	35	pearson r	0.5839					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Trib3	35	pearson r	0.3894					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Larp6	35	pearson r	0.6018					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Fzd8	35	pearson r	0.5873					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Samd10	35	pearson r	0.5823					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Pck2	35	pearson r	0.5846					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Il20rb	35	pearson r	0.5746					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Spred2	35	pearson r	0.5823					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Amigo2	35	pearson r	0.5843					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Phgdh	35	pearson r	0.5794					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Sars1	35	pearson r	0.5848					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, each gene	1	Eif2s2	35	pearson r	0.5833					every core gene in turn (point estimate only)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, minimum	1	Trib3	35	pearson r	0.3894	0.3659	0.1572	0.5053	0.9990	gene whose removal gives the lowest point estimate (fixed, then resampled)	yes	
+GSE43698 (TK2, mtDNA deletion)	(a) leave-one-out, maximum	1	G0s2	35	pearson r	0.6571	0.6338	0.4556	0.7093	1.0000	gene whose removal gives the highest point estimate (fixed, then resampled)		
+GSE43698 (TK2, mtDNA deletion)	(b) without the largest |c-hat|	1	Trib3	35	pearson r	0.3894	0.3659	0.1572	0.5053	0.9990	chosen by the point estimate of c-hat; patient data not used		
+GSE43698 (TK2, mtDNA deletion)	(b) without the largest |c-hat|	3	Trib3;Asns;Psat1	33	pearson r	0.1373	0.1204	-0.0331	0.2521	0.9480	chosen by the point estimate of c-hat; patient data not used	yes	
+GSE43698 (TK2, mtDNA deletion)	(b) without the largest |c-hat|	5	Trib3;Asns;Psat1;Pck2;Sesn2	31	pearson r	0.1041	0.0897	-0.0530	0.2240	0.8940	chosen by the point estimate of c-hat; patient data not used		
+GSE43698 (TK2, mtDNA deletion)	(c) without the largest |patient effect|	1	Trib3	35	pearson r	0.3894	0.3659	0.1572	0.5053	0.9990	CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect)		
+GSE43698 (TK2, mtDNA deletion)	(c) without the largest |patient effect|	3	Trib3;G0s2;Asns	33	pearson r	0.3300	0.2958	0.1224	0.4203	0.9990	CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect)		
+GSE43698 (TK2, mtDNA deletion)	(d) same sign, core genes	0		36	fraction with the same sign	0.6111	0.6389	0.5000	0.7222		none removed		
+GSE43698 (TK2, mtDNA deletion)	(d) same sign, all analysis genes measured (reference)	0		9405	fraction with the same sign	0.4963	0.4939	0.4604	0.5305		none removed		
+GSE129811 (TWNK, mtDNA deletion)	all core genes	0		33	pearson r	0.7348	0.6754	0.5489	0.7696	1.0000	none removed		holds without the influential genes
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Slc1a5	32	pearson r	0.7585					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Dnase2a	32	pearson r	0.7318					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	G0s2	32	pearson r	0.7355					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Etv5	32	pearson r	0.7347					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Unc5b	32	pearson r	0.7481					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Aldh1l2	32	pearson r	0.7348					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Wars1	32	pearson r	0.7381					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Tnfrsf21	32	pearson r	0.7295					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Vegfa	32	pearson r	0.7319					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Vldlr	32	pearson r	0.7321					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Niban1	32	pearson r	0.7329					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Atf3	32	pearson r	0.7356					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Ddr2	32	pearson r	0.7429					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Chac1	32	pearson r	0.7314					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Cth	32	pearson r	0.7865					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Hint2	32	pearson r	0.7314					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Slc6a9	32	pearson r	0.7299					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Sesn2	32	pearson r	0.7334					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Psph	32	pearson r	0.7487					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Gars1	32	pearson r	0.7428					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Nupr1	32	pearson r	0.7307					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Bgn	32	pearson r	0.7446					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Eif4ebp1	32	pearson r	0.7677					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Trib3	32	pearson r	0.4834					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Larp6	32	pearson r	0.7583					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Fzd8	32	pearson r	0.7319					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Samd10	32	pearson r	0.7363					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Pck2	32	pearson r	0.7182					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Spred2	32	pearson r	0.7318					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Amigo2	32	pearson r	0.7357					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Phgdh	32	pearson r	0.7263					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Sars1	32	pearson r	0.7384					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, each gene	1	Eif2s2	32	pearson r	0.7358					every core gene in turn (point estimate only)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, minimum	1	Trib3	32	pearson r	0.4834	0.4113	0.1717	0.5906	0.9980	gene whose removal gives the lowest point estimate (fixed, then resampled)	yes	
+GSE129811 (TWNK, mtDNA deletion)	(a) leave-one-out, maximum	1	Cth	32	pearson r	0.7865	0.7244	0.6141	0.8045	1.0000	gene whose removal gives the highest point estimate (fixed, then resampled)		
+GSE129811 (TWNK, mtDNA deletion)	(b) without the largest |c-hat|	1	Trib3	32	pearson r	0.4834	0.4113	0.1717	0.5906	0.9980	chosen by the point estimate of c-hat; patient data not used		
+GSE129811 (TWNK, mtDNA deletion)	(b) without the largest |c-hat|	3	Trib3;Pck2;Sesn2	30	pearson r	0.3385	0.2750	0.0246	0.4847	0.9850	chosen by the point estimate of c-hat; patient data not used	yes	
+GSE129811 (TWNK, mtDNA deletion)	(b) without the largest |c-hat|	5	Trib3;Pck2;Sesn2;Cth;Phgdh	28	pearson r	0.3391	0.2662	0.0368	0.4785	0.9880	chosen by the point estimate of c-hat; patient data not used		
+GSE129811 (TWNK, mtDNA deletion)	(c) without the largest |patient effect|	1	Trib3	32	pearson r	0.4834	0.4113	0.1717	0.5906	0.9980	CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect)		
+GSE129811 (TWNK, mtDNA deletion)	(c) without the largest |patient effect|	3	Trib3;Pck2;Phgdh	30	pearson r	0.3080	0.2456	-0.0143	0.4793	0.9630	CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect)		
+GSE129811 (TWNK, mtDNA deletion)	(d) same sign, core genes	0		33	fraction with the same sign	0.5455	0.6061	0.4848	0.6970		none removed		
+GSE129811 (TWNK, mtDNA deletion)	(d) same sign, all analysis genes measured (reference)	0		9195	fraction with the same sign	0.4693	0.4749	0.4399	0.5334		none removed		
+GSE18715 (POLG)	all core genes	0		36	pearson r	0.5981	0.5181	0.3262	0.6442	1.0000	none removed		depends on a few genes
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Slc1a5	35	pearson r	0.6039					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Dnase2a	35	pearson r	0.5945					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	G0s2	35	pearson r	0.6071					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Etv5	35	pearson r	0.5989					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Unc5b	35	pearson r	0.5899					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Aldh1l2	35	pearson r	0.6006					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Wars1	35	pearson r	0.6026					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Tnfrsf21	35	pearson r	0.5966					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Vegfa	35	pearson r	0.6110					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Psat1	35	pearson r	0.5383					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Vldlr	35	pearson r	0.5944					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Niban1	35	pearson r	0.5939					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Atf3	35	pearson r	0.6051					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Ddr2	35	pearson r	0.6417					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Chac1	35	pearson r	0.5966					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Cth	35	pearson r	0.6069					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Hint2	35	pearson r	0.5983					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Slc6a9	35	pearson r	0.6213					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Sesn2	35	pearson r	0.5962					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Psph	35	pearson r	0.6084					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Asns	35	pearson r	0.4763					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Gars1	35	pearson r	0.6194					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Nupr1	35	pearson r	0.5959					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Bgn	35	pearson r	0.5889					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Eif4ebp1	35	pearson r	0.6173					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Trib3	35	pearson r	0.5471					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Larp6	35	pearson r	0.6025					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Fzd8	35	pearson r	0.6498					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Samd10	35	pearson r	0.5986					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Pck2	35	pearson r	0.5884					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Il20rb	35	pearson r	0.5910					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Spred2	35	pearson r	0.5967					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Amigo2	35	pearson r	0.6121					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Phgdh	35	pearson r	0.5961					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Sars1	35	pearson r	0.6098					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, each gene	1	Eif2s2	35	pearson r	0.5969					every core gene in turn (point estimate only)	yes	
+GSE18715 (POLG)	(a) leave-one-out, minimum	1	Asns	35	pearson r	0.4763	0.3991	0.2337	0.5282	1.0000	gene whose removal gives the lowest point estimate (fixed, then resampled)	yes	
+GSE18715 (POLG)	(a) leave-one-out, maximum	1	Fzd8	35	pearson r	0.6498	0.5636	0.3688	0.6743	1.0000	gene whose removal gives the highest point estimate (fixed, then resampled)		
+GSE18715 (POLG)	(b) without the largest |c-hat|	1	Trib3	35	pearson r	0.5471	0.4751	0.2880	0.5817	1.0000	chosen by the point estimate of c-hat; patient data not used		
+GSE18715 (POLG)	(b) without the largest |c-hat|	3	Trib3;Asns;Psat1	33	pearson r	0.1396	0.1181	-0.1323	0.2805	0.8280	chosen by the point estimate of c-hat; patient data not used	yes	
+GSE18715 (POLG)	(b) without the largest |c-hat|	5	Trib3;Asns;Psat1;Pck2;Sesn2	31	pearson r	0.0055	0.0091	-0.2611	0.2054	0.5270	chosen by the point estimate of c-hat; patient data not used		
+GSE18715 (POLG)	(c) without the largest |patient effect|	1	Asns	35	pearson r	0.4763	0.3991	0.2337	0.5282	1.0000	CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect)		
+GSE18715 (POLG)	(c) without the largest |patient effect|	3	Asns;Psat1;Trib3	33	pearson r	0.1396	0.1181	-0.1323	0.2805	0.8280	CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect)		
+GSE18715 (POLG)	(d) same sign, core genes	0		36	fraction with the same sign	0.6389	0.5556	0.4444	0.6667		none removed		
+GSE18715 (POLG)	(d) same sign, all analysis genes measured (reference)	0		9354	fraction with the same sign	0.4639	0.4650	0.4298	0.5108		none removed		

@@ -21,6 +21,7 @@ Made by `figures/make_figure_table_map.py` from `figures/SOURCES_figures.md`, `f
 | Figure S8 | `figures/out/FigureS8_GSE43698_sex` (.pdf, .png, .tiff) | `figures/make_supp.py` | 2 files: `analysis/p4/real/` (2) | SOURCES_supplementary_figures.md |
 | Figure S9 | `figures/out/FigureS9_GSE156267_labels` (.pdf, .png, .tiff) | `figures/make_supp.py` | 4 files: `analysis/v2/` (1), `pipeline/gene_level/` (1), `analysis/posthoc/` (2) | SOURCES_supplementary_figures.md |
 | Figure S10 | `figures/out/FigureS10_correlation_differences` (.pdf, .png, .tiff) | `figures/make_supp.py` | `analysis/posthoc/09_correlation_differences.tsv` | SOURCES_supplementary_figures.md |
+| Figure S11 | `figures/out/FigureS11_injury_only_target` (.pdf, .png, .tiff) | `figures/make_supp.py` | `analysis/posthoc/11_injury_only_target.tsv` | SOURCES_supplementary_figures.md |
 | Table 1 | `tables/Table1_datasets.tsv`, `.docx`, `Table1_footnotes.txt` | `figures/make_tables.py` | 30 files: `tables/dataset_roles.tsv`, `ledger/datasets.tsv`, `ledger/samples.tsv`, `analysis/effects/` (11), `analysis/p4/real/` (16) | SOURCES_tables.md |
 | Table 2 | `tables/Table2_model_selection.tsv`, `.docx` | `figures/make_tables.py` | 4 files: `analysis/exploratory/` (3), `analysis/p4/real/` (1) | SOURCES_tables.md |
 | Table S1 | `tables/TableS1_versions_tags.tsv` | `figures/make_tables.py` | 3 files: `figures/data/` (3) | SOURCES_tables.md |
@@ -37,3 +38,5 @@ Made by `figures/make_figure_table_map.py` from `figures/SOURCES_figures.md`, `f
 | Table S12 (b, c) | `analysis/posthoc/06_GSE156267_marker_genes.tsv`, `06_GSE156267_samples.tsv`, `06_GSE43698_sex_probes.tsv` | `analysis/posthoc/06_label_checks.py` | the result files are the table (post hoc analysis; inputs are described in `analysis/posthoc/RESULTS_posthoc.md`) | tables/TABLES.md |
 | Table S13 (b-d) | `analysis/posthoc/08_miR133b_genotype.tsv`, `08_miR133b_sensitivity.tsv`, `08_miR133b_components.tsv` | `analysis/posthoc/08a_effects_miR133b.R`, `08_miR133b_sensitivity.py`, `08b_mir133b_reads.sh`, `08c_mir133b_count.py` | the result files are the table (post hoc analysis; inputs are described in `analysis/posthoc/RESULTS_posthoc.md`) | tables/TABLES.md |
 | Table S14 | `tables/TableS14_GSE18715_samples.tsv` | `figures/make_tables.py` | 3 files: `meta/parsed/` (2), `analysis/p4/real/` (1) | SOURCES_tables.md |
+| Table S16 | `tables/TableS16_core_robustness.tsv` | `figures/make_tables.py` | `analysis/posthoc/10_core_robustness.tsv` | SOURCES_tables.md |
+| Table S17 | `tables/TableS17_injury_only_target.tsv` | `figures/make_tables.py` | `analysis/posthoc/11_injury_only_target.tsv` | SOURCES_tables.md |

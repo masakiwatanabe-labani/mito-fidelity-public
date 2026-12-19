@@ -136,6 +136,36 @@ def S14MD():
             f'(`analysis/p4/real/effects/GSE18715/X.tsv`; columns {", ".join(c for c in X.columns if c != "strata")}). The fitted model is `~ condition + sex` (registered gender); age and age group are not in the model. GEO `overall_design`, verbatim: "{od}" `tables/TableS14_GSE18715_samples.tsv`.')
     return ['## Supplementary Table S14. Samples of GSE18715', '', note, '', md(S), '']
 OUTMD += S14MD()
+# ---------------- Supplementary Table S16: robustness of the correlation in the core (post hoc item 10, instruction v23). A rearranged copy of the result file.
+def S16MD():
+    start('Supplementary Table S16'); R = tsv('analysis/posthoc/10_core_robustness.tsv', keep_default_na=False); each = R.analysis == '(a) leave-one-out, each gene'
+    ren = {'cohort': 'Cohort', 'analysis': 'Analysis', 'k_removed': 'Genes left out (number)', 'genes_removed': 'Genes left out', 'n_genes': 'Genes in the calculation', 'statistic': 'Statistic', 'value': 'Point estimate',
+           'boot_median': 'Median of 1000 resamples', 'lower': '2.5th percentile', 'upper': '97.5th percentile', 'selection': 'How the genes were chosen', 'used_for_reading': 'Used for the reading', 'reading': 'Reading of the cohort'}
+    S = pd.concat([R[~each].assign(part='summary'), R[each].assign(part='(a) every gene')])[['part'] + list(ren)].rename(columns=dict(ren, part='Part')); assert len(S) == len(R) == 3 * 10 + 36 + 33 + 36
+    S.to_csv(f'{T}/TableS16_core_robustness.tsv', sep='\t', index=False)
+    note = ('Post hoc (plan version 1.3, item 10). Pearson correlation across the stress-response core genes between the common component ĉ and the patient effect, after leaving out genes; fraction of genes with the same sign in (d). '
+            'Intervals: 2.5th to 97.5th percentile of the 1000 stored resamples, with the genes fixed. In (c) the genes are chosen with the patient data of the cohort. Reading by the rule fixed in the plan (10-3); (c) and (d) are not used for it. '
+            'The first 30 rows (part "summary") are shown here; the 105 rows of part "(a) every gene" are in the file. `tables/TableS16_core_robustness.tsv`.')
+    return ['## Supplementary Table S16. Robustness of the correlation in the stress-response core', '', note, '', md(S[S.Part == 'summary'].drop(columns=['Part'])), '']
+OUTMD += S16MD()
+# ---------------- Supplementary Table S17: simulation of a target that carries only the injury component (post hoc item 11, instruction v23). Rows of the result file, pooled over the 40 conditions.
+def S17MD():
+    start('Supplementary Table S17'); R = tsv('analysis/posthoc/11_injury_only_target.tsv', keep_default_na=False)
+    P = R[R.level == 'pooled over 40 conditions']; SL = R[R.level == 'slope of the mean estimate on b, pooled'].set_index(['set', 'quantity']); assert len(P) == 20 and len(SL) == 4
+    f = lambda v, n=4: f'{float(v):.{n}f}'
+    S = pd.DataFrame({'True coefficient of the common component': P.set.map({'Z': '0', 'P': 'pi_h of the condition'}), 'Cohorts': P.quantity_label, 'True coefficient of the injury component of the target, b': P.b.map(lambda v: f(v, 1)), 'Replicates': P.n_replicates.map(lambda v: int(float(v))),
+        'Common component: mean estimate': P.mean_est.map(f), 'Common component: mean true value': P.mean_truth.map(f), 'Mean of estimate minus true value': P.mean_est_minus_truth.map(f), 'Median of estimate minus true value': P.median_est_minus_truth.map(f),
+        '2.5th percentile of the estimates': P.p025_est.map(f), '97.5th percentile of the estimates': P.p975_est.map(f), 'Fraction with upper limit < 0': P.frac_upper_lt_0.map(f), 'Fraction with lower limit > 0': P.frac_lower_gt_0.map(f), 'Fraction with interval not containing 0': P.frac_excluding_0.map(f),
+        'Fraction with upper limit < 0.3': P.frac_upper_lt_03.map(f), 'Injury component: mean estimate': P.mean_est_injury.map(f), 'Injury component: mean true value': P.mean_truth_injury.map(f),
+        'Correlation of the two estimates across replicates: median over conditions': P.corr_est_common_injury_median.map(f), 'minimum over conditions': P.corr_est_common_injury_min.map(f), 'maximum over conditions': P.corr_est_common_injury_max.map(f),
+        'Slope of the mean estimate of the common component on b (pooled)': [f(SL.slope[k]) for k in zip(P.set, P.quantity)], 'Slope: minimum over conditions': [f(SL.slope_min_over_conditions[k]) for k in zip(P.set, P.quantity)], 'Slope: maximum over conditions': [f(SL.slope_max_over_conditions[k]) for k in zip(P.set, P.quantity)],
+        'Reading (rule of the plan; true coefficient 0, three cohorts combined)': [SL.reading[k] for k in zip(P.set, P.quantity)]})
+    S.to_csv(f'{T}/TableS17_injury_only_target.tsv', sep='\t', index=False)
+    note = ('Post hoc (plan version 1.3, item 11). Simulation `sim/config_loo_v10.yaml` (40 conditions by 300 replicates) with added scenarios of the human mitochondrial target: (coefficient of the common component, coefficient of the injury component) = (0, b) and (pi_h, b). '
+            'True values are those defined by the regression in the code (the injury coefficient of the target is scaled by the conserved fraction and the array compression, so its true value is not b itself). Intervals: the combined interval of the main analysis. '
+            'The slope and the reading are repeated on the five rows of a scenario. Values per condition are in `analysis/posthoc/11_injury_only_target.tsv`; values per replicate in `11_replicates.tsv.gz`. `tables/TableS17_injury_only_target.tsv`.')
+    return ['## Supplementary Table S17. Simulation of a target that carries only the injury component', '', note, '', md(S.iloc[:, :14]), '']
+OUTMD += S17MD()
 # ---------------- Word versions of Tables 1 and 2
 def to_docx(df, path, title, note, foot=(), italic_cols=(), widths=None):
     from docx import Document

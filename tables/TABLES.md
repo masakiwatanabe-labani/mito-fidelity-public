@@ -232,6 +232,70 @@ The 18 samples of GSE18715 (6 POLG patients, 12 controls). GEO fields as registe
 | GSM464630 | control | control | Control subject C15 | skeletal muscle control subject | control | female | 5 | young | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 0 |
 | GSM464631 | control | control | Control subject C16 | skeletal muscle control subject | control | male | 2 | young | GEO source name and characteristic "disease state" (POLG1 to POLG6 = patients 1 to 6; control); the two fields agree | 1 |
 
+## Supplementary Table S16. Robustness of the correlation in the stress-response core
+
+Post hoc (plan version 1.3, item 10). Pearson correlation across the stress-response core genes between the common component ĉ and the patient effect, after leaving out genes; fraction of genes with the same sign in (d). Intervals: 2.5th to 97.5th percentile of the 1000 stored resamples, with the genes fixed. In (c) the genes are chosen with the patient data of the cohort. Reading by the rule fixed in the plan (10-3); (c) and (d) are not used for it. The first 30 rows (part "summary") are shown here; the 105 rows of part "(a) every gene" are in the file. `tables/TableS16_core_robustness.tsv`.
+
+| Cohort | Analysis | Genes left out (number) | Genes left out | Genes in the calculation | Statistic | Point estimate | Median of 1000 resamples | 2.5th percentile | 97.5th percentile | How the genes were chosen | Used for the reading | Reading of the cohort |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| GSE43698 (TK2, mtDNA deletion) | all core genes | 0 |  | 36 | pearson r | 0.58 | 0.5655 | 0.3782 | 0.6620 | none removed |  | depends on a few genes |
+| GSE43698 (TK2, mtDNA deletion) | (a) leave-one-out, minimum | 1 | Trib3 | 35 | pearson r | 0.39 | 0.3659 | 0.1572 | 0.5053 | gene whose removal gives the lowest point estimate (fixed, then resampled) | yes |  |
+| GSE43698 (TK2, mtDNA deletion) | (a) leave-one-out, maximum | 1 | G0s2 | 35 | pearson r | 0.66 | 0.6338 | 0.4556 | 0.7093 | gene whose removal gives the highest point estimate (fixed, then resampled) |  |  |
+| GSE43698 (TK2, mtDNA deletion) | (b) without the largest |c-hat| | 1 | Trib3 | 35 | pearson r | 0.39 | 0.3659 | 0.1572 | 0.5053 | chosen by the point estimate of c-hat; patient data not used |  |  |
+| GSE43698 (TK2, mtDNA deletion) | (b) without the largest |c-hat| | 3 | Trib3;Asns;Psat1 | 33 | pearson r | 0.14 | 0.1204 | -0.0331 | 0.2521 | chosen by the point estimate of c-hat; patient data not used | yes |  |
+| GSE43698 (TK2, mtDNA deletion) | (b) without the largest |c-hat| | 5 | Trib3;Asns;Psat1;Pck2;Sesn2 | 31 | pearson r | 0.10 | 0.0897 | -0.0530 | 0.2240 | chosen by the point estimate of c-hat; patient data not used |  |  |
+| GSE43698 (TK2, mtDNA deletion) | (c) without the largest |patient effect| | 1 | Trib3 | 35 | pearson r | 0.39 | 0.3659 | 0.1572 | 0.5053 | CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect) |  |  |
+| GSE43698 (TK2, mtDNA deletion) | (c) without the largest |patient effect| | 3 | Trib3;G0s2;Asns | 33 | pearson r | 0.33 | 0.2958 | 0.1224 | 0.4203 | CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect) |  |  |
+| GSE43698 (TK2, mtDNA deletion) | (d) same sign, core genes | 0 |  | 36 | fraction with the same sign | 0.61 | 0.6389 | 0.5000 | 0.7222 | none removed |  |  |
+| GSE43698 (TK2, mtDNA deletion) | (d) same sign, all analysis genes measured (reference) | 0 |  | 9405 | fraction with the same sign | 0.50 | 0.4939 | 0.4604 | 0.5305 | none removed |  |  |
+| GSE129811 (TWNK, mtDNA deletion) | all core genes | 0 |  | 33 | pearson r | 0.73 | 0.6754 | 0.5489 | 0.7696 | none removed |  | holds without the influential genes |
+| GSE129811 (TWNK, mtDNA deletion) | (a) leave-one-out, minimum | 1 | Trib3 | 32 | pearson r | 0.48 | 0.4113 | 0.1717 | 0.5906 | gene whose removal gives the lowest point estimate (fixed, then resampled) | yes |  |
+| GSE129811 (TWNK, mtDNA deletion) | (a) leave-one-out, maximum | 1 | Cth | 32 | pearson r | 0.79 | 0.7244 | 0.6141 | 0.8045 | gene whose removal gives the highest point estimate (fixed, then resampled) |  |  |
+| GSE129811 (TWNK, mtDNA deletion) | (b) without the largest |c-hat| | 1 | Trib3 | 32 | pearson r | 0.48 | 0.4113 | 0.1717 | 0.5906 | chosen by the point estimate of c-hat; patient data not used |  |  |
+| GSE129811 (TWNK, mtDNA deletion) | (b) without the largest |c-hat| | 3 | Trib3;Pck2;Sesn2 | 30 | pearson r | 0.34 | 0.2750 | 0.0246 | 0.4847 | chosen by the point estimate of c-hat; patient data not used | yes |  |
+| GSE129811 (TWNK, mtDNA deletion) | (b) without the largest |c-hat| | 5 | Trib3;Pck2;Sesn2;Cth;Phgdh | 28 | pearson r | 0.34 | 0.2662 | 0.0368 | 0.4785 | chosen by the point estimate of c-hat; patient data not used |  |  |
+| GSE129811 (TWNK, mtDNA deletion) | (c) without the largest |patient effect| | 1 | Trib3 | 32 | pearson r | 0.48 | 0.4113 | 0.1717 | 0.5906 | CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect) |  |  |
+| GSE129811 (TWNK, mtDNA deletion) | (c) without the largest |patient effect| | 3 | Trib3;Pck2;Phgdh | 30 | pearson r | 0.31 | 0.2456 | -0.0143 | 0.4793 | CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect) |  |  |
+| GSE129811 (TWNK, mtDNA deletion) | (d) same sign, core genes | 0 |  | 33 | fraction with the same sign | 0.55 | 0.6061 | 0.4848 | 0.6970 | none removed |  |  |
+| GSE129811 (TWNK, mtDNA deletion) | (d) same sign, all analysis genes measured (reference) | 0 |  | 9195 | fraction with the same sign | 0.47 | 0.4749 | 0.4399 | 0.5334 | none removed |  |  |
+| GSE18715 (POLG) | all core genes | 0 |  | 36 | pearson r | 0.60 | 0.5181 | 0.3262 | 0.6442 | none removed |  | depends on a few genes |
+| GSE18715 (POLG) | (a) leave-one-out, minimum | 1 | Asns | 35 | pearson r | 0.48 | 0.3991 | 0.2337 | 0.5282 | gene whose removal gives the lowest point estimate (fixed, then resampled) | yes |  |
+| GSE18715 (POLG) | (a) leave-one-out, maximum | 1 | Fzd8 | 35 | pearson r | 0.65 | 0.5636 | 0.3688 | 0.6743 | gene whose removal gives the highest point estimate (fixed, then resampled) |  |  |
+| GSE18715 (POLG) | (b) without the largest |c-hat| | 1 | Trib3 | 35 | pearson r | 0.55 | 0.4751 | 0.2880 | 0.5817 | chosen by the point estimate of c-hat; patient data not used |  |  |
+| GSE18715 (POLG) | (b) without the largest |c-hat| | 3 | Trib3;Asns;Psat1 | 33 | pearson r | 0.14 | 0.1181 | -0.1323 | 0.2805 | chosen by the point estimate of c-hat; patient data not used | yes |  |
+| GSE18715 (POLG) | (b) without the largest |c-hat| | 5 | Trib3;Asns;Psat1;Pck2;Sesn2 | 31 | pearson r | 0.01 | 0.0091 | -0.2611 | 0.2054 | chosen by the point estimate of c-hat; patient data not used |  |  |
+| GSE18715 (POLG) | (c) without the largest |patient effect| | 1 | Asns | 35 | pearson r | 0.48 | 0.3991 | 0.2337 | 0.5282 | CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect) |  |  |
+| GSE18715 (POLG) | (c) without the largest |patient effect| | 3 | Asns;Psat1;Trib3 | 33 | pearson r | 0.14 | 0.1181 | -0.1323 | 0.2805 | CHOSEN WITH THE PATIENT DATA of this cohort (point estimate of the patient effect) |  |  |
+| GSE18715 (POLG) | (d) same sign, core genes | 0 |  | 36 | fraction with the same sign | 0.64 | 0.5556 | 0.4444 | 0.6667 | none removed |  |  |
+| GSE18715 (POLG) | (d) same sign, all analysis genes measured (reference) | 0 |  | 9354 | fraction with the same sign | 0.46 | 0.4650 | 0.4298 | 0.5108 | none removed |  |  |
+
+## Supplementary Table S17. Simulation of a target that carries only the injury component
+
+Post hoc (plan version 1.3, item 11). Simulation `sim/config_loo_v10.yaml` (40 conditions by 300 replicates) with added scenarios of the human mitochondrial target: (coefficient of the common component, coefficient of the injury component) = (0, b) and (pi_h, b). True values are those defined by the regression in the code (the injury coefficient of the target is scaled by the conserved fraction and the array compression, so its true value is not b itself). Intervals: the combined interval of the main analysis. The slope and the reading are repeated on the five rows of a scenario. Values per condition are in `analysis/posthoc/11_injury_only_target.tsv`; values per replicate in `11_replicates.tsv.gz`. `tables/TableS17_injury_only_target.tsv`.
+
+| True coefficient of the common component | Cohorts | True coefficient of the injury component of the target, b | Replicates | Common component: mean estimate | Common component: mean true value | Mean of estimate minus true value | Median of estimate minus true value | 2.5th percentile of the estimates | 97.5th percentile of the estimates | Fraction with upper limit < 0 | Fraction with lower limit > 0 | Fraction with interval not containing 0 | Fraction with upper limit < 0.3 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | three cohorts combined | -0.5 | 12000 | -0.0000 | 0.0000 | -0.0000 | -0.0000 | -0.0519 | 0.0513 | 0.0137 | 0.0127 | 0.0264 | 0.9942 |
+| 0 | three cohorts combined | 0.0 | 12000 | -0.0001 | 0.0000 | -0.0001 | 0.0001 | -0.0495 | 0.0489 | 0.0095 | 0.0104 | 0.0199 | 0.9942 |
+| 0 | three cohorts combined | 0.5 | 12000 | -0.0001 | 0.0000 | -0.0001 | 0.0001 | -0.0521 | 0.0520 | 0.0130 | 0.0152 | 0.0283 | 0.9939 |
+| 0 | three cohorts combined | 1.0 | 12000 | -0.0001 | 0.0000 | -0.0001 | 0.0000 | -0.0604 | 0.0593 | 0.0207 | 0.0270 | 0.0477 | 0.9934 |
+| 0 | three cohorts combined | 1.5 | 12000 | -0.0002 | 0.0000 | -0.0002 | 0.0001 | -0.0729 | 0.0725 | 0.0300 | 0.0367 | 0.0668 | 0.9919 |
+| 0 | without GSE18715 | -0.5 | 12000 | 0.0000 | 0.0001 | -0.0000 | 0.0000 | -0.0676 | 0.0674 | 0.0127 | 0.0116 | 0.0243 | 0.9875 |
+| 0 | without GSE18715 | 0.0 | 12000 | 0.0001 | 0.0001 | -0.0000 | 0.0001 | -0.0656 | 0.0645 | 0.0094 | 0.0107 | 0.0201 | 0.9889 |
+| 0 | without GSE18715 | 0.5 | 12000 | 0.0001 | 0.0001 | -0.0000 | 0.0002 | -0.0690 | 0.0683 | 0.0107 | 0.0135 | 0.0243 | 0.9887 |
+| 0 | without GSE18715 | 1.0 | 12000 | 0.0001 | 0.0001 | -0.0000 | 0.0001 | -0.0769 | 0.0758 | 0.0144 | 0.0205 | 0.0349 | 0.9865 |
+| 0 | without GSE18715 | 1.5 | 12000 | 0.0001 | 0.0001 | -0.0000 | 0.0002 | -0.0886 | 0.0880 | 0.0198 | 0.0265 | 0.0462 | 0.9828 |
+| pi_h of the condition | three cohorts combined | -0.5 | 12000 | 0.2554 | 0.2458 | 0.0095 | 0.0037 | 0.0569 | 0.6432 | 0.0000 | 0.9892 | 0.9892 | 0.5767 |
+| pi_h of the condition | three cohorts combined | 0.0 | 12000 | 0.2553 | 0.2458 | 0.0095 | 0.0038 | 0.0569 | 0.6442 | 0.0000 | 0.9902 | 0.9902 | 0.5803 |
+| pi_h of the condition | three cohorts combined | 0.5 | 12000 | 0.2553 | 0.2458 | 0.0095 | 0.0037 | 0.0560 | 0.6484 | 0.0000 | 0.9876 | 0.9876 | 0.5776 |
+| pi_h of the condition | three cohorts combined | 1.0 | 12000 | 0.2553 | 0.2458 | 0.0094 | 0.0040 | 0.0533 | 0.6535 | 0.0000 | 0.9806 | 0.9806 | 0.5697 |
+| pi_h of the condition | three cohorts combined | 1.5 | 12000 | 0.2552 | 0.2458 | 0.0094 | 0.0041 | 0.0493 | 0.6526 | 0.0000 | 0.9698 | 0.9698 | 0.5571 |
+| pi_h of the condition | without GSE18715 | -0.5 | 12000 | 0.2775 | 0.2682 | 0.0093 | 0.0041 | 0.0596 | 0.7004 | 0.0000 | 0.9737 | 0.9737 | 0.4912 |
+| pi_h of the condition | without GSE18715 | 0.0 | 12000 | 0.2775 | 0.2682 | 0.0093 | 0.0043 | 0.0600 | 0.7009 | 0.0000 | 0.9769 | 0.9769 | 0.4934 |
+| pi_h of the condition | without GSE18715 | 0.5 | 12000 | 0.2775 | 0.2682 | 0.0093 | 0.0042 | 0.0592 | 0.7021 | 0.0000 | 0.9732 | 0.9732 | 0.4916 |
+| pi_h of the condition | without GSE18715 | 1.0 | 12000 | 0.2775 | 0.2682 | 0.0093 | 0.0046 | 0.0568 | 0.7070 | 0.0000 | 0.9643 | 0.9643 | 0.4815 |
+| pi_h of the condition | without GSE18715 | 1.5 | 12000 | 0.2775 | 0.2682 | 0.0093 | 0.0047 | 0.0532 | 0.7140 | 0.0000 | 0.9494 | 0.9494 | 0.4657 |
+
 ## Supplementary Tables S7 and S9-S13: post hoc analyses
 
 All of these were added after the held-out data were opened and the registered decisions were made (plan: `prereg/POSTHOC_PLAN.en.md`, tags `posthoc-plan-v1` and `posthoc-plan-v1.1`; results: `analysis/posthoc/RESULTS_posthoc.md`). Numbers follow the order of first citation in the text (instruction v15); the number each table had as a candidate is given in the last column. The files are the result files of the post hoc analyses and are not renamed.

@@ -405,3 +405,77 @@ Post hoc, added on 2026-12-18 in response to a comment of a co-author. The plan 
 **Figure.** Supplementary Figure S10 (`figures/out/FigureS10_correlation_differences`, drawn by `figures/make_supp.py` from `09_correlation_differences.tsv`).
 
 **Departures from the plan.** None in the method or the reading. One file not named in the plan was written: `09_reproduction_check.tsv` (the record of the check of reproduction).
+
+## Item 10: robustness of the correlation in the stress-response core (instruction document version 23; plan version 1.3)
+
+Post hoc, added on 2026-12-19 in response to external comments on the manuscript. The plan (`prereg/POSTHOC_PLAN.md`, addition of version 1.3; tag `posthoc-plan-v1.3`, commit `6570455`) was pushed at 2026-12-19 08:41:06 JST; the calculation started at 2026-12-19 08:41:51 JST. It adds no decision criterion to the registered predictions. Script `10_core_robustness.py`; result `10_core_robustness.tsv`; Supplementary Table S16.
+
+**Method.** Cohorts, core genes (36, 33, 36), ĉ, patient effects, unweighted Pearson correlation and the 1000 stored resamples are those of item 9; nothing was resampled anew. (a) one core gene left out at a time (point estimates for every gene; resamples for the gene whose removal gives the lowest point estimate); (b) the k core genes with the largest |ĉ| left out (k = 1, 3, 5; chosen by the point estimate of ĉ, patient data not used); (c) the k genes with the largest absolute patient effect of the cohort left out (k = 1, 3; chosen with the patient data); (d) fraction of genes for which ĉ and the patient effect have the same sign. Intervals are the 2.5th to 97.5th percentiles of the resamples with the genes fixed.
+
+**Check before the calculation.** r over all core genes reproduced `r_c` of `09_correlation_differences.tsv` to four decimals for the point estimate and both limits in the three cohorts (0.5847, 0.3782 to 0.6620; 0.7348, 0.5489 to 0.7696; 0.5981, 0.3262 to 0.6442). No resample was non-computable.
+
+**Pearson correlation after leaving out genes: point estimate, median of the resamples (2.5th to 97.5th percentile).**
+
+| Analysis | GSE43698 (TK2, mtDNA deletion) | GSE129811 (TWNK, mtDNA deletion) | GSE18715 (POLG) |
+|---|---|---|---|
+| all core genes | 0.58, 0.57 (0.38 to 0.66); 36 genes | 0.73, 0.68 (0.55 to 0.77); 33 genes | 0.60, 0.52 (0.33 to 0.64); 36 genes |
+| (a) lowest of the leave-one-out values | 0.39, 0.37 (0.16 to 0.51); without Trib3 | 0.48, 0.41 (0.17 to 0.59); without Trib3 | 0.48, 0.40 (0.23 to 0.53); without Asns |
+| (a) highest of the leave-one-out values | 0.66, 0.63 (0.46 to 0.71); without G0s2 | 0.79, 0.72 (0.61 to 0.81); without Cth | 0.65, 0.56 (0.37 to 0.67); without Fzd8 |
+| (a) range of the point estimates over all genes | 0.39 to 0.66 (all positive) | 0.48 to 0.79 (all positive) | 0.48 to 0.65 (all positive) |
+| (b) k = 1, largest \|ĉ\| | 0.39, 0.37 (0.16 to 0.51); Trib3 | 0.48, 0.41 (0.17 to 0.59); Trib3 | 0.55, 0.48 (0.29 to 0.58); Trib3 |
+| (b) k = 3 | 0.14, 0.12 (−0.03 to 0.25); Trib3, Asns, Psat1 | 0.34, 0.27 (0.02 to 0.48); Trib3, Pck2, Sesn2 | 0.14, 0.12 (−0.13 to 0.28); Trib3, Asns, Psat1 |
+| (b) k = 5 | 0.10, 0.09 (−0.05 to 0.22); Trib3, Asns, Psat1, Pck2, Sesn2 | 0.34, 0.27 (0.04 to 0.48); Trib3, Pck2, Sesn2, Cth, Phgdh | 0.01, 0.01 (−0.26 to 0.21); Trib3, Asns, Psat1, Pck2, Sesn2 |
+| (c) k = 1, largest \|patient effect\| (chosen with the patient data) | 0.39, 0.37 (0.16 to 0.51); Trib3 | 0.48, 0.41 (0.17 to 0.59); Trib3 | 0.48, 0.40 (0.23 to 0.53); Asns |
+| (c) k = 3 (chosen with the patient data) | 0.33, 0.30 (0.12 to 0.42); Trib3, G0s2, Asns | 0.31, 0.25 (−0.01 to 0.48); Trib3, Pck2, Phgdh | 0.14, 0.12 (−0.13 to 0.28); Asns, Psat1, Trib3 |
+
+**(d) Fraction of genes with the same sign of ĉ and the patient effect: point estimate, median of the resamples (2.5th to 97.5th percentile).**
+
+| Set | GSE43698 | GSE129811 | GSE18715 |
+|---|---|---|---|
+| core genes | 0.61, 0.64 (0.50 to 0.72) | 0.55, 0.61 (0.48 to 0.70) | 0.64, 0.56 (0.44 to 0.67) |
+| all analysis genes measured in the cohort (reference) | 0.50, 0.49 (0.46 to 0.53) | 0.47, 0.47 (0.44 to 0.53) | 0.46, 0.47 (0.43 to 0.51) |
+
+**Reading (rule fixed in the plan, 10-3: all leave-one-out point estimates positive, and lower limits of the lowest leave-one-out value and of (b) with k = 3 both above 0).**
+
+- GSE43698: depends on a few genes (lower limit of (b), k = 3: −0.03)
+- GSE129811: holds without the influential genes (lower limits 0.17 and 0.02)
+- GSE18715: depends on a few genes (lower limit of (b), k = 3: −0.13)
+
+The three cohorts do not have the same reading, so no summary reading is given.
+
+**Notes.** (i) In GSE129811 the core has 33 genes; Asns, Psat1 and Il20rb are not among the genes measured in that cohort, so the three genes left out in (b) with k = 3 differ from those of the other two cohorts (Trib3, Pck2, Sesn2 instead of Trib3, Asns, Psat1). (ii) The correlation is biased downwards when genes are chosen for their influence (plan, 10-4). (iii) (c) and (d) are not used for the reading.
+
+## Item 11: simulation of a target that carries only the injury component (instruction document version 23; plan version 1.3)
+
+Post hoc, added on 2026-12-19 in response to external comments on the manuscript. Plan as for item 10 (tag `posthoc-plan-v1.3`, commit `6570455`, pushed at 2026-12-19 08:41:06 JST). The run time was estimated from 20 replicates without looking at results (9 s; 1.5 h on one worker); the run started at 2026-12-19 08:43:52 JST and took 1448 s on 14 workers. Script `11_injury_only_target.py`; results `11_injury_only_target.tsv` (summary), `11_replicates.tsv.gz` (240,000 rows: 40 conditions by 300 replicates by 10 scenarios by 2 quantities); Supplementary Table S17; Supplementary Figure S11.
+
+**Method.** Configuration `sim/config_loo_v10.yaml` (40 conditions, 300 replicates, `n_boot` 100, seed 20261264, seed of a replicate `SeedSequence([seed, cond])`). Three functions of `sim/loo_sim.py` are copied into the script: `mean_var` (identical), `generate` (one line changed: ten scenarios added to the human mitochondrial target) and `one_rep` (three lines added: summaries of the added scenarios); everything else is imported unchanged. The difference is in `11_diff_from_loo_sim.txt`. The scenarios are (coefficient of the common component, coefficient of the injury component) of the target = (0, b) and (pi_h, b) with b = −0.5, 0, 0.5, 1.0, 1.5. They draw no random number, so the five b are paired within a replicate.
+
+**Checks before the summary.** All columns of the existing `sim/results/loo_v10.tsv` except the run time were reproduced to four decimals (28,360 cells of 40 conditions compared, 0 different; `11_reproduction.tsv` has no row). In every replicate the estimates of the scenarios with b = 0.5 were identical to those of the existing scenarios `A0` and `A`. No estimate was non-finite and no replicate was missing (0 of 240,000 rows).
+
+**True coefficient of the common component 0, three cohorts combined (pooled over the 40 conditions, 12,000 replicates per b).**
+
+| b | Mean of estimate − true value | Median | 2.5th to 97.5th percentile of the estimates | Upper limit < 0 | Lower limit > 0 | Interval not containing 0 | Upper limit < 0.3 | Injury coefficient: mean estimate (true value) | Correlation of the two estimates across replicates: median over conditions (range) |
+|---|---|---|---|---|---|---|---|---|---|
+| −0.5 | −0.0000 | −0.0000 | −0.052 to 0.051 | 0.0137 | 0.0128 | 0.0264 | 0.9943 | −0.293 (−0.294) | −0.78 (−0.97 to −0.63) |
+| 0 | −0.0001 | 0.0001 | −0.049 to 0.049 | 0.0095 | 0.0104 | 0.0199 | 0.9943 | 0.000 (0.000) | −0.82 (−0.96 to −0.69) |
+| 0.5 | −0.0001 | 0.0001 | −0.052 to 0.052 | 0.0130 | 0.0153 | 0.0283 | 0.9939 | 0.294 (0.294) | −0.79 (−0.91 to −0.59) |
+| 1.0 | −0.0001 | 0.0000 | −0.060 to 0.059 | 0.0207 | 0.0270 | 0.0477 | 0.9934 | 0.587 (0.587) | −0.75 (−0.90 to −0.50) |
+| 1.5 | −0.0002 | 0.0001 | −0.073 to 0.072 | 0.0300 | 0.0368 | 0.0668 | 0.9919 | 0.880 (0.881) | −0.71 (−0.89 to −0.44) |
+
+Slope of the mean estimate of the common component on b: −0.0001 pooled; −0.0031 to 0.0033 over the 40 conditions. Per condition, the mean of estimate − true value lies between −0.007 and 0.004 for every b.
+
+**Reading (rule fixed in the plan, 11-5, applied to the values pooled over the 40 conditions).** Absolute slope 0.0001 (not above 0.10); largest fraction of intervals not containing 0 among the five b: 0.0668 at b = 1.5 (not above 0.10). Reading: **within the generative model, no shift.**
+
+**Points to note for this reading.**
+
+- (i) The rule was applied to the pooled values; this choice was written into the script before the run. Per condition, the fraction of intervals not containing 0 exceeds 0.10 in 4 of the 40 conditions at b = 1.5 (conditions 9, 28, 30 and 38: 0.147, 0.110, 0.113, 0.120) and in none at the other four b (largest values 0.063, 0.050, 0.063, 0.090).
+- (ii) The fraction of intervals not containing 0 rises with |b| on both sides (upper limit below 0 and lower limit above 0 by similar amounts), while the mean and the median of the estimate stay at 0: the estimates become more variable, not shifted in one direction.
+- (iii) Within a condition, the estimates of the two coefficients are strongly and negatively correlated across replicates (median over conditions −0.71 to −0.82). This is a correlation of estimation errors around unshifted means.
+- (iv) The true injury coefficient of the target defined by the regression is about 0.59 b, not b (the target carries the conserved fraction of the injury loadings and, for arrays, the compression).
+
+**Without GSE18715 (true coefficient of the common component 0; values only).** Mean of estimate − true value within ±0.0001 for the five b; slope 0.0000 (−0.0032 to 0.0036 over conditions); intervals not containing 0: 0.0243, 0.0201, 0.0243, 0.0349, 0.0463; upper limit < 0.3: 0.9875, 0.9889, 0.9887, 0.9865, 0.9828.
+
+**True coefficient of the common component pi_h (values only; not used for the reading).** Three cohorts combined: mean true value 0.246, mean estimate 0.255 for every b (estimate − true value: mean 0.0095 to 0.0094, median 0.0037 to 0.0041); slope −0.0001; lower limit > 0 in 0.989, 0.990, 0.988, 0.981, 0.970 of replicates; upper limit < 0 in none; upper limit < 0.3 in 0.577, 0.580, 0.578, 0.570, 0.557. Without GSE18715: mean true value 0.268, mean estimate 0.278; lower limit > 0 in 0.974, 0.977, 0.973, 0.964, 0.949.
+
+**Limits (plan, 11-6).** The result holds for the generative model of this simulation and the 40 conditions. It does not show that the sign of the coefficients in the real data has a biological meaning.

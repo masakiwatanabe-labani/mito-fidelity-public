@@ -334,7 +334,44 @@ def figS10():
     save(fig, 'FigureS10_correlation_differences', main=False)
 
 
+def figS11():
+    """Simulation of a target that carries only the injury component (post hoc item 11). Drawn from
+    analysis/posthoc/11_injury_only_target.tsv (three cohorts combined, true coefficient of the common component 0, pooled over
+    the 40 conditions). Nothing is recomputed here."""
+    start('Supplementary Figure S11')
+    D = tsv('analysis/posthoc/11_injury_only_target.tsv', keep_default_na=False)
+    D = D[(D.set == 'Z') & (D.quantity == 'hm') & (D.level == 'pooled over 40 conditions')].copy()
+    for c in ('b', 'mean_est', 'p025_est', 'p975_est', 'frac_upper_lt_0', 'frac_lower_gt_0', 'n_replicates'):
+        D[c] = D[c].astype(float)
+    D = D.sort_values('b'); assert len(D) == 5
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(W, 2.9))
+    fig.subplots_adjust(left=0.105, right=0.985, bottom=0.17, top=0.80, wspace=0.27)
+    zero(a1, vertical=False, color=INK2, lw=0.7)
+    a1.vlines(D.b, D.p025_est, D.p975_est, color=BLUE, lw=1.3, zorder=2)
+    a1.plot(D.b, D.mean_est, 'o', ms=4.5, color=BLUE, mec='white', mew=0.5, zorder=3)
+    a1.set_ylabel('Estimated coefficient of the common component\n(true coefficient 0)')
+    lim = max(0.12, float(np.abs(D[['p025_est', 'p975_est']].values).max()) * 1.15)
+    a1.set_ylim(-lim, lim)
+    a1.legend(handles=[Line2D([], [], marker='o', ls='', color=BLUE, ms=4.5, label='mean of the replicates'),
+                       Line2D([], [], color=BLUE, lw=1.3, label='2.5th to 97.5th percentile of the replicates')], loc='upper left', fontsize=5.6, handlelength=1.4)
+    panel(a1, 'a', 'Estimate for a target with the injury component only', tag='post hoc', pad=15)
+    a2.axhline(0.025, color=INK2, lw=0.7, ls='--', zorder=1)
+    a2.text(0.02, 0.0255, 'nominal 0.025', transform=a2.get_yaxis_transform(), fontsize=5.4, color=INK2, va='bottom', ha='left')
+    a2.plot(D.b, D.frac_upper_lt_0, '-s', ms=4, lw=0.9, color=ORANGE, mec='white', mew=0.5, label='upper limit below 0', zorder=3)
+    a2.plot(D.b, D.frac_lower_gt_0, '-o', ms=4, lw=0.9, color=PURPLE, mec='white', mew=0.5, label='lower limit above 0', zorder=3)
+    a2.set_ylim(0, max(0.06, float(D[['frac_upper_lt_0', 'frac_lower_gt_0']].values.max()) * 1.25))
+    a2.set_ylabel('Fraction of replicates')
+    a2.legend(loc='upper left', bbox_to_anchor=(0.0, 0.93), fontsize=5.6, handlelength=1.6)
+    panel(a2, 'b', 'Intervals that do not contain 0', tag='post hoc', pad=15)
+    for ax in (a1, a2):
+        ax.set_xticks(list(D.b))
+        ax.set_xlabel('True coefficient of the injury component of the target, b')
+        ax.set_xlim(-0.75, 1.75)
+    fig.text(0.985, 0.028, f'Three cohorts combined; {count(int(D.n_replicates.iloc[0]))} replicates per value of b (40 conditions by 300 replicates)', fontsize=5.4, color=INK2, ha='right', va='bottom')
+    save(fig, 'FigureS11_injury_only_target', main=False)
+
+
 if __name__ == '__main__':
-    for f in (figS1, figS2, figS3, figS4, figS5, figS6, figS7, figS8, figS9, figS10):
+    for f in (figS1, figS2, figS3, figS4, figS5, figS6, figS7, figS8, figS9, figS10, figS11):
         f()
     write_sources('supplementary figures')
