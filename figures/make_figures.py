@@ -75,7 +75,7 @@ def timeline_data():
     return tl, cm
 
 
-RESULT_COMMITS = ['11fb8c0', 'a839eff', '1e8b7ab', '124e002', 'c500b24']
+RESULT_COMMITS = ['11fb8c0', 'a839eff', '1e8b7ab', '124e002', 'c500b24', 'b48505d']
 
 
 def fig1():
@@ -151,7 +151,7 @@ def fig1():
             'prereg-v1.1': ('registered', 'plan', 'v1.1: corrections\nbefore estimation'),
             'phase3-prereg-v1.1': ('registered', 'results', 'Mouse results frozen:\nleave-one-group-out\nundecidable'),
             'prereg-v1.2': ('registered', 'plan', 'v1.2: mdx genotype\nassigned from reads;\nleave-one-group-out\nbecomes post hoc'),
-            'prereg-v1.2-clarified': ('registered', 'plan', 'Clarification 1:\n8 points, before opening'),
+            'prereg-v1.2-clarified': ('registered', 'plan', 'Clarification 1:\n8 points,\nbefore opening'),
             'prereg-v1.2-clarified-2': ('registered', 'plan', 'Clarification 2: sex in\nGSE43698, after QC,\nbefore decisions'),
             'phase4-results-v1.2': ('registered', 'results', 'Results of the registered\nanalyses frozen'),
             '11fb8c0': ('exploratory', 'results', 'Exploratory analyses\n(after the decisions)'),
@@ -161,10 +161,12 @@ def fig1():
             'posthoc-plan-v1.1': ('post hoc', 'plan', 'Plan v1.1:\none analysis added'),
             '124e002': ('post hoc', 'results', 'Results'),
             'posthoc-plan-v1.2': ('post hoc', 'plan', 'Plan v1.2:\none analysis added'),
-            'c500b24': ('post hoc', 'results', 'Results')}
+            'c500b24': ('post hoc', 'results', 'Results'),
+            'posthoc-plan-v1.3': ('post hoc', 'plan', 'Plan v1.3:\ntwo analyses added'),
+            'b48505d': ('post hoc', 'results', 'Results')}
     KCOL = {'registered': BLUE, 'exploratory': AQUA, 'post hoc': PURPLE}
     ev = pd.concat([tl.assign(name=tl.tag, is_tag=True), cm.assign(name=cm.commit, is_tag=False)], ignore_index=True)
-    assert set(ev.name) == set(ITEM) and len(ev) == 15, set(ev.name) ^ set(ITEM)
+    assert set(ev.name) == set(ITEM) and len(ev) == 17, set(ev.name) ^ set(ITEM)
     ev = ev.sort_values('time', kind='stable').reset_index(drop=True)
     assert ev.time.is_monotonic_increasing and ev.time.is_unique          # the order drawn is the order of the commit times
     names = list(ev.name)
@@ -177,11 +179,12 @@ def fig1():
     ab.set_xlim(0, 1)
     ab.set_ylim(0, 1)
     ab.axis('off')
-    X0, DX = 0.062, 0.125                                                # equal intervals, the same in both rows
-    xs = [X0 + DX * (k if k < i_post else k - i_post) for k in range(15)]
+    N = len(ev)
+    X0, DX = 0.052, 0.112                                                # equal intervals, the same in both rows
+    xs = [X0 + DX * (k if k < i_post else k - i_post) for k in range(N)]
     xb = (xs[i_open - 1] + xs[i_open]) / 2                               # boundary between closed and open
-    rows = [dict(y=0.70, lo=0.455, hi=0.945, idx=range(0, i_post)), dict(y=0.135, lo=0.02, hi=0.375, idx=range(i_post, 15))]
-    x_end = [1.0, xs[14] + DX / 2]
+    rows = [dict(y=0.70, lo=0.455, hi=0.945, idx=range(0, i_post)), dict(y=0.135, lo=0.02, hi=0.375, idx=range(i_post, N))]
+    x_end = [1.0, min(xs[N - 1] + DX / 2, 1.0)]
     # background: blue while the held-out data were closed, orange from the retrieval to the last item
     ab.add_patch(plt.Rectangle((0, rows[0]['lo']), xb, rows[0]['hi'] - rows[0]['lo'], fc=PALE_BLUE, alpha=0.45, lw=0, zorder=0))
     ab.add_patch(plt.Rectangle((xb, rows[0]['lo']), x_end[0] - xb, rows[0]['hi'] - rows[0]['lo'], fc=PALE_ORANGE, alpha=0.6, lw=0, zorder=0))
@@ -190,7 +193,7 @@ def fig1():
     ab.text(0.004, rows[0]['hi'] + 0.018, 'held-out data closed', fontsize=5.3, color=INK2, va='bottom')
     ab.text(xb, rows[0]['hi'] + 0.018, 'held-out data retrieved', fontsize=5.3, color=INK2, va='bottom', ha='center')
     ab.text(x_end[0] - 0.004, rows[0]['hi'] + 0.018, 'held-out data open', fontsize=5.3, color=INK2, va='bottom', ha='right')
-    ab.text(x_end[1] + 0.008, (rows[1]['lo'] + rows[1]['hi']) / 2, 'held-out data open', fontsize=5.3, color=INK2, va='center', ha='left')
+    ab.text(x_end[1] - 0.004, rows[1]['hi'] + 0.018, 'held-out data open', fontsize=5.3, color=INK2, va='bottom', ha='right')
 
     def bracket(k0, k1, y, label):                                       # section heading with a thin bracket over items k0..k1
         xa, xz = xs[k0] - DX * 0.42, xs[k1] + DX * 0.42
@@ -200,10 +203,10 @@ def fig1():
     i_expl = names.index('11fb8c0')
     bracket(i_open, i_expl - 1, 0.885, 'registered analyses')
     bracket(i_expl, i_expl, 0.885, 'exploratory analyses')
-    bracket(i_post, 14, 0.315, 'post hoc analyses (plan recorded before each run)')
+    bracket(i_post, N - 1, 0.315, 'post hoc analyses (plan recorded before each run)')
     for r, xe in zip(rows, x_end):
         ks = list(r['idx'])
-        ab.annotate('', xy=(min(xs[ks[-1]] + DX * 0.5, xe - 0.004), r['y']), xytext=(max(xs[ks[0]] - DX * 0.5, 0.0), r['y']),
+        ab.annotate('', xy=(xe - 0.004, r['y']), xytext=(max(xs[ks[0]] - DX * 0.5, 0.0), r['y']),
                     arrowprops=dict(arrowstyle='-|>', color=INK2, lw=0.8, shrinkA=0, shrinkB=0, mutation_scale=6), zorder=1)
         for k in ks:
             n = names[k]
@@ -212,7 +215,8 @@ def fig1():
             up = (k % 2 == 0) if r is rows[0] else (what == 'plan')
             ab.plot([xs[k], xs[k]], [r['y'], r['y'] + (0.045 if up else -0.045)], color=GREY, lw=0.6, zorder=1)
             ab.scatter([xs[k]], [r['y']], s=26, color=KCOL[kind], zorder=3, edgecolor='white', linewidth=0.8, marker='o' if what == 'plan' else 's')
-            ab.text(xs[k], r['y'] + (0.055 if up else -0.055), f'{n}\n{desc}' if ev.is_tag[k] else desc, fontsize=5.0, ha='center',
+            xt = xs[k] + (0.008 if k == i_open else -0.004 if k == i_open - 1 else 0)   # the two labels next to the boundary line are moved slightly away from it
+            ab.text(xt, r['y'] + (0.055 if up else -0.055), f'{n}\n{desc}' if ev.is_tag[k] else desc, fontsize=5.0, ha='center',
                     va='bottom' if up else 'top', linespacing=1.15)
     mk = lambda m, c, lab: Line2D([], [], marker=m, ls='', color=c, ms=4.5, label=lab)
     fig.legend(handles=[mk('o', BLUE, 'registered analyses: plan (tag)'), mk('s', BLUE, 'registered analyses: frozen results (tag)'),
