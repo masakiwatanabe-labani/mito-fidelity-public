@@ -187,7 +187,7 @@ def S18MD():
             '(a) the 22 pairs, `tables/TableS18a_shared_arrays.tsv`; (b) prediction 5 by version and variant, `tables/TableS18b_prediction5.tsv` (%d rows; the combined rows of the main analysis are shown); (c) correlation between the two coefficients across contrasts, `tables/TableS18c_contrast_correlations.tsv`; '
             '(d) description of the values of the two series, `tables/TableS18d_two_series.tsv` (the processing records are in `analysis/posthoc/12e_data_processing.txt`).' % len(B))
     return ['## Supplementary Table S18. The same arrays held in two GEO series (GSE38417 and GSE109178)', '', note, '', '### S18a. The 22 pairs', '', md(A.iloc[:, [0, 1, 2, 3, 4, 8, 9, 12, 13, 14]]), '', '### S18b. Prediction 5 (main analysis)', '', md(mainB), '',
-            '### S18c. Correlation across contrasts', '', md(C_), '', '### S18d. Values of the two series (summaries)', '', md(D[D.part != 'samples']), '']
+            '### S18c. Correlation across contrasts', '', 'The subset "all contrasts except the three single-inhibitor contrasts" leaves out the three contrasts of the myotubes treated with a single inhibitor, which share a control group.', '', md(C_), '', '### S18d. Values of the two series (summaries)', '', md(D[D.part != 'samples']), '']
 OUTMD += S18MD()
 # ---------------- Word versions of Tables 1 and 2
 def to_docx(df, path, title, note, foot=(), italic_cols=(), widths=None):

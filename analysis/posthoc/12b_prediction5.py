@@ -96,6 +96,9 @@ rowR = dict(E2[E2.dataset == lab1].iloc[0]); rowR.update(dataset='Human dystroph
 VE = {'registered (both rows; reproduction check)': E2, 'A (row of GSE38417 left out)': E2[E2.dataset != lab3], 'B (row of GSE109178 left out)': E2[E2.dataset != lab1],
       'C (the two rows replaced by the one row of GSE109178_DMD_rma)': pd.concat([E2[~E2.dataset.isin([lab3, lab1])], pd.DataFrame([rowR])], ignore_index=True)}
 D = pd.concat([corr(d).assign(version=v) for v, d in VE.items()])[['version', 'subset', 'n', 'pearson_pc_pn', 'spearman_pc_pn', 'slope_pc_on_pn', 'pearson_pc_one']]
+# name written to the output only (the keys above read the frozen exploratory table and stay as they are there):
+# the subset leaves out the three single-inhibitor contrasts, which share a control group
+D['subset'] = D.subset.replace({'all independent contrasts': 'all contrasts except the three single-inhibitor contrasts'})
 D.to_csv(f'{OUT}/12d_contrast_correlations.tsv', sep='\t', index=False, float_format='%.4f')
 runlog('12', 'prediction5_and_contrast_correlations', reproduction_prediction5=rep5, reproduction_correlations=repc, computed_from=t_start, new_target_contrast=TR, target_resampling='lib_p4.TDS.boot, seed [20261240, crc32(tag)], 1000 resamples (the stored components and their resamples are used as they are)',
        version_C=dict(estimate=round(rC['est'], 4), lower=round(rC['lower'], 4), upper=round(rC['upper'], 4)), reading=reading, max_diff_sensitivity_table_from_rounded_single_rows=maxd, max_diff_item5_recomputed=maxd5,

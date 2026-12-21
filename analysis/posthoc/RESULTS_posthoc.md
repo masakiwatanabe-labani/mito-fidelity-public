@@ -528,20 +528,22 @@ Single contrast `GSE109178_DMD_rma`: coefficient of the injury component 0.98 (0
 
 | Version | Subset | Contrasts | Pearson | Spearman | Slope |
 |---|---|---|---|---|---|
-| registered (both rows) | all independent contrasts | 26 | −0.744 | −0.749 | −0.64 |
+| registered (both rows) | all contrasts except the three single-inhibitor contrasts | 26 | −0.744 | −0.749 | −0.64 |
 | | human contrasts only | 15 | −0.925 | −0.911 | −0.97 |
 | | held-out targets only | 17 | −0.943 | −0.936 | −1.07 |
-| A (row of GSE38417 left out) | all independent contrasts | 25 | −0.746 | −0.750 | −0.64 |
+| A (row of GSE38417 left out) | all contrasts except the three single-inhibitor contrasts | 25 | −0.746 | −0.750 | −0.64 |
 | | human contrasts only | 14 | −0.925 | −0.925 | −0.97 |
 | | held-out targets only | 16 | −0.943 | −0.947 | −1.07 |
-| B (row of GSE109178 left out) | all independent contrasts | 25 | −0.732 | −0.718 | −0.62 |
+| B (row of GSE109178 left out) | all contrasts except the three single-inhibitor contrasts | 25 | −0.732 | −0.718 | −0.62 |
 | | human contrasts only | 14 | −0.893 | −0.890 | −1.11 |
 | | held-out targets only | 16 | −0.936 | −0.923 | −1.21 |
-| C (the two rows replaced by `GSE109178_DMD_rma`) | all independent contrasts | 25 | −0.740 | −0.750 | −0.64 |
+| C (the two rows replaced by `GSE109178_DMD_rma`) | all contrasts except the three single-inhibitor contrasts | 25 | −0.740 | −0.750 | −0.64 |
 | | human contrasts only | 14 | −0.926 | −0.925 | −1.06 |
 | | held-out targets only | 16 | −0.948 | −0.947 | −1.15 |
 
 Values only; no reading is attached (plan, 12-8). `12d_contrast_correlations.tsv`.
+
+The subset "all contrasts except the three single-inhibitor contrasts" leaves out the three contrasts of the myotubes treated with a single inhibitor, which share a control group. It is the subset called `all independent contrasts` in the exploratory analysis (`analysis/exploratory/results/E2_coefficient_correlations.tsv`); after it was found that the two series hold the same arrays, it was renamed here. The frozen output of the exploratory analysis is unchanged.
 
 ### 12-7. The values of the two series (description)
 
