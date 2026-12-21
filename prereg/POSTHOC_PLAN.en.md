@@ -283,3 +283,109 @@ For the scenarios in which the true coefficient of the common component is 0 (th
 - one line in `RUNLOG.tsv` (seed, replicates, conditions, run time), a section for item 11 in `RESULTS_posthoc.md` (English)
 
 Results are committed; pushing the results waits for the PI's confirmation.
+
+## Addition (version 1.4, 2026-12-21): item 12 — the same arrays held in two GEO series
+
+By instruction document version 25. The text of versions 1 to 1.3 (the sections above) is unchanged. The principles of section 0 apply as they are. New code and output go to `analysis/posthoc/`; existing code under `analysis/`, `pipeline/` and `sim/` is imported and not rewritten. This section is written and committed before execution, tagged `posthoc-plan-v1.4` and pushed. Until the push is done, nothing of item 12 is retrieved or computed (no retrieval of CEL files, no comparison, no fit, no correlation, no trial run, no look at results). Method and reading are not changed after execution; if a change is needed, work stops and is reported.
+
+The handling is the same as in the two earlier cases (genotypes of GSE156267, sex in GSE43698). The registered decisions, the frozen results, the existing tags and the numbers reported so far are unchanged. Values that count the same arrays once are reported alongside, as a post hoc analysis (item 12). The wording is neutral: "the same arrays are held in two series" and "the values of the two series did not agree".
+
+### Background (what was known to the PI when this plan was written)
+
+- While the statement "GSE38417, no publication registered" of the manuscript was being checked, the 22 samples of GSE38417 (16 DMD, 6 controls) were found to be the same arrays as 22 of the 17 DMD and 6 control samples of GSE109178.
+- What the PI had checked:
+  1. The names of the CEL files (without the `GSM…_` prefix) of all 22 are present in GSE109178 (`MIDO-CTRL_Pos-1UP` to `6UP`, `MIDO-DMD_Pos-1UP` to `9UP`, `11UP` to `17UP`). Of the DMD and control samples of GSE109178, only `MIDO-DMD_Pos-10UP` is not in GSE38417.
+  2. The age given in GEO agrees for 15 of the 16 DMD samples (`MIDO-DMD_Pos-1UP`: 5 years and 1.9 years).
+  3. In three pairs (`CTRL_Pos-1UP`, `DMD_Pos-1UP`, `DMD_Pos-11UP`) the intensities of all 1,354,896 cells are the same. The file formats differ (text format in GSE38417, Command Console format in GSE109178). The content of the other 19 pairs had not been checked.
+- The main analysis uses the processed values of GEO (series matrix). The processed values of the two series differ; in the frozen results the single-cohort coefficient of prediction 5 is 0.37 for GSE38417 (analytical interval −0.34 to 1.07) and 1.20 for GSE109178 (1.02 to 1.39).
+- Values affected: the "three cohorts combined" value of prediction 5 (0.61, 0.37 to 0.85; the independent cohorts are two) and the correlation between the coefficients across the held-out contrasts (`E2_coefficient_correlations.tsv`; −0.94 over 17 contrasts).
+
+### Stopping conditions
+
+1. In any of the 22 pairs, at least one cell differs in intensity (12-3). → The table of 12-3 is made and work stops.
+2. The comparison of 12-3 finds, besides the pair GSE38417 and GSE109178, the same array or the same sample among samples used in the analysis. → The table of 12-3 is made and work stops. (A match among samples not used in the analysis is recorded in the table and work continues.)
+3. Any existing value is not reproduced in a reproduction check (check of the procedure in 12-4; 12-5; 12-6).
+4. Something cannot be computed as planned. If only version C (12-4) cannot be run, work does not stop and the rule of 12-4 applies.
+
+### 12-1. Aim
+
+To check, for all pairs, the same arrays held in GSE38417 and GSE109178. To examine whether the same occurs in the other datasets used in the analysis. To show prediction 5 and the correlation across contrasts when the same arrays are counted once. To describe how the processed values of the two series differ.
+
+### 12-2. What was known when this plan was written (points that cannot be decided without knowing results)
+
+- The single-cohort coefficients of prediction 5 and their standard errors are in the frozen results (GSE6011: 0.2601, 0.0279; GSE38417: 0.3659, 0.3618; GSE109178: 1.2042, 0.0935). The combined value is the mean of the coefficients, so the combined values of versions A and B of 12-4 follow by arithmetic (A about 0.73, interval 0.64 to 0.83; B about 0.31, interval −0.04 to 0.67). Which of the two series to keep can therefore not be chosen without knowing the result.
+- For this reason the reading (12-8) uses version C, which uses the processed values of neither series. Nobody had computed the values of version C when this plan was written.
+- The correlations of 12-6 (any version) and the values of 12-7 had not been computed.
+
+### 12-3. Comparison of arrays and samples
+
+- **Retrieval**: the GEO supplementary files `GSE38417_RAW.tar`, `GSE109178_RAW.tar`, `GSE18715_RAW.tar` (GPL570), `GSE6011_RAW.tar`, `GSE1462_RAW.tar` (GPL96), `GSE18119_RAW.tar`, `GSE21189_RAW.tar` (GPL1261), into `analysis/posthoc/12_raw/` (not committed; added to `.gitignore`). List of files, sizes, md5 and time of retrieval in `12a_files.tsv`. A series without CEL files is recorded as such and work continues.
+- **Reading the intensities**: the intensity of every cell is read whatever the CEL format (text, binary, Command Console), with `affyio::read.celfile` of R or the like. For each file: number of cells, md5 of the vector of intensities rounded to one decimal, scan date of the header.
+- **Comparison 1 (GSE38417 and GSE109178)**: for the 22 pairs matched by name: number of cells that differ in intensity (compared after rounding to one decimal), largest absolute difference, correlation, scan dates, and the GEO records of the two series (group, age, sex). As a check that the comparison discriminates, the same values for pairs with different names (each file of GSE38417 with the file of GSE109178 that comes next in the order of names). "The same array" means that no cell differs in intensity.
+- **Comparison 2 (all against all)**: among all files of one platform (within and between series), every pair with the same md5 of intensities.
+- **Comparison 3 (records)**: for all datasets of `tables/dataset_roles.tsv` (human and mouse), from the sample records in `meta/parsed/`: names of supplementary files (without `GSM…_`), sample titles, BioSample and SRA accessions that agree across series. Relations between GEO series (SuperSeries, SubSeries) are also recorded.
+- Series that are alone on their platform (GSE43698, GSE42986) and RNA-seq series have comparison 3 only.
+
+### 12-4. Definition of the versions, and processing from the raw data (version C)
+
+With two independent DMD cohorts (GSE6011, and the one set held in GSE38417 and GSE109178), three versions are made.
+
+- **Version A**: GSE6011 and GSE109178 (processed values of GEO; the frozen fits are used as they are)
+- **Version B**: GSE6011 and GSE38417 (the same)
+- **Version C**: GSE6011 (frozen fit) and the same arrays processed once from the raw data
+
+How version C is made:
+
+- **Arrays**: the 23 CEL files of GSE109178 used in the contrast `GSE109178_DMD` (17 DMD, 6 controls; groups as in `ledger/samples.tsv`). 22 of them are the same arrays as GSE38417, so the files of either series give the same (checked in 12-3).
+- **Processing**: RMA (background correction, quantile normalisation, median polish), with the standard Affymetrix CDF (`hgu133plus2cdf`) and `affy::justRMA` of R. If the Command Console format cannot be read, `oligo::rma` with `pd.hg.u133.plus.2` is used, and which was used is recorded. Normalisation uses these 23 arrays only.
+- **Afterwards as in the main analysis**: probe sets to genes (the procedure of `human_array` in `analysis/p4/01_target_effects.R`, GPL570 annotation), `two_group(…, "array", s, "DMD", "CTRL")` (same covariates), fit of the target (`fit_target` of `analysis/p4/lib_p4.py`, with the stored ĉ, n̂ and resamples; no new resampling). The contrast is named `GSE109178_DMD_rma`.
+- Existing code is not rewritten. If sourcing `01_target_effects.R` would run the production analysis, copies of the functions needed are placed in `analysis/posthoc/12c_effects_rma.R` and the difference from the original is kept in `12c_diff_from_target_effects.txt`. The difference is to be only the replacement of the input by the RMA matrix.
+- **Check of the procedure (done first)**: when the series matrix of GSE109178 is given to the same copied functions, the frozen effects of `GSE109178_DMD` (`analysis/p4/real/effects/`) are reproduced to four decimals. If not, work stops.
+- **If version C cannot be run** (a package cannot be installed, the CEL files cannot be read): version C is not made, the reason is reported, and 12-5 to 12-7 proceed with A and B only. No other processing method is substituted.
+
+### 12-5. Prediction 5
+
+- The method is the registered one (`lib_p4.pooled(fits, 'pn')`: mean of the coefficients of the non-specific injury component, analytical interval).
+- **Reproduction check (done first)**: the combined value of all three is 0.6101 (0.3652 to 0.8549) and the single values are 0.2601, 0.3659, 1.2042, to four decimals.
+- Combined value and interval of versions A, B and C for the main analysis. The single-cohort coefficient of version C (`GSE109178_DMD_rma`) is given together with its coefficient of the common component.
+- Versions A and B are also given for every variant of the existing tables that carry the combined value of prediction 5 (`analysis/p4/real/results/sensitivity_predictions.tsv`, `analysis/posthoc/05_filter_sensitivity.tsv`, `08_prediction5_by_cohort.tsv`), from the frozen single fits, without refitting. Version C for the main analysis only.
+
+### 12-6. Correlation across contrasts
+
+- Defined as in E2 of `analysis/exploratory/explore.py` (Pearson, Spearman and slope between the coefficient of the common component and the coefficient of the injury component; three subsets).
+- **Reproduction check (done first)**: with both rows included, Pearson is −0.744 (26 contrasts), −0.925 (15) and −0.943 (17).
+- For version A (row of GSE38417 left out), version B (row of GSE109178 left out) and version C (the two rows replaced by the one row of `GSE109178_DMD_rma`): the values of the three subsets and the numbers of contrasts.
+
+### 12-7. Differences between the values of the two series (description)
+
+- The processing records of the series matrices (`!Sample_data_processing`, value type and so on) are copied as they are for the two series.
+- For the 22 pairs, the per-sample correlation of the processed values (after the log2 handling of the main analysis; Pearson and Spearman over probe sets): GSE38417 against GSE109178, and each against RMA.
+- Correlation and slope of the gene-level effects (DMD against control) between versions (`GSE38417_DMD`, `GSE109178_DMD`, `GSE109178_DMD_rma`; analysis genes common to the three). Median and quartiles of the standard errors of the effects, per version.
+
+### 12-8. Reading (fixed here)
+
+- The registered decision of prediction 5 (met) is unchanged. The value with all three is reported as registered.
+- The reading with the same arrays counted once applies the registered criterion (lower limit of the interval > 0) to version C: "met also when the same arrays are counted once" or "not met when the same arrays are counted once".
+- Versions A and B are reported side by side as values. If the lower limits of A and B differ in sign, the results must say so.
+- If version C could not be run, no summary reading is given and A and B are shown side by side.
+- 12-6 and 12-7 are reported as values, without a reading.
+
+### 12-9. Limitations known in advance
+
+- The processing of version C (RMA) differs from the rule of the main analysis, which uses the processed values of GEO. No other array dataset is reprocessed. Version C is a check for this one set.
+- Independence from GSE6011 cannot be checked by comparing arrays (different platform); only the records are compared.
+- The combined value of two cohorts is the mean of two coefficients of different size.
+- The comparison is limited to the datasets used in the analysis. Matches with other GEO series are not examined.
+
+### 12-10. Output
+
+- `analysis/posthoc/12a_fetch_raw.sh`, `12a_shared_arrays.R` (or `.py`), `12a_files.tsv`, `12a_cel_inventory.tsv` (all files: series, GSM, name, format, number of cells, scan date, md5 of intensities), `12a_pairs.tsv` (the 22 pairs and the check pairs), `12a_matches.tsv` (matches of comparisons 2 and 3; header only if none)
+- `12c_effects_rma.R`, `12c_diff_from_target_effects.txt`, `12c_effects/` (effects of `GSE109178_DMD_rma`), `12c_procedure_check.tsv`
+- `12b_prediction5.py`, `12b_prediction5.tsv` (version by variant, with the rows of the reproduction check)
+- `12d_contrast_correlations.tsv`, `12e_two_series.tsv`, `12e_data_processing.txt`
+- `tables/TableS18a_shared_arrays.tsv` (22 pairs), `TableS18b_prediction5.tsv`, `TableS18c_contrast_correlations.tsv`, `TableS18d_two_series.tsv`
+- One sentence of fact added to the `note` of GSE38417 and of GSE109178 in `tables/dataset_roles.tsv` (English, neutral).
+- Lines added to `RUNLOG.tsv` (time of retrieval, number of files, versions of the R packages, results of the reproduction checks). The versions of the packages used are also added to the record under `env/`.
+- A section for item 12 in `RESULTS_posthoc.md` (English, neutral).
+
+Results are committed; pushing the results waits for the PI's confirmation.
