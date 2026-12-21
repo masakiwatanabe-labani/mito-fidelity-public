@@ -78,13 +78,13 @@ def timeline_data():
     return tl, cm
 
 
-RESULT_COMMITS = ['11fb8c0', 'a839eff', '1e8b7ab', '124e002', 'c500b24', 'b48505d']
+RESULT_COMMITS = ['11fb8c0', 'a839eff', '1e8b7ab', '124e002', 'c500b24', 'b48505d', 'e3695d3']
 
 
 def fig1():
     start('Figure 1')
-    fig = plt.figure(figsize=(W, 8.2))
-    ax = fig.add_axes([0.0150, 0.405, 0.976, 0.588])       # whole panel 6 px to the right: equal margins left and right of the boxes
+    fig = plt.figure(figsize=(W, 8.5))
+    ax = fig.add_axes([0.0150, 1 - (1 - 0.405) * 8.2 / 8.5, 0.976, 0.588 * 8.2 / 8.5])     # panel a keeps its size and its distance from the top (figure 8.2 in high before plan version 1.4)       # whole panel 6 px to the right: equal margins left and right of the boxes
     ax.set_xlim(0, 1)
     ax.set_ylim(0.36, 1)
     ax.axis('off')
@@ -155,7 +155,7 @@ def fig1():
             'phase3-prereg-v1.1': ('registered', 'results', 'Mouse results frozen:\nleave-one-group-out\nundecidable'),
             'prereg-v1.2': ('registered', 'plan', 'v1.2: mdx genotype\nassigned from reads;\nleave-one-group-out\nbecomes post hoc'),
             'prereg-v1.2-clarified': ('registered', 'plan', 'Clarification 1:\n8 points,\nbefore opening'),
-            'prereg-v1.2-clarified-2': ('registered', 'plan', 'Clarification 2: sex in\nGSE43698, after QC,\nbefore decisions'),
+            'prereg-v1.2-clarified-2': ('registered', 'plan', 'Clarification 2:\nsex in GSE43698,\nafter QC, before\ndecisions'),
             'phase4-results-v1.2': ('registered', 'results', 'Results of the registered\nanalyses frozen'),
             '11fb8c0': ('exploratory', 'results', 'Exploratory analyses\n(after the decisions)'),
             'posthoc-plan-v1': ('post hoc', 'plan', 'Plan of the post hoc\nanalyses'),
@@ -166,10 +166,12 @@ def fig1():
             'posthoc-plan-v1.2': ('post hoc', 'plan', 'Plan v1.2:\none analysis added'),
             'c500b24': ('post hoc', 'results', 'Results'),
             'posthoc-plan-v1.3': ('post hoc', 'plan', 'Plan v1.3:\ntwo analyses added'),
-            'b48505d': ('post hoc', 'results', 'Results')}
+            'b48505d': ('post hoc', 'results', 'Results'),
+            'posthoc-plan-v1.4': ('post hoc', 'plan', 'Plan v1.4:\none analysis added'),
+            'e3695d3': ('post hoc', 'results', 'Results')}
     KCOL = {'registered': BLUE, 'exploratory': AQUA, 'post hoc': PURPLE}
     ev = pd.concat([tl.assign(name=tl.tag, is_tag=True), cm.assign(name=cm.commit, is_tag=False)], ignore_index=True)
-    assert set(ev.name) == set(ITEM) and len(ev) == 17, set(ev.name) ^ set(ITEM)
+    assert set(ev.name) == set(ITEM) and len(ev) == 19, set(ev.name) ^ set(ITEM)
     ev = ev.sort_values('time', kind='stable').reset_index(drop=True)
     assert ev.time.is_monotonic_increasing and ev.time.is_unique          # the order drawn is the order of the commit times
     names = list(ev.name)
@@ -177,16 +179,16 @@ def fig1():
     i_post = names.index('posthoc-plan-v1')                              # the second row starts with the post hoc analyses
     assert names[i_open - 1] == 'prereg-v1.2-clarified' and all(ITEM[n][0] == 'post hoc' for n in names[i_post:]) and \
         all(ITEM[n][0] != 'post hoc' for n in names[:i_post])
-    fig.text(0.012, 0.372, 'b  Order of the analysis plans and the results (git tags and commits)', fontsize=FS(8), fontweight='bold')
-    ab = fig.add_axes([0.03, 0.056, 0.955, 0.302])
+    fig.text(0.012, 0.394, 'b  Order of the analysis plans and the results (git tags and commits)', fontsize=FS(8), fontweight='bold')
+    ab = fig.add_axes([0.03, 0.054, 0.955, 0.327])
     ab.set_xlim(0, 1)
     ab.set_ylim(0, 1)
     ab.axis('off')
     N = len(ev)
-    X0, DX = 0.062, 0.110                                                # equal intervals, the same in both rows
+    X0, DX = 0.057, 0.0895                                                # equal intervals, the same in both rows
     xs = [X0 + DX * (k if k < i_post else k - i_post) for k in range(N)]
     xb = (xs[i_open - 1] + xs[i_open]) / 2                               # boundary between closed and open
-    rows = [dict(y=0.715, lo=0.465, hi=0.955, idx=range(0, i_post)), dict(y=0.13, lo=0.02, hi=0.40, idx=range(i_post, N))]
+    rows = [dict(y=0.73, lo=0.465, hi=0.96, idx=range(0, i_post)), dict(y=0.125, lo=0.02, hi=0.395, idx=range(i_post, N))]
     x_end = [1.0, min(xs[N - 1] + DX / 2, 1.0)]
     # background: blue while the held-out data were closed, orange from the retrieval to the last item
     ab.add_patch(plt.Rectangle((0, rows[0]['lo']), xb, rows[0]['hi'] - rows[0]['lo'], fc=PALE_BLUE, alpha=0.45, lw=0, zorder=0))
@@ -204,9 +206,9 @@ def fig1():
         ab.text((xa + xz) / 2, y + 0.008, label, fontsize=FS(5.3), color=INK2, ha='center', va='bottom')
 
     i_expl = names.index('11fb8c0')
-    bracket(i_open, i_expl - 1, 0.905, 'registered analyses')
-    bracket(i_expl, i_expl, 0.905, 'exploratory analyses')
-    bracket(i_post, N - 1, 0.352, 'post hoc analyses (plan recorded before each run)')
+    bracket(i_open, i_expl - 1, 0.915, 'registered analyses')
+    bracket(i_expl, i_expl, 0.915, 'exploratory analyses')
+    bracket(i_post, N - 1, 0.35, 'post hoc analyses (plan recorded before each run)')
     for r, xe in zip(rows, x_end):
         ks = list(r['idx'])
         ab.annotate('', xy=(xe - 0.004, r['y']), xytext=(max(xs[ks[0]] - DX * 0.5, 0.0), r['y']),
@@ -218,9 +220,10 @@ def fig1():
             up = (k % 2 == 0) if r is rows[0] else (what == 'plan')
             ab.plot([xs[k], xs[k]], [r['y'], r['y'] + (0.045 if up else -0.045)], color=GREY, lw=0.6, zorder=1)
             ab.scatter([xs[k]], [r['y']], s=26, color=KCOL[kind], zorder=3, edgecolor='white', linewidth=0.8, marker='o' if what == 'plan' else 's')
-            # the two labels next to the boundary line are set against it (right- and left-aligned) so that they do not cross it
+            # the two labels next to the boundary line are set against it (right- and left-aligned); the one after it has its tag name on two lines
             xt, ha = (xb + 0.006, 'left') if k == i_open else (xb - 0.006, 'right') if k == i_open - 1 else (xs[k], 'center')
-            ab.text(xt, r['y'] + (0.055 if up else -0.055), f'{n}\n{desc}' if ev.is_tag[k] else desc, fontsize=FS(5.0), ha=ha,
+            nl = n.replace('-clarified-2', '-\nclarified-2')
+            ab.text(xt, r['y'] + (0.055 if up else -0.055), f'{nl}\n{desc}' if ev.is_tag[k] else desc, fontsize=FS(5.0), ha=ha,
                     va='bottom' if up else 'top', linespacing=1.15)
     mk = lambda m, c, lab: Line2D([], [], marker=m, ls='', color=c, ms=4.5, label=lab)
     fig.legend(handles=[mk('o', BLUE, 'registered analyses: plan (tag)'), mk('s', BLUE, 'registered analyses: frozen results (tag)'),
