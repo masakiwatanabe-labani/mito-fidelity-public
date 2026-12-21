@@ -48,3 +48,7 @@ b48505d5a1af7e2febd3d8206fbf0de796b7dd01	d3401be34ba371cf93fe70c59bfe545898cfb77
 e3695d3a09cd15a995fa7c559ead0d9196406c89	a1bcb7379d373b89d16c08a950fc683b5333d80f	2026-12-21T11:50:26+09:00		Post hoc item 12: the same arrays held in two GEO series, GSE38417 and GSE109178 (results, Supplementary Table S18)
 03f41c647d32102471bb145e38c2de3af2799af8	931e9f2b31d43f8ea3963994f87e4b5879ae49d0	2026-12-21T12:23:35+09:00		Post hoc item 12, results text: coefficient of the common component of GSE109178_DMD_rma written as -0.98 (table value -0.9847)
 ffcac7fa17233f712bc388758d93bd79144210e3	0621a628bee7fda44d06d54396cde7ed2627471a	2026-12-21T12:25:48+09:00		Figure 1b and Supplementary Table S1: plan version 1.4 (tag posthoc-plan-v1.4) and the results of post hoc item 12
+bdec3fd612b286671048c051a407adc6961d67e5	ede8cbb7557c2b078bcabd7bd33b3ef63703dace	2026-12-21T14:56:47+09:00		Table S18c: name of the subset of contrasts written to the outputs of item 12
+4ab4f4dd59dfef8e6bb8f86757df38add9f3479a	6317408ce0891f4a8303a7b44f7feafc0d707fba	2026-12-21T15:00:10+09:00		Figures at 600 dpi (PNG and TIFF)
+78ef8d93b047d8dceef70dc430915a0538ddbc6f	1a30cc49080a4dbdbde93a6b136c141cf98cce32	2026-12-21T18:25:25+09:00		Figure 6a: panel heading changed to state the inverse relation between the two coefficients
+c4e8c6c0447085ed11ef87156349db7148bef143	eb7a10247bbc9f51f2c170c268b08ce1362c53b8	2026-12-21T18:30:40+09:00		SOURCES_figures.md: commit of the working tree at generation set to 78ef8d9
