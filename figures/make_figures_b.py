@@ -203,7 +203,7 @@ def fig6():
           Patch(fc=ORANGE, label='injury model or non-mitochondrial\nmuscle disease'),
           Line2D([], [], marker='X', ls='', mfc='white', mec=ORANGE, ms=4.5, label=f'no interval for π$_c$ ({", ".join(d.split(": ")[1] for d in E.dataset[noint])})')]
     ax.legend(handles=hs, loc='lower left', fontsize=FS(5.2), handlelength=1, borderaxespad=0.2)
-    panel(ax, 'a', 'The two coefficients move together', 'exploratory')
+    panel(ax, 'a', 'Inverse association between the two coefficients', 'exploratory')
     # b: two-component against one-component coefficient
     ax = fig.add_axes([0.585, 0.545, 0.40, 0.385])
     ax.plot([-2, 2.3], [-2, 2.3], color=INK2, lw=0.7, ls='--', zorder=0)
