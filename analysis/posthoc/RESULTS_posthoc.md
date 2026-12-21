@@ -516,7 +516,7 @@ No stopping condition applied.
 | B | GSE6011, GSE38417 (processed values of GEO) | 0.31 | −0.04 to 0.67 | no |
 | C | GSE6011, and the same arrays processed once from the raw data (RMA) | 0.62 | 0.54 to 0.70 | yes |
 
-Single contrast `GSE109178_DMD_rma`: coefficient of the injury component 0.98 (0.83 to 1.14); coefficient of the common component −0.99 (−1.39 to −0.56); 9354 genes in the fit. For comparison, the frozen single coefficients of the injury component are 0.37 (−0.34 to 1.07) for GSE38417 and 1.20 (1.02 to 1.39) for GSE109178.
+Single contrast `GSE109178_DMD_rma`: coefficient of the injury component 0.98 (0.83 to 1.14); coefficient of the common component −0.98 (−1.39 to −0.56); 9354 genes in the fit. For comparison, the frozen single coefficients of the injury component are 0.37 (−0.34 to 1.07) for GSE38417 and 1.20 (1.02 to 1.39) for GSE109178.
 
 **Reading (rule fixed in the plan, 12-8: the registered criterion applied to version C).** Lower limit of version C 0.54 > 0: **met also when the same arrays are counted once.** The registered decision (met) is unchanged.
 
