@@ -479,3 +479,92 @@ Slope of the mean estimate of the common component on b: −0.0001 pooled; −0.
 **True coefficient of the common component pi_h (values only; not used for the reading).** Three cohorts combined: mean true value 0.246, mean estimate 0.255 for every b (estimate − true value: mean 0.0095 to 0.0094, median 0.0037 to 0.0041); slope −0.0001; lower limit > 0 in 0.989, 0.990, 0.988, 0.981, 0.970 of replicates; upper limit < 0 in none; upper limit < 0.3 in 0.577, 0.580, 0.578, 0.570, 0.557. Without GSE18715: mean true value 0.268, mean estimate 0.278; lower limit > 0 in 0.974, 0.977, 0.973, 0.964, 0.949.
 
 **Limits (plan, 11-6).** The result holds for the generative model of this simulation and the 40 conditions. It does not show that the sign of the coefficients in the real data has a biological meaning.
+
+## Item 12: the same arrays held in two GEO series (instruction document version 25; plan version 1.4)
+
+Post hoc, added on 2026-12-21. While a statement of the manuscript about GSE38417 was being checked, the PI found that the same arrays are held in two GEO series, GSE38417 and GSE109178. The plan (`prereg/POSTHOC_PLAN.md`, addition of version 1.4; tag `posthoc-plan-v1.4`, commit `7df8d94`) was pushed at 2026-12-21 11:39:06 JST; retrieval started at 11:39:58 JST and the calculations followed. The registered decision of prediction 5 (met), the frozen results and the numbers reported so far are unchanged; the values below count the same arrays once and are reported alongside. Scripts `12a_fetch_raw.sh`, `12a_shared_arrays.R`, `12a_records.py`, `12c_effects_rma.R`, `12b_prediction5.py`, `12e_two_series.py`; Supplementary Table S18 (a to d).
+
+### 12-3. Arrays and samples
+
+**Retrieval.** The RAW archives of the seven array series were retrieved from the GEO supplementary files (2026-12-21 11:39:58 to 11:40:53 JST): 158 CEL files (GSE38417 22, GSE109178 49, GSE18715 18, GSE6011 37, GSE1462 15, GSE18119 7, GSE21189 10). All seven series have CEL files. Formats: text (version 3) 96, Command Console 49 (all of GSE109178), binary (version 4) 13. List with sizes and md5: `12a_files.tsv`; per file: `12a_cel_inventory.tsv`. One file of GSE109178 (GSM2934837, not used in the analysis) is of a different chip type (HG-U133B, 506,944 cells) and was compared with no other file.
+
+**Comparison 1 (GSE38417 and GSE109178, 22 pairs matched by name).** In all 22 pairs, none of the 1,354,896 cells differs in intensity (largest absolute difference 0). The 22 arrays of GSE38417 are therefore the same arrays as 22 of the 23 arrays of the contrast `GSE109178_DMD`; the one array of that contrast that is not in GSE38417 is `MIDO-DMD_Pos-10UP`. The scan dates in the files give the same day for every pair (the times differ by a constant number of hours and a few seconds; text files give local time, Command Console files UTC). Group: 6 controls and 16 DMD in both series. Age: given for the DMD samples in both series and agreeing for 15 of 16 after cutting to one decimal (for `MIDO-DMD_Pos-1UP`, 5 years in GSE38417 and 1.9 in GSE109178); not given for the six controls. Sex: male for the 16 DMD samples in GSE38417, not given in GSE109178 and not given for the controls.
+As a check that the comparison discriminates, each file of GSE38417 was compared with the file of GSE109178 that comes next in the order of names: 1,311,002 to 1,354,859 cells differ (at least 96.8% of the cells), correlation 0.853 to 0.989. `12a_pairs.tsv`.
+
+**Comparison 2 (all files of one platform against each other).** The only pairs with the same intensities are these 22. No such pair within a series, and none among GSE18715, GSE6011, GSE1462, GSE18119 and GSE21189.
+
+**Comparison 3 (records).** Across the 22 series with sample records (882 samples, 332 of them used in the analysis), no sample title, description, BioSample or SRA accession occurs in two series; the only matches are the 22 file names above. Run accessions of the 11 RNA-seq datasets quantified here (217 runs) do not occur in two datasets. No relation between series (SuperSeries, SubSeries) is recorded for any of them. CRA022003, PRJEB73353 and GSE221210 have no parsed GEO sample record and enter only through their run accessions. `12a_matches.tsv`, `12a_series_relations.tsv`.
+
+No stopping condition applied.
+
+### 12-4. Version C: the same arrays processed once from the raw data
+
+**Check of the procedure (done first).** The functions copied from `analysis/p4/01_target_effects.R` (differences in `12c_diff_from_target_effects.txt`: the output directory, and a second version of `human_array` that takes the matrix directly), given the series matrix of GSE109178, reproduced the frozen effects of `GSE109178_DMD`: 15,467 genes, and effect, variance, degrees of freedom, mean expression and standard error identical to four decimals for every gene (largest difference 0); design file identical. `12c_procedure_check.tsv`.
+
+**RMA.** `affy::justRMA` with the standard CDF `hgu133plus2cdf` read the Command Console files (the alternative of the plan was not needed). 23 arrays (17 DMD, 6 controls), normalised over these 23 only; 54,675 probe sets, 15,467 genes with a one-to-one mouse orthologue, 9362 analysis genes measured. Contrast `GSE109178_DMD_rma` (`12c_effects/`). Versions: R 4.6.1, Bioconductor 3.24, affy 1.92.0, affyio 1.84.0, hgu133plus2cdf 2.18.0, preprocessCore 1.76.0, limma 4.0.0, hgu133plus2.db 3.13.0.
+
+### 12-5. Prediction 5
+
+**Reproduction check (done first).** With all three contrasts the combined coefficient is 0.6101 (0.3652 to 0.8549), and the single coefficients are 0.2601, 0.3659 and 1.2042, identical to the frozen values to four decimals.
+
+**Combined coefficient of the non-specific injury component (analytical interval), main analysis.**
+
+| Version | Contrasts | Estimate | Interval | Lower limit > 0 |
+|---|---|---|---|---|
+| registered (three series; the same arrays counted twice) | GSE6011, GSE38417, GSE109178 | 0.61 | 0.37 to 0.85 | yes |
+| A | GSE6011, GSE109178 (processed values of GEO) | 0.73 | 0.64 to 0.83 | yes |
+| B | GSE6011, GSE38417 (processed values of GEO) | 0.31 | −0.04 to 0.67 | no |
+| C | GSE6011, and the same arrays processed once from the raw data (RMA) | 0.62 | 0.54 to 0.70 | yes |
+
+Single contrast `GSE109178_DMD_rma`: coefficient of the injury component 0.98 (0.83 to 1.14); coefficient of the common component −0.99 (−1.39 to −0.56); 9354 genes in the fit. For comparison, the frozen single coefficients of the injury component are 0.37 (−0.34 to 1.07) for GSE38417 and 1.20 (1.02 to 1.39) for GSE109178.
+
+**Reading (rule fixed in the plan, 12-8: the registered criterion applied to version C).** Lower limit of version C 0.54 > 0: **met also when the same arrays are counted once.** The registered decision (met) is unchanged.
+
+**Versions A and B: the lower limits differ in sign.** In the main analysis the lower limit is above 0 in version A (0.64) and below 0 in version B (−0.04). Over the variants of the existing tables (27 variants besides the main analysis; `12b_prediction5.tsv`), the lower limits of A and B differ in sign in 10: registered sensitivity analyses 3, 5, 7a, 7b, 8, 10, 13 and 19, and variants (b) and (c) of post hoc item 8. In 16 variants both are above 0, and in one (9c, n̂ from C26 only) both are below 0. The lower limit of A is above 0 in every variant except 9c; that of B is above 0 in 16 of the 27. The single coefficients were taken from the stored tables (four decimals) for the registered sensitivity analyses and item 8, and recomputed with the code of item 5 for its three variants; the stored combined values were reproduced (largest difference 0.0001 from the rounded rows; 0.00005 for item 5).
+
+### 12-6. Correlation between the two coefficients across contrasts
+
+**Reproduction check (done first).** With both rows included, Pearson −0.744 (26 contrasts), −0.925 (15) and −0.943 (17), as in the frozen table (Spearman, slope and the fourth column also identical to three decimals).
+
+| Version | Subset | Contrasts | Pearson | Spearman | Slope |
+|---|---|---|---|---|---|
+| registered (both rows) | all independent contrasts | 26 | −0.744 | −0.749 | −0.64 |
+| | human contrasts only | 15 | −0.925 | −0.911 | −0.97 |
+| | held-out targets only | 17 | −0.943 | −0.936 | −1.07 |
+| A (row of GSE38417 left out) | all independent contrasts | 25 | −0.746 | −0.750 | −0.64 |
+| | human contrasts only | 14 | −0.925 | −0.925 | −0.97 |
+| | held-out targets only | 16 | −0.943 | −0.947 | −1.07 |
+| B (row of GSE109178 left out) | all independent contrasts | 25 | −0.732 | −0.718 | −0.62 |
+| | human contrasts only | 14 | −0.893 | −0.890 | −1.11 |
+| | held-out targets only | 16 | −0.936 | −0.923 | −1.21 |
+| C (the two rows replaced by `GSE109178_DMD_rma`) | all independent contrasts | 25 | −0.740 | −0.750 | −0.64 |
+| | human contrasts only | 14 | −0.926 | −0.925 | −1.06 |
+| | held-out targets only | 16 | −0.948 | −0.947 | −1.15 |
+
+Values only; no reading is attached (plan, 12-8). `12d_contrast_correlations.tsv`.
+
+### 12-7. The values of the two series (description)
+
+**Processing records (copied from the series matrices; `12e_data_processing.txt`).** GSE38417: "The data were normalized using gcrma R package (v.2.20.0) from Bioconductor."; values between 2.26 and 16.05, taken as logarithmic by the rule of the main analysis. GSE109178: "Expression console, Partek Genomics Suite, HCE 3.0"; values between 0.0003 and 100,900, taken as not logarithmic, so log2 was taken in the main analysis. The series matrices hold no description of the value column.
+
+**Per sample, over 54,675 probe sets, for the 22 arrays (minimum / median / maximum).**
+
+| Comparison | Pearson | Spearman |
+|---|---|---|
+| GSE38417 (processed) vs GSE109178 (processed) | 0.71 / 0.78 / 0.80 | 0.81 / 0.86 / 0.88 |
+| GSE38417 (processed) vs RMA | 0.91 / 0.93 / 0.94 | 0.86 / 0.89 / 0.90 |
+| GSE109178 (processed) vs RMA | 0.72 / 0.80 / 0.82 | 0.81 / 0.86 / 0.87 |
+
+**Gene-level effects (DMD against control), 9354 analysis genes common to the three contrasts.**
+
+| Pair | Pearson | Spearman | Slope (second on first) | Slope (first on second) |
+|---|---|---|---|---|
+| GSE38417_DMD, GSE109178_DMD | 0.87 | 0.89 | 0.84 | 0.90 |
+| GSE38417_DMD, GSE109178_DMD_rma | 0.96 | 0.95 | 0.77 | 1.20 |
+| GSE109178_DMD, GSE109178_DMD_rma | 0.85 | 0.87 | 0.71 | 1.03 |
+
+Standard errors of the effects (25th percentile, median, 75th percentile): GSE38417_DMD 0.104, 0.135, 0.181; GSE109178_DMD 0.104, 0.126, 0.162; GSE109178_DMD_rma 0.086, 0.104, 0.131. Standard deviation of the effects across genes: 0.91, 0.87, 0.72. Values only; no reading is attached. `12e_two_series.tsv`.
+
+### Limits (plan, 12-9)
+
+The processing of version C (RMA) differs from the rule of the main analysis, which uses the processed values of GEO; no other array dataset was reprocessed. Independence from GSE6011 was examined through the records only (different platform). The combined value of two cohorts is the mean of two coefficients of different size (0.26 and 0.98 in version C). The comparison is limited to the datasets used in the analysis.

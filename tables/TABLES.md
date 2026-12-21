@@ -24,10 +24,10 @@ n is the number of samples in the fitted contrast (read from the design file of 
 | Held-out: conservation in patients | Homo sapiens | Mitochondrial myopathy (TWNK or single mtDNA deletion), before treatment, vs control | skeletal muscle (vastus lateralis) | per individual | 4 vs 8 | GPL23227 BGISEQ-500 (RNA-seq) | GSE129811 | s, v |
 | Held-out: conservation in patients | Homo sapiens | POLG disease vs control | skeletal muscle | per individual | 6 vs 12 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE18715 | s, w |
 | Held-out: positive control, DMD | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle (quadriceps) | per individual | 23 vs 14 | GPL96 Affymetrix HG-U133A | GSE6011 | s |
-| Held-out: positive control, DMD | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle | per individual | 16 vs 6 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE38417 | s |
-| Held-out: positive control, DMD | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle (vastus lateralis) | per individual | 17 vs 6 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE109178 | s |
+| Held-out: positive control, DMD | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle | per individual | 16 vs 6 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE38417 | s, x |
+| Held-out: positive control, DMD | Homo sapiens | Duchenne muscular dystrophy vs control | skeletal muscle (vastus lateralis) | per individual | 17 vs 6 | GPL570 Affymetrix HG-U133 Plus 2.0 | GSE109178 | s, y |
 | Held-out: positive control, myotubes | Mus musculus | C2C12 myotubes: piericidin, antimycin, oligomycin (3 each) vs shared DMSO | C2C12 myotubes | not applicable (cell culture) | 9 vs 3 | GPL19057 NextSeq 500 (RNA-seq) | GSE132234 |  |
-| Held-out: negative control, exercise | Mus musculus | Endurance exercise training (4 weeks) vs untrained | skeletal muscle (quadriceps) | 18-24 weeks | 5 vs 5 | NextSeq 2000 (RNA-seq) | GSE221210 | x |
+| Held-out: negative control, exercise | Mus musculus | Endurance exercise training (4 weeks) vs untrained | skeletal muscle (quadriceps) | 18-24 weeks | 5 vs 5 | NextSeq 2000 (RNA-seq) | GSE221210 | z |
 | Held-out: sensitivity analysis 6 | Homo sapiens | mtDNA mutations (A3243G, common deletion) vs control | skeletal muscle | per individual | 12 vs 3 | GPL96 Affymetrix HG-U133A | GSE1462 | s |
 | Held-out: sensitivity analysis 6 | Homo sapiens | Mixed mitochondrial disease vs control group (per individual) | skeletal muscle | per individual | 12 vs 8 | GPL16240 Affymetrix HuEx-1.0-ST | GSE42986 | s |
 | Held-out: descriptive (non-mitochondrial muscle disease) | Homo sapiens | Facioscapulohumeral dystrophy vs control | skeletal muscle | per individual | 34 vs 9 | GPL16791 HiSeq 2500 (RNA-seq) | GSE115650 | s |
@@ -59,7 +59,9 @@ n is the number of samples in the fitted contrast (read from the design file of 
 - u. Same arrays as above.
 - v. Authors' count table.
 - w. Unpublished series; always reported with and without.
-- x. Age: original paper (PMID 37697056), Methods.
+- x. The 22 arrays of this series are the same arrays as 22 of the 23 arrays of GSE109178 used here (post hoc item 12; Supplementary Table S18).
+- y. Of the 23 arrays used here, 22 are the same arrays as the 22 arrays of GSE38417, and the processed values of the two series did not agree (post hoc item 12; Supplementary Table S18).
+- z. Age: original paper (PMID 37697056), Methods.
 
 ## Table 2. Comparison of model and cohort signatures (registered as the model-selection table)
 
@@ -297,6 +299,80 @@ Post hoc (plan version 1.3, item 11). Simulation `sim/config_loo_v10.yaml` (40 c
 | pi_h of the condition | without GSE18715 | 0.5 | 12000 | 0.2775 | 0.2682 | 0.0093 | 0.0042 | 0.0592 | 0.7021 | 0.0000 | 0.9732 | 0.9732 | 0.4916 |
 | pi_h of the condition | without GSE18715 | 1.0 | 12000 | 0.2775 | 0.2682 | 0.0093 | 0.0046 | 0.0568 | 0.7070 | 0.0000 | 0.9643 | 0.9643 | 0.4815 |
 | pi_h of the condition | without GSE18715 | 1.5 | 12000 | 0.2775 | 0.2682 | 0.0093 | 0.0047 | 0.0532 | 0.7140 | 0.0000 | 0.9494 | 0.9494 | 0.4657 |
+
+## Supplementary Table S18. The same arrays held in two GEO series (GSE38417 and GSE109178)
+
+Post hoc (plan version 1.4, item 12). The same arrays are held in two GEO series: the 22 arrays of GSE38417 are the same arrays as 22 of the 23 arrays of the contrast GSE109178_DMD (no cell differs in intensity in any of the 22 pairs). The processed values of the two series did not agree. The registered decision of prediction 5 and the frozen results are unchanged; the values below count the same arrays once. (a) the 22 pairs, `tables/TableS18a_shared_arrays.tsv`; (b) prediction 5 by version and variant, `tables/TableS18b_prediction5.tsv` (99 rows; the combined rows of the main analysis are shown); (c) correlation between the two coefficients across contrasts, `tables/TableS18c_contrast_correlations.tsv`; (d) description of the values of the two series, `tables/TableS18d_two_series.tsv` (the processing records are in `analysis/posthoc/12e_data_processing.txt`).
+
+### S18a. The 22 pairs
+
+| Array (name of the CEL file without the GSM prefix) | GSM in GSE38417 | GSM in GSE109178 | Cells | Cells that differ in intensity | Scan date in the file of GSE38417 | Scan date in the file of GSE109178 | Age in GSE38417 | Age in GSE109178 (years) | Age agrees (after cutting to one decimal) |
+|---|---|---|---|---|---|---|---|---|---|
+| MIDO-CTRL_Pos-1UP | GSM941830 | GSM2934813 | 1354896 | 0 | 10/23/07 12:01:26 | 2007-10-23T16:01:33Z | unknown |  | not given in one or both records |
+| MIDO-CTRL_Pos-2UP | GSM941831 | GSM2934814 | 1354896 | 0 | 10/23/07 12:14:12 | 2007-10-23T16:14:19Z | unknown |  | not given in one or both records |
+| MIDO-CTRL_Pos-3UP | GSM941832 | GSM2934815 | 1354896 | 0 | 10/23/07 12:27:20 | 2007-10-23T16:27:27Z | unknown |  | not given in one or both records |
+| MIDO-CTRL_Pos-4UP | GSM941833 | GSM2934816 | 1354896 | 0 | 10/23/07 12:40:53 | 2007-10-23T16:41:01Z | unknown |  | not given in one or both records |
+| MIDO-CTRL_Pos-5UP | GSM941834 | GSM2934817 | 1354896 | 0 | 10/23/07 13:42:13 | 2007-10-23T17:42:21Z | unknown |  | not given in one or both records |
+| MIDO-CTRL_Pos-6UP | GSM941835 | GSM2934818 | 1354896 | 0 | 10/23/07 13:55:19 | 2007-10-23T17:55:26Z | unknown |  | not given in one or both records |
+| MIDO-DMD_Pos-11UP | GSM941836 | GSM2934820 | 1354896 | 0 | 12/23/08 14:23:18 | 2008-12-23T19:23:21Z | 11mo | 0.9 | yes |
+| MIDO-DMD_Pos-12UP | GSM941837 | GSM2934821 | 1354896 | 0 | 12/23/08 14:23:21 | 2008-12-23T19:23:29Z | 4yrs | 4 | yes |
+| MIDO-DMD_Pos-13UP | GSM941838 | GSM2934822 | 1354896 | 0 | 12/30/08 12:53:45 | 2008-12-30T17:53:53Z | 1yr 8mo | 1.6 | yes |
+| MIDO-DMD_Pos-14UP | GSM941839 | GSM2934823 | 1354896 | 0 | 12/30/08 12:29:15 | 2008-12-30T17:29:18Z | 4yrs | 4 | yes |
+| MIDO-DMD_Pos-15UP | GSM941840 | GSM2934824 | 1354896 | 0 | 12/30/08 12:14:05 | 2008-12-30T17:14:12Z | 8yrs | 8 | yes |
+| MIDO-DMD_Pos-16UP | GSM941841 | GSM2934825 | 1354896 | 0 | 12/30/08 12:17:24 | 2008-12-30T17:17:26Z | 5yrs | 5 | yes |
+| MIDO-DMD_Pos-17UP | GSM941842 | GSM2934826 | 1354896 | 0 | 12/30/08 12:40:42 | 2008-12-30T17:40:50Z | 6yrs | 6 | yes |
+| MIDO-DMD_Pos-1UP | GSM941843 | GSM2934827 | 1354896 | 0 | 12/23/08 12:25:41 | 2008-12-23T17:25:48Z | 5yrs | 1.9 | no |
+| MIDO-DMD_Pos-2UP | GSM941844 | GSM2934828 | 1354896 | 0 | 12/23/08 12:31:23 | 2008-12-23T17:31:25Z | 4yrs | 4 | yes |
+| MIDO-DMD_Pos-3UP | GSM941845 | GSM2934829 | 1354896 | 0 | 12/23/08 12:40:15 | 2008-12-23T17:40:22Z | 3yrs | 3 | yes |
+| MIDO-DMD_Pos-4UP | GSM941846 | GSM2934830 | 1354896 | 0 | 12/23/08 12:46:55 | 2008-12-23T17:46:58Z | 3yrs | 3 | yes |
+| MIDO-DMD_Pos-5UP | GSM941847 | GSM2934831 | 1354896 | 0 | 12/23/08 13:16:50 | 2008-12-23T18:16:53Z | 1yr 11mo | 1.9 | yes |
+| MIDO-DMD_Pos-6UP | GSM941848 | GSM2934832 | 1354896 | 0 | 12/23/08 13:03:32 | 2008-12-23T18:03:34Z | 1yrs | 1 | yes |
+| MIDO-DMD_Pos-7UP | GSM941849 | GSM2934833 | 1354896 | 0 | 12/23/08 12:59:37 | 2008-12-23T17:59:44Z | 2yrs | 2 | yes |
+| MIDO-DMD_Pos-8UP | GSM941850 | GSM2934834 | 1354896 | 0 | 12/23/08 13:13:15 | 2008-12-23T18:13:22Z | 3yr 7mo | 3.5 | yes |
+| MIDO-DMD_Pos-9UP | GSM941851 | GSM2934835 | 1354896 | 0 | 12/23/08 14:09:23 | 2008-12-23T19:09:32Z | 7yrs | 7 | yes |
+
+### S18b. Prediction 5 (main analysis)
+
+| Version | Contrasts | Estimate | Lower limit | Upper limit | Standard error | Lower limit > 0 | Genes | Reading (rule of the plan, version C) |
+|---|---|---|---|---|---|---|---|---|
+| registered (three series; the same arrays counted twice) | GSE6011_DMD, GSE38417_DMD, GSE109178_DMD | 0.6101 | 0.3652 | 0.8549 | 0.1249 | True | 7314/9354/9354 |  |
+| A (GSE6011 and GSE109178) | GSE6011_DMD, GSE109178_DMD | 0.7321 | 0.6365 | 0.8277 | 0.0488 | True | 7314/9354 |  |
+| B (GSE6011 and GSE38417) | GSE6011_DMD, GSE38417_DMD | 0.3130 | -0.0426 | 0.6686 | 0.1814 | False | 7314/9354 |  |
+| C (GSE6011 and the same arrays processed once from the raw data by RMA) | GSE6011_DMD, GSE109178_DMD_rma | 0.6217 | 0.5404 | 0.7031 | 0.0415 | True | 7314/9354 | met also when the same arrays are counted once |
+| registered (three series; the same arrays counted twice) | GSE6011_DMD, GSE38417_DMD, GSE109178_DMD | 0.6101 | 0.3652 | 0.8549 | 0.1249 | True | 7314/9354/9354 |  |
+| A (GSE6011 and GSE109178) | GSE6011_DMD, GSE109178_DMD | 0.7321 | 0.6365 | 0.8278 | 0.0488 | True | 7314/9354 |  |
+| B (GSE6011 and GSE38417) | GSE6011_DMD, GSE38417_DMD | 0.3130 | -0.0426 | 0.6686 | 0.1814 | False | 7314/9354 |  |
+
+### S18c. Correlation across contrasts
+
+| Version | Subset of contrasts | Contrasts | Pearson, coefficient of the common component vs coefficient of the injury component | Spearman | Slope (common on injury) | Pearson, two-component vs one-component coefficient |
+|---|---|---|---|---|---|---|
+| registered (both rows; reproduction check) | all independent contrasts | 26 | -0.7440 | -0.7491 | -0.6425 | 0.3119 |
+| registered (both rows; reproduction check) | human contrasts only | 15 | -0.9247 | -0.9107 | -0.9734 | 0.6339 |
+| registered (both rows; reproduction check) | held-out targets only (human, myotubes pooled, exercise) | 17 | -0.9432 | -0.9363 | -1.0737 | 0.7502 |
+| A (row of GSE38417 left out) | all independent contrasts | 25 | -0.7462 | -0.7500 | -0.6433 | 0.3076 |
+| A (row of GSE38417 left out) | human contrasts only | 14 | -0.9248 | -0.9253 | -0.9743 | 0.6350 |
+| A (row of GSE38417 left out) | held-out targets only (human, myotubes pooled, exercise) | 16 | -0.9429 | -0.9471 | -1.0744 | 0.7508 |
+| B (row of GSE109178 left out) | all independent contrasts | 25 | -0.7322 | -0.7177 | -0.6203 | 0.2950 |
+| B (row of GSE109178 left out) | human contrasts only | 14 | -0.8935 | -0.8901 | -1.1045 | 0.7915 |
+| B (row of GSE109178 left out) | held-out targets only (human, myotubes pooled, exercise) | 16 | -0.9361 | -0.9235 | -1.2083 | 0.8484 |
+| C (the two rows replaced by the one row of GSE109178_DMD_rma) | all independent contrasts | 25 | -0.7396 | -0.7500 | -0.6392 | 0.3121 |
+| C (the two rows replaced by the one row of GSE109178_DMD_rma) | human contrasts only | 14 | -0.9262 | -0.9253 | -1.0635 | 0.7222 |
+| C (the two rows replaced by the one row of GSE109178_DMD_rma) | held-out targets only (human, myotubes pooled, exercise) | 16 | -0.9482 | -0.9471 | -1.1544 | 0.8087 |
+
+### S18d. Values of the two series (summaries)
+
+| part | item | group | comparison | n | pearson | spearman | note | slope_y_on_x | slope_x_on_y | sd_x | sd_y | se_q25 | se_median | se_q75 | sd_effect | df_median | n_samples |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| samples, summary over the 22 pairs | minimum / median / maximum |  | GSE38417 (processed) vs GSE109178 (processed) | 22 | 0.7799 | 0.8580 | Pearson 0.7063 / 0.7799 / 0.7992; Spearman 0.8110 / 0.8580 / 0.8823 |  |  |  |  |  |  |  |  |  |  |
+| samples, summary over the 22 pairs | minimum / median / maximum |  | GSE38417 (processed) vs RMA | 22 | 0.9307 | 0.8894 | Pearson 0.9148 / 0.9307 / 0.9402; Spearman 0.8611 / 0.8894 / 0.9040 |  |  |  |  |  |  |  |  |  |  |
+| samples, summary over the 22 pairs | minimum / median / maximum |  | GSE109178 (processed) vs RMA | 22 | 0.8009 | 0.8553 | Pearson 0.7236 / 0.8009 / 0.8188; Spearman 0.8121 / 0.8553 / 0.8724 |  |  |  |  |  |  |  |  |  |  |
+| effects (gene level, DMD vs control) | GSE109178_DMD (y) against GSE38417_DMD (x) |  | GSE38417_DMD vs GSE109178_DMD | 9354 | 0.8704 | 0.8880 |  | 0.8377 | 0.9043 | 0.9078 | 0.8737 |  |  |  |  |  |  |
+| effects (gene level, DMD vs control) | GSE109178_DMD_rma (y) against GSE38417_DMD (x) |  | GSE38417_DMD vs GSE109178_DMD_rma | 9354 | 0.9584 | 0.9483 |  | 0.7651 | 1.2005 | 0.9078 | 0.7247 |  |  |  |  |  |  |
+| effects (gene level, DMD vs control) | GSE109178_DMD_rma (y) against GSE109178_DMD (x) |  | GSE109178_DMD vs GSE109178_DMD_rma | 9354 | 0.8542 | 0.8677 |  | 0.7085 | 1.0299 | 0.8737 | 0.7247 |  |  |  |  |  |  |
+| standard errors of the effects | GSE38417_DMD |  | analysis genes common to the three contrasts | 9354 |  |  |  |  |  |  |  | 0.1036 | 0.1355 | 0.1811 | 0.9078 | 20.7728 | 22.0000 |
+| standard errors of the effects | GSE109178_DMD |  | analysis genes common to the three contrasts | 9354 |  |  |  |  |  |  |  | 0.1036 | 0.1262 | 0.1620 | 0.8737 | 23.0198 | 23.0000 |
+| standard errors of the effects | GSE109178_DMD_rma |  | analysis genes common to the three contrasts | 9354 |  |  |  |  |  |  |  | 0.0855 | 0.1037 | 0.1315 | 0.7247 | 25.3300 | 23.0000 |
 
 ## Supplementary Tables S7 and S9-S13: post hoc analyses
 

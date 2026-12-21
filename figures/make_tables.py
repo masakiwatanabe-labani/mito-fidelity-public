@@ -167,6 +167,27 @@ def S17MD():
             'The slope and the reading are repeated on the five rows of a scenario. Values per condition are in `analysis/posthoc/11_injury_only_target.tsv`; values per replicate in `11_replicates.tsv.gz`. `tables/TableS17_injury_only_target.tsv`.')
     return ['## Supplementary Table S17. Simulation of a target that carries only the injury component', '', note, '', md(S.iloc[:, :14]), '']
 OUTMD += S17MD()
+# ---------------- Supplementary Table S18 (a-d): the same arrays held in two GEO series (post hoc item 12, instruction v25). Rearranged copies of the result files.
+def S18MD():
+    start('Supplementary Table S18'); P = tsv('analysis/posthoc/12a_pairs.tsv', keep_default_na=False, dtype=str); P = P[P.kind == 'same name']; assert len(P) == 22 and (P.cells_differing == '0').all()
+    A = pd.DataFrame({'Array (name of the CEL file without the GSM prefix)': P.name_GSE38417, 'GSM in GSE38417': P.gsm_GSE38417, 'GSM in GSE109178': P.gsm_GSE109178, 'Cells': P.cells, 'Cells that differ in intensity': P.cells_differing, 'Largest absolute difference': P.max_abs_difference,
+        'File format in GSE38417': P.format_GSE38417, 'File format in GSE109178': P.format_GSE109178, 'Scan date in the file of GSE38417': P.scan_date_GSE38417, 'Scan date in the file of GSE109178': P.scan_date_GSE109178, 'Group in GSE38417': P.group_GSE38417, 'Group in GSE109178': P.group_GSE109178,
+        'Age in GSE38417': P.age_GSE38417, 'Age in GSE109178 (years)': P.age_GSE109178, 'Age agrees (after cutting to one decimal)': P.age_agrees, 'Sex in GSE38417': P.sex_GSE38417, 'Sex in GSE109178': P.sex_GSE109178, 'In the contrast GSE38417_DMD': P.in_contrast_GSE38417_DMD, 'In the contrast GSE109178_DMD': P.in_contrast_GSE109178_DMD})
+    A.to_csv(f'{T}/TableS18a_shared_arrays.tsv', sep='\t', index=False)
+    B = tsv('analysis/posthoc/12b_prediction5.tsv', keep_default_na=False, dtype=str); B['variant'] = B.variant.map(lambda v: SENS_EN.get(v, v))
+    B = B.rename(columns={'source': 'Source of the single coefficients', 'variant': 'Variant', 'version': 'Version', 'kind': 'Quantity', 'datasets': 'Contrasts', 'estimate': 'Estimate', 'lower': 'Lower limit', 'upper': 'Upper limit', 'se': 'Standard error', 'lower_gt_0': 'Lower limit > 0', 'n_genes': 'Genes', 'note': 'Note', 'reading': 'Reading (rule of the plan, version C)'})
+    B.to_csv(f'{T}/TableS18b_prediction5.tsv', sep='\t', index=False)
+    C_ = tsv('analysis/posthoc/12d_contrast_correlations.tsv', keep_default_na=False, dtype=str).rename(columns={'version': 'Version', 'subset': 'Subset of contrasts', 'n': 'Contrasts', 'pearson_pc_pn': 'Pearson, coefficient of the common component vs coefficient of the injury component', 'spearman_pc_pn': 'Spearman',
+        'slope_pc_on_pn': 'Slope (common on injury)', 'pearson_pc_one': 'Pearson, two-component vs one-component coefficient'}); C_.to_csv(f'{T}/TableS18c_contrast_correlations.tsv', sep='\t', index=False)
+    D = tsv('analysis/posthoc/12e_two_series.tsv', keep_default_na=False, dtype=str); src('analysis/posthoc/12e_data_processing.txt'); D.to_csv(f'{T}/TableS18d_two_series.tsv', sep='\t', index=False)
+    mainB = B[(B.Variant == 'main analysis') & (B.Quantity == 'combined')].drop(columns=['Source of the single coefficients', 'Variant', 'Quantity', 'Note'])
+    note = ('Post hoc (plan version 1.4, item 12). The same arrays are held in two GEO series: the 22 arrays of GSE38417 are the same arrays as 22 of the 23 arrays of the contrast GSE109178_DMD (no cell differs in intensity in any of the 22 pairs). '
+            'The processed values of the two series did not agree. The registered decision of prediction 5 and the frozen results are unchanged; the values below count the same arrays once. '
+            '(a) the 22 pairs, `tables/TableS18a_shared_arrays.tsv`; (b) prediction 5 by version and variant, `tables/TableS18b_prediction5.tsv` (%d rows; the combined rows of the main analysis are shown); (c) correlation between the two coefficients across contrasts, `tables/TableS18c_contrast_correlations.tsv`; '
+            '(d) description of the values of the two series, `tables/TableS18d_two_series.tsv` (the processing records are in `analysis/posthoc/12e_data_processing.txt`).' % len(B))
+    return ['## Supplementary Table S18. The same arrays held in two GEO series (GSE38417 and GSE109178)', '', note, '', '### S18a. The 22 pairs', '', md(A.iloc[:, [0, 1, 2, 3, 4, 8, 9, 12, 13, 14]]), '', '### S18b. Prediction 5 (main analysis)', '', md(mainB), '',
+            '### S18c. Correlation across contrasts', '', md(C_), '', '### S18d. Values of the two series (summaries)', '', md(D[D.part != 'samples']), '']
+OUTMD += S18MD()
 # ---------------- Word versions of Tables 1 and 2
 def to_docx(df, path, title, note, foot=(), italic_cols=(), widths=None):
     from docx import Document

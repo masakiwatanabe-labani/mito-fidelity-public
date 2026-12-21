@@ -1,0 +1,13 @@
+Version	Subset of contrasts	Contrasts	Pearson, coefficient of the common component vs coefficient of the injury component	Spearman	Slope (common on injury)	Pearson, two-component vs one-component coefficient
+registered (both rows; reproduction check)	all independent contrasts	26	-0.7440	-0.7491	-0.6425	0.3119
+registered (both rows; reproduction check)	human contrasts only	15	-0.9247	-0.9107	-0.9734	0.6339
+registered (both rows; reproduction check)	held-out targets only (human, myotubes pooled, exercise)	17	-0.9432	-0.9363	-1.0737	0.7502
+A (row of GSE38417 left out)	all independent contrasts	25	-0.7462	-0.7500	-0.6433	0.3076
+A (row of GSE38417 left out)	human contrasts only	14	-0.9248	-0.9253	-0.9743	0.6350
+A (row of GSE38417 left out)	held-out targets only (human, myotubes pooled, exercise)	16	-0.9429	-0.9471	-1.0744	0.7508
+B (row of GSE109178 left out)	all independent contrasts	25	-0.7322	-0.7177	-0.6203	0.2950
+B (row of GSE109178 left out)	human contrasts only	14	-0.8935	-0.8901	-1.1045	0.7915
+B (row of GSE109178 left out)	held-out targets only (human, myotubes pooled, exercise)	16	-0.9361	-0.9235	-1.2083	0.8484
+C (the two rows replaced by the one row of GSE109178_DMD_rma)	all independent contrasts	25	-0.7396	-0.7500	-0.6392	0.3121
+C (the two rows replaced by the one row of GSE109178_DMD_rma)	human contrasts only	14	-0.9262	-0.9253	-1.0635	0.7222
+C (the two rows replaced by the one row of GSE109178_DMD_rma)	held-out targets only (human, myotubes pooled, exercise)	16	-0.9482	-0.9471	-1.1544	0.8087

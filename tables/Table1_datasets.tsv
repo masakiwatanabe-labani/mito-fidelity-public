@@ -15,10 +15,10 @@ Held-out: mitochondrial myopathy vs dystrophy	Homo sapiens	Mitochondrial myopath
 Held-out: conservation in patients	Homo sapiens	Mitochondrial myopathy (TWNK or single mtDNA deletion), before treatment, vs control	skeletal muscle (vastus lateralis)	per individual	4 vs 8	GPL23227 BGISEQ-500 (RNA-seq)	GSE129811	s, v
 Held-out: conservation in patients	Homo sapiens	POLG disease vs control	skeletal muscle	per individual	6 vs 12	GPL570 Affymetrix HG-U133 Plus 2.0	GSE18715	s, w
 Held-out: positive control, DMD	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle (quadriceps)	per individual	23 vs 14	GPL96 Affymetrix HG-U133A	GSE6011	s
-Held-out: positive control, DMD	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle	per individual	16 vs 6	GPL570 Affymetrix HG-U133 Plus 2.0	GSE38417	s
-Held-out: positive control, DMD	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle (vastus lateralis)	per individual	17 vs 6	GPL570 Affymetrix HG-U133 Plus 2.0	GSE109178	s
+Held-out: positive control, DMD	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle	per individual	16 vs 6	GPL570 Affymetrix HG-U133 Plus 2.0	GSE38417	s, x
+Held-out: positive control, DMD	Homo sapiens	Duchenne muscular dystrophy vs control	skeletal muscle (vastus lateralis)	per individual	17 vs 6	GPL570 Affymetrix HG-U133 Plus 2.0	GSE109178	s, y
 Held-out: positive control, myotubes	Mus musculus	C2C12 myotubes: piericidin, antimycin, oligomycin (3 each) vs shared DMSO	C2C12 myotubes	not applicable (cell culture)	9 vs 3	GPL19057 NextSeq 500 (RNA-seq)	GSE132234	
-Held-out: negative control, exercise	Mus musculus	Endurance exercise training (4 weeks) vs untrained	skeletal muscle (quadriceps)	18-24 weeks	5 vs 5	NextSeq 2000 (RNA-seq)	GSE221210	x
+Held-out: negative control, exercise	Mus musculus	Endurance exercise training (4 weeks) vs untrained	skeletal muscle (quadriceps)	18-24 weeks	5 vs 5	NextSeq 2000 (RNA-seq)	GSE221210	z
 Held-out: sensitivity analysis 6	Homo sapiens	mtDNA mutations (A3243G, common deletion) vs control	skeletal muscle	per individual	12 vs 3	GPL96 Affymetrix HG-U133A	GSE1462	s
 Held-out: sensitivity analysis 6	Homo sapiens	Mixed mitochondrial disease vs control group (per individual)	skeletal muscle	per individual	12 vs 8	GPL16240 Affymetrix HuEx-1.0-ST	GSE42986	s
 Held-out: descriptive (non-mitochondrial muscle disease)	Homo sapiens	Facioscapulohumeral dystrophy vs control	skeletal muscle	per individual	34 vs 9	GPL16791 HiSeq 2500 (RNA-seq)	GSE115650	s

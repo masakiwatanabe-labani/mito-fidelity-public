@@ -1,0 +1,25 @@
+Processing records of the two series, copied from the series matrix files of GEO (analysis/p4/heldout/, retrieved for Phase 4).
+The series matrix does not hold a description of the value column; the range of the values is given instead.
+
+== GSE38417
+probe sets: 54675; samples in the series matrix: 22
+quantiles of the values as given (minimum, 25%, 50%, 75%, 99%, maximum): 2.262, 2.262, 3.072, 6.525, 12.52, 16.05
+treated as not logarithmic by the rule of the main analysis, log2 taken: False
+missing values after that handling: 0
+!Sample_data_processing (22 of 22 samples): "The data were normalized using gcrma R package (v.2.20.0) from Bioconductor."
+!Sample_scan_protocol (22 of 22 samples): "Gene arrays were scanned on Affymetrix platform"
+!Sample_hyb_protocol (22 of 22 samples): "cRNA hybridization per Affymetrix standard protocol"
+!Sample_label_protocol_ch1 (22 of 22 samples): "Biotinylated cRNA prepared, hybridized, and scanned using Affymetrix standard protocol from 1ug RNA"
+
+== GSE109178
+probe sets: 54675; samples in the series matrix: 49
+quantiles of the values as given (minimum, 25%, 50%, 75%, 99%, maximum): 0.0002604, 10.72, 30.01, 109.1, 2857, 1.009e+05
+treated as not logarithmic by the rule of the main analysis, log2 taken: True
+missing values after that handling: 0
+!Sample_data_processing (49 of 49 samples): "Expression console, Partek Genomics Suite, HCE 3.0"
+!Sample_scan_protocol (49 of 49 samples): "Standard Affymetrix protocol"
+!Sample_hyb_protocol (49 of 49 samples): "hybridized to Affymetrix microarrays,"
+!Sample_label_protocol_ch1 (49 of 49 samples): "Ten micrograms of total RNA was then reverse-transcribed into double stranded cDNA using a T7-oligo-dT primer, and cRNA was produced using two biotinylated nucleotide precursors. A 4-fold amplification of starting material (total RNA) to biotinylated cRNA was set as the minimum threshold for continuing with microarray hybridizations"
+
+== RMA of this analysis (version C)
+affy::justRMA with the standard CDF hgu133plus2cdf (background correction, quantile normalisation, median polish; log2 scale), over the 23 arrays of the contrast GSE109178_DMD only (12c_effects_rma.R).

@@ -1,0 +1,21 @@
+Difference between the functions copied into analysis/posthoc/12c_effects_rma.R and their originals in analysis/p4/01_target_effects.R
+(unified diff without context). Copied line ranges of the original: 10-17, 18-27, 28-32, 33-39, 46-48, 55-58, 59-64, 65-66, 67-73, 83-91, 99-99.
+Not copied: the estimation functions for RNA-seq (rnaseq, trendfit, multi_arm), the readers of count tables, the dry-run and production blocks.
+
+### 1. Copied functions: 1 line changed (the output directory of out())
+--- analysis/p4/01_target_effects.R (copied lines)
++++ analysis/posthoc/12c_effects_rma.R (copies)
+@@ -11 +11 @@
+-  d <- file.path(OUT, "effects", tag); dir.create(d, showWarnings = FALSE, recursive = TRUE)
++  d <- file.path(EFF, tag); dir.create(d, showWarnings = FALSE, recursive = TRUE)   # CHANGED (item 12): output directory
+
+### 2. Added function human_array_matrix: a copy of human_array with the matrix given directly instead of a series matrix file
+--- analysis/p4/01_target_effects.R:human_array (lines 67-73)
++++ analysis/posthoc/12c_effects_rma.R:human_array_matrix (added)
+@@ -1,3 +1,3 @@
+-# ヒトのアレイ（GEO の series matrix）。戻り値: マウスの Ensembl ID を行名にした log2 の行列
+-human_array <- function(dataset, file, gpl) {
+-  x <- log2_if_needed(read_series_matrix(file), dataset); ps <- probe_symbols(gpl); sym <- unname(ps[rownames(x)]); fs <- fix_symbol(sym)
++# ADDED (item 12): the same function with the matrix given directly (RMA values) instead of a series matrix file
++human_array_matrix <- function(dataset, x, gpl) {
++  x <- log2_if_needed(x, dataset); ps <- probe_symbols(gpl); sym <- unname(ps[rownames(x)]); fs <- fix_symbol(sym)

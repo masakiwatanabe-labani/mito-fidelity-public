@@ -41,3 +41,7 @@ Bioconductor 3.24：hgu133plus2.db 3.13.0、hgu133a.db 3.13.0、org.Hs.eg.db 3.2
 ## 公開用の写しを作る道具（2026-12-09、指示書 第 17 版）
 
 git-filter-repo 2.47.0（`env/filterrepo/`。システムの Python 3.9.6 から作った別の仮想環境に pip で入れた。追跡していない）。公開用の複製（`~/mito_fidelity_public/`）の中でだけ使い、このリポジトリの履歴には使っていない。
+
+## 事後解析の項目 12 のために追加したもの（2026-12-21、指示書 第 25 版）
+
+Bioconductor 3.24：hgu133plus2cdf 2.18.0（Affymetrix の標準の CDF。`env/Rlib/` に追加）。あわせて使った既存のパッケージ：affy 1.92.0、affyio 1.84.0、preprocessCore 1.76.0、limma 4.0.0、hgu133plus2.db 3.13.0（R 4.6.1）。CEL の読み込みは `affyio::read.celfile`、RMA は `affy::justRMA`。生データ（GEO の RAW の保存ファイル 7 つ、CEL 158 本、1.6 GB）は `analysis/posthoc/12_raw/` に置き、git には入れない（一覧と md5 は `analysis/posthoc/12a_files.tsv`）。

@@ -21,4 +21,6 @@ t. Registered sex disagrees with expression in 5 of 29 samples.
 u. Same arrays as above.
 v. Authors' count table.
 w. Unpublished series; always reported with and without.
-x. Age: original paper (PMID 37697056), Methods.
+x. The 22 arrays of this series are the same arrays as 22 of the 23 arrays of GSE109178 used here (post hoc item 12; Supplementary Table S18).
+y. Of the 23 arrays used here, 22 are the same arrays as the 22 arrays of GSE38417, and the processed values of the two series did not agree (post hoc item 12; Supplementary Table S18).
+z. Age: original paper (PMID 37697056), Methods.

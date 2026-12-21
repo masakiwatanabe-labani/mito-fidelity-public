@@ -40,3 +40,4 @@ Made by `figures/make_figure_table_map.py` from `figures/SOURCES_figures.md`, `f
 | Table S14 | `tables/TableS14_GSE18715_samples.tsv` | `figures/make_tables.py` | 3 files: `meta/parsed/` (2), `analysis/p4/real/` (1) | SOURCES_tables.md |
 | Table S16 | `tables/TableS16_core_robustness.tsv` | `figures/make_tables.py` | `analysis/posthoc/10_core_robustness.tsv` | SOURCES_tables.md |
 | Table S17 | `tables/TableS17_injury_only_target.tsv` | `figures/make_tables.py` | `analysis/posthoc/11_injury_only_target.tsv` | SOURCES_tables.md |
+| Table S18 | `tables/TableS18a_shared_arrays.tsv`, `tables/TableS18b_prediction5.tsv`, `tables/TableS18c_contrast_correlations.tsv`, `tables/TableS18d_two_series.tsv` | `figures/make_tables.py` | 5 files: `analysis/posthoc/` (5) | SOURCES_tables.md |

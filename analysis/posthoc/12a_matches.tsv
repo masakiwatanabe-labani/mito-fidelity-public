@@ -1,0 +1,45 @@
+comparison	platform	series_1	gsm_1	item_1	series_2	gsm_2	item_2	matched_on	used_in_analysis_1	used_in_analysis_2	among_the_22_pairs
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941845	MIDO-DMD_Pos-3UP	GSE109178	GSM2934829	MIDO-DMD_Pos-3UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941842	MIDO-DMD_Pos-17UP	GSE109178	GSM2934826	MIDO-DMD_Pos-17UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941837	MIDO-DMD_Pos-12UP	GSE109178	GSM2934821	MIDO-DMD_Pos-12UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941831	MIDO-CTRL_Pos-2UP	GSE109178	GSM2934814	MIDO-CTRL_Pos-2UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941830	MIDO-CTRL_Pos-1UP	GSE109178	GSM2934813	MIDO-CTRL_Pos-1UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941848	MIDO-DMD_Pos-6UP	GSE109178	GSM2934832	MIDO-DMD_Pos-6UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941850	MIDO-DMD_Pos-8UP	GSE109178	GSM2934834	MIDO-DMD_Pos-8UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941836	MIDO-DMD_Pos-11UP	GSE109178	GSM2934820	MIDO-DMD_Pos-11UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941846	MIDO-DMD_Pos-4UP	GSE109178	GSM2934830	MIDO-DMD_Pos-4UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941841	MIDO-DMD_Pos-16UP	GSE109178	GSM2934825	MIDO-DMD_Pos-16UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941847	MIDO-DMD_Pos-5UP	GSE109178	GSM2934831	MIDO-DMD_Pos-5UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941844	MIDO-DMD_Pos-2UP	GSE109178	GSM2934828	MIDO-DMD_Pos-2UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941851	MIDO-DMD_Pos-9UP	GSE109178	GSM2934835	MIDO-DMD_Pos-9UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941832	MIDO-CTRL_Pos-3UP	GSE109178	GSM2934815	MIDO-CTRL_Pos-3UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941834	MIDO-CTRL_Pos-5UP	GSE109178	GSM2934817	MIDO-CTRL_Pos-5UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941835	MIDO-CTRL_Pos-6UP	GSE109178	GSM2934818	MIDO-CTRL_Pos-6UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941840	MIDO-DMD_Pos-15UP	GSE109178	GSM2934824	MIDO-DMD_Pos-15UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941838	MIDO-DMD_Pos-13UP	GSE109178	GSM2934822	MIDO-DMD_Pos-13UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941843	MIDO-DMD_Pos-1UP	GSE109178	GSM2934827	MIDO-DMD_Pos-1UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941839	MIDO-DMD_Pos-14UP	GSE109178	GSM2934823	MIDO-DMD_Pos-14UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941833	MIDO-CTRL_Pos-4UP	GSE109178	GSM2934816	MIDO-CTRL_Pos-4UP	intensities of all cells	TRUE	TRUE	TRUE
+2 (same md5 of intensities, all files of one platform)	GPL570	GSE38417	GSM941849	MIDO-DMD_Pos-7UP	GSE109178	GSM2934833	MIDO-DMD_Pos-7UP	intensities of all cells	TRUE	TRUE	TRUE
+3 (records)		GSE38417	GSM941830	MIDO-CTRL_Pos-1UP	GSE109178	GSM2934813	MIDO-CTRL_Pos-1UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941831	MIDO-CTRL_Pos-2UP	GSE109178	GSM2934814	MIDO-CTRL_Pos-2UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941832	MIDO-CTRL_Pos-3UP	GSE109178	GSM2934815	MIDO-CTRL_Pos-3UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941833	MIDO-CTRL_Pos-4UP	GSE109178	GSM2934816	MIDO-CTRL_Pos-4UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941834	MIDO-CTRL_Pos-5UP	GSE109178	GSM2934817	MIDO-CTRL_Pos-5UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941835	MIDO-CTRL_Pos-6UP	GSE109178	GSM2934818	MIDO-CTRL_Pos-6UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941836	MIDO-DMD_Pos-11UP	GSE109178	GSM2934820	MIDO-DMD_Pos-11UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941837	MIDO-DMD_Pos-12UP	GSE109178	GSM2934821	MIDO-DMD_Pos-12UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941838	MIDO-DMD_Pos-13UP	GSE109178	GSM2934822	MIDO-DMD_Pos-13UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941839	MIDO-DMD_Pos-14UP	GSE109178	GSM2934823	MIDO-DMD_Pos-14UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941840	MIDO-DMD_Pos-15UP	GSE109178	GSM2934824	MIDO-DMD_Pos-15UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941841	MIDO-DMD_Pos-16UP	GSE109178	GSM2934825	MIDO-DMD_Pos-16UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941842	MIDO-DMD_Pos-17UP	GSE109178	GSM2934826	MIDO-DMD_Pos-17UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941843	MIDO-DMD_Pos-1UP	GSE109178	GSM2934827	MIDO-DMD_Pos-1UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941844	MIDO-DMD_Pos-2UP	GSE109178	GSM2934828	MIDO-DMD_Pos-2UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941845	MIDO-DMD_Pos-3UP	GSE109178	GSM2934829	MIDO-DMD_Pos-3UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941846	MIDO-DMD_Pos-4UP	GSE109178	GSM2934830	MIDO-DMD_Pos-4UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941847	MIDO-DMD_Pos-5UP	GSE109178	GSM2934831	MIDO-DMD_Pos-5UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941848	MIDO-DMD_Pos-6UP	GSE109178	GSM2934832	MIDO-DMD_Pos-6UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941849	MIDO-DMD_Pos-7UP	GSE109178	GSM2934833	MIDO-DMD_Pos-7UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941850	MIDO-DMD_Pos-8UP	GSE109178	GSM2934834	MIDO-DMD_Pos-8UP	name of the supplementary file (without the GSM prefix)	True	True	True
+3 (records)		GSE38417	GSM941851	MIDO-DMD_Pos-9UP	GSE109178	GSM2934835	MIDO-DMD_Pos-9UP	name of the supplementary file (without the GSM prefix)	True	True	True

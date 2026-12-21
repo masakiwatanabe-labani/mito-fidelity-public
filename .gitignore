@@ -54,3 +54,9 @@ analysis/posthoc/06_refetch/*.soft.txt
 analysis/posthoc/08_effects/*/boot.npy
 analysis/posthoc/08_effects/*/E.tsv.gz
 analysis/posthoc/08_effects/*/W.tsv.gz
+
+# post hoc item 12: raw arrays retrieved from GEO (not committed)
+analysis/posthoc/12_raw/
+analysis/posthoc/12c_effects/*/boot.npy
+analysis/posthoc/12c_effects/*/E.tsv.gz
+analysis/posthoc/12c_effects/*/W.tsv.gz
