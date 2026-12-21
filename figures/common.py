@@ -20,9 +20,24 @@ INK, INK2, GRID, GREY, LIGHT, NA_GREY = '#0b0b0b', '#52514e', '#d9d8d3', '#8a898
 PALE_BLUE, PALE_ORANGE, PALE_AQUA = '#cde2fb', '#fbd9cb', '#cdeee0'
 DIV = LinearSegmentedColormap.from_list('div', ['#104281', '#5598e7', LIGHT, '#ec835a', '#a32222'])
 
+# ---- size of the text and status tags (instruction v24). Both are set here, in one place, for every figure.
+#      FONT_SCALE multiplies every font size (the rcParams below and every size given in the scripts, through FS());
+#      after scaling, no text is smaller than MIN_FONT points (mathtext subscripts are drawn at 70% of their text).
+#      SHOW_STATUS_TAG = True draws the status tag of a panel (PRE-SPECIFIED, SECONDARY, POST HOC, EXPLORATORY, SIMULATION)
+#      under its title again; the status of each panel stays recorded in the code (tag=... and status_tag(...)).
+FONT_SCALE = 1.15
+MIN_FONT = 5.5
+SHOW_STATUS_TAG = False
+
+
+def FS(x):
+    """Font size in points as drawn: the size written in the code times FONT_SCALE, not below MIN_FONT."""
+    return max(float(x) * FONT_SCALE, MIN_FONT)
+
+
 plt.rcParams.update({
-    'font.family': 'Helvetica', 'font.size': 7, 'axes.titlesize': 8, 'axes.labelsize': 7, 'xtick.labelsize': 6.5,
-    'ytick.labelsize': 6.5, 'legend.fontsize': 6.2, 'axes.linewidth': 0.6, 'axes.edgecolor': INK2,
+    'font.family': 'Helvetica', 'font.size': FS(7), 'axes.titlesize': FS(8), 'axes.labelsize': FS(7), 'xtick.labelsize': FS(6.5),
+    'ytick.labelsize': FS(6.5), 'legend.fontsize': FS(6.2), 'axes.linewidth': 0.6, 'axes.edgecolor': INK2,
     'xtick.major.width': 0.6, 'ytick.major.width': 0.6, 'xtick.major.size': 2.5, 'ytick.major.size': 2.5,
     'axes.spines.top': False, 'axes.spines.right': False, 'pdf.fonttype': 42, 'ps.fonttype': 42,
     'legend.frameon': False, 'axes.titleweight': 'bold', 'axes.titlelocation': 'left', 'figure.dpi': 150,
@@ -65,17 +80,28 @@ def save(fig, name, main=True):
 TAG_DARK = ('pre-specified', 'pre-specified (sensitivity)')
 
 
+def status_tag(fig, x, y, tag):
+    """Status tag at a position of the figure (panels whose title is drawn with fig.text). Drawn only if SHOW_STATUS_TAG."""
+    if SHOW_STATUS_TAG:
+        fig.text(x, y, tag.upper(), fontsize=FS(5.0), color='white', bbox=dict(boxstyle='round,pad=0.25', fc=INK2 if tag in TAG_DARK else GREY, ec='none'))
+
+
 def tagbox(ax, tag, x=0.0, dy=5, xycoords='axes fraction', dx=1):
+    if not SHOW_STATUS_TAG:
+        return
     ax.annotate(tag.upper(), xy=(x, 1), xycoords=xycoords, xytext=(dx, dy), textcoords='offset points', ha='left',
-                va='bottom', fontsize=5.0, color='white', annotation_clip=False,
+                va='bottom', fontsize=FS(5.0), color='white', annotation_clip=False,
                 bbox=dict(boxstyle='round,pad=0.25', fc=INK2 if tag in TAG_DARK else GREY, ec='none'))
 
 
 def panel(ax, letter, title='', tag=None, x=0.0, pad=None):
     """Panel letter and title; tag states the status of the panel:
     pre-specified | secondary | post hoc | exploratory | simulation | quality control."""
-    ax.set_title(f'{letter}  {title}'.strip(), loc='left', pad=(15 if tag else 6) if pad is None else pad, x=x)
-    if tag:
+    shown = bool(tag) and SHOW_STATUS_TAG
+    if tag and not shown:
+        pad = None                      # the extra room above the axes was for the tag
+    ax.set_title(f'{letter}  {title}'.strip(), loc='left', pad=(15 if shown else 6) if pad is None else pad, x=x)
+    if shown:
         tagbox(ax, tag, x=x, dy=(pad - 10) if pad else 5)
 
 
@@ -124,13 +150,13 @@ def pred_head(ax, x, y, p, fs=5.6, short=True, below=False, transform=None):
     small = fs - 1.1
     kw = dict(xycoords=tr, textcoords='offset points', ha='center', annotation_clip=False, linespacing=1.15)
     if not REG_NUMBER:
-        ax.annotate(name, (x, y), xytext=(0, 0), va='top' if below else 'bottom', fontsize=fs, **kw)
+        ax.annotate(name, (x, y), xytext=(0, 0), va='top' if below else 'bottom', fontsize=FS(fs), **kw)
     elif below:
-        ax.annotate(name, (x, y), xytext=(0, 0), va='top', fontsize=fs, **kw)
-        ax.annotate(f'(prediction {p})', (x, y), xytext=(0, -(nl * fs * 1.2 + 1.5)), va='top', fontsize=small, color=INK2, **kw)
+        ax.annotate(name, (x, y), xytext=(0, 0), va='top', fontsize=FS(fs), **kw)
+        ax.annotate(f'(prediction {p})', (x, y), xytext=(0, -(nl * FS(fs) * 1.2 + 1.5)), va='top', fontsize=FS(small), color=INK2, **kw)
     else:
-        ax.annotate(f'(prediction {p})', (x, y), xytext=(0, 0), va='bottom', fontsize=small, color=INK2, **kw)
-        ax.annotate(name, (x, y), xytext=(0, small * 1.25 + 1), va='bottom', fontsize=fs, **kw)
+        ax.annotate(f'(prediction {p})', (x, y), xytext=(0, 0), va='bottom', fontsize=FS(small), color=INK2, **kw)
+        ax.annotate(name, (x, y), xytext=(0, FS(small) * 1.25 + 1), va='bottom', fontsize=FS(fs), **kw)
 
 
 # ---- readings by the registered rule
@@ -280,12 +306,12 @@ def draw_grid(ax, rows, preds=('2', '3', '5', '6', '7'), fs=5.6):
                 continue
             rd = reading_en(x.verdict.iloc[0])
             ax.add_patch(plt.Rectangle((j, i), 1, 1, fc=READ_COL[rd], ec='white', lw=1.2))
-            ax.text(j + 0.5, i + 0.5, num(f'{x.estimate.iloc[0]:.2f}'), ha='center', va='center', fontsize=fs, color=READ_TXT[rd])
+            ax.text(j + 0.5, i + 0.5, num(f'{x.estimate.iloc[0]:.2f}'), ha='center', va='center', fontsize=FS(fs), color=READ_TXT[rd])
     ax.set_xlim(0, len(preds))
     ax.set_ylim(len(rows), 0)
     ax.set_xticks([])
     ax.set_yticks(np.arange(len(rows)) + 0.5)
-    ax.set_yticklabels([r[0] for r in rows], fontsize=fs)
+    ax.set_yticklabels([r[0] for r in rows], fontsize=FS(fs))
     ax.tick_params(length=0)
     for s in ax.spines.values():
         s.set_visible(False)
@@ -299,8 +325,8 @@ def grid_legend(ax, **kw):
     h = [Patch(fc=BLUE, label='supported / met'), Patch(fc=PURPLE, label='no effect of meaningful size'),
          Patch(fc=YELLOW, label='inconclusive'), Patch(fc=ORANGE, label='not met'),
          Patch(fc=NA_GREY, label='not applicable (analysis does\nnot change this estimate)')]
-    return ax.legend(handles=h, fontsize=5.6, handlelength=1.2, title='Reading by the registered rule\n(numbers: point estimates)',
-                     title_fontsize=5.6, alignment='left', **kw)
+    return ax.legend(handles=h, fontsize=FS(5.6), handlelength=1.2, title='Reading by the registered rule\n(numbers: point estimates)',
+                     title_fontsize=FS(5.6), alignment='left', **kw)
 
 
 def num(s):
@@ -326,10 +352,10 @@ def heat(ax, M, vmax, fmt='{:.2f}', star=None, fs=5.0):
         for j in range(M.shape[1]):
             v = M.values[i, j]
             if np.isnan(v):
-                ax.text(j, i, '·', ha='center', va='center', fontsize=fs, color=GREY)
+                ax.text(j, i, '·', ha='center', va='center', fontsize=FS(fs), color=GREY)
                 continue
             s = num(unsigned_zero(fmt.format(v))) + ('*' if star is not None and star.values[i, j] else '')
-            ax.text(j, i, s, ha='center', va='center', fontsize=fs, color='white' if abs(v) > 0.62 * vmax else INK)
+            ax.text(j, i, s, ha='center', va='center', fontsize=FS(fs), color='white' if abs(v) > 0.62 * vmax else INK)
     ax.set_xticks(range(M.shape[1]))
     ax.set_yticks(range(M.shape[0]))
     ax.tick_params(length=0)
